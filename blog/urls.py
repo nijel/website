@@ -4,11 +4,27 @@ from django.conf.urls.defaults import *
 from django.contrib import admin
 admin.autodiscover()
 
-urlpatterns = patterns('',
-    (r'^$', 'posts.views.index'),
-    (r'^archives/(?P<year>\d+)/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/', 'posts.views.entry'),
-    # Example:
-    # (r'^blog/', include('blog.foo.urls')),
+
+from posts.models import BlogEntry
+
+from tagging.views import tagged_object_list
+
+
+info_dict = {
+	'queryset': BlogEntry.objects.all(),
+	'date_field': 'date',
+}
+
+
+urlpatterns = patterns(
+
+    '',
+
+	(r'^archive/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[-w]+)/$', 'django.views.generic.date_based.object_detail', dict(info_dict, template_name='index.html')),
+	(r'^archive/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$','django.views.generic.date_based.archive_day',dict(info_dict,template_name='index.html')),
+	(r'^archive/(?P<year>\d{4})/(?P<month>\d+)/$','django.views.generic.date_based.archive_month', dict(info_dict, template_name='index.html')),
+	(r'^archive/(?P<year>\d{4})/$','django.views.generic.date_based.archive_year', dict(info_dict, template_name='index.html')),
+	(r'^$','django.views.generic.date_based.archive_index', dict(info_dict, template_name='index.html')),
 
     # Uncomment the admin/doc line below and add 'django.contrib.admindocs'
     # to INSTALLED_APPS to enable admin documentation:
