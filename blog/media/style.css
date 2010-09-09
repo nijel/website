@@ -1,0 +1,139 @@
+body {
+    color: black;
+    background: white;
+    padding: 0;
+    margin: 0;
+}
+
+h1 {
+    margin: 0.2em 0.5em;
+    padding: 0;
+}
+
+ul.menu {
+    background-color:	#cccccc;
+    padding: 0 1em 0 1em;
+    margin: 0;
+    border-top: 1px solid 		#999999;
+    border-bottom: 1px solid 		#999999;
+}
+
+ul.menu li {
+    list-style: none;
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+}
+
+ul.menu li a {
+    min-width: 5em;
+    padding: 0.7em;
+    display: inline-block;
+    text-align: center;
+    color: black;
+    font-weight: bolder;
+    text-decoration: none;
+    margin: 0;
+}
+
+ul.menu li a:hover {
+    background-color: #eeeeee;
+}
+
+div.footnavi {
+    clear: both;
+    background-color:	#87CEEB;
+    width: 100%;
+    border-top: 1px solid #00BFFF;
+    border-bottom: 1px solid #00BFFF;
+    margin: 0 auto;
+    display: none;
+}
+div.footnavi span.foottitle, div.footnavi span.foottitle a {
+    font-size: 100%;
+    font-weight: bolder;
+    margin: 0px 0px 0.5em 1em;
+	color: #4169E1;
+    display: block;
+    text-decoration: none;
+}
+div.footnavi ul {
+    margin-top: 0px;
+    border-left: 1px dotted black;
+    padding-left: 0.5em;
+    margin-left: 1em;
+}
+div.footnavi ul li {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+div.footnavi ul li a {
+	color: #4169E1;
+    font-weight: bolder;
+    text-decoration: none;
+}
+div.footnavi ul li a:hover, div.footnavi span.foottitle a:hover {
+    text-decoration: underline;
+}
+div.col {
+    vertical-align: text-top;
+    display: inline-block;
+    margin: 0.2em;
+    padding: 0.2em;
+}
+
+ul#footer {
+    padding: 0;
+    margin: 1em;
+    max-width: none;
+    clear: both;
+}
+
+#footer li {
+    font-size: smaller;
+    list-style: none;
+    float: left;
+	padding: 1em;
+    color: gray;
+    border: none;
+}
+
+#footer a {
+    color: #333;
+}
+
+h2 {
+    border-bottom: 1px dotted black;
+}
+div.sidebar {
+	width: 20em;
+	margin-left: -20em;
+    float: left;
+
+    padding: 0px;
+}
+div.sidebox {
+    padding: 0.5em;
+
+	font-size: smaller;
+    background-color: #dddddd;
+    border-left: 1px solid 		#999999;
+    border-bottom: 1px solid 		#999999;
+}
+div.boxtitle {
+    font-weight: bolder;
+}
+div.boxcontent {
+    padding: 0;
+    margin: 0;
+}
+div.contentwrapper {
+    float: left;
+    width: 100%;
+}
+div.content {
+    margin-right: 20em;
+    padding-left: 1em;
+    padding-right: 1em;
+}
