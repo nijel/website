@@ -136,6 +136,7 @@ div.content {
     margin-right: 20em;
     padding-left: 1em;
     padding-right: 1em;
+    max-width: 60em;
 }
 
 ul.pages {
@@ -180,4 +181,10 @@ ul.metainfo li {
 }
 ul.metainfo li.last {
     border-right: none;
+}
+a { 
+    color: black;
+}
+h2 a {
+    text-decoration: none;
 }
