@@ -1,5 +1,6 @@
-
 {% extends "base.html" %}
+
+{% load tagging_tags %}
 
 {% block content %}
 
@@ -9,12 +10,17 @@
 
 {% block sidebar %}
 <div class="sidebox">
-<div class="boxtitle">Archives</div>
+<div class="boxtitle">Related</div>
 <div class="boxcontent">
 <ul>
-{% for dt in date_list %}
-<li><a href="/archives/{{ dt.year }}/">{{ dt.year }}</a></li>
+{% tags_for_object object as tag_list %}
+{% for tag in tag_list %}
+<li><a href="/archives/{{ tag|slugify }}/">Filed under {{ tag|title }}</a></li>
 {% endfor %}
+{% with object.date as dt %}
+<li><a href="/archives/{{ dt.year }}/">Year {{ dt.year }} archive</a></li>
+<li><a href="/archives/{{ dt.year }}/{{ dt.month|stringformat:"02d" }}">Month {{ dt.month }}/{{ dt.year }} archive</a></li>
+{% endwith %}
 </ul>
 </div>
 </div>
