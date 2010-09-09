@@ -137,3 +137,47 @@ div.content {
     padding-left: 1em;
     padding-right: 1em;
 }
+
+ul.pages {
+    display: block;
+    list-style: none;
+    margin: 1em;
+    padding: 0;
+    line-height: 2em;
+}
+ul.pages li {
+    display: inline-block;
+}
+ul.pages li a {
+    padding: 0.2em;
+    border: 1px solid #ccc;
+    background: #eee;
+}
+ul.pages li.active a {
+    background: #fbb400;
+    font-weight: bolder;
+}
+ul.pages li a:hover {
+    background: #eef;
+}
+ul.pages li.disabled span {
+    padding: 0.2em;
+    border: 1px solid #ccc;
+    background: #eee;
+}
+
+ul.metainfo {
+    display: block;
+    font-size: smaller;
+    padding: 0;
+    margin: 0;
+}
+ul.metainfo li {
+    display: inline-block;
+    border-right: 1px solid black;
+    padding: 0 0.5em;
+    margin: 0;
+}
+ul.metainfo li.last {
+    border-right: none;
+}

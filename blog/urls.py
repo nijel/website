@@ -5,6 +5,8 @@ from django.contrib import admin
 admin.autodiscover()
 
 urlpatterns = patterns('',
+    (r'^$', 'posts.views.index'),
+
     # Example:
     # (r'^blog/', include('blog.foo.urls')),
 
@@ -14,4 +16,7 @@ urlpatterns = patterns('',
 
     # Uncomment the next line to enable the admin:
     (r'^admin/', include(admin.site.urls)),
+
+    (r'^media/(?P<path>.*)$', 'django.views.static.serve',
+        {'document_root': './media'}),
 )

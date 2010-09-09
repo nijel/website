@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+
+You can find here some of my work. Some of it is sorted and documented, some unsorted and there are even thing that are rather not publicly linked :-). Various news are announced in one of my weblogs – the English contains all technical information and some real life events, while Czech one contains also things related to portal where it is hosted or things relevant mostly to Czech speaking audience.
+
+{% for object in paginator.object_list %}
+{% include "entry.html" %}
+{% endfor %}
+
+{% include "pager.html" %}
+
+{% endblock %}
+
+{% block sidebar %}
+<div class="sidebox">
+<div class="boxtitle">Highlights</div>
+<div class="boxcontent">
+<ul>
+<li>adasdasdas</li>
+<li>adasdasdas</li>
+<li>adasdasdas</li>
+<li>adasdasdas</li>
+<li>adasdasdas</li>
+</ul>
+</div>
+</div>
+{% endblock %}

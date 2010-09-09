@@ -1,6 +1,5 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 
-
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
 <!--! This is main page template used for all other pages. -->
  <head profile="http://purl.org/uF/2008/03/ http://purl.org/uF/hAtom/0.1/">
@@ -12,13 +11,26 @@
 
   <meta name="keywords" content="" />
   <link rel="copyright" href="/license/" />
-  <title>Michal Čihař</title>
+  <title>{{ title }} - Michal Čihař</title>
   
   
   <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/rss" title="Blog"/>
   
-  <link rel="stylesheet" type="text/css" href="style.css" />
+  <link rel="stylesheet" type="text/css" href="/media/style.css" />
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+<script type="text/javascript">
+/* <![CDATA[ */
+(function() {
+    var s = document.createElement('script'), t = document.getElementsByTagName('script')[0];
+
+    s.type = 'text/javascript';
+    s.async = true;
+    s.src = 'http://api.flattr.com/js/0.5.0/load.js?mode=auto';
+
+    t.parentNode.insertBefore(s, t);
+})();
+/* ]]> */
+</script>
 
   <link rel="icon" href="/favicon.ico" type="image/x-icon" />
   <meta name="robots" content="index, follow" />
@@ -26,7 +38,7 @@
  </head>
 
  <body>
-    <h1>Michal Čihař</h2>
+    <h1>Michal Čihař - {{ title }}</h2>
     <ul class="menu">
         <li><a href="http://cihar.com/">Home</a></li>
         <li><a href="http://blog.cihar.com/">Blog</a></li>
@@ -36,6 +48,7 @@
 
 <div class="contentwrapper">
 <div class="content">
+{% block content %}
 <h2>Welcome to my webspace</h2>
 
 You can find here some of my work. Some of it is sorted and documented, some unsorted and there are even thing that are rather not publicly linked :-). Various news are announced in one of my weblogs – the English contains all technical information and some real life events, while Czech one contains also things related to portal where it is hosted or things relevant mostly to Czech speaking audience.
@@ -62,12 +75,13 @@ Did I help you? Want to appreciate my work on free software? Donate to me. Just 
 <h2>Content</h2>
 
 This is probably not complete listing of stuff you can find here, but it should basic overview of site structure. To find more details on topic which is interesting for you, please follow related link to get to more detailed overview.
-
+{% endblock %}
 </div>
 </div>
 
 <div class="sidebar">
 
+{% block sidebar %}
 <div class="sidebox">
 <div class="boxtitle">Highlights</div>
 <div class="boxcontent">
@@ -80,6 +94,7 @@ This is probably not complete listing of stuff you can find here, but it should 
 </ul>
 </div>
 </div>
+{% endblock %}
 
 </div>
 

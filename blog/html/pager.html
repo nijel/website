@@ -1,0 +1,24 @@
+{% ifnotequal paginator.paginator.num_pages 1 %}
+
+<ul class="pages">
+{% if paginator.has_previous %}
+<li><a href="?page=1">◀◀</a></li>
+<li><a href="?page={{ paginator.previous_page_number }}">◀</a></li>
+{% else %}
+<li class="disabled"><span>◀◀</span></li>
+<li class="disabled"><span>◀</span></li>
+{% endif %}
+{% for page in paginator.paginator.page_range %}
+<li {% ifequal page paginator.number %} class="active" {% endifequal %}><a href="?page={{ page }}">{{ page }}</a></li>
+{% endfor %}
+{% if paginator.has_next %}
+<li><a href="?page={{ paginator.next_page_number }}">▶</a></li>
+<li><a href="?page={{ paginator.paginator.num_pages }}">▶▶</a></li>
+{% else %}
+<li class="disabled"><span>▶</span></li>
+<li class="disabled"><span>▶▶</span></li>
+{% endif %}
+</ul>
+
+{% endifnotequal %}
+
