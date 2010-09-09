@@ -1,6 +1,6 @@
 {% load tagging_tags %}
 
-<h2>{{ object.title }}</h2>
+<h2><a href="{{ object.get_absolute_url }}">{{ object.title }}</a></h2>
 
 {{ object.body.rendered|safe }}
 
@@ -17,7 +17,7 @@
 <li class="last">
 <!-- AddThis Button BEGIN -->
 <div class="addthis_toolbox addthis_default_style">
-<a href="http://www.addthis.com/bookmark.php?v=250&amp;username=xa-4c8773ba02569060" class="addthis_button_compact" addthis:title="$NB_EntryTitle" addthis:url="http://blog.cihar.com/${ARCHIVES_PATH}$NB_EntryPermalink">Share</a>
+<a href="http://www.addthis.com/bookmark.php?v=250&amp;username=xa-4c8773ba02569060" class="addthis_button_compact" addthis:title="{{ object.title }}" addthis:url="http://blog.cihar.com/{{ object.get_absolute_url }}">Share</a>
 <span class="addthis_separator">|</span>
 <a class="addthis_button_preferred_1"></a>
 <a class="addthis_button_preferred_2"></a>
