@@ -9,7 +9,7 @@
 <li>Filed under: 
 {% tags_for_object object as tag_list %}
 {% for tag in tag_list %}
-<a href="/archives/{{ tag|slugify }}/">{{ tag }}</a>
+<a href="/archive/{{ tag|slugify }}/">{{ tag }}</a>
 {% endfor %}
 </li>
 <li>Published on {{ object.date }}</li>

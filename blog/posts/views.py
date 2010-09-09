@@ -1,6 +1,9 @@
 from django.core.paginator import Paginator, InvalidPage, EmptyPage
 from django.template import RequestContext
 from django.shortcuts import render_to_response, get_object_or_404
+from django.views.generic.list_detail import object_list
+
+from tagging.models import Tag,TaggedItem
 
 from models import BlogEntry
 
@@ -29,3 +32,14 @@ def entry(request, year, month, day, slug):
         'object': entry,
         'title': entry.title,
     }))
+
+def tag_detail(request, slug):
+    unslug = slug.replace('-', ' ')
+    tag = Tag.objects.get(name=unslug)
+    qs = TaggedItem.objects.get_by_model(BlogEntry, tag)
+    return object_list(request, queryset=qs, extra_context={
+            'tag': slug,
+            'title': 'Posts tagged by %s' % unslug,
+            }, template_name='list/tags.html', paginate_by=15)
+
+
