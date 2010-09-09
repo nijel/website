@@ -14,7 +14,7 @@ class BlogEntry(models.Model):
     author = models.ForeignKey(User)
 
     def get_absolute_url(self):
-        return '/archive/%(year)d/%(month)02d/%(day)02d/%(slug)s/' % {
+        return '/archives/%(year)d/%(month)02d/%(day)02d/%(slug)s/' % {
             'slug': self.slug,
             'year': self.date.year,
             'month': self.date.month,

@@ -21,23 +21,23 @@ urlpatterns = patterns(
 
     '',
 
-	(r'^archive/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[\w]+)/$',
+	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[\w]+)/$',
         'django.views.generic.date_based.object_detail',
         dict(info_dict, template_name='entry_detail.html', month_format='%m')),
-	(r'^archive/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$',
+	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$',
         'django.views.generic.date_based.archive_day',
         dict(info_dict,template_name='index.html', month_format='%m')),
-	(r'^archive/(?P<year>\d{4})/(?P<month>\d+)/$',
+	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/$',
         'django.views.generic.date_based.archive_month',
         dict(info_dict, template_name='index.html', month_format='%m')),
-	(r'^archive/(?P<year>\d{4})/$',
+	(r'^archives/(?P<year>\d{4})/$',
         'django.views.generic.date_based.archive_year',
         dict(info_dict, template_name='index.html')),
 	(r'^$',
         'django.views.generic.date_based.archive_index',
         dict(info_dict, template_name='index.html', extra_context = {'title': 'Weblog', 'tags': Tag.objects.all()})),
 
-    (r'^archive/(?P<slug>[a-zA-Z0-9_.-]+)/$',
+    (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         'posts.views.tag_detail'),
 
     # Uncomment the admin/doc line below and add 'django.contrib.admindocs'
