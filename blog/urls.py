@@ -6,7 +6,7 @@ admin.autodiscover()
 
 urlpatterns = patterns('',
     (r'^$', 'posts.views.index'),
-
+    (r'^archives/(?P<year>\d+)/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/', 'posts.views.entry'),
     # Example:
     # (r'^blog/', include('blog.foo.urls')),
 
