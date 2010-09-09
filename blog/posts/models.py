@@ -13,11 +13,10 @@ class BlogEntry(models.Model):
     body = MarkupField()
     author = models.ForeignKey(User)
 
-    @models.permalink
     def get_absolute_url(self):
-        return ('posts.views.entry', (), {
+        return '/archive/%(year)d/%(month)02d/%(day)02d/%(slug)s/' % {
             'slug': self.slug,
             'year': self.date.year,
-            'month': '%02d' % self.date.month,
-            'day': '%02d' % self.date.day,
-        })
+            'month': self.date.month,
+            'day': self.date.day,
+        }
