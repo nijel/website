@@ -21,5 +21,13 @@ You can find here some of my work. Some of it is sorted and documented, some uns
 {% endfor %}
 </ul>
 </div>
+<div class="boxtitle">Tags</div>
+<div class="boxcontent">
+<ul>
+{% for tag in tags %}
+<li><a href="/archive/{{ tag|slugify }}/">{{ tag|title }}</a></li>
+{% endfor %}
+</ul>
+</div>
 </div>
 {% endblock %}
