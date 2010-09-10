@@ -10,7 +10,7 @@ class BlogEntry(models.Model):
     slug = models.SlugField(unique=True, db_index = True)
     date = models.DateTimeField(default=datetime.datetime.now, db_index = True)
     tags = TagField()
-    body = MarkupField()
+    body = MarkupField(default_markup_type='markdown')
     author = models.ForeignKey(User)
 
     def get_absolute_url(self):
