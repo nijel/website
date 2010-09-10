@@ -84,19 +84,6 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 {% endblock %}
 
 {% block sidebar %}
-<div class="sidebox">
-<div class="boxtitle">Daily archives</div>
-<div class="boxcontent">
-<ul>
-{% if next_day %}
-<li><a href="/archives/{{ next_day.year }}/{{ next_day.month|stringformat:"02d" }}/{{ next_day.day|stringformat:"02d" }}/">{{ next_day|date }}</a></li>
-{% endif %}
-{% if previous_day %}
-<li><a href="/archives/{{ previous_day.year }}/{{ previous_day.month|stringformat:"02d" }}/{{ previous_day.day|stringformat:"02d" }}/">{{ previous_day|date }}</a></li>
-{% endif %}
-</ul>
-</div>
-</div>
 {% endblock %}
 
 
