@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% load tagslugify %}
+
+{% block content %}
+
+{% for object in page_obj.object_list %}
+{% include "entry.html" %}
+{% endfor %}
+
+{% include "pager.html" %}
+
+{% endblock %}
+
+{% block sidebar %}
+<div class="sidebox">
+<div class="boxtitle">Tags</div>
+<div class="boxcontent">
+<ul>
+{% for tag in tags %}
+<li><a href="/archives/{{ tag|tagslugify }}/">{{ tag|title }}</a></li>
+{% endfor %}
+</ul>
+</div>
+</div>
+{% endblock %}
+
