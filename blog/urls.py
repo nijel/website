@@ -22,7 +22,7 @@ urlpatterns = patterns(
 
     '',
 
-	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[\w]+)/$',
+	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/$',
         'django.views.generic.date_based.object_detail',
         dict(info_dict, template_name='entry_detail.html', month_format='%m')),
 
