@@ -1,7 +1,8 @@
 {% extends "base.html" %}
 
-{% block content %}
+{% load tagslugify %}
 
+{% block content %}
 
 You can find here some of my work. Some of it is sorted and documented, some unsorted and there are even thing that are rather not publicly linked :-). Various news are announced in one of my weblogs – the English contains all technical information and some real life events, while Czech one contains also things related to portal where it is hosted or things relevant mostly to Czech speaking audience.
 
@@ -27,7 +28,7 @@ You can find here some of my work. Some of it is sorted and documented, some uns
 <div class="boxcontent">
 <ul>
 {% for tag in tags %}
-<li><a href="/archives/{{ tag|slugify }}/">{{ tag|title }}</a></li>
+<li><a href="/archives/{{ tag|tagslugify }}/">{{ tag|title }}</a></li>
 {% endfor %}
 </ul>
 </div>

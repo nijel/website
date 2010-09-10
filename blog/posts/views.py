@@ -34,7 +34,7 @@ def entry(request, year, month, day, slug):
     }))
 
 def tag_detail(request, slug):
-    unslug = slug.replace('-', ' ')
+    unslug = slug.replace('_', ' ')
     tag = Tag.objects.get(name=unslug)
     qs = TaggedItem.objects.get_by_model(BlogEntry, tag)
     return object_list(request, queryset=qs, extra_context={
