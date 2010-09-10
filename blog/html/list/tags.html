@@ -1,5 +1,7 @@
 {% extends "base.html" %}
 
+{% load tagslugify %}
+
 {% block content %}
 
 {% for object in page_obj.object_list %}
@@ -12,11 +14,11 @@
 
 {% block sidebar %}
 <div class="sidebox">
-<div class="boxtitle">Archives</div>
+<div class="boxtitle">Other Tags</div>
 <div class="boxcontent">
 <ul>
-{% for dt in date_list %}
-<li><a href="/archives/{{ dt.year }}/">{{ dt.year }}</a></li>
+{% for tag in tags %}
+<li><a href="/archives/{{ tag|tagslugify }}/">{{ tag|title }}</a></li>
 {% endfor %}
 </ul>
 </div>
