@@ -24,15 +24,19 @@ urlpatterns = patterns(
 	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[\w]+)/$',
         'django.views.generic.date_based.object_detail',
         dict(info_dict, template_name='entry_detail.html', month_format='%m')),
+
 	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$',
         'django.views.generic.date_based.archive_day',
-        dict(info_dict,template_name='index.html', month_format='%m')),
+        dict(info_dict,template_name='list/day.html', month_format='%m', allow_empty=True)),
+
 	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/$',
         'django.views.generic.date_based.archive_month',
-        dict(info_dict, template_name='index.html', month_format='%m')),
+        dict(info_dict, template_name='list/month.html', month_format='%m')),
+
 	(r'^archives/(?P<year>\d{4})/$',
         'django.views.generic.date_based.archive_year',
-        dict(info_dict, template_name='index.html')),
+        dict(info_dict, template_name='list/year.html')),
+
 	(r'^$',
         'django.views.generic.date_based.archive_index',
         dict(info_dict, template_name='index.html', extra_context = {'title': 'Weblog', 'tags': Tag.objects.all()})),

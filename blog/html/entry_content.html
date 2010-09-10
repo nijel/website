@@ -10,7 +10,7 @@
 <a href="/archives/{{ tag|slugify }}/">{{ tag|title }}</a>
 {% endfor %}
 </li>
-<li>Published on {{ object.date }}</li>
+<li>Published on {{ object.date|date }}</li>
 <li><a class="FlattrButton" style="display:none;" rev="flattr;button:compact;" href="http://blog.cihar.com/"></a><noscript><a href="http://flattr.com/thing/59773/Nijels-Weblog" target="_blank"><img src="http://api.flattr.com/button/button-compact-static-100x17.png" alt="Flattr this" title="Flattr this" border="0" /></a></noscript></li>
 <li class="last">
 <!-- AddThis Button BEGIN -->

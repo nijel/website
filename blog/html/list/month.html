@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+{% load pagify %}
+
+{% if not object_list %}
+<p>There were no posts this month!</p>
+{% else %}
+
+{% pagify object_list by 15 as page_obj %}
+
+{% for object in page_obj.object_list %}
+{% include "entry.html" %}
+{% endfor %}
+
+{% include "pager.html" %}
+
+{% endif %}
+
+{% endblock %}
+
+{% block sidebar %}
+<div class="sidebox">
+<div class="boxtitle">Daily archives</div>
+<div class="boxcontent">
+<ul>
+{% for dt in date_list %}
+<li><a href="/archives/{{ dt.year }}/{{ dt.month|stringformat:"02d" }}/{{ dt.day|stringformat:"02d" }}/">{{ dt|date }}</a></li>
+{% endfor %}
+</ul>
+</div>
+</div>
+{% endblock %}
+
