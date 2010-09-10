@@ -49,6 +49,8 @@ urlpatterns = patterns(
     (r'^index.xml$', LatestEntriesFeedRSS1()),
     (r'^rss.xml$', LatestEntriesFeedRSS2()),
 
+    (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': 'License'}}),
+
     # Uncomment the admin/doc line below and add 'django.contrib.admindocs'
     # to INSTALLED_APPS to enable admin documentation:
     (r'^admin/doc/', include('django.contrib.admindocs.urls')),
