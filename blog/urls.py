@@ -40,7 +40,7 @@ urlpatterns = patterns(
 
 	(r'^$',
         'django.views.generic.date_based.archive_index',
-        dict(info_dict, template_name='index.html', extra_context = {'title': 'Weblog', 'tags': Tag.objects.all()})),
+        dict(info_dict, template_name='index.html', extra_context = {'title': 'Weblog', 'tags': Tag.objects.usage_for_model(BlogEntry)})),
 
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         'posts.views.tag_detail'),
