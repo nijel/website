@@ -40,48 +40,6 @@ ul.menu li a:hover {
     background-color: #eeeeee;
 }
 
-div.footnavi {
-    clear: both;
-    background-color:	#87CEEB;
-    width: 100%;
-    border-top: 1px solid #00BFFF;
-    border-bottom: 1px solid #00BFFF;
-    margin: 0 auto;
-    display: none;
-}
-div.footnavi span.foottitle, div.footnavi span.foottitle a {
-    font-size: 100%;
-    font-weight: bolder;
-    margin: 0px 0px 0.5em 1em;
-	color: #4169E1;
-    display: block;
-    text-decoration: none;
-}
-div.footnavi ul {
-    margin-top: 0px;
-    border-left: 1px dotted black;
-    padding-left: 0.5em;
-    margin-left: 1em;
-}
-div.footnavi ul li {
-    list-style: none;
-    padding-left: 0;
-    margin-left: 0;
-}
-div.footnavi ul li a {
-	color: #4169E1;
-    font-weight: bolder;
-    text-decoration: none;
-}
-div.footnavi ul li a:hover, div.footnavi span.foottitle a:hover {
-    text-decoration: underline;
-}
-div.col {
-    vertical-align: text-top;
-    display: inline-block;
-    margin: 0.2em;
-    padding: 0.2em;
-}
 
 ul#footer {
     padding: 0;
