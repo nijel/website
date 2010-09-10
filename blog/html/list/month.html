@@ -22,6 +22,20 @@
 
 {% block sidebar %}
 <div class="sidebox">
+<div class="boxtitle">Monthly archives</div>
+<div class="boxcontent">
+<ul>
+{% if next_month %}
+<li><a href="/archives/{{ next_month.year }}/{{ next_month.month|stringformat:"02d" }}/">{{ next_month.month }}/{{ next_month.year }}</a></li>
+{% endif %}
+{% if previous_month %}
+<li><a href="/archives/{{ previous_month.year }}/{{ previous_month.month|stringformat:"02d" }}/">{{ previous_month.month }}/{{ previous_month.year }}</a></li>
+{% endif %}
+</ul>
+</div>
+</div>
+{% if date_list %}
+<div class="sidebox">
 <div class="boxtitle">Daily archives</div>
 <div class="boxcontent">
 <ul>
@@ -31,5 +45,6 @@
 </ul>
 </div>
 </div>
+{% endif %}
 {% endblock %}
 

@@ -31,7 +31,7 @@ urlpatterns = patterns(
 
 	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/$',
         'django.views.generic.date_based.archive_month',
-        dict(info_dict, template_name='list/month.html', month_format='%m')),
+        dict(info_dict, template_name='list/month.html', month_format='%m', allow_empty=True)),
 
 	(r'^archives/(?P<year>\d{4})/$',
         'django.views.generic.date_based.archive_year',
