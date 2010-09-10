@@ -36,9 +36,10 @@ def entry(request, year, month, day, slug):
 def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
     tag = Tag.objects.get(name=unslug)
-    qs = TaggedItem.objects.get_by_model(BlogEntry, tag)
+    qs = TaggedItem.objects.get_by_model(BlogEntry, tag).order_by('-date')
     return object_list(request, queryset=qs, extra_context={
             'tag': slug,
+            'tags': Tag.objects.usage_for_model(BlogEntry),
             'title': 'Posts tagged by %s' % unslug,
             }, template_name='list/tags.html', paginate_by=15)
 
