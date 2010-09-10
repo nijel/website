@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+{% load pagify %}
+
+{% if not object_list %}
+<p>There were no posts this year!</p>
+{% else %}
+
+{% pagify object_list by 15 as page_obj %}
+
+{% for object in page_obj.object_list %}
+{% include "entry.html" %}
+{% endfor %}
+
+{% include "pager.html" %}
+
+{% endif %}
+
+{% endblock %}
+
+{% block sidebar %}
+<div class="sidebox">
+<div class="boxtitle">Yearly archives</div>
+<div class="boxcontent">
+<ul>
+<li><a href="/archives/{{ year|add:1 }}/">{{ year|add:1 }}</a></li>
+<li><a href="/archives/{{ year|add:-1 }}/">{{ year|add:-1 }}</a></li>
+</ul>
+</div>
+</div>
+{% if date_list %}
+<div class="sidebox">
+<div class="boxtitle">Monthly archives</div>
+<div class="boxcontent">
+<ul>
+{% for dt in date_list %}
+<li><a href="/archives/{{ dt.year }}/{{ dt.month|stringformat:"02d" }}/">{{ dt.month }}/{{ dt.year }}</a></li>
+{% endfor %}
+</ul>
+</div>
+</div>
+{% endif %}
+{% endblock %}
+
+
