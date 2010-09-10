@@ -4,8 +4,9 @@ from django.conf.urls.defaults import *
 from django.contrib import admin
 admin.autodiscover()
 
-
 from posts.models import BlogEntry
+from posts.feeds import LatestEntriesFeedRSS2, LatestEntriesFeedRSS1, LatestEntriesFeedAtom
+
 from tagging.models import Tag
 
 from tagging.views import tagged_object_list
@@ -43,6 +44,10 @@ urlpatterns = patterns(
 
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         'posts.views.tag_detail'),
+
+    (r'^atom.xml$', LatestEntriesFeedAtom()),
+    (r'^index.xml$', LatestEntriesFeedRSS1()),
+    (r'^rss.xml$', LatestEntriesFeedRSS2()),
 
     # Uncomment the admin/doc line below and add 'django.contrib.admindocs'
     # to INSTALLED_APPS to enable admin documentation:
