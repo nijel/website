@@ -11,7 +11,7 @@
 
   <meta name="keywords" content="" />
   <link rel="copyright" href="/license/" />
-  <title>{% if title %}{{ title }}{% else %}{% if object.title %}{{ object.title }}{% endif %}{% endif %} - Michal Čihař</title>
+  <title>{% include "title.html" %} - Michal Čihař</title>
   
   
   <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/rss" title="Blog"/>
@@ -38,7 +38,7 @@
  </head>
 
  <body>
-    <h1>Michal Čihař - {% if title %}{{ title }}{% else %}{% if object.title %}{{ object.title }}{% endif %}{% endif %}</h2>
+    <h1>Michal Čihař - {% include "title.html" %}</h2>
     <ul class="menu">
         <li><a href="http://cihar.com/">Home</a></li>
         <li><a href="http://blog.cihar.com/">Blog</a></li>
