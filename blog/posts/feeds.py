@@ -1,12 +1,15 @@
 # -*- coding: UTF-8 -*-
+from django.template.defaultfilters import title
 from django.contrib.syndication.views import Feed
-from tagging.models import Tag
+from tagging.models import Tag, TaggedItem
 from models import BlogEntry
+from templatetags.tagslugify import tagslugify
+from django.shortcuts import get_object_or_404
 from django.utils.feedgenerator import Atom1Feed, Rss201rev2Feed, RssUserland091Feed
 
 class LatestEntriesFeedRSS2(Feed):
     feed_type = Rss201rev2Feed
-    title = "Michal Čihař's Weblog"
+    title = u"Michal Čihař's Weblog"
     link = "/"
     description = "Random thoughts about everything..."
 
@@ -40,3 +43,28 @@ class LatestEntriesFeedRSS1(LatestEntriesFeedRSS2):
 class LatestEntriesFeedAtom(LatestEntriesFeedRSS2):
     feed_type = Atom1Feed
     subtitle = LatestEntriesFeedRSS2.description
+
+class CategoryFeedRSS2(LatestEntriesFeedRSS2):
+    def get_object(self, request, slug):
+        unslug = slug.replace('_', ' ')
+        return get_object_or_404(Tag, name=unslug)
+
+    def items(self, obj):
+        return TaggedItem.objects.get_by_model(BlogEntry, obj).order_by('-date')[:10]
+
+    def title(self, obj):
+        return u"Michal Čihař's Weblog, posts tagged by %s" % title(obj.name)
+
+    def link(self, obj):
+        return '/archives/%s/' % tagslugify(obj.name)
+
+    def description(self, obj):
+        return "Random thoughts about everything tagged by %s" % title(obj.name)
+
+class CategoryFeedRSS1(CategoryFeedRSS2):
+    feed_type = RssUserland091Feed
+
+class CategoryFeedAtom(CategoryFeedRSS2):
+    feed_type = Atom1Feed
+    subtitle = CategoryFeedRSS2.description
+
