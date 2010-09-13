@@ -65,8 +65,8 @@ h2 {
     border-bottom: 1px dotted black;
 }
 div.sidebar {
-	width: 20em;
-	margin-left: -20em;
+	width: 15em;
+	margin-left: -15em;
     float: left;
 
     padding: 0px;
@@ -91,7 +91,7 @@ div.contentwrapper {
     width: 100%;
 }
 div.content {
-    margin-right: 20em;
+    margin-right: 15em;
     padding-left: 1em;
     padding-right: 1em;
     max-width: 60em;
