@@ -2,6 +2,12 @@
 
 {% load tagslugify %}
 
+{% block extrahead %}
+  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag|tagslugify }}/index-atom.xml" title="Michal Čihař's Weblog, tagged {{ tag|title }} (Atom 1.0)"/>
+  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag|tagslugify }}/index-rss.xml" title="Michal Čihař's Weblog, tagged {{ tag|title }} (RSS 2.0)"/>
+  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag|tagslugify }}/index.xml" title="Michal Čihař's Weblog, tagged {{ tag|title }} (RSS 1.0)"/>
+{% endblock %}
+
 {% block content %}
 
 {% for object in page_obj.object_list %}
