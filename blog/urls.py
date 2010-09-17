@@ -12,12 +12,62 @@ from tagging.models import Tag
 
 from tagging.views import tagged_object_list
 
+from django.contrib.sitemaps import GenericSitemap, Sitemap
+
+from django.conf import settings
+import os
+import datetime
 
 info_dict = {
 	'queryset': BlogEntry.objects.all(),
 	'date_field': 'date',
 }
 
+class IndexSitemap(Sitemap):
+    changefreq = 'daily'
+    def items(self):
+        return [
+            ('/', '%s/index.html' % settings.HTML_ROOT, 1),
+            ]
+
+    def location(self, item):
+        return item[0]
+
+    def lastmod(self, item):
+        if item[1] is None:
+            return None
+        (mode, ino, dev, nlink, uid, gid, size, atime, mtime, ctime) = os.stat(item[1])
+        last_post = BlogEntry.objects.order_by('-date')[0]
+        return max(datetime.datetime.fromtimestamp(mtime), last_post.date)
+
+    def priority(self, item):
+        return item[2]
+
+class PagesSitemap(Sitemap):
+    changefreq = 'monthly'
+    def items(self):
+        return [
+            ('/license/', '%s/license.html' % settings.HTML_ROOT, 0.2),
+            ('/search/', '%s/search.html' % settings.HTML_ROOT, 0.2),
+            ]
+
+    def location(self, item):
+        return item[0]
+
+    def lastmod(self, item):
+        if item[1] is None:
+            return None
+        (mode, ino, dev, nlink, uid, gid, size, atime, mtime, ctime) = os.stat(item[1])
+        return datetime.datetime.fromtimestamp(mtime)
+
+    def priority(self, item):
+        return item[2]
+
+sitemaps = {
+    'posts': GenericSitemap(info_dict, priority=1.0, changefreq='monthly'),
+    'pages': PagesSitemap(),
+    'index': IndexSitemap(),
+}
 
 urlpatterns = patterns(
 
@@ -67,6 +117,10 @@ urlpatterns = patterns(
 
     (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': 'License'}}),
     (r'^search/$', 'django.views.generic.simple.direct_to_template', {'template': 'search.html', 'extra_context': {'title': 'Search'}}),
+
+    # Sitemap
+    (r'^sitemap.xml$', 'django.contrib.sitemaps.views.index', {'sitemaps': sitemaps}),
+    (r'^sitemap-(?P<section>.+)\.xml$', 'django.contrib.sitemaps.views.sitemap', {'sitemaps': sitemaps}),
 
     # Uncomment the admin/doc line below and add 'django.contrib.admindocs'
     # to INSTALLED_APPS to enable admin documentation:
