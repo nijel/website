@@ -12,18 +12,14 @@
 {% endfor %}
 </li>
 <li>Published on {{ object.date|date }}</li>
-<li><a class="FlattrButton" style="display:none;" rev="flattr;button:compact;" href="http://blog.cihar.com/"></a><noscript><a href="http://flattr.com/thing/59773/Nijels-Weblog"><img src="http://api.flattr.com/button/button-compact-static-100x17.png" alt="Flattr this" title="Flattr this" border="0" /></a></noscript></li>
+<li class="share">Share:
+<a href="http://twitter.com/share?url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;text={{ object.title|urlencode }}&amp;via=mcihar"><img src="/media/share/twitter.png" alt="Twitter" title="Tweet this post on twitter.com" /></a>
+<a href="http://www.delicious.com/save?url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img src="/media/share/delicious.png" alt="Delicious" title="Bookmark this post on delicious.com" /></a>
+<a href="http://digg.com/submit?phase=2&amp;url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img src="/media/share/digg.png" alt="Digg" title="Digg this post on digg.com" /></a>
+<a href="http://www.facebook.com/sharer.php?u=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;t={{ object.title|urlencode }}"><img src="/media/share/facebook.png" alt="Facebook" title="Share this post on facebook.com" /></a>
+<a href="http://www.google.com/bookmarks/mark?op=add&amp;bkmk=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img src="/media/share/google.png" alt="Google" title="Bookmarks this post on google.com" /></a>
+</li>
+<li class="last"><a class="FlattrButton" style="display:none;" rev="flattr;button:compact;" href="http://blog.cihar.com/"></a><noscript><a href="http://flattr.com/thing/59773/Nijels-Weblog"><img src="http://api.flattr.com/button/button-compact-static-100x17.png" alt="Flattr this" title="Flattr this" border="0" /></a></noscript></li>
 <li class="last">
-<!-- AddThis Button BEGIN -->
-<div class="addthis_toolbox addthis_default_style">
-<a href="http://www.addthis.com/bookmark.php?v=250&amp;username=xa-4c8773ba02569060" class="addthis_button_compact" addthis:title="{{ object.title }}" addthis:url="http://blog.cihar.com/{{ object.get_absolute_url }}">Share</a>
-<span class="addthis_separator">|</span>
-<a class="addthis_button_preferred_1"></a>
-<a class="addthis_button_preferred_2"></a>
-<a class="addthis_button_preferred_3"></a>
-<a class="addthis_button_preferred_4"></a>
-</div>
-<script type="text/javascript" src="http://s7.addthis.com/js/250/addthis_widget.js#username=xa-4c8773ba02569060"></script>
-<!-- AddThis Button END -->
 </li>
 </ul>

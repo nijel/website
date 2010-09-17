@@ -149,3 +149,6 @@ h2 a {
 div.adbard {
     text-align: center;
 }
+li.share img {
+    border: none;
+}
