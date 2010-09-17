@@ -92,7 +92,7 @@ urlpatterns = patterns(
 	(r'^archives/$',
         'django.views.generic.list_detail.object_list', {
             'queryset': BlogEntry.objects.order_by('-date'),
-            'paginate_by': 15,
+            'paginate_by': 10,
             'template_name': 'list/archive.html',
             'extra_context': {
                 'title': 'Archives',
@@ -102,7 +102,7 @@ urlpatterns = patterns(
 
 	(r'^$',
         'django.views.generic.date_based.archive_index',
-        dict(info_dict, template_name='index.html', extra_context = {'title': 'Weblog', 'tags': Tag.objects.usage_for_model(BlogEntry)})),
+        dict(info_dict, template_name='index.html', num_latest=10,extra_context = {'title': 'Weblog', 'tags': Tag.objects.usage_for_model(BlogEntry)})),
 
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         'posts.views.tag_detail'),
