@@ -12,14 +12,14 @@
 {% endfor %}
 </li>
 <li>Published on {{ object.date|date }}</li>
-<li class="share">Share:
+<li class="last">Share:
 <a href="http://twitter.com/share?url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;text={{ object.title|urlencode }}&amp;via=mcihar"><img src="/media/share/twitter.png" alt="Twitter" title="Tweet this post on twitter.com" /></a>
 <a href="http://www.delicious.com/save?url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img src="/media/share/delicious.png" alt="Delicious" title="Bookmark this post on delicious.com" /></a>
 <a href="http://digg.com/submit?phase=2&amp;url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img src="/media/share/digg.png" alt="Digg" title="Digg this post on digg.com" /></a>
 <a href="http://www.facebook.com/sharer.php?u=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;t={{ object.title|urlencode }}"><img src="/media/share/facebook.png" alt="Facebook" title="Share this post on facebook.com" /></a>
 <a href="http://www.google.com/bookmarks/mark?op=add&amp;bkmk=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img src="/media/share/google.png" alt="Google" title="Bookmarks this post on google.com" /></a>
+<a href="http://flattr.com/thing/59773/Nijels-Weblog"><img src="http://api.flattr.com/button/button-compact-static-100x17.png" alt="Flattr this" title="Flattr this" /></a>
 </li>
-<li class="last"><a class="FlattrButton" style="display:none;" rev="flattr;button:compact;" href="http://blog.cihar.com/"></a><noscript><a href="http://flattr.com/thing/59773/Nijels-Weblog"><img src="http://api.flattr.com/button/button-compact-static-100x17.png" alt="Flattr this" title="Flattr this" border="0" /></a></noscript></li>
 <li class="last">
 </li>
 </ul>
