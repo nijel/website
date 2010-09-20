@@ -152,3 +152,6 @@ div.adbard {
 img {
     border: none;
 }
+tr.error {
+    background-color:   #FFFFCC;
+}
