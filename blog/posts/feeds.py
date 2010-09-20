@@ -6,6 +6,7 @@ from models import BlogEntry
 from templatetags.tagslugify import tagslugify
 from django.shortcuts import get_object_or_404
 from django.utils.feedgenerator import Atom1Feed, Rss201rev2Feed, RssUserland091Feed
+from django.contrib.comments.feeds import LatestCommentFeed
 
 class LatestEntriesFeedRSS2(Feed):
     feed_type = Rss201rev2Feed
@@ -68,3 +69,6 @@ class CategoryFeedAtom(CategoryFeedRSS2):
     feed_type = Atom1Feed
     subtitle = CategoryFeedRSS2.description
 
+class CommentFeed(LatestCommentFeed):
+    def item_link(self, obj):
+        return 'http://blog.cihar.com/%s#c%d' % (obj.content_object.get_absolute_url(), obj.id)

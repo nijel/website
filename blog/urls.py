@@ -6,7 +6,7 @@ admin.autodiscover()
 
 from posts.models import BlogEntry
 from posts.feeds import LatestEntriesFeedRSS2, LatestEntriesFeedRSS1, LatestEntriesFeedAtom
-from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom
+from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom, CommentFeed
 
 from tagging.models import Tag
 
@@ -110,6 +110,7 @@ urlpatterns = patterns(
     (r'^atom.xml$', LatestEntriesFeedAtom()),
     (r'^index.xml$', LatestEntriesFeedRSS1()),
     (r'^rss.xml$', LatestEntriesFeedRSS2()),
+    (r'^comments.xml$', CommentFeed()),
 
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-rss.xml$', CategoryFeedRSS2()),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index.xml$', CategoryFeedRSS1()),
