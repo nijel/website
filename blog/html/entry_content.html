@@ -1,5 +1,6 @@
 {% load tagging_tags %}
 {% load tagslugify %}
+{% load comments %}
 
 {{ object.body.rendered|safe }}
 
@@ -10,6 +11,10 @@
 {% for tag in tag_list %}
 <a href="/archives/{{ tag|tagslugify }}/">{{ tag|title }}</a>
 {% endfor %}
+</li>
+<li>
+{% get_comment_count for object as comment_count %}
+<a href="{{ object.get_absolute_url }}#comments">{{ comment_count }} comments</a>
 </li>
 <li>Published on {{ object.date|date }}</li>
 <li class="last">Share:
