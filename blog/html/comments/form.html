@@ -1,7 +1,7 @@
 
 {% load comments i18n %}
 <form action="{% comment_form_target %}" method="post">{% csrf_token %}
-  {% if next %}<input type="hidden" name="next" value="{{ next }}" />{% endif %}
+  {% if object %}<input type="hidden" name="next" value="{{ object.get_absolute_url }}" />{% endif %}
   <table>
   {% for field in form %}
     {% if field.is_hidden %}
