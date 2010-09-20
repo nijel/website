@@ -1,0 +1,16 @@
+
+<dl id="comments">
+  {% for comment in comment_list %}
+    <dt id="c{{ comment.id }}">
+        {{ comment.submit_date|date:"DATETIME_FORMAT" }} - 
+        {% if comment.url %}
+        <a href="{{ comment.url }}">{{ comment.name }}</a>
+        {% else %}
+        {{ comment.name }}
+        {% endif %}
+    </dt>
+    <dd>
+        <p>{{ comment.comment }}</p>
+    </dd>
+  {% endfor %}
+</dl>

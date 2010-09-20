@@ -1,0 +1,31 @@
+
+{% load comments i18n %}
+<form action="{% comment_form_target %}" method="post">{% csrf_token %}
+  {% if next %}<input type="hidden" name="next" value="{{ next }}" />{% endif %}
+  <table>
+  {% for field in form %}
+    {% if field.is_hidden %}
+      {{ field }}
+    {% else %}
+      <tr
+        {% if field.errors %} class="error"{% endif %}
+        {% ifequal field.name "honeypot" %} style="display:none;"{% endifequal %}>
+        <th>
+        {{ field.label_tag }}
+        </th>
+        <td>
+      {% if field.errors %}{{ field.errors }}{% endif %}
+        {{ field }}
+        </td>
+      </tr>
+    {% endif %}
+  {% endfor %}
+  <tr class="submit">
+  <td></td>
+  <td>
+    <input type="submit" name="post" class="submit-post" value="{% trans "Post" %}" />
+    <input type="submit" name="preview" class="submit-preview" value="{% trans "Preview" %}" />
+  </td>
+  </tr>
+  </table>
+</form>
