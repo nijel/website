@@ -25,14 +25,6 @@ def index(request):
         'title': 'Weblog',
     }))
 
-def entry(request, year, month, day, slug):
-    entry = get_object_or_404(BlogEntry, slug = slug)
-
-    return render_to_response('entry.html', RequestContext(request, {
-        'object': entry,
-        'title': entry.title,
-    }))
-
 def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
     tag = Tag.objects.get(name=unslug)
