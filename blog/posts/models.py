@@ -7,7 +7,7 @@ import datetime
 # Create your models here.
 class BlogEntry(models.Model):
     title = models.CharField(max_length=100)
-    slug = models.SlugField(unique=True, db_index = True)
+    slug = models.SlugField(db_index = True, unique_for_date='date')
     date = models.DateTimeField(default=datetime.datetime.now, db_index = True)
     tags = TagField()
     body = MarkupField(default_markup_type='markdown')
