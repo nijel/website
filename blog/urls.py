@@ -135,4 +135,8 @@ urlpatterns = patterns(
 
     (r'^media/(?P<path>.*)$', 'django.views.static.serve',
         {'document_root': './media'}),
+
+    # Broken links
+    (r'^(?P<link>.*)/_hide$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
+    (r'^(?P<link>.*)/_show$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
 )
