@@ -7,6 +7,7 @@ from templatetags.tagslugify import tagslugify
 from django.shortcuts import get_object_or_404
 from django.utils.feedgenerator import Atom1Feed, Rss201rev2Feed, RssUserland091Feed
 from django.contrib.comments.feeds import LatestCommentFeed
+from django.template.loader import render_to_string
 
 class LatestEntriesFeedRSS2(Feed):
     feed_type = Rss201rev2Feed
@@ -24,7 +25,7 @@ class LatestEntriesFeedRSS2(Feed):
         return item.title
 
     def item_description(self, item):
-        return item.body.rendered
+        return render_to_string('entry_rss.html', {'object': item})
 
     def item_author_name(self, obj):
         return obj.author.get_full_name()
