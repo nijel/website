@@ -139,5 +139,5 @@ urlpatterns = patterns(
     # Broken links
     (r'^(?P<link>\d{4}/.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(link)s'}),
     (r'^(?P<link>.*)/(_hide|_show|index\.php)$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^(_hide|_show|index\.php)$', 'django.views.generic.simple.redirect_to', {'url': '/'}),
+    (r'^index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/'}),
 )
