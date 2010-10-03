@@ -11,7 +11,7 @@
         {{ comment.submit_date|date:"DATETIME_FORMAT" }}
     </dt>
     <dd>
-        <p>{{ comment.comment }}</p>
+        {{ comment.comment|linebreaks }}
     </dd>
   {% endfor %}
 </dl>
