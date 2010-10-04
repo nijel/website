@@ -13,7 +13,10 @@ class PagifyNode(Node):
     def render(self, context):
         pages = Paginator(self.items.resolve(context), self.page_size)
         request = context['request']
-        page_num = int(request.GET.get('page', 1))
+        try:
+            page_num = int(request.GET.get('page', 1))
+        except ValueError:
+            page_num = 1
 
         context[self.varname] = pages.page(page_num)
         return ''
