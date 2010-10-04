@@ -27,7 +27,7 @@ def index(request):
 
 def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
-    tag = Tag.objects.get(name=unslug)
+    tag = get_object_or_404(Tag, name=unslug)
     qs = TaggedItem.objects.get_by_model(BlogEntry, tag).order_by('-date')
     return object_list(request, queryset=qs, extra_context={
             'tag': slug,
