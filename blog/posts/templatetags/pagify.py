@@ -19,7 +19,7 @@ class PagifyNode(Node):
             page_num = 1
 
         if page_num > pages.num_pages:
-            page_num = pages.num_pages - 1
+            page_num = pages.num_pages
 
         context[self.varname] = pages.page(page_num)
 
