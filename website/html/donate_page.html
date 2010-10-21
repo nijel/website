@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load i18n %}
 
 {% block content %}
 
@@ -18,17 +19,6 @@ I have created <a href="http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1">wishl
 
 <p>You can appreciate my work using micropayments as well, by flattring some of <a href="https://flattr.com/profile/nijel">my projects</a>.</p>
 
-<h3>Moneybrookers</h3>
-
-<p>
-
-  If you prefer direct payment, you can use <a
-  href="https://www.moneybookers.com/app/?rid=1815947">Moneybookers</a> (this
-  link contains my referral ID). My account is michal@cihar.com.
-
-</p>
-
-
 <h3>PayPal</h3>
 
 <p>
@@ -44,17 +34,34 @@ I have created <a href="http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1">wishl
 ">
 </form>
 
-<h3>Money transfer</h3>
+<h3>Wire transfer</h3>
 
 <p>
-I can share account number on request if online service is not acceptable for you. However the fees for cross border tranfers are pretty high (and even if you pay them, I have to pay about 5 EUR for currency conversion), so please use this only as last resort option.</p>
+{% blocktrans %}
+If you want, you can use wire transfer as well to send me money. Use following
+information to make the payment:
+{% endblocktrans %}
+</p>
+<p><strong>IBAN:</strong> SK4383300000002600081894</p>
+<p><strong>BIC/SWIFT:</strong> FIOZSKBAXXX</p>
+<p>
+{% blocktrans %}
+If you have an account in Czech Republic, you can use local (and cheaper) wire
+transfer to account 2300081892 / 2010.
+{% endblocktrans %}
+</p>
 
 <h3>Advertisement</h3>
 
 <p>
-
-  You surely noticed advertisement on this site. Money gained from it is used for running this server and if something remains it is used for other expenses related with my free software contributions (confereces, etc.).
-
+{% blocktrans %}
+This website currently participates in <a href="http://adbard.net">The Ad Bard
+Network</a>, the only advertising network designed specifically for reaching
+the developers, architects, users and influencers in the free software
+community, allowing advertisers to directly communicate with the key customers
+in this exciting new area. By buying advertisement in this network, you will
+support various free software websites including this one.
+{% endblocktrans %}
 </p>
 
 <h3>Other possibilities</h3>
