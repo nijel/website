@@ -1,14 +1,8 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+{% extends "core.html" %}
 
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
-<!--! This is main page template used for all other pages. -->
- <head profile="http://purl.org/uF/2008/03/ http://purl.org/uF/hAtom/0.1/">
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-  <meta name="author" content="Michal Čihař" />
-  <meta name="copyright" content="Copyright &copy; 2003 - 2010 Michal Čihař" />
+{% block core_head %}
   <meta name="google-site-verification" content="MMEu4KD3D2jLqHm-EkEizkdmw85brebSQnS-QhaxVjM" />
   <meta name="description" content="Michal Čihař's Weblog, random thoughts about everything..." />
-
   <meta name="keywords" content="gammu,phpmyadmin,wammu,smsd,pentax,django,python" />
   <link rel="copyright" href="/license/" />
   <title>{% include "title.html" %} - Michal Čihař</title>
@@ -18,90 +12,4 @@
   <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/index.xml" title="Michal Čihař's Weblog (RSS 1.0)"/>
 {% block extrahead %}
 {% endblock %}
-  
-  <link rel="stylesheet" type="text/css" href="/media/style.css" />
-  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
-
-  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
-  <meta name="robots" content="index, follow" />
-  
- </head>
-
- <body>
-    <h1>Michal Čihař - {% include "title.html" %}</h1>
-    <ul class="menu">
-        <li><a href="http://cihar.com/">Home</a></li>
-        <li><a href="http://blog.cihar.com/">Blog</a></li>
-        <li><a href="http://cihar.com/software/">Software</a></li>
-        <li><a href="http://cihar.com/publications/">Publications</a></li>
-    </ul>
-
-<div class="contentwrapper">
-<div class="content">
-{% block content %}
 {% endblock %}
-</div>
-</div>
-
-<div class="sidebar">
-
-{% block sidebar %}
-{% endblock %}
-<div class="sidebox">
-<div class="boxtitle">Advertisement</div>
-<div class="boxcontent adbard">
-<!--Ad Bard advertisement snippet, begin -->
-<script type='text/javascript'>
-var ab_h = '22e342dc6a6a99267a46f18fc5dcecf1';
-var ab_s = '6e41cc5ad36d0277f1a6ae83fd30bc1c';
-</script>
-<script type='text/javascript' src='http://cdn1.adbard.net/js/ab1.js'></script>
-<!--Ad Bard, end -->
-</div>
-</div>
-<div class="sidebox">
-<div class="boxtitle">Follow me</div>
-<div class="boxcontent">
-<ul>
-<li><a href="http://blog.cihar.com/rss.xml">RSS feed</a></li>
-<li><a href="http://blog.cihar.com/atom.xml">Atom feed</a></li>
-<li><a href="http://blog.cihar.com/comments.xml">Comments feed</a></li>
-<li><a href="http://identi.ca/nijel/">Identi.ca</a></li>
-<li><a href="http://twitter.com/mcihar/">Twitter</a></li>
-</ul>
-</div>
-</div>
-<div class="sidebox">
-<div class="boxtitle">Support me</div>
-<div class="boxcontent">
-<a href="http://cihar.com/donate/">Donate</a> or <a href="http://flattr.com/thing/59773/Michal-Cihars-Weblog">Flattr</a> me to support my activities on free software.
-{% block supportme %}{% endblock %}
-</div>
-</div>
-
-</div>
-
-  <ul id="footer">
-    <li>Copyright &copy; 2003 - 2010 <span class="vcard"><a class="url fn" href="http://cihar.com/">Michal Čihař</a><a href="mailto:michal@cihar.com" class="email"></a></span></li>
-    <li><a href="/license/" rel="license">License</a></li>
-    <li><a href="http://cihar.com/donate/" rel="payment" title="Support me by donating money!">Donate</a></li>
-    <li><a href="/search/" title="Search this blog">Search</a></li>
-
-    <li class="last">Valid <a href="http://validator.w3.org/check/referer">HTML</a> and <a href="http://jigsaw.w3.org/css-validator/check/referer">CSS</a></li>
-  </ul>
-
-<!-- Piwik -->
-<script type="text/javascript">
-var pkBaseURL = (("https:" == document.location.protocol) ? "https://stats.cihar.com/" : "http://stats.cihar.com/");
-document.write(unescape("%3Cscript src='" + pkBaseURL + "piwik.js' type='text/javascript'%3E%3C/script%3E"));
-</script><script type="text/javascript">
-try {
-var piwikTracker = Piwik.getTracker(pkBaseURL + "piwik.php", 8);
-piwikTracker.trackPageView();
-piwikTracker.enableLinkTracking();
-} catch( err ) {}
-</script><noscript><p><img src="http://stats.cihar.com/piwik.php?idsite=8" alt="" /></p></noscript>
-<!-- End Piwik Tag -->
-
- </body>
-</html>
