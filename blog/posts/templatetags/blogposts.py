@@ -14,12 +14,13 @@ class BlogPostsNode(Node):
         else:
             self.count = count
         if title is None:
-            self.title = 'Blog posts tagged %(tag)s'
+            self.title = Variable('"Blog posts tagged %(tag)s"')
         else:
-            self.title = title
+            self.title = Variable(title)
 
     def render(self, context):
         tagname = self.tag.resolve(context)
+        title = self.title.resolve(context)
         if tagname == '':
             tag = None
             posts = BlogEntry.objects.all().order_by('-date')[:self.count]
@@ -30,7 +31,7 @@ class BlogPostsNode(Node):
         return render_to_string('blog_embed.html', {
             'posts': posts,
             'tag': tag,
-            'title': self.title % {'tag': tagname},
+            'title': title % {'tag': tagname},
             })
 
 @register.tag
