@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Balíčky pro Debian - 9. Užitečné nástroje</h2>
+
+<blockquote>
+  <p>Jaké nástroje nám mohou usnadnit práci s údržbou balíčků? Za léta existence
+Debianu jich vzniklo mnoho, dnes se podíváme na ty nejdůležitější.</p>
+</blockquote>
+
+<h3>Kontrola balíčku - <code>lintian</code></h3>
+
+<p>Bez tohoto nástroje se určitě neobejde, pokud budete chtít svůj balíček dostat
+do distribuce, protože to je první věc, kterou budou ostatní kontrolovat.
+Jedná se o nástroj pro automatické zjišťování chyb, které tvůrce balíčku
+spáchal. V poslední době prožívá poměrně bouřlivý vývoj, takže je vhodné
+používat vždy poslední verzi z unstable, protože jen tak získáte
+nejaktuálnější sadu kontrol.</p>
+
+<p>Jak jeho výstup může vypadat se podívejte na následujícím výpisu (jako příklad
+zde posloužil balíček, který jsem právě kontroloval):</p>
+
+<pre><code>$ lintian deejayd_0.6.3-1_i386.changes
+W: deejayd: spelling-error-in-description gstreamer GStreamer
+</code></pre>
+
+<p>První písmeno určuje závažnost problému (E - chyba, W - varování, I -
+informace, N - poznámka), následuje jméno balíčku (ať už binárního nebo
+zdrojového), tag chyby a případné podrobnější informace. Ve výchozím nastavení
+se informační hlášky nezobrazují, nicméně je dobré si je zapnout pomocí
+přepínače <code>-I</code>, protože většinou se stejně jedná o naší chybu. Dalším
+důležitým přepínačem je <code>-i</code>, kterým se zobrazí podrobnější popis nalezeného
+problému (pokud nám z tagu není jasné v čem je vlastně problém). Kompletní
+výpis pak může vypadat takto:</p>
+
+<pre><code>$ lintian -Ii deejayd_0.6.3-1_i386.changes
+I: deejayd source: build-depends-without-arch-dep docbook-xsl
+N:
+N:   The control file lists the given package in Build-Depends, but no
+N:   architecture-dependent packages are built. If all the packages built
+N:   are architecture-independent, the only packages that should be listed
+N:   in Build-Depends are those required to run the clean target (such as
+N:   debhelper if you use dh_clean). Other build dependencies should be
+N:   listed in Build-Depends-Indep instead.
+N:   
+N:   Refer to Policy Manual, section 7.6 for details.
+N:
+I: deejayd source: build-depends-without-arch-dep python-central
+I: deejayd source: build-depends-without-arch-dep xsltproc
+W: deejayd: spelling-error-in-description gstreamer GStreamer
+N:
+N:   Lintian found a spelling or capitalization error in the package
+N:   description. Lintian has a list of common misspellings that it looks
+N:   for. It does not have a dictionary like a spelling checker does. It is
+N:   particularly picky about spelling and capitalization in package
+N:   descriptions since they're very visible to end users.
+N:
+</code></pre>
+
+<p>Nyní již našel <code>lintian</code> více problémů a také nám napsal více informací, jak
+je opravit. Pokud jste vzorně vypracovávali domácí úkoly, zkuste si nyní váš
+balíček zkontrolovat a opravte nalezené chyby.</p>
+
+<p>Dalším nástrojem pro kontrolu balíčků je <code>linda</code>, která kdysi vznikla z důvodu
+nespokojenosti s lintianem, ale v dnešní době již nic zásadního navíc nenabízí
+a klidně ji můžeme ignorovat, protože testy, které přinášela navíc jsou již v
+současné době začleněny do lintianu.</p>
+
+<h3>Kontrola aktuálnosti balíčku - <code>uscan</code> a <code>uupdate</code></h3>
+
+<p>V prvním díle jsme zmínili soubor <code>debian/watch</code> a tentokrát se na něj
+podíváme podrobněji. Program <code>uscan</code> načte tento soubor a pokusí se na
+webových stránkách v něm definovaných najít nejnovější dostupnou verzi
+programu. Jak vypadá soubor <code>debian/watch</code> pro dříve rozebíraný balíček
+<code>photo-uploader</code> vidíte na následujícím výpisu:</p>
+
+<pre><code>version=3
+http://dl.cihar.com/photo-uploader/latest/photo-uploader-(.*)\.tar.gz
+</code></pre>
+
+<p>Na prvním řádku určíme verzi, kterou používáme, a na dalším je definováno, kde
+má <code>uscan</code> hledat aktuální verze programu. Vyhledávání se provádí pomocí
+regulárního výrazu a část v závorkách určuje verzi programu (pokud je závorek
+víc, jsou tyto části pospojovány tečkami a dohromady určují verzi). Můžeme zadat
+jediné URL (jako je na našem příkladu) nebo URL, které má program stáhnout a
+regulární výraz, který má být ve stránce vyhledáván, například:</p>
+
+<pre><code>version=3
+http://news.tiker.net/dl/software/tagpy /news.tiker.net/download/software/tagpy/tagpy-(.*)\.tar\.gz
+</code></pre>
+
+<p>Jestli je balíček aktuální pak zjistíme programem <code>uscan</code>:</p>
+
+<pre><code>$ uscan  --report-status
+Processing watchfile line for package photo-uploader...
+Newest version on remote site is 0.5, local version is 0.5
+ =&gt; Package is up to date
+</code></pre>
+
+<p>Program umí i přímo stáhnout nový tarball a přebalit ho do <code>.tar.gz</code>. Pokud má
+zabalený program z nějakého důvodu jinou verzi než náš balíček (například jsme
+museli zdrojové kódy přebalit z licenčních důvodů), je možné pomocí dalších
+parametrů v souboru <code>debian/watch</code> zadat téměř libovolné přejmenovávání verzí.</p>
+
+<p>Ve spojení s aktualizací balíčku na novou verzi se ještě může hodit <code>uupdate</code>,
+který aktualizuje balíček na novější verzi pomocí nového tarballu (který jsme
+stáhli uscanem). Bohužel pro většinu situací, kdy je balíček spravován ve VCS
+se tento nástroj moc nehodí, takže od jeho používání se ustupuje.</p>
+
+<h3>Stahování a nahrávání balíčků - <code>dget</code> a <code>dput</code></h3>
+
+<p>Poslední nástroje, na které se dnes podíváme, jsou <code>dget</code> a <code>dput</code>. Ty slouží
+pro stahování a nahrávání balíčků. Protože zdrojový balíček se obvykle skládá
+z více souborů, tak nám ušetří několik kroků, které by bylo nutné provést.</p>
+
+<p>Použití <code>dget</code> je jednoduché - stačí mu předhodit URL s <code>.dsc</code> souborem a on
+se postará o ostatní. Případně nám i balíček rovnou rozbalí (pokud zadáme
+parametr <code>-x</code>):</p>
+
+<pre><code>$ dget -x http://ftp.cz.debian.org/debian/pool/main/e/enca/enca_1.9-1.dsc
+dget: retrieving http://ftp.cz.debian.org/debian/pool/main/e/enca/enca_1.9-1.dsc
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   582  100   582    0     0   3985      0 --:--:-- --:--:-- --:--:--     0
+dget: retrieving http://ftp.cz.debian.org/debian/pool/main/e/enca/enca_1.9.orig.tar.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100  657k  100  657k    0     0   432k      0  0:00:01  0:00:01 --:--:--  480k
+dget: retrieving http://ftp.cz.debian.org/debian/pool/main/e/enca/enca_1.9-1.diff.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 17257  100 17257    0     0  60397      0 --:--:-- --:--:-- --:--:--  106k
+dpkg-source: extracting enca in enca-1.9
+dpkg-source: unpacking enca_1.9.orig.tar.gz
+dpkg-source: applying ./enca_1.9-1.diff.gz
+</code></pre>
+
+<p>Pro nahrávání zase slouží <code>dput</code>. Tomu jako parametry dáváme kam nahrát a
+soubor <code>.changes</code>, který jsme získali kompilací balíčku. Umístění kam
+nahráváme musíme mít nadefinované v konfiguračním souboru <code>~/.dput.cf</code> (tedy
+kromě nahrávání přímo do Debianu resp. Ubuntu, které je výchozí). Jak bude
+vypadat pro nahrávání přes scp vidíte níže, pro případné podrobnější informace
+o formátu konfigurace se podívejte do dokumentace.</p>
+
+<pre><code>[example]
+fqdn = ssh.example.com
+login = nijel
+method = scp
+incoming = /tmp
+</code></pre>
+
+<p>Pro nahrávání můžete použít i další nástroj - <code>dupload</code>. Asi není důvod ho
+používat, ale pro úplnost ho zde zmiňuji. Samozřejmě používá jinou konfiguraci
+než <code>dput</code> a jako největší rozdíl vidím fakt, že v současné době není aktivně
+udržován.</p>
+
+<h3>Kompilace balíčků - <code>pbuilder</code>, <code>buildd</code></h3>
+
+<p>Pokud už máme nějaký zdrojový balíček a chceme z něj vytvořit binární, nemusí
+se nám vždy hodit <code>dpkg-buildpackage</code> a instalování všech závislostí pro
+kompilaci do systému, který používáme. Pro tyto účely vznikl <code>pbuilder</code>, který
+se chová podobně jako <code>buildd</code>, jenž se stará o kompilaci balíčků na build
+serverech.</p>
+
+<p>Protože <code>pbuilder</code> při běhu provádí chroot, musí být spouštěn pod uživatelem
+root. Před prvním použitím si musíme nejdříve připravit základní build
+systém, který se bude při kompilaci balíčků používat. O to se postará příkaz
+<code>pbuilder create</code> a tím vzniklý tarball můžeme kdykoliv aktualizovat (a měli
+bychom to dělat pravidelně) pomocí <code>pbuilder update</code>.</p>
+
+<p>Jakmile máme tento systém připravený, můžeme již začít kompilovat balíčky.
+<code>pbuilder</code> vždy nejdříve nainstaluje potřebné balíčky a pak spustí kompilaci
+našeho balíčku. Pro zjednodušení používání existuje ještě wrapper <code>pdebuild</code>,
+který můžeme použít stejně jako <code>dpkg-buildpackage</code>. Výsledné balíčky se
+standardně ukládají do <code>/var/cache/pbuilder/result/</code>, ale pomocí přepínače
+<code>--buildresult</code> je můžete uložit do libovolného adresáře.</p>
+
+<p>Pokud chcete balíček dostat do distribuce, je vhodné si jeho kompilaci
+vyzkoušet v pbuilderu. Získáte tím totiž stejné prostředí jako používá
+<code>buildd</code> a tudíž máte možnost odhalit případné problémy, které při kompilaci
+na build serverech nastanou (například chybějící závislosti).</p>
+{% endblock %}
