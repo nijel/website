@@ -47,6 +47,11 @@ urlpatterns = patterns('',
     (r'^publications/misc/debian-repository-howto/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/debian-repository-howto.html', 'extra_context': {'title': u'Debian repository howto'}}),
     (r'^publications/misc/mobilni-telefony/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/mobilni-telefony.html', 'extra_context': {'title': u'Mobilní telefony v Linuxu'}}),
 
+
+    (r'^talks/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index.html', 'extra_context': {'title': u'Talks'}}),
+    (r'^talks/2006/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index-2006.html', 'extra_context': {'title': u'Talks 2006'}}),
+    (r'^talks/2006/linuxalt/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/linuxalt-2006.html', 'extra_context': {'title': u'Mobile phones in Linux - LinuxAlt 2006'}}),
+
     (r'^admin/doc/', include('django.contrib.admindocs.urls')),
     (r'^admin/', include(admin.site.urls)),
     (r'^media/(?P<path>.*)$', 'django.views.static.serve',
