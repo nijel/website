@@ -78,6 +78,7 @@ PAGES = {
     'polld': {},
     'ukolovnik': {
         'title': 'Ukolovnik todo manager',
+        'flattr': '56990/Ukolovnik',
     },
 }
 
@@ -103,6 +104,12 @@ def page(request, software):
     else:
         title = software
 
+    if 'flattr' in page:
+        flattr = page['flattr']
+    else:
+        flattr = None
+
     return render_to_response(template, RequestContext(request, {
-        'title': title
+        'title': title,
+        'flattr': flattr,
     }))
