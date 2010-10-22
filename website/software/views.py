@@ -6,6 +6,10 @@ PROGRAMS = [
         'name': 'Gammu',
         'url': 'http://wammu.eu/gammu/',
         'description': 'Software for managing mobile phones and creating SMS gateway.',
+        'links': [
+            {'name': 'Gammu SMSD', 'url': 'http://wammu.eu/smsd/'},
+            {'name': 'python-gammu', 'url': 'http://wammu.eu/python-gammu/'},
+            ],
     },
     {
         'name': 'Wammu',
@@ -16,6 +20,11 @@ PROGRAMS = [
         'name': 'phpMyAdmin',
         'url': 'http://www.phpmyadmin.net/',
         'description': 'Most popular MySQL frontend.',
+        'links': [
+            {'name': 'Demo server', 'url': 'http://demo.phpmyadmin.net/'},
+            {'name': 'Wiki', 'url': 'http://wiki.phpmyadmin.net/'},
+            {'name': 'Planet', 'url': 'http://planet.phpmyadmin.net/'},
+            ],
     },
     {
         'name': 'Ukolovnik',
@@ -62,4 +71,5 @@ PROGRAMS = [
 def index(request):
     return render_to_response('software/index.html', RequestContext(request, {
         'programs': PROGRAMS,
+        'title': 'Software',
     }))
