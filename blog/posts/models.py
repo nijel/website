@@ -20,3 +20,6 @@ class BlogEntry(models.Model):
             'month': self.date.month,
             'day': self.date.day,
         }
+
+    def __unicode__(self):
+        return '<BlogEntry:%s>' % self.title
