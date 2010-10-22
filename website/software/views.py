@@ -80,6 +80,10 @@ PAGES = {
         'title': 'Ukolovnik todo manager',
         'flattr': '56990/Ukolovnik',
     },
+    'slovnik': {
+        'title': 'Dictionaries for StarDict',
+        'flattr': '75685/Dictionaries-for-StarDict',
+    },
 }
 
 def index(request):
