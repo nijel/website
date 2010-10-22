@@ -1,0 +1,17 @@
+<p>
+Development uses <a href="http://subversion.tigris.org/">subversion</a> as a version control system.
+</p>
+<ul>
+<li><strong>Repository checkout:</strong> <code>svn co svn://svn.cihar.com/{{ name }}/trunk</code></li>
+<li><strong>Web browser:</strong> <a href="http://viewsvn.cihar.com/{{ name }}/">ViewVC</a></li>
+<li><strong>Daily snapshots:</strong> <a href="http://dl.cihar.com/{{ snapshots }}/snapshot/">download here</a></li>
+<li><strong>Statistics:</strong>
+<a href="http://cia.vc/stats/project/{{ name }}/">CIA.vc</a>
+{% if ohlohid %}
+<a href="http://www.ohloh.net/projects/{{ ohlohid }}/analyses/latest">Ohloh.net</a>
+{% endif %}
+</li>
+<li><strong>Commit notifications:</strong> 
+<a href="https://lists.cihar.com/cgi-bin/mailman/listinfo/{{ name }}-svn">{{ name }}-svn@lists.cihar.com</a>
+</li>
+</ul>

@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load vcslinks %}
 
 {% block content %}
 <h2>About</h2>
@@ -14,34 +15,17 @@ Debian users might want to check <a href="http://debian.cihar.com">APT repositor
 </p>
 <p>
 You can download current version 0.2:</p>
-<table>
-<tr>
-<th></th>
-<th>metalink</th>
-<th>HTTP (CZ)</th>
-<th>HTTP (CoralCDN)</th>
-<th>FTP (CZ)</th>
-</tr>
 
-<tr>
-<th>Sources tarball, bzip2 compressed (12&nbsp;KiB)</th>
-<td><a href="http://dl.cihar.com/polld/latest/polld-0.2.tar.bz2.metalink">Download!</a></td>
-<td><a href="http://dl.cihar.com/polld/latest/polld-0.2.tar.bz2">Download!</a></td>
-<td><a href="http://dl.cihar.com.nyud.net/polld/latest/polld-0.2.tar.bz2">Download!</a></td>
-<td><a href="ftp://dl.cihar.com/polld/latest/polld-0.2.tar.bz2">Download!</a></td>
-</tr>
+<ul>
+<li><a href="http://dl.cihar.com/polld/latest/polld-0.2.tar.bz2">polld-0.2.tar.bz2 (12&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/polld/latest/polld-0.2.tar.gz">polld-0.2.tar.gz (13&nbsp;KiB)</a></li>
+</ul>
 
-<tr>
-<th>Sources tarball, gzip compressed (13&nbsp;KiB)</th>
+<h2>Sources</h2>
+{% svnlink "polld" 4858 %}
 
-<td><a href="http://dl.cihar.com/polld/latest/polld-0.2.tar.gz.metalink">Download!</a></td>
-<td><a href="http://dl.cihar.com/polld/latest/polld-0.2.tar.gz">Download!</a></td>
-<td><a href="http://dl.cihar.com.nyud.net/polld/latest/polld-0.2.tar.gz">Download!</a></td>
-<td><a href="ftp://dl.cihar.com/polld/latest/polld-0.2.tar.gz">Download!</a></td>
-</tr>
-
-</table><h2>Sources</h2>
-<p>Development uses <a href="http://subversion.tigris.org/">subversion</a> as a version control system.</p><ul><li>Subversion repository: <a href="svn://svn.cihar.com/polld">svn://svn.cihar.com/polld</a></li><li>Checkout of trunk: <code>svn co svn://svn.cihar.com/polld/trunk polld</code></li><li>ViewVC browser: <a href="http://viewsvn.cihar.com/polld">http://viewsvn.cihar.com/polld</a></li><li>Subversion snapshots: <a href="http://dl.cihar.com/polld/snapshot/">http://dl.cihar.com/polld/snapshot/</a></li><li>Statistics on CIA.vc: <a href="http://cia.vc/stats/project/polld">http://cia.vc/stats/project/polld</a></li><li>Code analysis on ohloh.net: <a href="http://www.ohloh.net/projects/4858">http://www.ohloh.net/projects/4858</a></li><li>Mailing list with notifications on commit: <a href="https://lists.cihar.com/cgi-bin/mailman/listinfo/polld-svn">polld-svn@lists.cihar.com</a></li></ul>
-
+{% with "polld contribution" as subject %}
+{% include "software/contribute.html" %}
+{% endwith %}
 
 {% endblock %}
