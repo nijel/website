@@ -14,12 +14,12 @@ PROGRAMS = [
     {
         'name': 'Wammu',
         'url': 'http://wammu.eu/wammu/',
-        'description': 'GUI program for managing mobile phones.',
+        'description': 'GUI program for managing mobile phones written in Python.',
     },
     {
         'name': 'phpMyAdmin',
         'url': 'http://www.phpmyadmin.net/',
-        'description': 'Most popular MySQL frontend.',
+        'description': 'Most popular MySQL frontend implemented in PHP.',
         'links': [
             {'name': 'Demo server', 'url': 'http://demo.phpmyadmin.net/'},
             {'name': 'Wiki', 'url': 'http://wiki.phpmyadmin.net/'},
@@ -29,12 +29,12 @@ PROGRAMS = [
     {
         'name': 'Ukolovnik',
         'url': '/software/ukolovnik/',
-        'description': 'Simple todo manager.',
+        'description': 'Simple todo manager written in PHP.',
     },
     {
         'name': 'Slovnik',
         'url': '/software/slovnik/',
-        'description': 'Dictionaries for StarDict.',
+        'description': 'Dictionaries for StarDict and conversion scripts.',
     },
     {
         'name': 'IMAP utils',
