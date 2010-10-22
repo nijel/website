@@ -1,5 +1,6 @@
 from django.shortcuts import render_to_response
 from django.template import RequestContext
+from django.http import Http404
 
 PROGRAMS = [
     {
@@ -73,8 +74,32 @@ PROGRAMS = [
     },
 ]
 
+PAGES = {
+    'polld': {},
+}
+
 def index(request):
     return render_to_response('software/index.html', RequestContext(request, {
         'programs': PROGRAMS,
         'title': 'Software',
+    }))
+
+def page(request, software):
+    try:
+        page = PAGES[software]
+    except KeyError:
+        raise Http404('Page %s not found!' % software)
+
+    if 'template' in page:
+        template = page['template']
+    else:
+        template = 'software/%s.html' % software
+
+    if 'title' in page:
+        title = page['title']
+    else:
+        title = software
+
+    return render_to_response(template, RequestContext(request, {
+        'title': title
     }))
