@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+
+{% block content %}
+<h2>About</h2>
+<p>
+Simple todo application using PHP and MySQL. It does not provide user
+authentication, only simple task sorting into categories and personal/work
+issues. It automatically detects links and formats text of entries.
+</p>
+
+<p>
+You probably ask why another todo application. I just wasn't able to find any
+that fits my needs, look at features:
+</p>
+<ul>
+<li>Flawlesly work with international alphabets</li>
+<li>Automatically detect URLs in text and make them clickable</li>
+<li>Light XHTML + CSS layout</li>
+<li>Color highlighting of important items</li>
+<li>User defined categories</li>
+<li>Split of categories to personal and non personal to allow tracking personal issues as well as work related</li>
+<li>Displays statistics about tasks</li>
+<li>PHP script</li>
+<li>Use MySQL for storing data (with support for charsets in recent versions)</li>
+</ul>
+
+{% blogposts "ukolovnik" "Recent blog posts about Ukolovnik" %}
+
+<h2>Requirements</h2>
+
+<p>
+You need PHP and MySQL, any recent version should be okay.</p>
+<h2>Demo and screenshots</h2>
+<p>
+You can try <a href="demo">testing installation</a> (login with demo:demo) or view some <a href="screenshots">screenshots</a> showing this application.</p>
+<h2>Download</h2>
+
+<p>
+You can download current version 1.3:
+</p>
+
+<ul>
+<li><a href="http://dl.cihar.com/ukolovnik/latest/ukolovnik-1.3.tar.bz2">ukolovnik-1.3.tar.bz2 (50&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/ukolovnik/latest/ukolovnik-1.3.tar.gz">ukolovnik-1.3.tar.gz (57&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/ukolovnik/latest/ukolovnik-1.3.zip">ukolovnik-1.3.zip (97&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/ukolovnik/latest/ukolovnik-1.3.7z">ukolovnik-1.3.7z (43&nbsp;KiB)</a></li>
+</ul>
+
+{% include "software/bugs.html" %}
+
+{% with "56990/Ukolovnik" as flattr %}
+{% include "software/donate.html" %}
+{% endwith %}
+
+{% endblock %}

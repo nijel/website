@@ -76,6 +76,9 @@ PROGRAMS = [
 
 PAGES = {
     'polld': {},
+    'ukolovnik': {
+        'title': 'Ukolovnik todo manager',
+    },
 }
 
 def index(request):
