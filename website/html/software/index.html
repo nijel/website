@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+{% for program in programs %}
+<h2><a href="{{ program.url }}">{{ program.name }}</a></h2>
+<p>
+{{ program.description }}
+</p>
+<p>
+<strong>Website:</strong> <a href="{{ program.url }}">{{ program.url }}</a>
+</p>
+{% endfor %}
+
+{% endblock %}
+
