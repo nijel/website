@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>phpMyAdmin (8.) - Tipy a triky</h2>
+<p class="perex">V závěrečném díle se podíváme na některé užitečné
+vlastnosti, které mnoha uživatelům nejsou známy. Některé z nich
+jsou určeny spíše pro vývojáře aplikací, jiné zase pro
+administrátory databáze, ale každý může najít něco pro sebe.
+Tentokrát se prostě spíše jedná o přehled zajímavých konfiguračních
+voleb.</p>
+<p>Na začátek by se asi slušelo omluvit, že poslední díl vychází z
+takovým spožděním. Důvod je jednoduchý – prostě se mi do psaní
+nechtělo. Doufám že i s takovým spožděním si tento díl najde svoje
+čtenáře.</p>
+<h3>Export a import</h3>
+<h4>Soubory na serveru</h4>
+<p>To že data můžeme pomocí prohlížeče uploadovat a stáhnout asi
+objeví každý. Občas se ale hodí přenášet soubory jinou cestou,
+například je již máme na serveru a je zbytečné je přenášet tam a
+zpátky, nebo chceme ukládat zálohy na server. Toto řeší volby
+<code>$cfg['UploadDir']</code> a <code>$cfg['SaveDir']</code>,
+první určuje odkud může phpMyAdmin načítat soubory a druhá kam je
+může ukládat (tento adresář samozřejmě musí mít odpovídající
+práva). V případě zálohování na serveru se může hodit nastavit oba
+dva stejně, takže uložené soubory můžeme také importovat:</p>
+<div class="images"><img src="/media/publications/linuxsoft/pma-upload-file.png" /></div>
+<p>Nezapomeňte, že toto nastavení je společné pro všechny
+uživatele, tedy že všichni mohou číst i zapisovat soubory v
+nastavených adresářích.</p>
+<h4>Nastavení jména souborů</h4>
+<p>Výchozí jméno exportovaného souboru je podle objektu, který
+exportujeme. To ovšem nemusí vyhovovat, například pokud chceme
+archivat několik záloh jedné databáze. Pomocí šablony pro název
+souboru si můžeme snadno nechat soubor pojmenovat jak chceme.
+Šablonu můžeme změnit buď na stránce s exportem, ta poté bude
+uložena do cookie a obnovena pokaždé, když na stránku přistoupíme
+ze stejného prohlížeče, nebo v konfiguračním souboru (volby
+<code>$cfg['Export']['file_template_table']</code> pro tabulky a
+podobné pro databázi a server), kde ovlivníme výchozí nastavení
+(tedy uživatelé, kteří již mají něco v cookies o toto nastavení
+nepřijdou).</p>
+<p>Formát jednak může obsahovat speciální sekvence
+<code>__TABLE__</code>, <code>__DATABASE__</code> a
+<code>__SERVER__</code>, které jsou nahraženy jménem tabulky,
+databáze nebo serveru, a dále formátovací řetězce pro funkci
+<a href="http://php.net/strftime">strftime</a>. Pokud chceme třeba
+pojmenovat soubory tak, aby obsahovaly aktuální datum, stačí zadat
+takovýto text: <code>%Y-%m-%d-__TABLE__</code> a jméno souboru (ať
+už při ukládání na serveru, nebo navržené prohlížečem při ukládání)
+bude podle našich představ.</p>
+<h4>Konverze kódování</h4>
+<p>Problémy s kódováním jsou v Česku, stejně tak jako v mnoha
+zemích, kde ASCII nestačí, už tradiční. Pokud používáte MySQL 4.1 a
+novější, export z phpMyAdmina je v UTF-8, pokud nezapnete podporu
+pro překódování textů. Ta se zapíná volbou
+<code>$cfg['AllowAnywhereRecoding']</code>, vyžaduje v PHP
+nainstalované iconv nebo recode a pak u exportu přibyde nastavení
+kódování (seznam můžeme ovlivit v
+<code>$cfg['AvailableCharsets']</code>, výchozí kódování volbou
+<code>$cfg['DefaultCharset']</code>).</p>
+<h3>Přihlášení na libovolný server</h3>
+<p>Základní nastavení umožní přistup jen na definované servery. V
+některých případech to může být zbytečně omezující, tak pomocí
+<code>$cfg['AllowArbitraryServer']</code> můžeme povolit přístup na
+libovolný server. Tato volba funguje jenom s přihlašováním přes
+cookie a v přihlašovacím formuláři poté přibyde políčko pro zadání
+serveru. Při povolování nezapomeňte na možná bezpečnostní rizika –
+například pokud je webserver za firewallem, může potom uživatel
+přistupovat k libovolnému MySQL serveru ve vnitřní síti.</p>
+<h3>Informace o MySQL, změna hesla pro uživatele</h3>
+<p>Výchozí stránka se zdá být poměrně skoupá na možnosti. Je ovšem
+možné je snadno přidat. Správci serverů ocení informace o MySQL
+(<code>$cfg['ShowMysqlInfo']</code> pro informace o stavu MySQL a
+<code>$cfg['ShowMysqlVars']</code> pro zobrazení proměnných
+serveru), uživatelé zase formulář pro změnu hesla
+(<code>$cfg['ShowChgPassword']</code>) a vývojáři píšící v PHP se
+určitě občas potřebují podívat na výpis funkce phpinfo
+(<code>$cfg['ShowPhpInfo']</code>)..</p>
+<h3>Dokumentace</h3>
+<p>Pokud je člověk offline nebo je připojen pomalou linkou, odkazy
+na dokumentaci MySQL vedoucí na internet ho moc nepotěší. Pokud
+máme dokumentaci nainstalovanou někde lokálně není žádný problém
+nastavit phpMyAdmina tak, aby odkazy ukazovaly na naší. Do
+<code>$cfg['MySQLManualBase']</code> zadáme, kde se manuál nachází
+a volbou <code>$cfg['MySQLManualType']</code> určíme o jaký typ
+dokumentace se jedná ("chapters" pro jednu stránku na kapitolu,
+"big" pro jeden velký HTML soubor, ostatní jsou popsány v
+konfiguračním souboru).</p>
+<h3>Výchozí záložky</h3>
+<p>Každý provádí nejčastěji jinou operaci. Někdo upravuje data,
+jiný strukturu tabulek nebo exportuje data. Proto výchozí nastavení
+je jakýsi kompromis a je na uživateli, aby si ho přizpůsobil, pokud
+mu nevyhovuje. V konfiguračním souboru jsou pro tento účel určeny
+volby <code>$cfg['DefaultTabTable']</code> a podobné (ještě pro
+databázi a server). Pokud vám výchozí záložky nevyhovují, vyberte
+si z dalších možností a určitě si ušetříte několik kliků.</p>
+<h3>Závěr</h3>
+<p>Tak to je z toho seriálu vše. doufám, že pro vás bylo alespoň
+něco užitečné a děkuji za pozornost.</p>
+{% endblock %}
