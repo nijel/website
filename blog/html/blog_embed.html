@@ -1,5 +1,8 @@
 <h2>{{ title }}</h2>
 
+<ul>
 {% for post in posts %}
-{{ post }}
+<li><a href="http://blog.cihar.com{{ post.get_absolute_url }}">{{ post.title }}</a>
+<div class="blogdate">{{ post.date|date:"DATETIME_FORMAT" }}</div></li>
 {% endfor %}
+</ul>
