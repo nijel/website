@@ -1,4 +1,4 @@
-from django.template import Library, Node, Variable
+from django.template import Library, Node, Variable, TemplateSyntaxError
 from django.core.paginator import Paginator
 import settings
 
