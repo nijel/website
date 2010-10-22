@@ -1,0 +1,62 @@
+from django.template import Library, Node, Variable, TemplateSyntaxError
+from django.core.paginator import Paginator
+from posts.models import BlogEntry
+from tagging.models import Tag, TaggedItem
+from django.template.loader import render_to_string
+
+register = Library()
+
+class BlogPostsNode(Node):
+    def __init__(self, tag, title = None, count = None):
+        self.tag = Variable(tag)
+        if count is None:
+            self.count = 5
+        else:
+            self.count = count
+        if title is None:
+            self.title = 'Blog posts tagged %(tag)s'
+        else:
+            self.title = title
+
+    def render(self, context):
+        tagname = self.tag.resolve(context)
+        if tagname == '':
+            tag = None
+            posts = BlogEntry.objects.all().order_by('-date')[:self.count]
+        else:
+            tag = Tag.objects.get(name = tagname)
+            posts = TaggedItem.objects.get_by_model(BlogEntry, tag).order_by('-date')[:self.count]
+
+        return render_to_string('blog_embed.html', {
+            'posts': posts,
+            'tag': tag,
+            'title': self.title % {'tag': tagname},
+            })
+
+@register.tag
+def blogposts(parser, token):
+    """
+    Usage:
+
+    {% blogposts tag [title] [count] %}
+    """
+
+    bits = token.split_contents()
+    if len(bits) > 4 or len(bits) < 2:
+        raise TemplateSyntaxError, 'blogposts needs 1 or 2 or 3 arguments (got %d = %s)' % (len(bits), bits)
+
+    tag = bits[1]
+
+    if len(bits) >= 3:
+        title = bits[2]
+    else:
+        title = None
+
+    if len(bits) >= 4:
+        count = int(bits[3])
+    else:
+        count = None
+
+    return BlogPostsNode(tag, title, count)
+
+
