@@ -53,3 +53,54 @@ def svnlink(parser, token):
 
 
 
+class GitLinkNode(Node):
+    def __init__(self, project, repository, ohlohid = None, snapshots = None):
+        self.project = Variable(project)
+        self.repository = Variable(repository)
+        self.ohlohid = ohlohid
+        if snapshots is None:
+            self.snapshots = Variable(project)
+        else:
+            self.snapshots = Variable(snapshots)
+
+    def render(self, context):
+        project = self.project.resolve(context)
+        repository = self.repository.resolve(context)
+        snapshots = self.snapshots.resolve(context)
+
+        return render_to_string('software/gitlink.html', {
+            'project': project,
+            'repository': repository,
+            'snapshots': snapshots,
+            'ohlohid': self.ohlohid,
+            })
+
+@register.tag
+def gitlink(parser, token):
+    """
+    Usage:
+
+    {% gitlink project repository [ohloh] [snapshots] %}
+    """
+
+    bits = token.split_contents()
+    if len(bits) > 5 or len(bits) < 3:
+        raise TemplateSyntaxError, 'gitlink needs 2 or 3 or 4 arguments (got %d = %s)' % (len(bits), bits)
+
+    project = bits[1]
+    repository = bits[2]
+
+    if len(bits) >= 5:
+        snapshots = bits[4]
+    else:
+        snapshots = None
+
+    if len(bits) >= 4:
+        ohloh = int(bits[3])
+    else:
+        ohloh = None
+
+    return GitLinkNode(project, repository, ohloh, snapshots)
+
+
+
