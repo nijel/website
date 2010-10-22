@@ -155,3 +155,6 @@ img {
 tr.error {
     background-color:   #FFFFCC;
 }
+div.blogdate {
+    font-size: smaller;
+}
