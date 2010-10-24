@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 13:45+0200\n"
+"POT-Creation-Date: 2010-10-24 13:49+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -179,6 +179,10 @@ msgstr "Slovníky pro StarDict"
 #: software/views.py:124
 msgid "Software"
 msgstr ""
+
+#, fuzzy
+#~ msgid "or make changes"
+#~ msgstr "Další man stránky"
 
 #~ msgid "Source"
 #~ msgstr "Zdrojový kód"
@@ -1483,9 +1487,6 @@ msgstr ""
 
 #~ msgid "Wammu Roadmap"
 #~ msgstr "Plán vývoje Wammu"
-
-#~ msgid "Other man pages"
-#~ msgstr "Další man stránky"
 
 #~ msgid "Roadmap"
 #~ msgstr "Plán vývoje"
