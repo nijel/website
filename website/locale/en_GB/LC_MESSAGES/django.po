@@ -1,0 +1,172 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-10-24 13:43+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: urls.py:12
+msgid "cihar.com"
+msgstr ""
+
+#: urls.py:13
+msgid "License"
+msgstr ""
+
+#: urls.py:14
+msgid "Search"
+msgstr ""
+
+#: urls.py:15
+msgid "Donate"
+msgstr ""
+
+#: urls.py:16
+msgid "Thanks for donation"
+msgstr ""
+
+#: urls.py:17
+msgid "Contact"
+msgstr ""
+
+#: urls.py:23
+msgid "Publications"
+msgstr ""
+
+#: html/donate_page.html:40
+msgid ""
+"\n"
+"If you want, you can use wire transfer as well to send me money. Use "
+"following\n"
+"information to make the payment:\n"
+msgstr ""
+
+#: html/donate_page.html:48
+msgid ""
+"\n"
+"If you have an account in Czech Republic, you can use local (and cheaper) "
+"wire\n"
+"transfer to account 2300081892 / 2010.\n"
+msgstr ""
+
+#: html/donate_page.html:57
+msgid ""
+"\n"
+"This website currently participates in <a href=\"http://adbard.net\">The Ad "
+"Bard\n"
+"Network</a>, the only advertising network designed specifically for "
+"reaching\n"
+"the developers, architects, users and influencers in the free software\n"
+"community, allowing advertisers to directly communicate with the key "
+"customers\n"
+"in this exciting new area. By buying advertisement in this network, you "
+"will\n"
+"support various free software websites including this one.\n"
+msgstr ""
+
+#: software/views.py:10
+msgid ""
+"Software for managing mobile phones and creating SMS gateway. Gammu is the "
+"name of the project as well as name of command line utility, which you can "
+"use to control your phone. It is written in C and built on top of libGammu."
+msgstr ""
+
+#: software/views.py:19
+msgid ""
+"Wammu is a program to manage data in your cell phone such as contacts, "
+"calendar or messages. It is built on Gammu library, which provides "
+"abstraction layer to work with different cell phones from different vendors "
+"(including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and "
+"others)."
+msgstr ""
+
+#: software/views.py:24
+msgid ""
+"phpMyAdmin is a free software tool written in PHP intended to handle the "
+"administration of MySQL over the World Wide Web. phpMyAdmin supports a wide "
+"range of operations with MySQL. The most frequently used operations are "
+"supported by the user interface (managing databases, tables, fields, "
+"relations, indexes, users, permissions, etc), while you still have the "
+"ability to directly execute any SQL statement."
+msgstr ""
+
+#: software/views.py:34
+msgid ""
+"Simple todo application using PHP and MySQL. It does not provide user "
+"authentication, only simple task sorting into categories and personal/work "
+"issues. It automatically detects links and formats text of entries."
+msgstr ""
+
+#: software/views.py:39
+msgid ""
+"As I like StarDict much, I decided to hack scripts that will convert some "
+"useful dictionaries to it's format."
+msgstr ""
+
+#: software/views.py:44
+msgid ""
+"Enca is an Extremely Naive Charset Analyser. It detects character set and "
+"encoding of text files and can also convert them to other encodings using "
+"either a built-in converter or external libraries and tools like libiconv, "
+"librecode, or cstocs."
+msgstr ""
+
+#: software/views.py:49
+msgid "Simple IMAP utilities written in Python."
+msgstr ""
+
+#: software/views.py:54
+msgid "Simple application to upload photos to minilab."
+msgstr ""
+
+#: software/views.py:59
+msgid "Charset conversion program for Windows."
+msgstr ""
+
+#: software/views.py:64
+msgid "Tool for displaying directory listing in PHP pages."
+msgstr ""
+
+#: software/views.py:69
+msgid "Simple polling daemon."
+msgstr ""
+
+#: software/views.py:74
+msgid "Web site system written in PHP."
+msgstr ""
+
+#: software/views.py:79
+msgid "Shell scripts for managing Diva MP3 player."
+msgstr ""
+
+#: software/views.py:82 software/views.py:117
+msgid "HotSaNIC modules"
+msgstr ""
+
+#: software/views.py:84
+msgid "Simple monitoring modules gor HotSaNIC"
+msgstr ""
+
+#: software/views.py:91
+msgid "Ukolovnik todo manager"
+msgstr ""
+
+#: software/views.py:95
+msgid "Dictionaries for StarDict"
+msgstr ""
+
+#: software/views.py:124
+msgid "Software"
+msgstr ""
