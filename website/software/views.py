@@ -88,6 +88,10 @@ PAGES = {
         'title': 'IMAP utils',
         'flattr': '76178/IMAP-utils',
     },
+    'photo-uploader': {
+        'title': 'Photo uploader',
+        'flattr': '76195/Photo-uploader',
+    }
 }
 
 def index(request):

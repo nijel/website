@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+
+{% block content %}
+
+<h2>About</h2>
+<p>
+Simple Python script to upload photos to minilab.</p>
+<p>
+Currently supported digilabs or other sites:</p>
+
+<ul>
+<li><a href="http://happyfoto.cz/">Happy Foto cz</a></li>
+<li><a href="http://happyfoto.sk/">Happy Foto sk</a></li>
+<li><a href="http://foto.droxi.cz/">Droxi</a></li>
+<li><a href="http://sberna.ilikephoto.cz/">ilikePHOTO</a></li>
+<li><a href="http://sberna.fotostar.cz/">FotoStar</a></li>
+<li><a href="http://www.dm-drogeriemarkt.cz/fotoparadies/">dm paradies foto</a></li>
+<li><a href="http://imageshack.us/">ImageShack</a></li>
+<li><a href="http://uloz.to/">Ulož.to</a></li>
+
+<li><a href="http://tescocz.ifoto.cz/">iTesco.cz</a></li>
+</ul>
+
+{% blogposts "photo uploader" "Recent blog posts about Photo uploader" %}
+
+<h2>Requirements</h2>
+<p>
+For running this tool, you need Python with PycURL installed.</p>
+
+<h2>Usage</h2>
+<p>
+For basic uploading, just run <code>photo-upload -s service *.jpg</code>, more detailed options are described in <a href="photo-upload.1.html">man page</a>.</p>
+<p>This tool does not currently attempt to make any complicated thinks like selecting format of photos. All it does is that it uploads photos and then allows you to open web browser to finish and customise your order.</p>
+
+
+
+<h2>Download</h2>
+
+<p>You can download current version 0.9:</p>
+
+<ul>
+<li><a href="http://dl.cihar.com/photo-uploader/latest/photo-uploader-0.9.tar.bz2">Sources tarball, bzip2 compressed (17&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/photo-uploader/latest/photo-uploader-0.9.tar.gz">Sources tarball, gzip compressed (18&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/photo-uploader/latest/photo-uploader-0.9.zip">Sources, zip compressed (33&nbsp;KiB)</a></li>
+</ul>
+
+{% gitlink "photo-uploader" "photo-uploader" 8741 %}
+
+{% include "software/bugs.html" %}
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+
