@@ -4,26 +4,42 @@
 {% block content %}
 
 <p>
-  If you want to give me some bounty for project I work on or you wish to
-  sponsor some specific feature, you're welcome to send me a donation. There
-  are several ways to do so, it's up to you what you choose.
+{% blocktrans %}
+If you want to give me some bounty for project I work on or you wish to
+sponsor some specific feature, you're welcome to send me a donation. There
+are several ways to do so, it's up to you what you choose.
+{% endblocktrans %}
 </p>
 
 <h3>{% trans "Amazon" %}</h3>
 
 <p>
-I have created <a href="http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1">wishlist</a> on Amazon, feel free to buy me something from that.
+{% blocktrans %}
+I have created 
+<a href="http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1">wishlist</a> 
+on Amazon, feel free to buy me something from that.
+{% endblocktrans %}
 </p>
 
 <h3>{% trans "Micropayments" %}</h3>
 
-<p>You can appreciate my work using micropayments as well, by flattring some of <a href="https://flattr.com/profile/nijel">my projects</a>.</p>
+<p>
+{% blocktrans %}
+You can appreciate my work using micropayments as well, by flattring some of
+<a href="https://flattr.com/profile/nijel">my projects</a>.
+{% endblocktrans %}
+</p>
 
 <h3>{% trans "PayPal" %}</h3>
 
 <p>
-
-  <a href="https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76">PayPal</a> now finally allows me to accept payments. You can send me money to michal@cihar.com or use button bellow to donate me. You don't need PayPal account for that, credit card is also accepted.</p>
+{% blocktrans %}
+<a href="https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76">PayPal</a> now
+finally allows me to accept payments. You can send me money to
+michal@cihar.com or use button bellow to donate me. You don't need PayPal
+account for that, credit card is also accepted.
+{% endblocktrans %}
+</p>
 
 <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
 <input type="hidden" name="cmd" value="_s-xclick">
@@ -67,11 +83,11 @@ support various free software websites including this one.
 <h3>{% trans "Other possibilities" %}</h3>
 
 <p>
-
-  As most of my development is related to Gammu project, I will welcome any
-  phone for testing purposes. If you can provide one, I will do my best to get full
-  support for that phone in future Gammu versions.
+{% blocktrans %}
+As most of my development is related to Gammu project, I will welcome any
+phone for testing purposes. If you can provide one, I will do my best to get full
+support for that phone in future Gammu versions.
+{% endblocktrans %}
 </p>
-
 
 {% endblock %}

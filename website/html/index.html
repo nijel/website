@@ -7,6 +7,7 @@
 <h2>{% trans "About me" %}</h2>
 
 <p>
+{% blocktrans %}
 Welcome, my name Michal Čihař and I live in 
 <a href="http://www.praha.eu/">Prague</a> 
 (<a href="http://www.czechtourism.com/">Czech republic</a>).
@@ -19,77 +20,100 @@ Besides that I've also written some other
 which you can find on this website.
 If you want to know what I'm working on currently, you can check
 my <a href="http://blog.cihar.com/">weblog</a>.
+{% endblocktrans %}
 </p>
 
-{% blogposts "" "Recent blog posts" %}
+{% blogposts "" _("Recent blog posts") %}
 
 <h2>{% trans "Software" %}</h2>
 
 <p>
+{% blocktrans %}
 I've created various software during past years, some of these are still
 alive, while others are not really developed or used anymore:
+{% endblocktrans %}
 </p>
 
 <h3><a href="http://wammu.eu/">{% trans "Gammu, Gammu SMSD, Wammu and python-gammu" %}</a></h3>
 <p>
+{% blocktrans %}
 <a href="http://wammu.eu/">Wammu</a> is a program to manage data in your cell phone such as contacts,
 calendar or messages. It is built on <a href="http://wammu.eu/libgammu/">Gammu library</a>, which provides abstraction
 layer to work with different cell phones from different vendors (including
 Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).
+{% endblocktrans %}
 </p>
 
 <h3><a href="http://www.phpmyadmin.net/">{% trans "phpMyAdmin" %}</a></h3>
 <p>
+{% blocktrans %}
 <a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the
 administration of MySQL over the World Wide Web. phpMyAdmin supports a wide
 range of operations with MySQL. The most frequently used operations are
 supported by the user interface (managing databases, tables, fields,
 relations, indexes, users, permissions, etc), while you still have the ability
 to directly execute any SQL statement.
+{% endblocktrans %}
 </p>
 
 <h3><a href="/software/ukolovnik/">{% trans "Ukolovnik" %}</a></h3>
 <p>
+{% blocktrans %}
 Simple <a href="/software/ukolovnik/">todo application</a> using PHP and MySQL. It does not provide user
 authentication, only simple task sorting into categories and personal/work
 issues. It automatically detects links and formats text of entries.
+{% endblocktrans %}
 </p>
 
 <h3><a href="/software/slovnik/">{% trans "Stardict dictionaries" %}</a></h3>
 <p>
+{% blocktrans %}
 As I like StarDict much, I decided to hack scripts that will convert some
 <a href="/software/slovnik/">useful dictionaries</a> to it's format.
+{% endblocktrans %}
 </p>
 
 <h3><a href="http://gitorious.org/enca">{% trans "Enca" %}</a></h3>
 <p>
+{% blocktrans %}
 Enca is an <a href="http://gitorious.org/enca">Extremely Naive Charset Analyser</a>. It detects character set and
 encoding of text files and can also convert them to other encodings using
 either a built-in converter or external libraries and tools like libiconv,
 librecode, or cstocs.
+{% endblocktrans %}
 </p>
 
 <h3><a href="/software/">{% trans "See more&hellip;" %}</a></h3>
-<p>Check out other <a href="/software/">my software</a>!</p>
+<p>
+{% blocktrans %}
+Check out other <a href="/software/">my software</a>!
+{% endblocktrans %}
+</p>
 
 <h2>{% trans "Other Contents" %}</h2>
 
 <p>
+{% blocktrans %}
 Besides above mentioned software, you can find here some 
 <a href="/publications/">publications</a> I've made or materials
 for my <a href="/talks/">presentations</a>.
+{% endblocktrans %}
 </p>
 
 
 <h2>{% trans "Donate" %}</h2>
 
 <p>
+{% blocktrans %}
 Did I help you? Want to appreciate my work on free software? <a
 href="/donate">Donate to me</a>.
+{% endblocktrans %}
 
+{% blocktrans %}
 Just like Web Hosting Search, the guide to <a
 href="http://www.webhostingsearch.com/cheap-web-hosting.php">affordable web
 hosting</a> providers did.
+{% endblocktrans %}
 </p>
 
 

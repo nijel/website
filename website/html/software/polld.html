@@ -5,17 +5,25 @@
 {% block content %}
 <h2>{% trans "About" %}</h2>
 <p>
+{% blocktrans %}
 This is simple daemon which periodically opens files (defined in /etc/polld).
 I use this for scanning partitions in card reader, which does not report card
 insertion/removal. With polld, they appear in 10 seconds after insertion and
-udev will then create appripriate device nodes.</p>
+udev will then create appripriate device nodes.
+{% endblocktrans %}
+</p>
+
 <h2>{% trans "Download" %}</h2>
 <p>
+{% blocktrans %}
 Debian users might want to check <a href="http://debian.cihar.com">APT repository</a>.
+{% endblocktrans %}
 </p>
 
 <p>
+{% blocktrans %}
 You can download current version 0.2:
+{% endblocktrans %}
 </p>
 
 <ul>

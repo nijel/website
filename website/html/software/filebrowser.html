@@ -5,15 +5,16 @@
 
 <h2>{% trans "About" %}</h2>
 <p>
+{% blocktrans %}
 This is just simple PHP script to display nicely listing of folder, optionally
 showing descriptions and MD5 sums of files.
+{% endblocktrans %}
 </p>
 
 <h2>{% trans "Download" %}</h2>
 
 <ul>
-<li><a href="http://dl.cihar.com/filebrowser/filebrowser.tar.bz2">Bzipped
-sources tarball (2.7&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/filebrowser/filebrowser.tar.bz2">{% trans "Bzipped sources tarball (2.7&nbsp;KiB)" %}</a></li>
 </ul>
 
 {% include "software/donate.html" %}

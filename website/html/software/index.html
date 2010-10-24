@@ -4,9 +4,11 @@
 {% block content %}
 
 <p>
+{% blocktrans %}
 Here is various software on which I work. Some of it are just quick
 implementations of some missing functionality, but there are also big projects
 like phpMyAdmin or Gammu.
+{% endblocktrans %}
 </p>
 
 {% for program in programs %}
@@ -15,7 +17,7 @@ like phpMyAdmin or Gammu.
 {{ program.description }}
 </p>
 <p>
-<strong>Website:</strong> <a href="{{ program.url }}">{{ program.url }}</a>
+<strong>{% trans "Website:" %}</strong> <a href="{{ program.url }}">{{ program.url }}</a>
 </p>
 
 {% if program.links %}

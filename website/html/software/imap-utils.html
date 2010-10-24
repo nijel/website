@@ -7,22 +7,26 @@
 
 <h2>{% trans "About" %}</h2>
 <p>
-Set of simple utilities for managing IMAP emails.</p>
+{% blocktrans %}
+Set of simple utilities for managing IMAP emails.
+{% endblocktrans %}
+</p>
+
 <dl>
     <dt>imap-purge</dt>
 
-    <dd>Purges old read and unread mails from folders.</dd>
+    <dd>{% trans "Purges old read and unread mails from folders." %}</dd>
     <dt>imap-folders</dt>
-    <dd>Creates folders on IMAP.</dd>
+    <dd>{% trans "Creates folders on IMAP." %}</dd>
     <dt>imap-stats</dt>
-    <dd>Shows summary about unread and unseen mails.</dd>
+    <dd>{% trans "Shows summary about unread and unseen mails." %}</dd>
     <dt>fetch-messages</dt>
 
-    <dd>Downloads messages from specified folder.</dd>
+    <dd>{% trans "Downloads messages from specified folder." %}</dd>
     <dt>process-messages</dt>
-    <dd>Pipes messages from specified folder to custom command.</dd>
+    <dd>{% trans "Pipes messages from specified folder to custom command." %}</dd>
     <dt>store-message</dt>
-    <dd>Stores message in specified folder.</dd>
+    <dd>{% trans "Stores message in specified folder." %}</dd>
 </dl>
 
 {% blogposts "imap" "Recent blog posts about IMAP utils" %}
@@ -30,9 +34,9 @@ Set of simple utilities for managing IMAP emails.</p>
 <h2>{% trans "Download" %}</h2>
 
 <ul>
-<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.tar.bz2">Sources tarball, bzip2 compressed (11&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.tar.gz">Sources tarball, gzip compressed (12&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.zip">Sources, zip compressed (16&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.tar.bz2">{% trans "Sources tarball, bzip2 compressed" %} (11&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.tar.gz">{% trans "Sources tarball, gzip compressed" %} (12&nbsp;KiB)</a></li>
+<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.zip">{% trans "Sources, zip compressed" %} (16&nbsp;KiB)</a></li>
 </ul>
 
 {% svnlink "imap-utils" 5386 %}

@@ -5,62 +5,112 @@
 
 {% block content %}
 <h2>{% trans "About" %}</h2>
-  <p>
-As I like <a href="http://stardict.sourceforge.net/">StarDict</a> much, I decided to hack scripts that will convert some useful dictionaries to it's format.  </p>
 
-{% blogposts "stardict" "Recent blog posts about StarDict" %}
+<p>
+{% blocktrans %}
+As I like <a href="http://stardict.sourceforge.net/">StarDict</a> much, I
+decided to hack scripts that will convert some useful dictionaries to it's
+format.
+{% endblocktrans %}
+</p>
+
+{% blogposts "stardict" _("Recent blog posts about StarDict") %}
 
 <h2>{% trans "English-Czech dictionary for StarDict" %}</h2>
-  <p>
-These are snapshots of <a href="http://slovnik.zcu.cz/">GNU/FDL Anglicko-Český slovník</a> in <a href="http://stardict.sourceforge.net/">StarDict</a> format. To see how it looks like in StarDict, you can look at <a href="stardict-1.png">screenshot</a>.  </p>
 <p>
-You can add translation online on dictionary site - <a href="http://slovnik.zcu.cz">http://slovnik.zcu.cz</a>.</p>
+{% blocktrans %}
+These are snapshots of <a href="http://slovnik.zcu.cz/">GNU/FDL Anglicko-Český
+slovník</a> in <a href="http://stardict.sourceforge.net/">StarDict</a> format.
+To see how it looks like in StarDict, you can look at <a
+href="stardict-1.png">screenshot</a>.
+{% endblocktrans %}
+</p>
+<p>
+{% blocktrans %}
+You can add translation online on dictionary site - <a
+href="http://slovnik.zcu.cz">http://slovnik.zcu.cz</a>.
+{% endblocktrans %}
+</p>
 
 <h2>{% trans "German-Czech dictionary for StarDict" %}</h2>
-  <p>
-These are snapshots of <a href="http://slovnik.hrach.eu/">Česko-německý GNU/FDL slovník</a> in <a href="http://stardict.sourceforge.net/">StarDict</a> format. To see how it looks like in StarDict, you can look at <a href="stardict-1.png">screenshot</a>.  </p>
 <p>
-You can add translation online on dictionary site - <a href="http://slovnik.hrach.eu">http://slovnik.hrach.eu</a>.</p>
+{% blocktrans %}
+These are snapshots of <a href="http://slovnik.hrach.eu/">Česko-německý
+GNU/FDL slovník</a> in <a href="http://stardict.sourceforge.net/">StarDict</a>
+format. To see how it looks like in StarDict, you can look at <a
+href="stardict-1.png">screenshot</a>.
+{% endblocktrans %}
+</p>
+<p>
+{% blocktrans %}
+You can add translation online on dictionary site - <a
+href="http://slovnik.hrach.eu">http://slovnik.hrach.eu</a>.
+{% endblocktrans %}
+</p>
 
 <h2>{% trans "Czech foreign words dictionary for StarDict" %}</h2>
-  <p>
-These are snapshots of <a href="http://slovnik-cizich-slov.abz.cz/">ABZ.cz: slovník cizích slov</a> in <a href="http://stardict.sourceforge.net/">StarDict</a> format.  </p>
 <p>
-You can add translation online on dictionary site - <a href="http://slovnik-cizich-slov.abz.cz/">http://slovnik-cizich-slov.abz.cz/</a>.</p>
+{% blocktrans %}
+These are snapshots of <a href="http://slovnik-cizich-slov.abz.cz/">ABZ.cz:
+slovník cizích slov</a> in <a
+href="http://stardict.sourceforge.net/">StarDict</a> format.
+{% endblocktrans %}
+</p>
+<p>
+{% blocktrans %}
+You can add translation online on dictionary site - <a
+href="http://slovnik-cizich-slov.abz.cz/">http://slovnik-cizich-slov.abz.cz/</a>.
+{% endblocktrans %}
+</p>
 
 <h2>{% trans "Dicts.info dictionaries" %}</h2>
 <p>
-<a href="http://dicts.info/">Dicts.info</a> website provide variety of dictionaries. You can download them there, but they prohibit further distribution, so I can not provide prevuilt dictionaries here. However you can download conversion tool bellow and use it to do conversion yourself.</p>
+{% blocktrans %}
+<a href="http://dicts.info/">Dicts.info</a> website provide variety of
+dictionaries. You can download them there, but they prohibit further
+distribution, so I can not provide prevuilt dictionaries here. However you can
+download conversion tool bellow and use it to do conversion yourself.
+{% endblocktrans %}
+</p>
 
 <h2>{% trans "Installation" %}</h2>
 <p>
+{% blocktrans %}
 You can download builds from <a href="http://dl.cihar.com/slovnik/">download server</a>.
 Content of files can be verified against <a href="http://dl.cihar.com/slovnik/md5.sums">MD5 checksums</a>.
 Then just unpack file content to directory where StarDict looks for dictionaries (<code>/usr/share/stardict/dic</code> by default, or <code>~/.stardict/dic</code>).
-
+{% endblocktrans %}
 </p>
 
 <ul>
-<li><a href="http://dl.cihar.com.nyud.net/slovnik/stardict-english-czech-latest.tar.gz">English-Czech dictionary</a></li>
+<li><a href="http://dl.cihar.com.nyud.net/slovnik/stardict-english-czech-latest.tar.gz">{% trans "English-Czech dictionary" %}</a></li>
 
-<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-ascii.tar.gz">English-Czech dictionary without accents</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-ascii-notags.tar.gz">English-Czech dictionary without accents and tags</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-notags.tar.gz">English-Czech dictionary without tags</a></li>
+<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-ascii.tar.gz">{% trans "English-Czech dictionary without accents" %}</a></li>
+<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-ascii-notags.tar.gz">{% trans "English-Czech dictionary without accents and tags" %}</a></li>
+<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-notags.tar.gz">{% trans "English-Czech dictionary without tags" %}</a></li>
 
-<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest.tar.gz">German-Czech dictionary</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-ascii.tar.gz">German-Czech dictionary without accents</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-ascii-notags.tar.gz">German-Czech dictionary without accents and tags</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-notags.tar.gz">German-Czech dictionary without tags</a></li>
+<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest.tar.gz">{% trans "German-Czech dictionary" %}</a></li>
+<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-ascii.tar.gz">{% trans "German-Czech dictionary without accents" %}</a></li>
+<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-ascii-notags.tar.gz">{% trans "German-Czech dictionary without accents and tags" %}</a></li>
+<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-notags.tar.gz">{% trans "German-Czech dictionary without tags" %}</a></li>
 
-<li><a href="http://dl.cihar.com/slovnik/stardict-czech-latest.tar.gz">Czech foreign words dictionary</a></li>
+<li><a href="http://dl.cihar.com/slovnik/stardict-czech-latest.tar.gz">{% trans "Czech foreign words dictionary" %}</a></li>
 </ul>
 
 <p>
-Debian GNU/Linux users can use <code>non-free</code> section on any Debian mirror for monthly releases or daily builds on <a href="http://debian.cihar.com/">debian.cihar.com</a>.</p>
+{% blocktrans %}
+Debian GNU/Linux users can use <code>non-free</code> section on any Debian
+mirror for monthly releases or daily builds on <a
+href="http://debian.cihar.com/">debian.cihar.com</a>.
+{% endblocktrans %}
+</p>
 <p>
+{% blocktrans %}
 If you want to create package for your favorite distribution, you might be
 interested in <a href="http://dl.cihar.com/slovnik/stable">"stable"</a>
-builds which are added each month.</p>
+builds which are added each month.
+{% endblocktrans %}
+</p>
 
 {% svnlink "slovnik2stardict" 4859 %}
 

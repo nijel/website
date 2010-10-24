@@ -5,38 +5,56 @@
 
 <h2>{% trans "About" %}</h2>
 <p>
-Program for charset conversion on Windows- CodeConv. Although this program is not maintained anymore, many people still find it useful as it has some advantages compared to others:</p>
+{% blocktrans %}
+Program for charset conversion on Windows- CodeConv. Although this program is
+not maintained anymore, many people still find it useful as it has some
+advantages compared to others:
+{% endblocktrans %}
+</p>
+
 <ul>
-    <li>Unlimited file size</li>
+    <li>{% trans "Unlimited file size" %}</li>
 
-    <li>Optimised for conversion of large files</li>
-    <li>Explorer context menu extension</li>
-    <li>Very fast on large files due to intelligent prereading</li>
-    <li>Supports all 8-bit charsets ever used for Czech (however unicode is not supported)</li>
-    <li>Provides simple input charset detection which works in most cases</li>
-    <li>Conversion of all files in folders</li>
+    <li>{% trans "Optimised for conversion of large files" %}</li>
+    <li>{% trans "Explorer context menu extension" %}</li>
+    <li>{% trans "Very fast on large files due to intelligent prereading" %}</li>
+    <li>{% trans "Supports all 8-bit charsets ever used for Czech (however unicode is not supported)" %}</li>
+    <li>{% trans "Provides simple input charset detection which works in most cases" %}</li>
+    <li>{% trans "Conversion of all files in folders" %}</li>
 
-    <li>Support for removing accents</li>
+    <li>{% trans "Support for removing accents" %}</li>
 </ul>
 
 <h2>{% trans "Sources" %}</h2>
 
 <p>
-As I do not use Windows anymore, this program looks for new maintainer. There is still quite larger user base and with some improvements, it can be definitely increased.</p>
+{% blocktrans %}
+As I do not use Windows anymore, this program looks for new maintainer. There
+is still quite larger user base and with some improvements, it can be
+definitely increased.
+{% endblocktrans %}
+</p>
+
 <p>
+{% blocktrans %}
 For compiling sources you will need some more Delphi components, these
-written by me are available <a href="http://dl.cihar.com/codeconv/source">here on one place</a>.</p>
+written by me are available <a href="http://dl.cihar.com/codeconv/source">here
+on one place</a>.
+{% endblocktrans %}
+</p>
 
 
 <h2>{% trans "Download" %}</h2>
 
-<p>The latest version 2.7 is available in following variants:</p>
+<p>
+{% blocktrans %}
+The latest version 2.7 is available in following variants:
+{% endblocktrans %}
+</p>
 
 <ul>
-<li><a href="http://dl.cihar.com/codeconv/CodeConv-2.7-setup.exe">English
-installer (1.1&nbsp;MiB)</a></li>
-<li><a href="http://dl.cihar.com/codeconv/CodeConv_CZ-2.7-setup.exe">Czech
-installer (1.1&nbsp;MiB)</a></li>
+<li><a href="http://dl.cihar.com/codeconv/CodeConv-2.7-setup.exe">{% trans "English installer" %} (1.1&nbsp;MiB)</a></li>
+<li><a href="http://dl.cihar.com/codeconv/CodeConv_CZ-2.7-setup.exe">{% trans "Czech installer" (1.1&nbsp;MiB)</a></li>
 </ul>
 
 {% include "software/donate.html" %}
