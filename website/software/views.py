@@ -72,6 +72,11 @@ PROGRAMS = [
         'url': '/software/wessie/',
         'description': 'Web site system written in PHP.',
     },
+    {
+        'name': 'Diva',
+        'url': '/software/diva/',
+        'description': 'Shell scripts for managing Diva MP3 player.',
+    },
 ]
 
 PAGES = {
@@ -98,6 +103,9 @@ PAGES = {
     'filebrowser': {},
     'wessie': {
         'title': 'Wessie',
+    },
+    'diva': {
+        'title': 'Diva',
     },
 }
 
