@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 14:53+0200\n"
-"PO-Revision-Date: 2010-10-24 14:55+0200\n"
+"POT-Creation-Date: 2010-10-24 15:03+0200\n"
+"PO-Revision-Date: 2010-10-24 15:02+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -23,15 +23,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr "cihar.com"
 
-#: urls.py:13
+#: urls.py:13 html/core.html:72
 msgid "License"
 msgstr "Licence"
 
-#: urls.py:14
+#: urls.py:14 html/core.html:74
 msgid "Search"
 msgstr "Hledej"
 
-#: urls.py:15 html/index.html:104
+#: urls.py:15 html/core.html:73 html/index.html:104
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -43,7 +43,7 @@ msgstr "Děkuji za příspěvěk"
 msgid "Contact"
 msgstr "Kontakt"
 
-#: urls.py:23
+#: urls.py:23 html/core.html:28
 msgid "Publications"
 msgstr "Publikace"
 
@@ -102,6 +102,92 @@ msgid ""
 msgstr ""
 "\n"
 "Poslední možnost která (občas) funguje je klasická pošta:\n"
+
+#: html/core.html:4
+msgid "en"
+msgstr "cs"
+
+#: html/core.html:25
+msgid "http://cihar.com/"
+msgstr "/"
+
+#: html/core.html:25
+msgid "Home"
+msgstr "Domů"
+
+#: html/core.html:26
+msgid "Blog"
+msgstr "Blog"
+
+#: html/core.html:27
+msgid "http://cihar.com/software/"
+msgstr "/software/"
+
+#: html/core.html:27 html/index.html:28 software/views.py:124
+msgid "Software"
+msgstr "Programy"
+
+#: html/core.html:28
+msgid "http://cihar.com/publications/"
+msgstr "/publications/"
+
+#: html/core.html:43 html/donate_page.html:70
+msgid "Advertisement"
+msgstr "Reklama"
+
+#: html/core.html:49
+msgid "Follow me"
+msgstr "Sledujte mě"
+
+#: html/core.html:52
+msgid "RSS feed"
+msgstr "RSS kanál"
+
+#: html/core.html:53
+msgid "Atom feed"
+msgstr "Atom kanál"
+
+#: html/core.html:54
+msgid "Comments feed"
+msgstr "Kanál s komentáři"
+
+#: html/core.html:55
+msgid "Identi.ca"
+msgstr "Identi.ca"
+
+#: html/core.html:56
+msgid "Twitter"
+msgstr "Twitter"
+
+#: html/core.html:61
+msgid "Support me"
+msgstr "Podpořte mě"
+
+#: html/core.html:73
+msgid "Support me by donating money"
+msgstr "Support me by donating money"
+
+#: html/core.html:74
+msgid "Search this site"
+msgstr "Hledat na těchto stránkách"
+
+#: html/core.html:76
+msgid ""
+"Valid <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a href="
+"\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
+msgstr ""
+"Validní <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a "
+"href=\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
+
+#: html/donate.html:2
+msgid ""
+"<a href=\"http://cihar.com/donate/\">Donate</a> me to support my activities "
+"on\n"
+"free software or use flattr:"
+msgstr ""
+"<a href=\"/donate/\">Přispějte mi</a> a podpořte moje aktivity na svoboném "
+"software nebo\n"
+"můžete také použít flattr:"
 
 #: html/donate_page.html:7
 msgid ""
@@ -192,10 +278,6 @@ msgstr ""
 "Pokud máte účet v České republice, můžete také použít\n"
 "převod na účet 2300081892 / 2010.\n"
 
-#: html/donate_page.html:70
-msgid "Advertisement"
-msgstr "Reklama"
-
 #: html/donate_page.html:73
 msgid ""
 "\n"
@@ -272,10 +354,6 @@ msgstr ""
 #: html/index.html:26
 msgid "Recent blog posts"
 msgstr "Poslední zápisky v blogu"
-
-#: html/index.html:28 software/views.py:124
-msgid "Software"
-msgstr "Programy"
 
 #: html/index.html:31
 msgid ""
@@ -415,13 +493,58 @@ msgid ""
 "hosting</a> providers did.\n"
 msgstr ""
 
-#: html/publications/index.html:52 html/publications/misc/index.html:6
+#: html/publications/index.html:9
+msgid ""
+"\n"
+"Debian packaging guide in Czech, published on <a href=\"http://www.abclinuxu."
+"cz/serialy/balicky-pro-debian\">AbcLinuxu.cz</a>.\n"
+msgstr ""
+
+#: html/publications/index.html:34
+msgid ""
+"\n"
+"phpMyAdmin guide in Czech, published on <a href=\"http://www.linuxsoft.cz/"
+"article_list.php?id_kategory=215\">Linuxsoft.cz</a>.\n"
+msgstr ""
+
+#: html/publications/index.html:53
+msgid ""
+"\n"
+"Various guides in Czech, published on <a href=\"http://www.linuxsoft.cz/"
+"user_page.php?user_id=477&amp;part=article\">Linuxsoft.cz</a>.\n"
+msgstr ""
+
+#: html/publications/index.html:64 html/publications/misc/index.html:6
 msgid "Various publications"
 msgstr "Různé publikace"
 
-#: html/publications/index.html:60
+#: html/publications/index.html:72
 msgid "Others"
 msgstr "Další"
+
+#: html/publications/index.html:75
+msgid ""
+"\n"
+"You can find other things I have published on follwing places:\n"
+msgstr ""
+
+#: html/publications/index.html:81
+msgid "Talks and presentations I took"
+msgstr ""
+
+#: html/publications/index.html:82
+#, fuzzy
+msgid "My weblog"
+msgstr "Nijelův blog"
+
+#: html/publications/index.html:83
+msgid "Czech weblog (no longer updated)"
+msgstr ""
+
+#: html/publications/index.html:84
+#, fuzzy
+msgid "Czech phpMyAdmin website"
+msgstr "Ukázky phpMyAdmina"
 
 #: html/publications/misc/debian-repository-howto.html:6
 msgid "Debian repository howto"
@@ -1408,9 +1531,6 @@ msgstr "Slovníky pro StarDict"
 #~ msgid "SMSD"
 #~ msgstr "SMSD"
 
-#~ msgid "Support"
-#~ msgstr "Podpora"
-
 #~ msgid "Mailing lists"
 #~ msgstr "Mailing listy"
 
@@ -1453,9 +1573,6 @@ msgstr "Slovníky pro StarDict"
 #~ msgid "Publicity"
 #~ msgstr "Publicita"
 
-#~ msgid "Support Gammu/Wammu by donating money!"
-#~ msgstr "Podpořte Gammu/Wammu přispěním peněz!"
-
 #~ msgid "Search for Gammu/Wammu related questions"
 #~ msgstr "Vyhledávání dotazů souvisejících s Gammu a Wammu"
 
@@ -1464,13 +1581,6 @@ msgstr "Slovníky pro StarDict"
 
 #~ msgid "Authors"
 #~ msgstr "Autoři"
-
-#~ msgid ""
-#~ "Valid <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a "
-#~ "href=\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
-#~ msgstr ""
-#~ "Validní <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a "
-#~ "href=\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
 
 #~ msgid "Thank you for Donation"
 #~ msgstr "Děkujeme Vám za váš příspěvek"
@@ -2709,23 +2819,11 @@ msgstr "Slovníky pro StarDict"
 #~ msgid "Gammu News"
 #~ msgstr "Novinky o Gammu"
 
-#~ msgid "Follow us on"
-#~ msgstr "Sledujte nás na"
-
-#~ msgid "identi.ca"
-#~ msgstr "identi.ca"
-
-#~ msgid "Twitter"
-#~ msgstr "Twitter"
-
 #~ msgid "Feeds"
 #~ msgstr "Kanály"
 
 #~ msgid "RSS"
 #~ msgstr "RSS"
-
-#~ msgid "Atom"
-#~ msgstr "Atom"
 
 #~ msgid "identi.ca RSS"
 #~ msgstr "identi.ca RSS"
@@ -3293,9 +3391,6 @@ msgstr "Slovníky pro StarDict"
 
 #~ msgid "Gammu phone database updates."
 #~ msgstr "Aktualizace databáze telefonů Gammu."
-
-#~ msgid "Search text"
-#~ msgstr "Hledaný text"
 
 #~ msgid "Features"
 #~ msgstr "Vlastnosti"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 14:53+0200\n"
+"POT-Creation-Date: 2010-10-24 15:03+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,15 +21,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr ""
 
-#: urls.py:13
+#: urls.py:13 html/core.html:72
 msgid "License"
 msgstr ""
 
-#: urls.py:14
+#: urls.py:14 html/core.html:74
 msgid "Search"
 msgstr ""
 
-#: urls.py:15 html/index.html:104
+#: urls.py:15 html/core.html:73 html/index.html:104
 msgid "Donate"
 msgstr ""
 
@@ -41,7 +41,7 @@ msgstr ""
 msgid "Contact"
 msgstr ""
 
-#: urls.py:23
+#: urls.py:23 html/core.html:28
 msgid "Publications"
 msgstr ""
 
@@ -91,6 +91,87 @@ msgstr ""
 msgid ""
 "\n"
 "Last possibility that (sometimes) works is snail mail:\n"
+msgstr ""
+
+#: html/core.html:4
+msgid "en"
+msgstr ""
+
+#: html/core.html:25
+msgid "http://cihar.com/"
+msgstr ""
+
+#: html/core.html:25
+msgid "Home"
+msgstr ""
+
+#: html/core.html:26
+msgid "Blog"
+msgstr ""
+
+#: html/core.html:27
+msgid "http://cihar.com/software/"
+msgstr ""
+
+#: html/core.html:27 html/index.html:28 software/views.py:124
+msgid "Software"
+msgstr ""
+
+#: html/core.html:28
+msgid "http://cihar.com/publications/"
+msgstr ""
+
+#: html/core.html:43 html/donate_page.html:70
+msgid "Advertisement"
+msgstr ""
+
+#: html/core.html:49
+msgid "Follow me"
+msgstr ""
+
+#: html/core.html:52
+msgid "RSS feed"
+msgstr ""
+
+#: html/core.html:53
+msgid "Atom feed"
+msgstr ""
+
+#: html/core.html:54
+msgid "Comments feed"
+msgstr ""
+
+#: html/core.html:55
+msgid "Identi.ca"
+msgstr ""
+
+#: html/core.html:56
+msgid "Twitter"
+msgstr ""
+
+#: html/core.html:61
+msgid "Support me"
+msgstr ""
+
+#: html/core.html:73
+msgid "Support me by donating money"
+msgstr ""
+
+#: html/core.html:74
+msgid "Search this site"
+msgstr ""
+
+#: html/core.html:76
+msgid ""
+"Valid <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a href="
+"\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
+msgstr ""
+
+#: html/donate.html:2
+msgid ""
+"<a href=\"http://cihar.com/donate/\">Donate</a> me to support my activities "
+"on\n"
+"free software or use flattr:"
 msgstr ""
 
 #: html/donate_page.html:7
@@ -158,10 +239,6 @@ msgid ""
 "transfer to account 2300081892 / 2010.\n"
 msgstr ""
 
-#: html/donate_page.html:70
-msgid "Advertisement"
-msgstr ""
-
 #: html/donate_page.html:73
 msgid ""
 "\n"
@@ -224,10 +301,6 @@ msgstr ""
 
 #: html/index.html:26
 msgid "Recent blog posts"
-msgstr ""
-
-#: html/index.html:28 software/views.py:124
-msgid "Software"
 msgstr ""
 
 #: html/index.html:31
@@ -345,12 +418,55 @@ msgid ""
 "hosting</a> providers did.\n"
 msgstr ""
 
-#: html/publications/index.html:52 html/publications/misc/index.html:6
+#: html/publications/index.html:9
+msgid ""
+"\n"
+"Debian packaging guide in Czech, published on <a href=\"http://www.abclinuxu."
+"cz/serialy/balicky-pro-debian\">AbcLinuxu.cz</a>.\n"
+msgstr ""
+
+#: html/publications/index.html:34
+msgid ""
+"\n"
+"phpMyAdmin guide in Czech, published on <a href=\"http://www.linuxsoft.cz/"
+"article_list.php?id_kategory=215\">Linuxsoft.cz</a>.\n"
+msgstr ""
+
+#: html/publications/index.html:53
+msgid ""
+"\n"
+"Various guides in Czech, published on <a href=\"http://www.linuxsoft.cz/"
+"user_page.php?user_id=477&amp;part=article\">Linuxsoft.cz</a>.\n"
+msgstr ""
+
+#: html/publications/index.html:64 html/publications/misc/index.html:6
 msgid "Various publications"
 msgstr ""
 
-#: html/publications/index.html:60
+#: html/publications/index.html:72
 msgid "Others"
+msgstr ""
+
+#: html/publications/index.html:75
+msgid ""
+"\n"
+"You can find other things I have published on follwing places:\n"
+msgstr ""
+
+#: html/publications/index.html:81
+msgid "Talks and presentations I took"
+msgstr ""
+
+#: html/publications/index.html:82
+msgid "My weblog"
+msgstr ""
+
+#: html/publications/index.html:83
+msgid "Czech weblog (no longer updated)"
+msgstr ""
+
+#: html/publications/index.html:84
+msgid "Czech phpMyAdmin website"
 msgstr ""
 
 #: html/publications/misc/debian-repository-howto.html:6
