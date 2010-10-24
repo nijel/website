@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 15:07+0200\n"
+"POT-Creation-Date: 2010-10-24 15:38+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -414,7 +414,7 @@ msgid ""
 "href=\"/donate\">Donate to me</a>.\n"
 msgstr ""
 
-#: html/index.html:112
+#: html/index.html:111
 msgid ""
 "\n"
 "Just like Web Hosting Search, the guide to <a\n"
@@ -588,7 +588,8 @@ msgstr ""
 #: html/software/codeconv.html:47 html/software/diva.html:16
 #: html/software/filebrowser.html:14 html/software/hotsanic.html:17
 #: html/software/imap-utils.html:34 html/software/photo-uploader.html:58
-#: html/software/polld.html:16 html/software/ukolovnik.html:51
+#: html/software/polld.html:16 html/software/slovnik.html:60
+#: html/software/ukolovnik.html:51
 msgid "Download"
 msgstr ""
 
@@ -854,68 +855,38 @@ msgstr ""
 #: html/software/slovnik.html:21
 msgid ""
 "\n"
-"These are snapshots of <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
+"Daily snapshots of <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
 "Český\n"
-"slovník</a> in <a href=\"http://stardict.sourceforge.net/\">StarDict</a> "
-"format.\n"
-"To see how it looks like in StarDict, you can look at <a\n"
-"href=\"stardict-1.png\">screenshot</a>.\n"
+"slovník</a>.\n"
+msgstr ""
+
+#: html/software/slovnik.html:27
+msgid "German-Czech dictionary for StarDict"
 msgstr ""
 
 #: html/software/slovnik.html:29
 msgid ""
 "\n"
-"You can add translation online on dictionary site - <a\n"
-"href=\"http://slovnik.zcu.cz\">http://slovnik.zcu.cz</a>.\n"
+"Daily snapshots of <a href=\"http://slovnik.hrach.eu/\">Česko-německý\n"
+"GNU/FDL slovník</a>.\n"
 msgstr ""
 
 #: html/software/slovnik.html:35
-msgid "German-Czech dictionary for StarDict"
+msgid "Czech foreign words dictionary for StarDict"
 msgstr ""
 
 #: html/software/slovnik.html:37
 msgid ""
 "\n"
-"These are snapshots of <a href=\"http://slovnik.hrach.eu/\">Česko-německý\n"
-"GNU/FDL slovník</a> in <a href=\"http://stardict.sourceforge.net/"
-"\">StarDict</a>\n"
-"format. To see how it looks like in StarDict, you can look at <a\n"
-"href=\"stardict-1.png\">screenshot</a>.\n"
+"Daily snapshots of <a href=\"http://slovnik-cizich-slov.abz.cz/\">ABZ.cz:\n"
+"slovník cizích slov</a>.\n"
 msgstr ""
 
-#: html/software/slovnik.html:45
-msgid ""
-"\n"
-"You can add translation online on dictionary site - <a\n"
-"href=\"http://slovnik.hrach.eu\">http://slovnik.hrach.eu</a>.\n"
-msgstr ""
-
-#: html/software/slovnik.html:51
-msgid "Czech foreign words dictionary for StarDict"
-msgstr ""
-
-#: html/software/slovnik.html:53
-msgid ""
-"\n"
-"These are snapshots of <a href=\"http://slovnik-cizich-slov.abz.cz/\">ABZ."
-"cz:\n"
-"slovník cizích slov</a> in <a\n"
-"href=\"http://stardict.sourceforge.net/\">StarDict</a> format.\n"
-msgstr ""
-
-#: html/software/slovnik.html:60
-msgid ""
-"\n"
-"You can add translation online on dictionary site - <a\n"
-"href=\"http://slovnik-cizich-slov.abz.cz/\">http://slovnik-cizich-slov.abz."
-"cz/</a>.\n"
-msgstr ""
-
-#: html/software/slovnik.html:66
+#: html/software/slovnik.html:43
 msgid "Dicts.info dictionaries"
 msgstr ""
 
-#: html/software/slovnik.html:68
+#: html/software/slovnik.html:45
 msgid ""
 "\n"
 "<a href=\"http://dicts.info/\">Dicts.info</a> website provide variety of\n"
@@ -925,59 +896,62 @@ msgid ""
 "download conversion tool bellow and use it to do conversion yourself.\n"
 msgstr ""
 
-#: html/software/slovnik.html:76
+#: html/software/slovnik.html:53
 msgid "Installation"
 msgstr ""
 
-#: html/software/slovnik.html:78
+#: html/software/slovnik.html:55
 msgid ""
 "\n"
-"You can download builds from <a href=\"http://dl.cihar.com/slovnik/"
-"\">download server</a>.\n"
-"Content of files can be verified against <a href=\"http://dl.cihar.com/"
-"slovnik/md5.sums\">MD5 checksums</a>.\n"
-"Then just unpack file content to directory where StarDict looks for "
+"Unpack downloaded file content to a directory where StarDict looks for "
 "dictionaries (<code>/usr/share/stardict/dic</code> by default, or <code>~/."
 "stardict/dic</code>).\n"
 msgstr ""
 
-#: html/software/slovnik.html:86
+#: html/software/slovnik.html:63
+msgid ""
+"\n"
+"You can download builds from <a href=\"http://dl.cihar.com/slovnik/"
+"\">download server</a>.\n"
+msgstr ""
+
+#: html/software/slovnik.html:69
 msgid "English-Czech dictionary"
 msgstr ""
 
-#: html/software/slovnik.html:88
+#: html/software/slovnik.html:71
 msgid "English-Czech dictionary without accents"
 msgstr ""
 
-#: html/software/slovnik.html:89
+#: html/software/slovnik.html:72
 msgid "English-Czech dictionary without accents and tags"
 msgstr ""
 
-#: html/software/slovnik.html:90
+#: html/software/slovnik.html:73
 msgid "English-Czech dictionary without tags"
 msgstr ""
 
-#: html/software/slovnik.html:92
+#: html/software/slovnik.html:75
 msgid "German-Czech dictionary"
 msgstr ""
 
-#: html/software/slovnik.html:93
+#: html/software/slovnik.html:76
 msgid "German-Czech dictionary without accents"
 msgstr ""
 
-#: html/software/slovnik.html:94
+#: html/software/slovnik.html:77
 msgid "German-Czech dictionary without accents and tags"
 msgstr ""
 
-#: html/software/slovnik.html:95
+#: html/software/slovnik.html:78
 msgid "German-Czech dictionary without tags"
 msgstr ""
 
-#: html/software/slovnik.html:97
+#: html/software/slovnik.html:80
 msgid "Czech foreign words dictionary"
 msgstr ""
 
-#: html/software/slovnik.html:101
+#: html/software/slovnik.html:84
 msgid ""
 "\n"
 "Debian GNU/Linux users can use <code>non-free</code> section on any Debian\n"
@@ -985,7 +959,7 @@ msgid ""
 "href=\"http://debian.cihar.com/\">debian.cihar.com</a>.\n"
 msgstr ""
 
-#: html/software/slovnik.html:108
+#: html/software/slovnik.html:91
 msgid ""
 "\n"
 "If you want to create package for your favorite distribution, you might be\n"
