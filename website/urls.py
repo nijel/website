@@ -12,6 +12,8 @@ urlpatterns = patterns('',
     (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': 'License'}}),
     (r'^search/$', 'django.views.generic.simple.direct_to_template', {'template': 'search.html', 'extra_context': {'title': 'Search'}}),
     (r'^donate/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_page.html', 'extra_context': {'title': 'Donate'}}),
+    (r'^donate/thanks/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_thanks.html', 'extra_context': {'title': 'Thanks for donation'}}),
+    (r'^contact/$', 'django.views.generic.simple.direct_to_template', {'template': 'contact.html', 'extra_context': {'title': 'Contact'}}),
 
     (r'^software/$', 'software.views.index'),
 
