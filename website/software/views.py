@@ -84,6 +84,10 @@ PAGES = {
         'title': 'Dictionaries for StarDict',
         'flattr': '75685/Dictionaries-for-StarDict',
     },
+    'imap-utils': {
+        'title': 'IMAP utils',
+        'flattr': '76178/IMAP-utils',
+    },
 }
 
 def index(request):
