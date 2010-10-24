@@ -2,14 +2,14 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# FULL NAME <EMAIL@ADDRESS>, 2010.
 #
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
+"Project-Id-Version: cihar.com web\n"
+"Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2010-10-24 14:19+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2010-10-24 14:23+0200\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
@@ -20,7 +20,7 @@ msgstr ""
 
 #: urls.py:12
 msgid "cihar.com"
-msgstr ""
+msgstr "cihar.com"
 
 #: urls.py:13
 msgid "License"
@@ -36,7 +36,7 @@ msgstr "Přispějte"
 
 #: urls.py:16
 msgid "Thanks for donation"
-msgstr ""
+msgstr "Děkuji za příspěvěk"
 
 #: urls.py:17
 msgid "Contact"
@@ -48,15 +48,15 @@ msgstr "Publikace"
 
 #: urls.py:51
 msgid "Various articles"
-msgstr ""
+msgstr "Různé články"
 
 #: urls.py:57
 msgid "Talks"
-msgstr ""
+msgstr "Přednášky"
 
 #: urls.py:58
 msgid "Talks 2006"
-msgstr ""
+msgstr "Přednášky 2006"
 
 #: urls.py:59
 msgid "Mobile phones in Linux - LinuxAlt 2006"
@@ -121,7 +121,7 @@ msgstr ""
 
 #: html/donate_page.html:53
 msgid "Wire transfer"
-msgstr ""
+msgstr "Převod peněz"
 
 #: html/donate_page.html:56
 msgid ""
@@ -164,7 +164,6 @@ msgstr ""
 "Koupí reklamy v této síti podpoříte různé svobodné programy včetně tohoto.\n"
 
 #: html/donate_page.html:83
-#, fuzzy
 msgid "Other possibilities"
 msgstr "Další možnosti"
 
@@ -179,7 +178,7 @@ msgstr ""
 
 #: html/donate_thanks.html:6
 msgid "Thanks"
-msgstr ""
+msgstr "Díky"
 
 #: html/donate_thanks.html:8
 msgid ""
@@ -189,9 +188,8 @@ msgid ""
 msgstr ""
 
 #: html/index.html:7
-#, fuzzy
 msgid "About me"
-msgstr "Informace"
+msgstr "O mě"
 
 #: html/index.html:10
 msgid ""
@@ -212,11 +210,11 @@ msgstr ""
 
 #: html/index.html:26
 msgid "Recent blog posts"
-msgstr ""
+msgstr "Poslední zápisky v blogu"
 
 #: html/index.html:28 software/views.py:124
 msgid "Software"
-msgstr ""
+msgstr "Programy"
 
 #: html/index.html:31
 msgid ""
@@ -268,7 +266,7 @@ msgstr ""
 
 #: html/index.html:59
 msgid "Ukolovnik"
-msgstr ""
+msgstr "Ukolovnik"
 
 #: html/index.html:61
 #, fuzzy
@@ -285,7 +283,7 @@ msgstr ""
 
 #: html/index.html:68
 msgid "Stardict dictionaries"
-msgstr ""
+msgstr "Slovníky pro StarDict"
 
 #: html/index.html:70
 msgid ""
@@ -296,7 +294,7 @@ msgstr ""
 
 #: html/index.html:76
 msgid "Enca"
-msgstr ""
+msgstr "Enca"
 
 #: html/index.html:78
 msgid ""
@@ -310,7 +308,7 @@ msgstr ""
 
 #: html/index.html:86
 msgid "See more&hellip;"
-msgstr ""
+msgstr "A další&hellip;"
 
 #: html/index.html:88
 msgid ""
@@ -319,9 +317,8 @@ msgid ""
 msgstr ""
 
 #: html/index.html:93
-#, fuzzy
 msgid "Other Contents"
-msgstr "Licence obsahu stránek"
+msgstr "Další obsah"
 
 #: html/index.html:96
 msgid ""
@@ -348,14 +345,12 @@ msgid ""
 msgstr ""
 
 #: html/publications/index.html:52 html/publications/misc/index.html:6
-#, fuzzy
 msgid "Various publications"
-msgstr "Publikace"
+msgstr "Různé publikace"
 
 #: html/publications/index.html:60
-#, fuzzy
 msgid "Others"
-msgstr "Další nástroje"
+msgstr "Další"
 
 #: html/publications/misc/debian-repository-howto.html:6
 msgid "Debian repository howto"
@@ -416,7 +411,6 @@ msgstr "Podpora pro odstranění háčků a čárek"
 
 #: html/software/codeconv.html:28 html/software/gitlink.html:2
 #: html/software/svnlink.html:2
-#, fuzzy
 msgid "Sources"
 msgstr "Zdrojový kód"
 
@@ -456,7 +450,7 @@ msgstr ""
 
 #: html/software/codeconv.html:56
 msgid "English installer"
-msgstr ""
+msgstr "Anglický instalátor"
 
 #: html/software/contribute.html:2
 msgid "Contribute"
@@ -480,16 +474,15 @@ msgstr ""
 
 #: html/software/diva.html:19
 msgid "Playlist generator"
-msgstr ""
+msgstr "Generátor playlistu"
 
 #: html/software/diva.html:20
 msgid "MP3 uploader and recompressor"
 msgstr ""
 
 #: html/software/donate.html:2
-#, fuzzy
 msgid "Support this project"
-msgstr "Podporované telefony"
+msgstr "Podpořte tento projekt"
 
 #: html/software/donate.html:5
 msgid ""
