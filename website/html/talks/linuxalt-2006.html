@@ -3,9 +3,21 @@
 
 {% block content %}
 
-<p>This has been presented 4. 11. 2006 on <a href="http://www.linuxalt.cz/">LinuxAlt</a> in Czech language.</p>
+<p>
+{% blocktrans %}
+This has been presented 4. 11. 2006 on <a href="http://www.linuxalt.cz/">LinuxAlt</a> in Czech language.
+{% endblocktrans %}
+</p>
 <h3>{% trans "Summary" %}</h3>
-<p>Almost everybody now has a mobile phone and having access to many infromation stored within it from computer seems to be a logical requirement. For Windows vendor usually offers more or less working program, but for other systems you have to help using third party tools. In this talk you will find out what you can use on Linux.</p>
+<p>
+{% blocktrans %}
+Almost everybody now has a mobile phone and having access to many information
+stored within it from computer seems to be a logical requirement. For Windows
+vendor usually offers more or less working program, but for other systems you
+have to help using third party tools. In this talk you will find out what you
+can use on Linux.
+{% endblocktrans %}
+</p>
 
 <h3>{% trans "Documents" %}</h3>
 <ul>
@@ -20,15 +32,15 @@
 </ul>
 <h3>{% trans "Videos" %}</h3>
 <ul>
-<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-low.avi">Low quality</a> (71&nbsp;MiB)</li>
+<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-low.avi">{% trans "Low quality" %}</a> (71&nbsp;MiB)</li>
 
-<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-medium.avi">Medium quality</a> (221&nbsp;MiB)</li>
-<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-high.avi">High qualitymeta</a> (382&nbsp;MiB)</li>
+<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-medium.avi">{% trans "Medium quality" %}</a> (221&nbsp;MiB)</li>
+<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-high.avi">{% trans "High quality" %}</a> (382&nbsp;MiB)</li>
 
 </ul>
 <h3>{% trans "Related links" %}</h3>
 <ul>
-<li>Programs<ul>
+<li>{% trans "Programs" %}<ul>
 <li><a href="http://wammu.eu/gammu/">Gammu</a></li>
 <li><a href="http://wammu.eu">Wammu</a></li>
 <li><a href="http://gnokii.org">Gnokii</a></li>
@@ -41,17 +53,21 @@
 <li><a href="http://moto4lin.sourceforge.net/">Moto4Lin</a></li>
 <li><a href="http://www.hendrik-sattler.de/scmxx/">scmxx</a></li>
 </ul>
-<li>Phones and Linux<ul>
+<li>{% trans "Phones and Linux" %}<ul>
 <li><a href="http://wammu.eu/phones/">Gammu phone database</a></li>
 <li><a href="http://tuxmobil.org/phones_linux.html">TuxMobil</a></li>
 </ul>
-<li>Documentation<ul>
+<li>{% trans "Documentation" %}<ul>
 
 <li><a href="http://www.etsi.org/">ETSI</a></li>
 <li><a href="http://www.openmobilealliance.org/">OMA</a></li>
 </ul>
 </ul>
-<p>All documents on this page are released under GNU FDL without invariant sections.</p>
+<p>
+{% blocktrans %}
+All documents on this page are released under GNU FDL without invariant sections.
+{% endblocktrans %}
+</p>
 
 
 {% endblock %}

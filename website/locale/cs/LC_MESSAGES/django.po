@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 14:49+0200\n"
-"PO-Revision-Date: 2010-10-24 14:50+0200\n"
+"POT-Creation-Date: 2010-10-24 14:53+0200\n"
+"PO-Revision-Date: 2010-10-24 14:55+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -981,15 +981,16 @@ msgstr ""
 "%sdebian.cihar.com%s."
 
 #: html/software/slovnik.html:108
-#, fuzzy
 msgid ""
 "\n"
 "If you want to create package for your favorite distribution, you might be\n"
 "interested in <a href=\"http://dl.cihar.com/slovnik/stable\">\"stable\"</a>\n"
 "builds which are added each month.\n"
 msgstr ""
+"\n"
 "Pokud chcete vytvořit balíček pro vaši oblíbenou distribuci, může se vám "
-"hodit %s\"stabilní verze\"%s, která se mění jednou za měsíc."
+"hodit <a href=\"http://dl.cihar.com/slovnik/stable\">\"stabilní verze\"</a>, "
+"která se mění jednou za měsíc.\n"
 
 #: html/software/svnlink.html:4
 msgid ""
@@ -1116,24 +1117,88 @@ msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006 (Česky)"
 
 #: html/talks/linuxalt-2006.html:7
+msgid ""
+"\n"
+"This has been presented 4. 11. 2006 on <a href=\"http://www.linuxalt.cz/"
+"\">LinuxAlt</a> in Czech language.\n"
+msgstr ""
+"\n"
+"Tato prezentace proběhla 4. 11. 2006 na konferenci <a href=\"http://www."
+"linuxalt.cz/\">LinuxAlt</a> v češtině.\n"
+
+#: html/talks/linuxalt-2006.html:11
 msgid "Summary"
 msgstr "Shrnutí"
 
-#: html/talks/linuxalt-2006.html:10
+#: html/talks/linuxalt-2006.html:13
+msgid ""
+"\n"
+"Almost everybody now has a mobile phone and having access to many "
+"information\n"
+"stored within it from computer seems to be a logical requirement. For "
+"Windows\n"
+"vendor usually offers more or less working program, but for other systems "
+"you\n"
+"have to help using third party tools. In this talk you will find out what "
+"you\n"
+"can use on Linux.\n"
+msgstr ""
+"\n"
+"Mobilní telefon má dnes téměř každý a přístup k mnoha informacím, které v "
+"něm dnes mohou být uloženy z počítače se jeví jako logický požadavek. Pro "
+"Windows nám většinou výrobce poskytne více či méně kvalitní program, ale pod "
+"ostatními systémy si obvykle musíme poradit pomocí jiných nástrojů. V této "
+"přednášce se dozvíte jak je na tom v tomto ohledu Linux.\n"
+
+#: html/talks/linuxalt-2006.html:22
 msgid "Documents"
 msgstr "Dokumenty"
 
-#: html/talks/linuxalt-2006.html:15
+#: html/talks/linuxalt-2006.html:27
 msgid "Presentations"
 msgstr "Prezentace"
 
-#: html/talks/linuxalt-2006.html:21
+#: html/talks/linuxalt-2006.html:33
 msgid "Videos"
 msgstr "Videa"
 
-#: html/talks/linuxalt-2006.html:29
+#: html/talks/linuxalt-2006.html:35
+msgid "Low quality"
+msgstr "Nízká kvalita"
+
+#: html/talks/linuxalt-2006.html:37
+msgid "Medium quality"
+msgstr "Střední kvalita"
+
+#: html/talks/linuxalt-2006.html:38
+msgid "High quality"
+msgstr "Vysoká kvalita"
+
+#: html/talks/linuxalt-2006.html:41
 msgid "Related links"
 msgstr "Související odkazy"
+
+#: html/talks/linuxalt-2006.html:43
+msgid "Programs"
+msgstr "Programy"
+
+#: html/talks/linuxalt-2006.html:56
+msgid "Phones and Linux"
+msgstr "Telefony a Linux"
+
+#: html/talks/linuxalt-2006.html:60
+msgid "Documentation"
+msgstr "Dokumentace"
+
+#: html/talks/linuxalt-2006.html:67
+msgid ""
+"\n"
+"All documents on this page are released under GNU FDL without invariant "
+"sections.\n"
+msgstr ""
+"\n"
+"Všechny dokumenty na této stránce jsou vydány pod GNU FDL bez neměnných "
+"částí.\n"
 
 #: software/views.py:10
 #, fuzzy

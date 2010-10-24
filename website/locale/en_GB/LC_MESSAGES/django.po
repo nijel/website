@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 14:49+0200\n"
+"POT-Creation-Date: 2010-10-24 14:53+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -940,23 +940,75 @@ msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
 msgstr ""
 
 #: html/talks/linuxalt-2006.html:7
+msgid ""
+"\n"
+"This has been presented 4. 11. 2006 on <a href=\"http://www.linuxalt.cz/"
+"\">LinuxAlt</a> in Czech language.\n"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:11
 msgid "Summary"
 msgstr ""
 
-#: html/talks/linuxalt-2006.html:10
+#: html/talks/linuxalt-2006.html:13
+msgid ""
+"\n"
+"Almost everybody now has a mobile phone and having access to many "
+"information\n"
+"stored within it from computer seems to be a logical requirement. For "
+"Windows\n"
+"vendor usually offers more or less working program, but for other systems "
+"you\n"
+"have to help using third party tools. In this talk you will find out what "
+"you\n"
+"can use on Linux.\n"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:22
 msgid "Documents"
 msgstr ""
 
-#: html/talks/linuxalt-2006.html:15
+#: html/talks/linuxalt-2006.html:27
 msgid "Presentations"
 msgstr ""
 
-#: html/talks/linuxalt-2006.html:21
+#: html/talks/linuxalt-2006.html:33
 msgid "Videos"
 msgstr ""
 
-#: html/talks/linuxalt-2006.html:29
+#: html/talks/linuxalt-2006.html:35
+msgid "Low quality"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:37
+msgid "Medium quality"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:38
+msgid "High quality"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:41
 msgid "Related links"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:43
+msgid "Programs"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:56
+msgid "Phones and Linux"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:60
+msgid "Documentation"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:67
+msgid ""
+"\n"
+"All documents on this page are released under GNU FDL without invariant "
+"sections.\n"
 msgstr ""
 
 #: software/views.py:10
