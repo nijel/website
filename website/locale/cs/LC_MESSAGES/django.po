@@ -3,13 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # FULL NAME <EMAIL@ADDRESS>, 2010.
+# Michal Čihař <michal@cihar.com>, 2010.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-10-24 14:28+0200\n"
-"PO-Revision-Date: 2010-09-22 14:55+0200\n"
+"PO-Revision-Date: 2010-10-24 14:47+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -60,7 +61,7 @@ msgstr "Přednášky 2006"
 
 #: urls.py:59
 msgid "Mobile phones in Linux - LinuxAlt 2006"
-msgstr ""
+msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
 
 #: html/contact.html:5
 msgid "Email"
@@ -75,7 +76,6 @@ msgid "Snail mail"
 msgstr "Klasická pošta"
 
 #: html/donate_page.html:7
-#, fuzzy
 msgid ""
 "\n"
 "If you want to give me some bounty for project I work on or you wish to\n"
@@ -83,49 +83,48 @@ msgid ""
 "are several ways to do so, it's up to you what you choose.\n"
 msgstr ""
 "\n"
-"  Pokud mi chcete dát nějakou odměnu za projekty na kterých pracuji nebo "
+"Pokud mi chcete dát nějakou odměnu za projekty na kterých pracuji nebo "
 "chcete sponzorovat\n"
-"  nějakou funkcionalitu, budu rád, pokud mi pošlete příspěvek.  Existuje "
+"nějakou funkcionalitu, budu rád, pokud mi pošlete příspěvek.  Existuje "
 "několik možností, je na Vás, \n"
-"  jakou si zvolíte.\n"
+"jakou si zvolíte.\n"
 
 #: html/donate_page.html:14
 msgid "Amazon"
 msgstr "Amazon"
 
 #: html/donate_page.html:17
-#, fuzzy
 msgid ""
 "\n"
 "I have created \n"
 "<a href=\"http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1\">wishlist</a> \n"
 "on Amazon, feel free to buy me something from that.\n"
 msgstr ""
+"\n"
 "Na Amazonu mám <a href=\"http://www.amazon.co.uk/gp/"
 "registry/3GVRYG2VNOZN1\">seznam přání</a>, pokud mi něco z něj zakoupíte, "
-"budu rád."
+"budu rád.\n"
 
 #: html/donate_page.html:24
 msgid "Micropayments"
 msgstr "Mikroplatby"
 
 #: html/donate_page.html:27
-#, fuzzy
 msgid ""
 "\n"
 "You can appreciate my work using micropayments as well, by flattring some "
 "of\n"
 "<a href=\"https://flattr.com/profile/nijel\">my projects</a>.\n"
 msgstr ""
+"\n"
 "Moji práci můžete ocenit i mikroplatbami, například na <a href=\"https://"
-"flattr.com/profile/nijel\">flattr.com</a>."
+"flattr.com/profile/nijel\">flattr.com</a>.\n"
 
 #: html/donate_page.html:33
 msgid "PayPal"
 msgstr "PayPal"
 
 #: html/donate_page.html:36
-#, fuzzy
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
@@ -134,10 +133,10 @@ msgid ""
 "account for that, credit card is also accepted.\n"
 msgstr ""
 "\n"
-"   <a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> "
+"<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> "
 "konečně umožňuje přijímat platby do České republiky. Můžete mi poslat peníze "
 "na michal@cihar.com nebo použít tlačítko níže. Nepotřebujete na to účet u "
-"PayPalu, stačí kreditní karta."
+"PayPalu, stačí kreditní karta.\n"
 
 #: html/donate_page.html:53
 msgid "Wire transfer"
@@ -194,7 +193,6 @@ msgid "Other possibilities"
 msgstr "Další možnosti"
 
 #: html/donate_page.html:86
-#, fuzzy
 msgid ""
 "\n"
 "As most of my development is related to Gammu project, I will welcome any\n"
@@ -203,24 +201,24 @@ msgid ""
 "support for that phone in future Gammu versions.\n"
 msgstr ""
 "\n"
-"  Protože většinu času věnuji projektu Gammu, uvítám pokud mi poskytnete\n"
-"  jakýkoliv telefon pro testování. Pokud mi nějaký poskytnete, udělám "
-"maximum pro jeho\n"
-"  plnou podporu v dalších verzích Gammu.\n"
+"Protože většinu času věnuji projektu Gammu, uvítám pokud mi poskytnete\n"
+"jakýkoliv telefon pro testování. Pokud mi nějaký poskytnete, udělám maximum "
+"pro jeho\n"
+"plnou podporu v dalších verzích Gammu.\n"
 
 #: html/donate_thanks.html:6
 msgid "Thanks"
 msgstr "Díky"
 
 #: html/donate_thanks.html:8
-#, fuzzy
 msgid ""
 "\n"
 "Thanks a lot for your donation, feel free to send me some requests for "
 "improvement of my software!\n"
 msgstr ""
+"\n"
 "Velice děkuji za poskytnutý příspěvek, pokud chcete, pošlete mi nápady na "
-"vylepšení mých programů!"
+"vylepšení mých programů!\n"
 
 #: html/index.html:7
 msgid "About me"
@@ -260,7 +258,7 @@ msgstr ""
 
 #: html/index.html:37
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
-msgstr ""
+msgstr "Gammu, Gammu SMSD, Wammu a python-gammu"
 
 #: html/index.html:39
 #, fuzzy
@@ -304,7 +302,6 @@ msgid "Ukolovnik"
 msgstr "Ukolovnik"
 
 #: html/index.html:61
-#, fuzzy
 msgid ""
 "\n"
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
@@ -312,23 +309,26 @@ msgid ""
 "authentication, only simple task sorting into categories and personal/work\n"
 "issues. It automatically detects links and formats text of entries.\n"
 msgstr ""
-"Jednoduchý správce úkolů napsaný v PHP a používající MySQL. Neumí "
-"přihlašování uživatelů, jen rozdělení úkolů do kategorií a na pracovní a "
-"soukromé. Text je automaticky formátován a jsou detekovány odkazy."
+"\n"
+"Jednoduchý <a href=\"/software/ukolovnik/\">správce úkolů</a> napsaný v PHP "
+"a používající MySQL. Neumí přihlašování uživatelů, jen rozdělení úkolů do "
+"kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
+"detekovány odkazy.\n"
 
 #: html/index.html:68
 msgid "Stardict dictionaries"
 msgstr "Slovníky pro StarDict"
 
 #: html/index.html:70
-#, fuzzy
 msgid ""
 "\n"
 "As I like StarDict much, I decided to hack scripts that will convert some\n"
 "<a href=\"/software/slovnik/\">useful dictionaries</a> to it's format.\n"
 msgstr ""
-"Protože se mi líbí %sStarDict%s, rozhodl jsem se napsat pár skriptů, které "
-"převedou užitečné slovníky do jeho formátu."
+"\n"
+"Protože se mi líbí StarDict, rozhodl jsem se napsat pár skriptů, které "
+"převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
+"formátu.\n"
 
 #: html/index.html:76
 msgid "Enca"
@@ -353,6 +353,8 @@ msgid ""
 "\n"
 "Check out other <a href=\"/software/\">my software</a>!\n"
 msgstr ""
+"\n"
+"Podívejte se na <a href=\"/software/\">moje další programy</a>!\n"
 
 #: html/index.html:93
 msgid "Other Contents"
@@ -367,13 +369,14 @@ msgid ""
 msgstr ""
 
 #: html/index.html:107
-#, fuzzy
 msgid ""
 "\n"
 "Did I help you? Want to appreciate my work on free software? <a\n"
 "href=\"/donate\">Donate to me</a>.\n"
 msgstr ""
-"Pomohl jsem vám? Chcete ocenit mojí práci na free software? %sPřispějte mi%s."
+"\n"
+"Pomohl jsem vám? Chcete ocenit mojí práci na free software? <a href=\"/"
+"donate/\">Přispějte mi</a>.\n"
 
 #: html/index.html:112
 msgid ""
@@ -405,7 +408,6 @@ msgid "About"
 msgstr "O programu"
 
 #: html/software/codeconv.html:8
-#, fuzzy
 msgid ""
 "\n"
 "Program for charset conversion on Windows- CodeConv. Although this program "
@@ -413,9 +415,10 @@ msgid ""
 "not maintained anymore, many people still find it useful as it has some\n"
 "advantages compared to others:\n"
 msgstr ""
+"\n"
 "Program pro převod kódování na Windows - CodeConv. Přestože už tento program "
 "není udržován, mnoho lidí ho stále používá, protože má oproti jiným několik "
-"výhod:"
+"výhod:\n"
 
 #: html/software/codeconv.html:16
 msgid "Unlimited file size"
@@ -459,7 +462,6 @@ msgid "Sources"
 msgstr "Zdrojové kódy"
 
 #: html/software/codeconv.html:31
-#, fuzzy
 msgid ""
 "\n"
 "As I do not use Windows anymore, this program looks for new maintainer. "
@@ -467,11 +469,11 @@ msgid ""
 "is still quite larger user base and with some improvements, it can be\n"
 "definitely increased.\n"
 msgstr ""
+"\n"
 "Protože již Windows nepoužívám, tento program hledá nového správce. Pořád má "
-"poměrně dost uživatelů a po pár vylepšeních by jich určitě ještě přibylo."
+"poměrně dost uživatelů a po pár vylepšeních by jich určitě ještě přibylo.\n"
 
 #: html/software/codeconv.html:39
-#, fuzzy
 msgid ""
 "\n"
 "For compiling sources you will need some more Delphi components, these\n"
@@ -479,8 +481,10 @@ msgid ""
 "\">here\n"
 "on one place</a>.\n"
 msgstr ""
+"\n"
 "Pro kompilování zdrojových kódů budete potřebovat některé další komponenty "
-"pro Delphi, ty které jsem napsal já jsou dostupné %szde na jednom místě%s."
+"pro Delphi, ty které jsem napsal já jsou dostupné <a href=\"http://dl.cihar."
+"com/codeconv/source\">zde na jednom místě</a>.\n"
 
 #: html/software/codeconv.html:47 html/software/diva.html:16
 #: html/software/filebrowser.html:14 html/software/hotsanic.html:17
@@ -490,13 +494,12 @@ msgid "Download"
 msgstr "Stáhnout"
 
 #: html/software/codeconv.html:50
-#, fuzzy
 msgid ""
 "\n"
 "The latest version 2.7 is available in following variants:\n"
 msgstr ""
 "\n"
-"Více informací o telefonu může být na následujících stránkách:\n"
+"Poslední verze 2.7 je dostupná v následujících variantách:\n"
 
 #: html/software/codeconv.html:56
 msgid "English installer"
@@ -507,14 +510,15 @@ msgid "Contribute"
 msgstr "Přispějte"
 
 #: html/software/contribute.html:5
-#, fuzzy, python-format
+#, python-format
 msgid ""
 "\n"
 "Please send your contributions directly to the author - \n"
 "<a href=\"mailto:michal@cihar.com?subject=%(subject)s\">Michal Čihař</a>.\n"
 msgstr ""
-"Nejraději mě kontaktujte emailem - <a href=\"mailto:michal@cihar.com"
-"\">michal@cihar.com</a>."
+"\n"
+"Vaše příspěvky můžete posílat přímo autorovi - <a href=\"mailto:michal@cihar."
+"com?subject=%(subject)s\">michal@cihar.com</a>.\n"
 
 #: html/software/diva.html:9
 msgid ""
@@ -537,15 +541,15 @@ msgid "Support this project"
 msgstr "Podpořte tento projekt"
 
 #: html/software/donate.html:5
-#, fuzzy
 msgid ""
 "\n"
 "Do you like this project? You can contribute to it either using your work\n"
 "(patches are welcome) or you can <a href=\"/donate/\">donate to the author</"
 "a>.\n"
 msgstr ""
+"\n"
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
-"vítany) nebo můžete <a href=\"/donate/\">obdarovat autora</a>."
+"vítany) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
 #: html/software/filebrowser.html:8
 msgid ""
@@ -556,48 +560,41 @@ msgid ""
 msgstr ""
 
 #: html/software/filebrowser.html:17
-#, fuzzy
 msgid "Bzipped sources tarball"
-msgstr "tarball komprimovaný gzipem"
+msgstr "tarball komprimovaný bzipem"
 
 #: html/software/gitlink.html:4
-#, fuzzy
 msgid ""
 "\n"
 "Development uses <a href=\"http://git-scm.com/\">Git</a> as a version "
 "control system.\n"
 msgstr ""
-"Vývoj probíhá v <a href=\"http://subversion.tigris.org/\">subversion</a>."
+"\n"
+"Vývoj probíhá v <a href=\"http://git-scm.com/\">Gitu</a>.\n"
 
 #: html/software/gitlink.html:9 html/software/svnlink.html:9
-#, fuzzy
 msgid "Repository checkout:"
-msgstr "Repozitář"
+msgstr "Checkout:"
 
 #: html/software/gitlink.html:10 html/software/svnlink.html:10
-#, fuzzy
 msgid "Web browser:"
-msgstr "Webový prohlížeč"
+msgstr "Webový prohlížeč:"
 
 #: html/software/gitlink.html:11 html/software/svnlink.html:11
-#, fuzzy
 msgid "Daily snapshots:"
-msgstr "Snapshoty SVN"
+msgstr "Denní snapshoty:"
 
 #: html/software/gitlink.html:11 html/software/svnlink.html:11
-#, fuzzy
 msgid "download here"
-msgstr "Stáhnout"
+msgstr "stáhnout zde"
 
 #: html/software/gitlink.html:12 html/software/svnlink.html:12
-#, fuzzy
 msgid "Statistics:"
-msgstr "Statistiky"
+msgstr "Statistiky:"
 
 #: html/software/gitlink.html:18 html/software/svnlink.html:18
-#, fuzzy
 msgid "Commit notifications:"
-msgstr "Poslední změna"
+msgstr "Notifikace o změnách:"
 
 #: html/software/hotsanic.html:9
 msgid ""
@@ -617,11 +614,12 @@ msgid "Outside temperature monitoring using Papouch sensor"
 msgstr ""
 
 #: html/software/imap-utils.html:10
-#, fuzzy
 msgid ""
 "\n"
 "Set of simple utilities for managing IMAP emails.\n"
-msgstr "Pár jednoduchých utilit pro správu emailů přes IMAP."
+msgstr ""
+"\n"
+"Pár jednoduchých utilit pro správu emailů přes IMAP.\n"
 
 #: html/software/imap-utils.html:18
 msgid "Purges old read and unread mails from folders."
@@ -660,7 +658,6 @@ msgid "Sources, zip compressed"
 msgstr "Zdrojáky, komprimované zipem"
 
 #: html/software/index.html:7
-#, fuzzy
 msgid ""
 "\n"
 "Here is various software on which I work. Some of it are just quick\n"
@@ -668,50 +665,52 @@ msgid ""
 "projects\n"
 "like phpMyAdmin or Gammu.\n"
 msgstr ""
+"\n"
 "Zde najdete různé programy na kterých pracuji. Některé z nich jsou jen "
 "jednoduché implementace nějaké chybějící funkce, ale naleznete zde i velké "
-"projekty jako phpMyAdmin a Gammu."
+"projekty jako phpMyAdmin a Gammu.\n"
 
 #: html/software/index.html:20
 msgid "Website:"
 msgstr "Stránky:"
 
 #: html/software/photo-uploader.html:10
-#, fuzzy
 msgid ""
 "\n"
 "Simple Python script to upload photos to minilab.\n"
-msgstr "Jednoduchý skipt v Pythonu pro nahrávání fotografií do minilabu."
+msgstr ""
+"\n"
+"Jednoduchý skipt v Pythonu pro nahrávání fotografií do minilabu.\n"
 
 #: html/software/photo-uploader.html:15
-#, fuzzy
 msgid ""
 "\n"
 "Currently supported digilabs or other sites:\n"
-msgstr "Podporované digilaby a další služby:"
+msgstr ""
+"\n"
+"Podporované digilaby a další služby:\n"
 
 #: html/software/photo-uploader.html:33
-#, fuzzy
 msgid "Recent blog posts about Photo uploader"
-msgstr "Poslední zápisky v blogu"
+msgstr "Poslední zápisky v blogu o Photo uploaderu"
 
 #: html/software/photo-uploader.html:35 html/software/ukolovnik.html:36
 msgid "Requirements"
 msgstr "Požadavky"
 
 #: html/software/photo-uploader.html:37
-#, fuzzy
 msgid ""
 "\n"
 "For running this tool, you need Python with PycURL installed.\n"
-msgstr "Pro běh tohoto skriptu potřebujete Python s nainstalovaným PycURL."
+msgstr ""
+"\n"
+"Pro běh tohoto skriptu potřebujete Python s nainstalovaným PycURL.\n"
 
 #: html/software/photo-uploader.html:42
 msgid "Usage"
 msgstr "Použití"
 
 #: html/software/photo-uploader.html:44
-#, fuzzy
 msgid ""
 "\n"
 "For basic uploading, just run <code>photo-upload -s service *.jpg</code>, "
@@ -719,27 +718,30 @@ msgid ""
 "detailed options are described in <a href=\"photo-upload.1.html\">man page</"
 "a>.\n"
 msgstr ""
+"\n"
 "Pro nahrání fotek stačí spustit <code>photo-upload -s služba *.jpg</code>, "
-"více parametrů je popsáno v <a href=\"photo-upload.1.html\">man stránce</a>."
+"více parametrů je popsáno v <a href=\"photo-upload.1.html\">man stránce</"
+"a>.\n"
 
 #: html/software/photo-uploader.html:51
-#, fuzzy
 msgid ""
 "\n"
 "This tool does not currently attempt to make any complicated thinks like\n"
 "selecting format of photos. All it does is that it uploads photos and then\n"
 "allows you to open web browser to finish and customise your order.\n"
 msgstr ""
+"\n"
 "Tento nástroj se nesnaží provádět žádné složité věci jako výběr velikosti "
 "fotografií. Vše co umí je nahrát fotky a otevřít internetový prohlížeč, ve "
-"kterém můžete upravit a dokončit objednávku."
+"kterém můžete upravit a dokončit objednávku.\n"
 
 #: html/software/photo-uploader.html:61
-#, fuzzy
 msgid ""
 "\n"
 "You can download current version 0.9:\n"
-msgstr "Můžete si stáhnout aktuální verzi %s:"
+msgstr ""
+"\n"
+"Můžete si stáhnout aktuální verzi 0.9:\n"
 
 #: html/software/polld.html:8
 msgid ""
@@ -765,27 +767,28 @@ msgstr ""
 "href=\"http://cz.debian.cihar.com\">APT repozitáře</a>."
 
 #: html/software/polld.html:24
-#, fuzzy
 msgid ""
 "\n"
 "You can download current version 0.2:\n"
-msgstr "Můžete si stáhnout aktuální verzi %s:"
+msgstr ""
+"\n"
+"Můžete si stáhnout aktuální verzi 0.2:\n"
 
 #: html/software/slovnik.html:10
-#, fuzzy
 msgid ""
 "\n"
 "As I like <a href=\"http://stardict.sourceforge.net/\">StarDict</a> much, I\n"
 "decided to hack scripts that will convert some useful dictionaries to it's\n"
 "format.\n"
 msgstr ""
-"Protože se mi líbí %sStarDict%s, rozhodl jsem se napsat pár skriptů, které "
-"převedou užitečné slovníky do jeho formátu."
+"\n"
+"Protože se mi líbí <a href=\"http://stardict.sourceforge.net/\">StarDict</"
+"a>, rozhodl jsem se napsat pár skriptů, které převedou užitečné slovníky do "
+"jeho formátu.\n"
 
 #: html/software/slovnik.html:17
-#, fuzzy
 msgid "Recent blog posts about StarDict"
-msgstr "Poslední zápisky v blogu"
+msgstr "Poslední zápisky v blogu o StarDictu"
 
 #: html/software/slovnik.html:19
 msgid "English-Czech dictionary for StarDict"
@@ -866,7 +869,6 @@ msgid "Dicts.info dictionaries"
 msgstr "Slovníky z Dicts.info"
 
 #: html/software/slovnik.html:68
-#, fuzzy
 msgid ""
 "\n"
 "<a href=\"http://dicts.info/\">Dicts.info</a> website provide variety of\n"
@@ -875,10 +877,11 @@ msgid ""
 "can\n"
 "download conversion tool bellow and use it to do conversion yourself.\n"
 msgstr ""
+"\n"
 "Na stránkách <a href=\"http://dicts.info/\">Dicts.info</a> naleznete mnoho "
 "slovníků. Můžete si je tam stáhnout, ale je zakázáno jejich další šíření, "
 "takže zde nemůžu nabídnout převedené slovníky. Vy si je ale můžete převést "
-"sami pomocí konverzních skriptů, které můžete stáhnout níže."
+"sami pomocí konverzních skriptů, které můžete stáhnout níže.\n"
 
 #: html/software/slovnik.html:76
 msgid "Installation"
@@ -961,36 +964,36 @@ msgstr ""
 "hodit %s\"stabilní verze\"%s, která se mění jednou za měsíc."
 
 #: html/software/svnlink.html:4
-#, fuzzy
 msgid ""
 "\n"
 "Development uses <a href=\"http://subversion.tigris.org/\">subversion</a> as "
 "a version control system.\n"
 msgstr ""
-"Vývoj probíhá v <a href=\"http://subversion.tigris.org/\">subversion</a>."
+"\n"
+"Vývoj probíhá v <a href=\"http://subversion.tigris.org/\">subversion</a>.\n"
 
 #: html/software/ukolovnik.html:9
-#, fuzzy
 msgid ""
 "\n"
 "Simple todo application using PHP and MySQL. It does not provide user\n"
 "authentication, only simple task sorting into categories and personal/work\n"
 "issues. It automatically detects links and formats text of entries.\n"
 msgstr ""
+"\n"
 "Jednoduchý správce úkolů napsaný v PHP a používající MySQL. Neumí "
 "přihlašování uživatelů, jen rozdělení úkolů do kategorií a na pracovní a "
-"soukromé. Text je automaticky formátován a jsou detekovány odkazy."
+"soukromé. Text je automaticky formátován a jsou detekovány odkazy.\n"
 
 #: html/software/ukolovnik.html:17
-#, fuzzy
 msgid ""
 "\n"
 "You probably ask why another todo application. I just wasn't able to find "
 "any\n"
 "that fits my needs, look at features:\n"
 msgstr ""
+"\n"
 "Asi se ptáte proč další správce úkolů. Prostě se mi nepodařilo najít nic co "
-"by splňovalo moje potřeby. Ukolovnik dnes umí toto:"
+"by splňovalo moje potřeby. Ukolovnik dnes umí toto:\n"
 
 #: html/software/ukolovnik.html:23
 msgid "Flawlesly work with international alphabets"
@@ -1035,19 +1038,18 @@ msgstr ""
 "Používá MySQL pro uložení dat (s podporou pro kódování v novějších verzích)"
 
 #: html/software/ukolovnik.html:39
-#, fuzzy
 msgid ""
 "\n"
 "You need PHP and MySQL, any recent version should be okay.\n"
 msgstr ""
-"Potřebujete PHP a MySQL, jakákoliv novější verze by měla být podporována."
+"\n"
+"Potřebujete PHP a MySQL, jakákoliv novější verze by měla být podporována.\n"
 
 #: html/software/ukolovnik.html:43
 msgid "Demo and screenshots"
 msgstr "Ukázka a obrázky"
 
 #: html/software/ukolovnik.html:45
-#, fuzzy
 msgid ""
 "\n"
 "You can try <a href=\"http://ukolovnik.cihar.com/\">testing installation</"
@@ -1055,19 +1057,20 @@ msgid ""
 "(login with demo:demo) or view some <a href=\"screenshots\">screenshots</a>\n"
 "showing this application.\n"
 msgstr ""
-"Můžete si zkusit <a href=\"demo\">ukázkovou instalaci</a> (přihlaste se jako "
-"demo:demo) nebo si prohlédnout pár <a href=\"screenshots\">obrázků</a> "
-"ukazujících tuto aplikaci."
+"\n"
+"Můžete si zkusit <a href=\"http://ukolovnik.cihar.com/\">ukázkovou "
+"instalaci</a> (přihlaste se jako demo:demo) nebo si prohlédnout pár <a href="
+"\"screenshots\">obrázků</a> ukazujících tuto aplikaci.\n"
 
 #: html/software/ukolovnik.html:54
-#, fuzzy
 msgid ""
 "\n"
 "You can download current version 1.3:\n"
-msgstr "Můžete si stáhnout aktuální verzi %s:"
+msgstr ""
+"\n"
+"Můžete si stáhnout aktuální verzi 1.3:\n"
 
 #: html/software/wessie.html:10
-#, fuzzy
 msgid ""
 "\n"
 "This is my attempt on CMS written in PHP using MySQL. It was never "
@@ -1075,14 +1078,14 @@ msgid ""
 "however it runs some sites, eg. <a href=\"/alcatel\">site about Alcatel\n"
 "phones</a>.\n"
 msgstr ""
-"Toto je můj pokus o CMS napsané v PHP používající MySQL. Nebyl nikdy "
+"\n"
+"Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
 "dokončen, ale už ho používají některé stránky, například <a href=\"/alcatel"
-"\">stránky o telefonech Alcatel</a>."
+"\">stránky o telefonech Alcatel</a>.\n"
 
 #: html/talks/index-2006.html:7 html/talks/index.html:7
-#, fuzzy
 msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
-msgstr "Mobilní telefony v Linuxu, přednáška z LinuxAltu 2006"
+msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006 (Česky)"
 
 #: html/talks/linuxalt-2006.html:7
 msgid "Summary"
@@ -1117,7 +1120,6 @@ msgstr ""
 "<a href=\"/libgammu\">libGammu</a>.\n"
 
 #: software/views.py:19
-#, fuzzy
 msgid ""
 "Wammu is a program to manage data in your cell phone such as contacts, "
 "calendar or messages. It is built on Gammu library, which provides "
@@ -1125,14 +1127,10 @@ msgid ""
 "(including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and "
 "others)."
 msgstr ""
-"\n"
-"<a href=\"/wammu\">Wammu</a> je program pro spravování údajů ve vašem "
-"mobilním telefonu. Umí spravovat kontakty,\n"
-"kalendář nebo zprávy. Wammu používá <a href=\"/libgammu\">knihovnu Gammu</"
-"a>, která\n"
-"poskytuje abstrakci pro práci s různými telefony od mnoha\n"
-"výrobců (například Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei\n"
-"a další).\n"
+"Wammu je program pro spravování údajů ve vašem mobilním telefonu. Umí "
+"spravovat kontakty, kalendář nebo zprávy. Wammu používá knihovnu Gammu</a>, "
+"která poskytuje abstrakci pro práci s různými telefony od mnoha výrobců "
+"(například Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
 #: software/views.py:24
 msgid ""
@@ -1155,12 +1153,11 @@ msgstr ""
 "soukromé. Text je automaticky formátován a jsou detekovány odkazy."
 
 #: software/views.py:39
-#, fuzzy
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some "
 "useful dictionaries to it's format."
 msgstr ""
-"Protože se mi líbí %sStarDict%s, rozhodl jsem se napsat pár skriptů, které "
+"Protože se mi líbí StarDict, rozhodl jsem se napsat pár skriptů, které "
 "převedou užitečné slovníky do jeho formátu."
 
 #: software/views.py:44
@@ -1192,13 +1189,12 @@ msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
 #: software/views.py:74
-#, fuzzy
 msgid "Web site system written in PHP."
-msgstr "Systém pro správu stránek."
+msgstr "Systém pro správu stránek napsaný v PHP."
 
 #: software/views.py:79
 msgid "Shell scripts for managing Diva MP3 player."
-msgstr ""
+msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
 #: software/views.py:82 software/views.py:117
 msgid "HotSaNIC modules"
@@ -1206,7 +1202,7 @@ msgstr "Moduly pro HotSaNIC"
 
 #: software/views.py:84
 msgid "Simple monitoring modules gor HotSaNIC"
-msgstr ""
+msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
 #: software/views.py:91
 msgid "Ukolovnik todo manager"
