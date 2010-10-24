@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 13:49+0200\n"
+"POT-Creation-Date: 2010-10-24 14:01+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: urls.py:15
+#: urls.py:15 html/index.html:84
 msgid "Donate"
 msgstr ""
 
@@ -43,6 +43,50 @@ msgstr ""
 
 #: urls.py:23
 msgid "Publications"
+msgstr ""
+
+#: urls.py:51
+msgid "Various articles"
+msgstr ""
+
+#: urls.py:57
+msgid "Talks"
+msgstr ""
+
+#: urls.py:58
+msgid "Talks 2006"
+msgstr ""
+
+#: urls.py:59
+msgid "Mobile phones in Linux - LinuxAlt 2006"
+msgstr ""
+
+#: html/contact.html:5
+msgid "Email"
+msgstr ""
+
+#: html/contact.html:12
+msgid "Jabber"
+msgstr ""
+
+#: html/contact.html:18
+msgid "Snail mail"
+msgstr ""
+
+#: html/donate_page.html:12
+msgid "Amazon"
+msgstr ""
+
+#: html/donate_page.html:18
+msgid "Micropayments"
+msgstr ""
+
+#: html/donate_page.html:22
+msgid "PayPal"
+msgstr ""
+
+#: html/donate_page.html:37
+msgid "Wire transfer"
 msgstr ""
 
 #: html/donate_page.html:40
@@ -61,6 +105,10 @@ msgid ""
 "transfer to account 2300081892 / 2010.\n"
 msgstr ""
 
+#: html/donate_page.html:54
+msgid "Advertisement"
+msgstr ""
+
 #: html/donate_page.html:57
 msgid ""
 "\n"
@@ -74,6 +122,146 @@ msgid ""
 "in this exciting new area. By buying advertisement in this network, you "
 "will\n"
 "support various free software websites including this one.\n"
+msgstr ""
+
+#: html/donate_page.html:67
+msgid "Other possibilities"
+msgstr ""
+
+#: html/donate_thanks.html:6
+msgid "Thanks"
+msgstr ""
+
+#: html/index.html:7
+msgid "About me"
+msgstr ""
+
+#: html/index.html:26 software/views.py:124
+msgid "Software"
+msgstr ""
+
+#: html/index.html:33
+msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
+msgstr ""
+
+#: html/index.html:41
+msgid "phpMyAdmin"
+msgstr ""
+
+#: html/index.html:51
+msgid "Ukolovnik"
+msgstr ""
+
+#: html/index.html:58
+msgid "Stardict dictionaries"
+msgstr ""
+
+#: html/index.html:64
+msgid "Enca"
+msgstr ""
+
+#: html/index.html:72
+msgid "See more&hellip;"
+msgstr ""
+
+#: html/index.html:75
+msgid "Other Contents"
+msgstr ""
+
+#: html/publications/index.html:52 html/publications/misc/index.html:6
+msgid "Various publications"
+msgstr ""
+
+#: html/publications/index.html:60
+msgid "Others"
+msgstr ""
+
+#: html/publications/misc/debian-repository-howto.html:6
+msgid "Debian repository howto"
+msgstr ""
+
+#: html/software/codeconv.html:6 html/software/diva.html:6
+#: html/software/filebrowser.html:6 html/software/hotsanic.html:6
+#: html/software/imap-utils.html:8 html/software/photo-uploader.html:8
+#: html/software/polld.html:6 html/software/slovnik.html:7
+#: html/software/ukolovnik.html:7 html/software/wessie.html:7
+msgid "About"
+msgstr ""
+
+#: html/software/codeconv.html:22 html/software/gitlink.html:2
+#: html/software/svnlink.html:2
+msgid "Sources"
+msgstr ""
+
+#: html/software/codeconv.html:31 html/software/diva.html:14
+#: html/software/filebrowser.html:12 html/software/hotsanic.html:15
+#: html/software/imap-utils.html:30 html/software/photo-uploader.html:40
+#: html/software/polld.html:12 html/software/ukolovnik.html:39
+msgid "Download"
+msgstr ""
+
+#: html/software/contribute.html:2
+msgid "Contribute"
+msgstr ""
+
+#: html/software/donate.html:2
+msgid "Support this project"
+msgstr ""
+
+#: html/software/photo-uploader.html:29 html/software/ukolovnik.html:32
+msgid "Requirements"
+msgstr ""
+
+#: html/software/photo-uploader.html:33
+msgid "Usage"
+msgstr ""
+
+#: html/software/slovnik.html:13
+msgid "English-Czech dictionary for StarDict"
+msgstr ""
+
+#: html/software/slovnik.html:19
+msgid "German-Czech dictionary for StarDict"
+msgstr ""
+
+#: html/software/slovnik.html:25
+msgid "Czech foreign words dictionary for StarDict"
+msgstr ""
+
+#: html/software/slovnik.html:31
+msgid "Dicts.info dictionaries"
+msgstr ""
+
+#: html/software/slovnik.html:35
+msgid "Installation"
+msgstr ""
+
+#: html/software/ukolovnik.html:36
+msgid "Demo and screenshots"
+msgstr ""
+
+#: html/talks/index-2006.html:7 html/talks/index.html:7
+msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:7
+msgid "Summary"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:10
+msgid "Documents"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:15
+msgid "Presentations"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:21
+msgid "Videos"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:29
+msgid "Related links"
 msgstr ""
 
 #: software/views.py:10
@@ -165,8 +353,4 @@ msgstr ""
 
 #: software/views.py:95
 msgid "Dictionaries for StarDict"
-msgstr ""
-
-#: software/views.py:124
-msgid "Software"
 msgstr ""
