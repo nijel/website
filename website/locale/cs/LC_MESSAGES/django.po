@@ -380,37 +380,39 @@ msgstr ""
 
 #: html/software/codeconv.html:16
 msgid "Unlimited file size"
-msgstr ""
+msgstr "Neomezená velikost souborů"
 
 #: html/software/codeconv.html:18
 msgid "Optimised for conversion of large files"
-msgstr ""
+msgstr "Optimalizováno pro konverzi velkých souborů"
 
 #: html/software/codeconv.html:19
 msgid "Explorer context menu extension"
-msgstr ""
+msgstr "Kontextové menu pro Průzkumík"
 
 #: html/software/codeconv.html:20
 msgid "Very fast on large files due to intelligent prereading"
-msgstr ""
+msgstr "Velmi rychlý na velkých souborech díky inteligetnímu předčítání"
 
 #: html/software/codeconv.html:21
 msgid ""
 "Supports all 8-bit charsets ever used for Czech (however unicode is not "
 "supported)"
 msgstr ""
+"Podporuje všechna 8-bitové kódování, která se kdy pro češtinu používala (ale "
+"unicode není podporován)"
 
 #: html/software/codeconv.html:22
 msgid "Provides simple input charset detection which works in most cases"
-msgstr ""
+msgstr "Nabízí jednoduchou detekci vstupního kódování"
 
 #: html/software/codeconv.html:23
 msgid "Conversion of all files in folders"
-msgstr ""
+msgstr "Převod všech souborů ve složce"
 
 #: html/software/codeconv.html:25
 msgid "Support for removing accents"
-msgstr ""
+msgstr "Podpora pro odstranění háčků a čárek"
 
 #: html/software/codeconv.html:28 html/software/gitlink.html:2
 #: html/software/svnlink.html:2
@@ -568,39 +570,39 @@ msgstr ""
 
 #: html/software/imap-utils.html:18
 msgid "Purges old read and unread mails from folders."
-msgstr ""
+msgstr "Odstraní staré přečtené a nepřečtené maily ze složek."
 
 #: html/software/imap-utils.html:20
 msgid "Creates folders on IMAP."
-msgstr ""
+msgstr "Vytvoří složky přes IMAP."
 
 #: html/software/imap-utils.html:22
 msgid "Shows summary about unread and unseen mails."
-msgstr ""
+msgstr "Zobrazí souhrnné informace o nepřečtených mailech."
 
 #: html/software/imap-utils.html:25
 msgid "Downloads messages from specified folder."
-msgstr ""
+msgstr "Stáhne zprávy z vybrané složky."
 
 #: html/software/imap-utils.html:27
 msgid "Pipes messages from specified folder to custom command."
-msgstr ""
+msgstr "Předá zprávy z vybrané složky libovolnému programu."
 
 #: html/software/imap-utils.html:29
 msgid "Stores message in specified folder."
-msgstr ""
+msgstr "Uloží zprávu do vybrané složky."
 
 #: html/software/imap-utils.html:37 html/software/photo-uploader.html:68
 msgid "Sources tarball, bzip2 compressed"
-msgstr ""
+msgstr "Zdrojový tarball, komprimovaný bzipem2"
 
 #: html/software/imap-utils.html:38 html/software/photo-uploader.html:69
 msgid "Sources tarball, gzip compressed"
-msgstr ""
+msgstr "Zdrojový tarball, komprimový gzipem"
 
 #: html/software/imap-utils.html:39 html/software/photo-uploader.html:70
 msgid "Sources, zip compressed"
-msgstr ""
+msgstr "Zdrojáky, komprimované zipem"
 
 #: html/software/index.html:7
 msgid ""
@@ -893,42 +895,45 @@ msgstr ""
 
 #: html/software/ukolovnik.html:23
 msgid "Flawlesly work with international alphabets"
-msgstr ""
+msgstr "Bezproblémová práce s mezinárodními abecedami"
 
 #: html/software/ukolovnik.html:24
 msgid "Automatically detect URLs in text and make them clickable"
-msgstr ""
+msgstr "Automatická detekce URL a vytvoření odkazů"
 
 #: html/software/ukolovnik.html:25
 msgid "Light XHTML + CSS layout"
-msgstr ""
+msgstr "Jednoduchý vzhled prostřednictvím XHTML a CSS"
 
 #: html/software/ukolovnik.html:26
 msgid "Color highlighting of important items"
-msgstr ""
+msgstr "Barevné zvýraznění důležitých úkolů"
 
 #: html/software/ukolovnik.html:27
 msgid "User defined categories"
-msgstr ""
+msgstr "Uživatelem definované kategorie"
 
 #: html/software/ukolovnik.html:28
 msgid ""
 "Split of categories to personal and non personal to allow tracking personal "
 "issues as well as work related"
 msgstr ""
+"Rozdělení kategorií na osobní a pracovní a tím umožní sledování soukromých i "
+"pracovních úkolů"
 
 #: html/software/ukolovnik.html:29
 msgid "Displays statistics about tasks"
-msgstr ""
+msgstr "Zobrazí statistiky o úkolech"
 
 #: html/software/ukolovnik.html:30
 msgid "PHP script"
-msgstr ""
+msgstr "Skript napsaný v PHP"
 
 #: html/software/ukolovnik.html:31
 msgid ""
 "Use MySQL for storing data (with support for charsets in recent versions)"
 msgstr ""
+"Používá MySQL pro uložení dat (s podporou pro kódování v novějších verzích)"
 
 #: html/software/ukolovnik.html:39
 msgid ""
