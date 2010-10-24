@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 14:28+0200\n"
+"POT-Creation-Date: 2010-10-24 14:49+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -65,12 +65,32 @@ msgstr ""
 msgid "Email"
 msgstr ""
 
-#: html/contact.html:12
+#: html/contact.html:8
+msgid ""
+"\n"
+"Preferred way to contact me is using email - <a href=\"mailto:michal@cihar."
+"com\">michal@cihar.com</a>.\n"
+msgstr ""
+
+#: html/contact.html:13
 msgid "Jabber"
 msgstr ""
 
-#: html/contact.html:18
+#: html/contact.html:16
+msgid ""
+"\n"
+"For urgent stuff you might want to use jabber - <a href=\"xmpp:michal@cihar."
+"com\">michal@cihar.com</a>.\n"
+msgstr ""
+
+#: html/contact.html:21
 msgid "Snail mail"
+msgstr ""
+
+#: html/contact.html:24
+msgid ""
+"\n"
+"Last possibility that (sometimes) works is snail mail:\n"
 msgstr ""
 
 #: html/donate_page.html:7
