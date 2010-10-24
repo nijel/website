@@ -2,7 +2,7 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
+# 
 #, fuzzy
 msgid ""
 msgstr ""
@@ -12,10 +12,10 @@ msgstr ""
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Language: \n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : n>1 && n<5 ? 1 : 2;\n"
 
 #: urls.py:12
@@ -24,16 +24,16 @@ msgstr ""
 
 #: urls.py:13 ext/wammu/html/base.html:163
 msgid "License"
-msgstr ""
+msgstr "Licence"
 
 #: urls.py:14 ext/wammu/html/base.html:165 ext/wammu/html/phonedb/index.html:8
 msgid "Search"
-msgstr ""
+msgstr "Hledej"
 
 #: urls.py:15 ext/wammu/html/base.html:154 ext/wammu/html/base.html.py:164
 #: ext/wammu/html/contribute/sidebar.html:4
 msgid "Donate"
-msgstr ""
+msgstr "Přispějte"
 
 #: urls.py:16
 msgid "Thanks for donation"
@@ -85,25 +85,25 @@ msgstr ""
 
 #: ext/wammu/downloads/models.py:32
 msgid "Source"
-msgstr ""
+msgstr "Zdrojový kód"
 
 #: ext/wammu/downloads/models.py:33
 msgid "Windows binary"
-msgstr ""
+msgstr "Program pro Windows"
 
 #: ext/wammu/downloads/models.py:174
 #, python-format
 msgid "%(program)s stable release %(version)s"
-msgstr ""
+msgstr "%(program)s, stabilní verze %(version)s"
 
 #: ext/wammu/downloads/models.py:179
 #, python-format
 msgid "%(program)s testing release %(version)s"
-msgstr ""
+msgstr "%(program)s, testovací verze %(version)s"
 
 #: ext/wammu/html/403.html:4 ext/wammu/html/403.html.py:8
 msgid "Permission Denied"
-msgstr ""
+msgstr "Přístup odmítnut"
 
 #: ext/wammu/html/403.html:11 ext/wammu/html/404.html:11
 msgid ""
@@ -111,6 +111,9 @@ msgid ""
 "The page you are looking for was not found. Try choosing something from the\n"
 "navigation bellow or use <a href=\"/search\">search facility</a>.\n"
 msgstr ""
+"\n"
+"Požadovaná stránka nebyla nalezena. Zvolte jinou stránku z navigace níže\n"
+"nebo použijte <a href=\"/search\">vyhledávání</a>.\n"
 
 #: ext/wammu/html/403.html:18 ext/wammu/html/404.html:18
 msgid ""
@@ -118,14 +121,17 @@ msgid ""
 "This site includes information about Gammu and Wammu, you might want to\n"
 "continue to pages of following projects:\n"
 msgstr ""
+"\n"
+"Tyto stránky obsahují informace o Gammu a Wammu, můžete chtít pokračovat\n"
+"na stránky následujících projektů:\n"
 
 #: ext/wammu/html/404.html:4 ext/wammu/html/404.html.py:8
 msgid "Page Not Found"
-msgstr ""
+msgstr "Stránka nebyla nalezena"
 
 #: ext/wammu/html/500.html:4 ext/wammu/html/500.html.py:8
 msgid "Server Error"
-msgstr ""
+msgstr "Chyba serveru"
 
 #: ext/wammu/html/500.html:11
 msgid ""
@@ -134,10 +140,13 @@ msgid ""
 "our\n"
 "trained monkeys to fix the issue.\n"
 msgstr ""
+"\n"
+"Server měl vážné problémy se zpracováním vašeho požadavku. Právě\n"
+"jsme vyslali vycvičené opice, aby tento problém opravily.\n"
 
 #: ext/wammu/html/authors.html:4 ext/wammu/html/authors.html.py:7
 msgid "Wammu and Gammu Authors"
-msgstr ""
+msgstr "Autoři Gammu a Wammu"
 
 #: ext/wammu/html/authors.html:10
 msgid ""
@@ -145,6 +154,9 @@ msgid ""
 "Lot of people contributed to Gammu, python-gammu and Wammu in the past. You\n"
 "can find the most visible here.\n"
 msgstr ""
+"\n"
+"Mnoho lidí v minulosti přispělo do Gammu, python-gammu a Wammu. Ty\n"
+"nejdůležitější naleznete na této stránce.\n"
 
 #: ext/wammu/html/authors.html:19
 msgid ""
@@ -178,24 +190,27 @@ msgid ""
 "Manfred\n"
 "Jonsson.\n"
 msgstr ""
+"\n"
+"Protože kód původně začak jako fork projektu Gnokii, chtěli bysme poděkovat všem přispěvatelům, hlavně pak Pavlu Janíkovi, Pawelu Kotovi a \n"
+"ManfreduJonssonovi.\n"
 
 #: ext/wammu/html/base.html:13
 msgid "Website of Gammu and Wammu, the software for managing GSM cell phones."
-msgstr ""
+msgstr "Stránky Gammu a Wammu, programů pro práci s GSM mobilními telefony."
 
 #: ext/wammu/html/base.html:59
 msgid "Page translations"
-msgstr ""
+msgstr "Překlad stránky"
 
 #: ext/wammu/html/base.html:64
 msgid "Translate!"
-msgstr ""
+msgstr "Přeložte!"
 
 #: ext/wammu/html/base.html:68 ext/wammu/html/base.html.py:134
 #: ext/wammu/html/downloads/program.html:7
 #: ext/wammu/html/sidebars/gammu.html:4 ext/wammu/html/sidebars/wammu.html:4
 msgid "Downloads"
-msgstr ""
+msgstr "Stáhnout"
 
 #: ext/wammu/html/base.html:76
 msgid "Appreciate"
@@ -207,68 +222,68 @@ msgstr ""
 
 #: ext/wammu/html/base.html:95 ext/wammu/html/donate.html:74
 msgid "Advertisement"
-msgstr ""
+msgstr "Reklama"
 
 #: ext/wammu/html/base.html:114 ext/wammu/html/index.html:19
 msgid "About"
-msgstr ""
+msgstr "Informace"
 
 #: ext/wammu/html/base.html:116 ext/wammu/html/gammu.html:4
 #: ext/wammu/html/gammu.html.py:19 ext/wammu/html/contribute/translate.html:59
 msgid "Gammu"
-msgstr ""
+msgstr "Gammu"
 
 #: ext/wammu/html/base.html:117 ext/wammu/html/wammu.html:4
 #: ext/wammu/html/wammu.html.py:22 ext/wammu/html/contribute/translate.html:58
 msgid "Wammu"
-msgstr ""
+msgstr "Wammu"
 
 #: ext/wammu/html/base.html:118
 msgid "python-gammu"
-msgstr ""
+msgstr "python-gammu"
 
 #: ext/wammu/html/base.html:119 ext/wammu/html/docs/faq.html:60
 msgid "SMSD"
-msgstr ""
+msgstr "SMSD"
 
 #: ext/wammu/html/base.html:123 ext/wammu/wammu/context_processors.py:31
 msgid "Support"
-msgstr ""
+msgstr "Podpora"
 
 #: ext/wammu/html/base.html:125
 msgid "Mailing lists"
-msgstr ""
+msgstr "Mailing listy"
 
 #: ext/wammu/html/base.html:126
 msgid "Online"
-msgstr ""
+msgstr "Online"
 
 #: ext/wammu/html/base.html:127
 msgid "Reporting bugs"
-msgstr ""
+msgstr "Hlášení chyb"
 
 #: ext/wammu/html/base.html:128
 msgid "Commercial support"
-msgstr ""
+msgstr "Komerční podpora"
 
 #: ext/wammu/html/base.html:132
 msgid "Media"
-msgstr ""
+msgstr "Média"
 
 #: ext/wammu/html/base.html:135 ext/wammu/html/index.html:9
 #: ext/wammu/html/index.html.py:11 ext/wammu/html/sidebars/gammu.html:3
 #: ext/wammu/html/sidebars/wammu.html:3
 #: ext/wammu/wammu/context_processors.py:33
 msgid "Screenshots"
-msgstr ""
+msgstr "Obrázky"
 
 #: ext/wammu/html/base.html:136
 msgid "Third party"
-msgstr ""
+msgstr "Další aplikace"
 
 #: ext/wammu/html/base.html:137 ext/wammu/html/index.html:54
 msgid "News"
-msgstr ""
+msgstr "Novinky"
 
 #: ext/wammu/html/base.html:141 ext/wammu/html/gammu.html:69
 #: ext/wammu/html/libgammu.html:54 ext/wammu/html/python-gammu.html:69
@@ -276,66 +291,66 @@ msgstr ""
 #: ext/wammu/html/docs/sidebar.html:2 ext/wammu/html/support/sidebar.html:4
 #: ext/wammu/wammu/context_processors.py:34
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentace"
 
 #: ext/wammu/html/base.html:143 ext/wammu/html/docs/sidebar.html:5
 msgid "FAQ"
-msgstr ""
+msgstr "ČKD"
 
 #: ext/wammu/html/base.html:144 ext/wammu/html/docs/sidebar.html:7
 #: ext/wammu/html/sidebars/common.html:3 ext/wammu/phonedb/views.py:101
 msgid "Supported phones"
-msgstr ""
+msgstr "Podporované telefony"
 
 #: ext/wammu/html/base.html:145 ext/wammu/html/docs/sidebar.html:4
 msgid "Man pages"
-msgstr ""
+msgstr "Man stránky"
 
 #: ext/wammu/html/base.html:146 ext/wammu/html/docs/sidebar.html:6
 msgid "For developers"
-msgstr ""
+msgstr "Pro vývojáře"
 
 #: ext/wammu/html/base.html:150 ext/wammu/wammu/context_processors.py:35
 msgid "Contribute"
-msgstr ""
+msgstr "Přispějte"
 
 #: ext/wammu/html/base.html:152 ext/wammu/html/contribute/sidebar.html:5
 msgid "Translate"
-msgstr ""
+msgstr "Překlad"
 
 #: ext/wammu/html/base.html:153 ext/wammu/html/contribute/sidebar.html:6
 msgid "Develop"
-msgstr ""
+msgstr "Vývoj"
 
 #: ext/wammu/html/base.html:155 ext/wammu/html/contribute/sidebar.html:8
 msgid "Publicity"
-msgstr ""
+msgstr "Publicita"
 
 #: ext/wammu/html/base.html:164
 msgid "Support Gammu/Wammu by donating money!"
-msgstr ""
+msgstr "Podpořte Gammu/Wammu přispěním peněz!"
 
 #: ext/wammu/html/base.html:165
 msgid "Search for Gammu/Wammu related questions"
-msgstr ""
+msgstr "Vyhledávání dotazů souvisejících s Gammu a Wammu"
 
 #: ext/wammu/html/base.html:166
 msgid "Gammu and Wammu authors"
-msgstr ""
+msgstr "Autoři Gammu a Wammu"
 
 #: ext/wammu/html/base.html:166
 msgid "Authors"
-msgstr ""
+msgstr "Autoři"
 
 #: ext/wammu/html/base.html:167
 msgid ""
 "Valid <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a href="
 "\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
-msgstr ""
+msgstr "Validní <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a href=\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
 
 #: ext/wammu/html/donate-thanks.html:4 ext/wammu/html/donate-thanks.html:11
 msgid "Thank you for Donation"
-msgstr ""
+msgstr "Děkujeme Vám za váš příspěvek"
 
 #: ext/wammu/html/donate-thanks.html:14
 msgid ""
@@ -344,10 +359,12 @@ msgid ""
 "donated\n"
 "money in useful way.\n"
 msgstr ""
+"\n"
+"Děkujeme za příspěvek na Gammu/Wammu! Uděláme co budeme moci, aby byly peníze použity na něco užitečného.\n"
 
 #: ext/wammu/html/donate.html:4 ext/wammu/html/donate.html.py:11
 msgid "Donate to Gammu"
-msgstr ""
+msgstr "Přispějte na Gammu"
 
 #: ext/wammu/html/donate.html:13
 msgid "Micropayments"
@@ -364,7 +381,7 @@ msgstr ""
 
 #: ext/wammu/html/donate.html:28
 msgid "Donate Money"
-msgstr ""
+msgstr "Přispějte peníze"
 
 #: ext/wammu/html/donate.html:30
 msgid ""
@@ -388,6 +405,11 @@ msgid ""
 "account or by using any major credit card. You can also directly send a\n"
 "donation to <code>michal@cihar.com</code>.\n"
 msgstr ""
+"\n"
+"Příspěvek je posílán přes <a\n"
+"href=\"http://www.paypal.com/\">PayPal</a>, kde můžete zaplatit buďto jejich\n"
+"účtem nebo platební kartou. Příspěvek můžete také rovnou\n"
+"poslat na <code>michal@cihar.com</code>.\n"
 
 #: ext/wammu/html/donate.html:57
 msgid "Wire Transfer"
@@ -423,10 +445,13 @@ msgid ""
 "will\n"
 "support various free software websites including this one.\n"
 msgstr ""
+"\n"
+"Tyto stránky jsou zapojeny do <a href=\"http://adbard.net\">reklamní sítě Ad Bard</a>, která je jako jediná zaměřená na stránky zabývající se svobodnými programy.\n"
+"Koupí reklamy v této síti podpoříte různé svobodné programy včetně tohoto.\n"
 
 #: ext/wammu/html/donate.html:87
 msgid "Other Options"
-msgstr ""
+msgstr "Další možnosti"
 
 #: ext/wammu/html/donate.html:89
 msgid ""
@@ -436,54 +461,74 @@ msgid ""
 "for\n"
 "Michal Čihař</a>.\n"
 msgstr ""
+"\n"
+"Můžete také věnovat nějaké dárky vývojářům, v současné době můžete vybírat ze <a\n"
+"href=\"http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1\">seznamu přání\n"
+"Michala Čihaře na Amazonu</a>.\n"
 
 #: ext/wammu/html/gammu-family.html:4
 msgid ""
 "\n"
 "GUI program to manage contacts, todos, calendar and messages in your phone.\n"
 msgstr ""
+"\n"
+"Grafický program pro správu kontaktů, úkolů, kalendáře a zpráv ve vašem telefonu.\n"
 
 #: ext/wammu/html/gammu-family.html:10
 msgid ""
 "\n"
 "Command line utility which allows to use all libGammu features.\n"
 msgstr ""
+"\n"
+"Utilita pro příkazovou řádku, která umožní použít vše, co libGammu umí.\n"
 
 #: ext/wammu/html/gammu-family.html:16
 msgid ""
 "\n"
 "Library exporting C API to talk to cell phones.\n"
 msgstr ""
+"\n"
+"Knihovna zpřístupňující komunikaci s mobilními telefony přes C API.\n"
 
 #: ext/wammu/html/gammu-family.html:22
 msgid ""
 "\n"
 "SMS daemon service to receive and send messages automatically.\n"
 msgstr ""
+"\n"
+"Služba SMS démona pro automatické přijímání a odesílání zpráv.\n"
 
 #: ext/wammu/html/gammu-family.html:28
 msgid ""
 "\n"
 "Python bindings for libGammu, so that you can use it from Python scripts.\n"
 msgstr ""
+"\n"
+"Rozhraní libGammu pro Python, takže jí můžete použít ze skriptů v Pythonu.\n"
 
 #: ext/wammu/html/gammu-features.html:3
 msgid ""
 "\n"
 "Call listing, initiating and handling\n"
 msgstr ""
+"\n"
+"Vypisování hovorů, volání a zpracování\n"
 
 #: ext/wammu/html/gammu-features.html:6
 msgid ""
 "\n"
 "SMS retrieval, backup and sending\n"
 msgstr ""
+"\n"
+"Stahování, záloha a posílání SMS\n"
 
 #: ext/wammu/html/gammu-features.html:9
 msgid ""
 "\n"
 "MMS retrieval\n"
 msgstr ""
+"\n"
+"Stahování MMS\n"
 
 #: ext/wammu/html/gammu-features.html:12
 msgid ""
@@ -491,6 +536,9 @@ msgid ""
 "Phonebook listing, export and import (also from standard formats such as\n"
 "vCard)\n"
 msgstr ""
+"\n"
+"Přístup ke kontaktům, export a import (i ve standardních formátech jako\n"
+"vCard)\n"
 
 #: ext/wammu/html/gammu-features.html:16
 msgid ""
@@ -499,12 +547,17 @@ msgid ""
 "such as\n"
 "vCalendar or iCalendar)\n"
 msgstr ""
+"\n"
+"Přístup ke kontaktům a úkolům, export a import (i ve standardních formátech jako\n"
+"vCalendar nebo iCalendar)\n"
 
 #: ext/wammu/html/gammu-features.html:20
 msgid ""
 "\n"
 "Retrieval of phone and network information\n"
 msgstr ""
+"\n"
+"Získání informací o telefonu a síti\n"
 
 #: ext/wammu/html/gammu-features.html:23
 msgid ""
@@ -512,12 +565,15 @@ msgid ""
 "Access to phone file system (note that some phones work also as USB storage\n"
 "devices and those are not accessible through Gammu)\n"
 msgstr ""
+"\n"
+"Přístup k souborům v telefonu (některé telefony fungují také jako USB storage\n"
+"a k takovým není možné přístupovat prostřednictvím Gammu)\n"
 
 #: ext/wammu/html/gammu.html:11 ext/wammu/html/libgammu.html:7
 #: ext/wammu/html/python-gammu.html:13 ext/wammu/html/smsd.html:13
 #: ext/wammu/html/wammu.html:11
 msgid "More information"
-msgstr ""
+msgstr "Více informací"
 
 #: ext/wammu/html/gammu.html:22
 msgid ""
@@ -527,6 +583,10 @@ msgid ""
 "top\n"
 "of <a href=\"/libgammu\">libGammu</a>.\n"
 msgstr ""
+"\n"
+"Gammu je název projektu a také utilita pro příkazovou řádku,\n"
+"kterou můžete ovládat váš telefon. Je napsaná v C a používá knihovnu\n"
+"<a href=\"/libgammu\">libGammu</a>.\n"
 
 #: ext/wammu/html/gammu.html:30
 msgid ""
@@ -538,6 +598,8 @@ msgid ""
 "various\n"
 "phones. Generally following features are supported:\n"
 msgstr ""
+"\n"
+"Gammu (program pro příkazovou řádku) umožňuje přístup k řadě funkcí telefonu,i když rozsah funkcí, které jsou podporovány se u různých telefonů liší...Zkušenosti ostatních uživatelů s konkrétními telefony najdete v <a href=\"/phones/\">Gammu Databázi Telefonů</a>.Obvykle jsou podporovány tyto funkce:\n"
 
 #: ext/wammu/html/gammu.html:41
 msgid ""
@@ -550,6 +612,8 @@ msgid ""
 "Gammu\n"
 "from the \"Heretics of Dune\" book written by Frank Herbert exists.\n"
 msgstr ""
+"\n"
+"Tento projekt se původně oddělil od projektu Gnokii, a až do verze 0.58 bylpojmenován MyGnokii2. Poté, co se ukázala potřeba najít vhodnější název, bylo zvoleno slovo Gammu,jako zkratka ze slov Gammu All Mobile Management Utilities, aniž bychom tušili, že \"Gammu\" již existujev knize Franka Herberta \"Heretics of Dune\".\n"
 
 #: ext/wammu/html/gammu.html:50
 msgid ""
@@ -560,6 +624,8 @@ msgid ""
 "bindings</a> which you can use to develop own application accessing mobile\n"
 "phone.\n"
 msgstr ""
+"\n"
+"Baliček Gammu neobsahuje pouze samotný program, ale také<a href=\"/smsd\">Gammu SMS Démona</a>,<a href=\"/libgammu\">Gammu knihovnu</a> a <a href=\"/python-gammu\">Python bindings</a>které můžete využít při vývoji vlastních aplikací komunikujících s mobilním telefonem.\n"
 
 #: ext/wammu/html/gammu.html:61 ext/wammu/html/libgammu.html:45
 #: ext/wammu/html/python-gammu.html:34 ext/wammu/html/smsd.html:63
@@ -568,7 +634,7 @@ msgstr ""
 #: ext/wammu/html/downloads/release.html:4
 #: ext/wammu/wammu/context_processors.py:32
 msgid "Download"
-msgstr ""
+msgstr "Stáhnout"
 
 #: ext/wammu/html/gammu.html:63
 msgid ""
@@ -577,6 +643,9 @@ msgid ""
 "use\n"
 "it.\n"
 msgstr ""
+"\n"
+"Stačí stáhnout <a href=\"/download/gammu\">Gammu</a> pro vaši platformu\n"
+"a použít ho.\n"
 
 #: ext/wammu/html/gammu.html:71
 msgid ""
@@ -587,16 +656,24 @@ msgid ""
 "main program)</a> or <a href=\"/docs/man/en/gammurc.5/\">gammu-rc (the\n"
 "configuration file)</a>.\n"
 msgstr ""
+"\n"
+"Nejlepší dokumentace je dostupná ve formě <a href=\"/docs/man\">man\n"
+"stránek</a>, které jsou distribuovány s programem. Můžete si je také\n"
+"prohlédnout online &endash; dokumentace pro <a href=\"/docs/man/cs/gammu.1/\">gammu\n"
+"(hlavní program)</a> nebo pro <a href=\"/docs/man/cs/gammurc.5/\">gammu-rc\n"
+"(konfigurační soubor)</a>.\n"
 
 #: ext/wammu/html/gammu.html:81
 msgid ""
 "\n"
 "Check also <a href=\"/docs/faq/\">Frequently Asked Questions</a>.\n"
 msgstr ""
+"\n"
+"Podívejte se také na <a href=\"/docs/faq/\">často kladené dotazy</a>.\n"
 
 #: ext/wammu/html/index.html:4
 msgid "Wammu and Gammu"
-msgstr ""
+msgstr "Wammu a Gammu"
 
 #: ext/wammu/html/index.html:22
 msgid ""
@@ -610,6 +687,12 @@ msgid ""
 "vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei\n"
 "and others).\n"
 msgstr ""
+"\n"
+"<a href=\"/wammu\">Wammu</a> je program pro spravování údajů ve vašem mobilním telefonu. Umí spravovat kontakty,\n"
+"kalendář nebo zprávy. Wammu používá <a href=\"/libgammu\">knihovnu Gammu</a>, která\n"
+"poskytuje abstrakci pro práci s různými telefony od mnoha\n"
+"výrobců (například Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei\n"
+"a další).\n"
 
 #: ext/wammu/html/index.html:32
 msgid ""
@@ -621,10 +704,15 @@ msgid ""
 "to\n"
 "get an idea who we are currently looking for.\n"
 msgstr ""
+"\n"
+"Do Gammu přispělo mnoho lidí, nejvýznamější přispěvatele naleznete na <a\n"
+"href=\"/authors/\">samostatné stránce</a>. Pokud se k nám chcete přidat, prosím podívejte se\n"
+"na seznam <a href=\"/contribute/wanted/\"><strong>hledaných schopností</strong></a>, abyste\n"
+"měli představu, kdo nám v současné době chybí.\n"
 
 #: ext/wammu/html/index.html:41
 msgid "Gammu family"
-msgstr ""
+msgstr "Rodina Gammu"
 
 #: ext/wammu/html/index.html:43
 msgid ""
@@ -632,10 +720,13 @@ msgid ""
 "Gammu is now not only a single program but there is lot of useful tools\n"
 "sharing same library.\n"
 msgstr ""
+"\n"
+"Gammu už není jen jeden program, ale jedná se sadu užitečných nástrojů, které\n"
+"sdílejí stejnou knihovnu.\n"
 
 #: ext/wammu/html/libgammu.html:4 ext/wammu/html/libgammu.html.py:15
 msgid "libGammu"
-msgstr ""
+msgstr "libGammu"
 
 #: ext/wammu/html/libgammu.html:18
 msgid ""
@@ -645,6 +736,11 @@ msgid ""
 "Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others). Using this\n"
 "library you can talk to any phone using standard API.\n"
 msgstr ""
+"\n"
+"Knihovna libGammu je jádrem projektu Gammu. Poskytuje abstrakční vrsvtu\n"
+"pro práci s telefony různých výrobců (včetně Nokie,\n"
+"Sony-Ericssonu, Motoroly, Samsungu, Siemensu, Huawei a dalších). Pomocí této\n"
+"knihovny můžete k telefonu přistupovat pomocí standardního API.\n"
 
 #: ext/wammu/html/libgammu.html:28
 msgid ""
@@ -653,6 +749,8 @@ msgid ""
 "others\n"
 "it provides following features:\n"
 msgstr ""
+"\n"
+"API zpřístupňuje všechno co můžete s telefonem dělat, mimo jiné podporuje následující funkce:\n"
 
 #: ext/wammu/html/libgammu.html:37
 msgid ""
@@ -661,6 +759,8 @@ msgid ""
 "<a\n"
 "href=\"/smsd\">Gammu SMS Daemon</a>.\n"
 msgstr ""
+"\n"
+"Tuto knihovnu používají další nástroje jako <a href=\"/gammu\">Gammu</a> nebo <a href=\"/smsd\">Gammu SMS démon</a>.\n"
 
 #: ext/wammu/html/libgammu.html:47
 msgid ""
@@ -669,6 +769,8 @@ msgid ""
 "so to download\n"
 "it just get <a href=\"/download/gammu\">Gammu</a>.\n"
 msgstr ""
+"\n"
+"Knihovna je šířena jako součást <a href=\"/gammu\">Gammu</a>, takže pro její získání si stáhněte <a href=\"/download/gammu\">Gammu</a>.\n"
 
 #: ext/wammu/html/libgammu.html:56
 msgid ""
@@ -681,7 +783,7 @@ msgstr ""
 
 #: ext/wammu/html/license.html:4 ext/wammu/html/license.html.py:7
 msgid "Wammu and Gammu License"
-msgstr ""
+msgstr "Licence Gammu a Wammu"
 
 #: ext/wammu/html/license.html:10
 msgid ""
@@ -690,6 +792,10 @@ msgid ""
 "href=\"http://creativecommons.org/licenses/GPL/2.0/\">GNU General\n"
 "Public License, version 2</a>.\n"
 msgstr ""
+"\n"
+"Gammu, python-gammu a Wammu jsou vydány pod <a\n"
+"href=\"http://creativecommons.org/licenses/GPL/2.0/deed.cs\">GNU General\n"
+"Public License, verze 2</a>.\n"
 
 #: ext/wammu/html/license.html:18
 msgid ""
@@ -699,6 +805,11 @@ msgid ""
 "as published by the Free Software Foundation; version 2\n"
 "of the License.\n"
 msgstr ""
+"\n"
+"Tento program je svobodný software; můžete jej šířit a modifikovat\n"
+"podle ustanovení Obecné veřejné licence GNU verze 2, vydané\n"
+"Free Software\n"
+"Foundation.\n"
 
 #: ext/wammu/html/license.html:27 ext/wammu/html/license.html.py:64
 msgid ""
@@ -708,6 +819,11 @@ msgid ""
 "MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n"
 "GNU General Public License for more details.\n"
 msgstr ""
+"\n"
+"Tento program je rozšiřován v naději, že bude užitečný, avšak BEZ\n"
+"JAKÉKOLI ZÁRUKY; neposkytují se ani odvozené záruky PRODEJNOSTI anebo\n"
+"VHODNOSTI PRO URČITÝ ÚČEL.  Další podrobnosti hledejte v Obecné\n"
+"veřejné licenci GNU.\n"
 
 #: ext/wammu/html/license.html:36 ext/wammu/html/license.html.py:73
 msgid ""
@@ -717,10 +833,14 @@ msgid ""
 "Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, "
 "USA.\n"
 msgstr ""
+"\n"
+"Kopii GNU General Public License jste měl obdržet spolu s tímto\n"
+"programem; pokud se tak nestalo, napište o ni Free Software\n"
+"Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.\n"
 
 #: ext/wammu/html/license.html:44
 msgid "Website License"
-msgstr ""
+msgstr "Licence těchto stránek"
 
 #: ext/wammu/html/license.html:47
 msgid ""
@@ -729,6 +849,10 @@ msgid ""
 "href=\"http://creativecommons.org/licenses/GPL/2.0/\">GNU General\n"
 "Public License, version 2 or later</a>.\n"
 msgstr ""
+"\n"
+"Kód těchto stránek je licencován pod <a\n"
+"href=\"http://creativecommons.org/licenses/GPL/2.0/\">GNU General\n"
+"Public License, verze 2 nebo novější</a>.\n"
 
 #: ext/wammu/html/license.html:55
 msgid ""
@@ -738,10 +862,15 @@ msgid ""
 "as published by the Free Software Foundation; either version 2\n"
 "of the License, or (at your option) any later version.\n"
 msgstr ""
+"\n"
+"Tento program je svobodný software; můžete jej šířit a modifikovat podle\n"
+"ustanovení Obecné veřejné licence GNU verze 2 nebo pozdější\n"
+"(podle vaší volby), vydané Free Software\n"
+"Foundation.\n"
 
 #: ext/wammu/html/license.html:80
 msgid "Website Content"
-msgstr ""
+msgstr "Licence obsahu stránek"
 
 #: ext/wammu/html/license.html:83
 msgid ""
@@ -750,6 +879,10 @@ msgid ""
 "<a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">Creative Commons\n"
 "Attribution-Share Alike 3.0 Unported</a>.\n"
 msgstr ""
+"\n"
+"Obsah těchto stránek je vydán pod licencí \n"
+"<a href=\"http://creativecommons.org/licenses/by-sa/3.0/deed.cs\">Creative Commons\n"
+"Uveďte autora-Zachovejte licenci 3.0 Unported</a>.\n"
 
 #: ext/wammu/html/license.html:91
 msgid ""
@@ -757,14 +890,17 @@ msgid ""
 "All products mentioned on these pages are trademarks of their respective\n"
 "owners, where appropriate.\n"
 msgstr ""
+"\n"
+"Všechny produkty zmíměné na těchto stránkách jsou ochranné\n"
+"známky jejich vlastníků.\n"
 
 #: ext/wammu/html/python-gammu.html:4
 msgid "Python bindings form Gammu, the software for managing GSM cell phones."
-msgstr ""
+msgstr "Rozhraní libGammu pro Python, knihovna pro práci s GSM mobilními telefony."
 
 #: ext/wammu/html/python-gammu.html:6 ext/wammu/html/python-gammu.html:22
 msgid "Python bindings for Gammu"
-msgstr ""
+msgstr "Rozhraní mezi Pythonem a Gammu"
 
 #: ext/wammu/html/python-gammu.html:25
 msgid ""
@@ -773,6 +909,10 @@ msgid ""
 "href=\"/libgammu\">Gammu</a> functionality from <a\n"
 "href=\"http://python.org\">Python</a> language.\n"
 msgstr ""
+"\n"
+"Gammu také obsahyje rozhraní pro Python, které vám umožní použít (většinu)\n"
+"funkcí <a href=\"/libgammu\">Gammu</a> z programovacího jazyka\n"
+"<a href=\"http://py.cz/\">Python</a>.\n"
 
 #: ext/wammu/html/python-gammu.html:36
 msgid ""
@@ -787,7 +927,7 @@ msgstr ""
 
 #: ext/wammu/html/python-gammu.html:44
 msgid "Example"
-msgstr ""
+msgstr "Příklad"
 
 #: ext/wammu/html/python-gammu.html:47
 msgid ""
@@ -796,6 +936,9 @@ msgid ""
 "message \n"
 "can be done by following snippet:\n"
 msgstr ""
+"\n"
+"Použití python-gammu je celkem jednoduché, například odeslání textové zprávy \n"
+"provedete následujícím kouskem kódu:\n"
 
 #: ext/wammu/html/python-gammu.html:71
 msgid ""
@@ -811,10 +954,12 @@ msgid ""
 "\n"
 "Check also <a href=\"/docs/faq/#python\">Frequently Asked Questions</a>.\n"
 msgstr ""
+"\n"
+"Podívejte se také na <a href=\"/docs/faq/#python\">často kladené dotazy</a>.\n"
 
 #: ext/wammu/html/search.html:4 ext/wammu/html/search.html.py:7
 msgid "Wammu and Gammu Search"
-msgstr ""
+msgstr "Vyhledávání pro Gammu a Wammu"
 
 #: ext/wammu/html/search.html:10
 msgid ""
@@ -826,6 +971,9 @@ msgid ""
 "\">Google\n"
 "pages</a>.\n"
 msgstr ""
+"\n"
+"Tato stránka obsahuje Vlastní vyhledávač Google nastavený na vyhledávání informací o Gammu.Ten samý vyhledávač můžete použít i přímo na\n"
+"<a href=\"http://www.google.com/coop/cse?cx=008688692096734274889%3Axuvlsu_agkm\">stránkách Google</a>.\n"
 
 #: ext/wammu/html/search.html:39
 msgid ""
@@ -834,18 +982,21 @@ msgid ""
 "we\n"
 "have no control over the content there.\n"
 msgstr ""
+"\n"
+"Výsledky vyhledávání obsahují i odkazy na externí domény, jejichž\n"
+"obsah nemůžeme ovlivnit.\n"
 
 #: ext/wammu/html/shortnews.html:2
 msgid "Latest News"
-msgstr ""
+msgstr "Poslední novinky"
 
 #: ext/wammu/html/smsd.html:4
 msgid "Gammu SMS Daemon, the software for mass processing SMS messages."
-msgstr ""
+msgstr "Gammu SMS démon, program pro hromadné zpracování SMS zpráv."
 
 #: ext/wammu/html/smsd.html:6 ext/wammu/html/smsd.html.py:21
 msgid "Gammu SMSD"
-msgstr ""
+msgstr "Gammu SMSD"
 
 #: ext/wammu/html/smsd.html:24
 msgid ""
@@ -858,6 +1009,11 @@ msgid ""
 "sent\n"
 "messages and automatically process them.\n"
 msgstr ""
+"\n"
+"Gammu SMS Daemon je program, který pravidelně kontroluje, jestli GSM\n"
+"modem nepřijal nové zprávy, uloží je v zadaném úložišti a odesílá zprávy\n"
+"zařazené k odeslání. Jedná se o ideální nástroj pro velké množství\n"
+"přijatých nebo odeslaných zpráv a jejich automatické zpracování.\n"
 
 #: ext/wammu/html/smsd.html:33
 msgid ""
@@ -881,6 +1037,8 @@ msgid ""
 "you creating long text messages and <code>gammu-smsd-monitor</code> which\n"
 "allows you to monitor current status of SMS Daemon or phone.\n"
 msgstr ""
+"\n"
+"Balíček také obsahuje nástroje <code>gammu-smsd-inject</code>, který vám pomůže s vytvářením dlouhých textových zpráv, a  <code>gammu-smsd-monitor</code>, který umožňuje monitorovat stav SMS démona a telefonu.\n"
 
 #: ext/wammu/html/smsd.html:52
 msgid ""
@@ -920,6 +1078,8 @@ msgid ""
 "\n"
 "Check also <a href=\"/docs/faq/#smsd\">Frequently Asked Questions</a>.\n"
 msgstr ""
+"\n"
+"Podívejte se také na <a href=\"/docs/faq/#smsd\">často kladené dotazy</a>.\n"
 
 #: ext/wammu/html/wammu.html:25
 msgid ""
@@ -928,52 +1088,56 @@ msgid ""
 "platforms, where <a href=\"/libgammu\">libGammu</a> and wxPython works. The\n"
 "communication is made by Gammu library. Currently supported features: \n"
 msgstr ""
+"\n"
+"Wammu je program pro správu telefonů běžící pod Linuxem, Windows a pravděpodobně i\n"
+"dalšími platformami, kde fungují <a href=\"/libgammu\">libGammu</a> a wxPython.\n"
+"Komunikaci s telefonem obstarává knihovna Gammu. V současné době jsou podporovány tyto funkce: \n"
 
 #: ext/wammu/html/wammu.html:33
 msgid ""
 "complete support (can read/edit/delete/copy) for contacts, todo, calendar"
-msgstr ""
+msgstr "kompletní podpora (čtení, zápis, mazání, kopírování) pro kontakty, úkoly, kalendář"
 
 #: ext/wammu/html/wammu.html:34
 msgid "can read/create/save/send/backup smses"
-msgstr ""
+msgstr "umí číst, vytvářet, posílat a zálohovat SMS"
 
 #: ext/wammu/html/wammu.html:35
 msgid "sending files to phone (OBEX and Sony Ericsson phones only)"
-msgstr ""
+msgstr "posílání souborů do telefonu (zatím jen pro telefony používající OBEX a Sony Ericsson)"
 
 #: ext/wammu/html/wammu.html:36
 msgid ""
 "sms composer for multi part smses (currently only text and predefined bitmap/"
 "sound can be edited)"
-msgstr ""
+msgstr "vytváření zpráv z více částí (v současné době je podporován jen text a předdefinované animace a zvuky)"
 
 #: ext/wammu/html/wammu.html:37
 msgid "display message including pictures and ringtones playback"
-msgstr ""
+msgstr "umí zobrazit zprávu včetně obrázků a přehrávání melodií"
 
 #: ext/wammu/html/wammu.html:38
 msgid ""
 "support for backup and import in various formats (vCard, vCalendar, vTodo, "
 "iCalendar, gammu own backup,...)"
-msgstr ""
+msgstr "podpora pro zálohování a import (vCard, vCalendar, vTodo, iCalendar, vlastní formát Gammu,...)"
 
 #: ext/wammu/html/wammu.html:39
 msgid ""
 "export messages to mail (IMAP4, maildir and mailbox storages are supported)"
-msgstr ""
+msgstr "exportování zpráv do mailů (na IMAP4, maildir nebo mailbox)"
 
 #: ext/wammu/html/wammu.html:40
 msgid "searching for phone"
-msgstr ""
+msgstr "vyhledávání telefonu"
 
 #: ext/wammu/html/wammu.html:41
 msgid "translated into several languages"
-msgstr ""
+msgstr "přeloženo do mnoha jazyků včetně češtiny"
 
 #: ext/wammu/html/wammu.html:42
 msgid "rated as best on many software servers"
-msgstr ""
+msgstr "ohodnoceno jako nejlepší na mnoha softwarových serverech (např. slunečnice.cz, instaluj.cz)"
 
 #: ext/wammu/html/wammu.html:49
 msgid ""
@@ -1000,10 +1164,12 @@ msgid ""
 "\n"
 "Check also <a href=\"/docs/faq/#wammu\">Frequently Asked Questions</a>.\n"
 msgstr ""
+"\n"
+"Podívejte se také na <a href=\"/docs/faq/#wammu\">často kladené dotazy</a>.\n"
 
 #: ext/wammu/html/wammu_feedback.html:3
 msgid "Thank you for using Wammu"
-msgstr ""
+msgstr "Děkujeme Vám za používání Wammu"
 
 #: ext/wammu/html/wammu_feedback.html:5
 msgid ""
@@ -1013,6 +1179,10 @@ msgid ""
 "some improvements. If you have any ideas, please report them in <a\n"
 "href=\"http://bugs.cihar.com/\">bug tracker</a>.\n"
 msgstr ""
+"\n"
+"Doufám, že se vám Wammu líbí, ale možná v něm postrádáte nějakou funkci, nebo byste\n"
+"v něm rádi viděli nějaké vylepšení. Pokud máte jakékoliv nápady, prosím zapište je do <a\n"
+" href=\"http://bugs.cihar.com/\">systému sledování chyb</a>.\n"
 
 #: ext/wammu/html/wammu_feedback.html:13
 msgid ""
@@ -1020,6 +1190,9 @@ msgid ""
 "You are also welcome to share experiences with your phone in <a\n"
 "href=\"/phones/\">Gammu phone database</a> if you already haven't done so.\n"
 msgstr ""
+"\n"
+"Také uvítám, pokud se podělíte o zkušenosti se svým telefonem v <a\n"
+"href=\"/phones/\">databázi telefonů Gammu</a>, pokud jste tak již neučinili.\n"
 
 #: ext/wammu/html/wammu_feedback.html:21
 #, python-format
@@ -1029,16 +1202,19 @@ msgid ""
 "latest features. The latest stable version is <a href=\"%(url)s\">"
 "%(version)s</a>.\n"
 msgstr ""
+"\n"
+"Používáte starší verzi, prosím aktualizujte ji a získáte tím nejstabilnější verzi s nejnovějšími vlastnostmi. Poslední stabilní verze je \n"
+"<a href=\"%(url)s\">%(version)s</a>.\n"
 
 #: ext/wammu/html/contribute/code.html:4
 #: ext/wammu/html/contribute/code.html:22
 msgid "Coding for Wammu and Gammu"
-msgstr ""
+msgstr "Programování Wammu a Gammu"
 
 #: ext/wammu/html/contribute/code.html:11
 #: ext/wammu/html/contribute/wanted.html:11
 msgid "Factoids"
-msgstr ""
+msgstr "Fakta"
 
 #: ext/wammu/html/contribute/code.html:25
 msgid ""
@@ -1052,10 +1228,16 @@ msgid ""
 "understand the code. If you want to know what is planned to happen in Gammu\n"
 "and Wammu, please check the <a href=\"/docs/roadmap/\">roadmap</a>.\n"
 msgstr ""
+"\n"
+"Gammu je napsáno v C a Wammu v <a\n"
+"href=\"http://www.python.org/\">Pythonu</a>, takže pro programování budete potřebovat znalost alespoň jednoho\n"
+"z těchto jazyků. Pro porozumění kódu se vám\n"
+"oravděpodobně bude hodit <a href=\"/docs/devel/\">vývojářská dokumentace</a>. Pokud chcete vědět, co se v budoucnu stane v Gammu a Wammu, \n"
+"podívejte se na <a href=\"/docs/roadmap/\">plán vývoje</a>.\n"
 
 #: ext/wammu/html/contribute/code.html:36
 msgid "Version Control System"
-msgstr ""
+msgstr "Verzovací systém"
 
 #: ext/wammu/html/contribute/code.html:38
 msgid ""
@@ -1065,6 +1247,10 @@ msgid ""
 "system. It allows you create own local branch, develop the code and then\n"
 "submit us patches or merge request for the changes.\n"
 msgstr ""
+"\n"
+"V současné době používáme <a href=\"http://git-scm.com/\">Git</a> pro správu revizí.\n"
+"Umožní vám vytvořit si vlastní vývojovou větev a pak nám\n"
+"odeslat patche nebo žádost o začlenění s vašimi změnami.\n"
 
 #: ext/wammu/html/contribute/code.html:46
 msgid ""
@@ -1077,6 +1263,12 @@ msgid ""
 "on their site or just clone the repository and investigate it locally. To\n"
 "clone Wammu and Gammu sources, use following commands:\n"
 msgstr ""
+"\n"
+"Repozitáře Git jsou hostovány na serveru <a\n"
+"href=\"http://gitorious.org/\">Gitorious</a> v projektech <a\n"
+"href=\"http://gitorious.org/wammu\">Wammu</a> a <a\n"
+"href=\"http://gitorious.org/gammu\">Gammu</a>. Na jejich stránkách \n"
+"si můžete prohlížet kód nebo si zklonujte repozitář a můžete s nimi pracovat na vašem disku. Pro klonování kódu Wammu o Gammu použijte následující příkazy:\n"
 
 #: ext/wammu/html/contribute/code.html:68
 msgid ""
@@ -1099,10 +1291,14 @@ msgid ""
 "to\n"
 "have <a href=\"http://www.cmake.org/\">CMake</a>.\n"
 msgstr ""
+"\n"
+"Návod pro kompilaci a instalaci je obsažen v souboru\n"
+"<code>INSTALL.cs</code> jak v Gammu tak i v Wammu. Pro kompilaci Gammu\n"
+"budete potřebovat <a href=\"http://www.cmake.org/\">CMake</a>.\n"
 
 #: ext/wammu/html/contribute/code.html:86
 msgid "Code Snapshots"
-msgstr ""
+msgstr "Snapshoty zdrojového kódu"
 
 #: ext/wammu/html/contribute/code.html:88
 msgid ""
@@ -1120,7 +1316,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/code.html:99
 msgid "Patch Submission"
-msgstr ""
+msgstr "Posílání patchů"
 
 #: ext/wammu/html/contribute/code.html:101
 msgid ""
@@ -1136,7 +1332,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/code.html:112
 msgid "Testing"
-msgstr ""
+msgstr "Testování"
 
 #: ext/wammu/html/contribute/code.html:114
 msgid ""
@@ -1159,11 +1355,14 @@ msgid ""
 "The results are automatically uploaded to the dashboard and developers are\n"
 "being notified about every test failure which does happen.\n"
 msgstr ""
+"\n"
+"Výsledky jsou automaticky nahrány na naástěnku a vývojáři jsou informováni\n"
+"o všech případných chybách, které v testech nastanou.\n"
 
 #: ext/wammu/html/contribute/index.html:4
 #: ext/wammu/html/contribute/index.html:12
 msgid "Contribute to Wammu and Gammu"
-msgstr ""
+msgstr "Přispějte do Wammu a Gammu"
 
 #: ext/wammu/html/contribute/index.html:15
 #: ext/wammu/html/contribute/wanted.html:25
@@ -1174,6 +1373,10 @@ msgid ""
 "welcome\n"
 "to help us in any way. You really do not need developer skills to help.\n"
 msgstr ""
+"\n"
+"Gammu a Wammu jsou svobodné softwarové projekty, které jsou vyvíjeny dobrovolníky v jejich\n"
+"volném čase. Dobrovolníků není nikdy dost a proto je vítána jakákoliv\n"
+"pomoc. Opravdu nepotřebujete být vývojářem, abyste mohli pomoci.\n"
 
 #: ext/wammu/html/contribute/index.html:23
 msgid ""
@@ -1181,10 +1384,13 @@ msgid ""
 "Please check our list of <a href=\"/contribute/wanted/\"><strong>wanted\n"
 "skills</strong></a>, to get an idea who we are currently looking for.\n"
 msgstr ""
+"\n"
+"Prosím podívejte se na náš seznam <a href=\"/contribute/wanted/\"><strong>hledaných\n"
+"schopností</strong></a> abyste měli představu jací lidé nám v současné době chybí.\n"
 
 #: ext/wammu/html/contribute/index.html:29
 msgid "Using"
-msgstr ""
+msgstr "Používání"
 
 #: ext/wammu/html/contribute/index.html:31
 msgid ""
@@ -1209,7 +1415,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/index.html:48
 msgid "Improving"
-msgstr ""
+msgstr "Zlepšování"
 
 #: ext/wammu/html/contribute/index.html:51
 msgid ""
@@ -1237,7 +1443,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/index.html:71
 msgid "Donating"
-msgstr ""
+msgstr "Příspěvky"
 
 #: ext/wammu/html/contribute/index.html:74
 msgid ""
@@ -1246,11 +1452,14 @@ msgid ""
 "href=\"/donate\">donating them</a> some money or some items from their "
 "wishlist.\n"
 msgstr ""
+"\n"
+"A samozřejmě můžete také autory ocenit finančním <a\n"
+"href=\"/donate\">darem</a> nebo nějakým dárkem z jejich seznamu přání.\n"
 
 #: ext/wammu/html/contribute/publicity.html:4
 #: ext/wammu/html/contribute/publicity.html:12
 msgid "Publicity for Wammu and Gammu"
-msgstr ""
+msgstr "Publicita o Wammu a Gammu"
 
 #: ext/wammu/html/contribute/publicity.html:15
 msgid ""
@@ -1273,7 +1482,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/publicity.html:30
 msgid "Third Party Applications"
-msgstr ""
+msgstr "Aplikace jiných výrobců"
 
 #: ext/wammu/html/contribute/publicity.html:33
 msgid ""
@@ -1288,7 +1497,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/publicity.html:41
 msgid "Logos or Screenshots"
-msgstr ""
+msgstr "Loga nebo obrázky"
 
 #: ext/wammu/html/contribute/publicity.html:43
 msgid ""
@@ -1303,16 +1512,16 @@ msgstr ""
 
 #: ext/wammu/html/contribute/sidebar.html:2
 msgid "Ways to contribute"
-msgstr ""
+msgstr "Možnosti jak přispět"
 
 #: ext/wammu/html/contribute/sidebar.html:7
 msgid "Wanted skills"
-msgstr ""
+msgstr "Hledané schopnosti"
 
 #: ext/wammu/html/contribute/translate.html:4
 #: ext/wammu/html/contribute/translate.html:12
 msgid "Translating Wammu and Gammu"
-msgstr ""
+msgstr "Překládání Wammu a Gammu"
 
 #: ext/wammu/html/contribute/translate.html:15
 msgid ""
@@ -1326,7 +1535,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/translate.html:22
 msgid "Gettext"
-msgstr ""
+msgstr "Gettext"
 
 #: ext/wammu/html/contribute/translate.html:24
 msgid ""
@@ -1342,7 +1551,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/translate.html:34
 msgid "Translating po Files"
-msgstr ""
+msgstr "Překlad po souborů"
 
 #: ext/wammu/html/contribute/translate.html:36
 msgid ""
@@ -1356,7 +1565,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/translate.html:44
 msgid "Pootle"
-msgstr ""
+msgstr "Pootle"
 
 #: ext/wammu/html/contribute/translate.html:46
 msgid ""
@@ -1376,7 +1585,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/translate.html:60
 msgid "This website"
-msgstr ""
+msgstr "Tyto stránky"
 
 #: ext/wammu/html/contribute/translate.html:64
 msgid ""
@@ -1392,7 +1601,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/translate.html:73
 msgid "Hints for Translators"
-msgstr ""
+msgstr "Rady pro překladatele"
 
 #: ext/wammu/html/contribute/translate.html:75
 msgid ""
@@ -1422,7 +1631,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/translate.html:98
 msgid "What is Important?"
-msgstr ""
+msgstr "Co je důležité?"
 
 #: ext/wammu/html/contribute/translate.html:100
 msgid ""
@@ -1431,6 +1640,9 @@ msgid ""
 "the\n"
 "following rules to find the most important things:\n"
 msgstr ""
+"\n"
+"Pokud začnete pracovat na překladu, který je ve špatném stavu, čeká vás hodně práce. Podle následujících\n"
+"pravidel můžete zjistit, co jsou nejdůležitější věci:\n"
 
 #: ext/wammu/html/contribute/translate.html:107
 msgid ""
@@ -1439,6 +1651,9 @@ msgid ""
 "Wammu.\n"
 "It is just good place to start and get to know some basic terminology.\n"
 msgstr ""
+"\n"
+"zprávy libGammu - je jich jen pár a jsou použity i ve Wammu.\n"
+"Jedná se o dobré místo kde začít a kde si osvojit základní terminologii.\n"
 
 #: ext/wammu/html/contribute/translate.html:111
 msgid ""
@@ -1446,12 +1661,16 @@ msgid ""
 "Wammu translation - the is the application which is most frequently used by\n"
 "users with little English knowledge.\n"
 msgstr ""
+"\n"
+"překlad Wammu - aplikace která je nejčastěji používána uživateli s malou znalostí angličtiny.\n"
 
 #: ext/wammu/html/contribute/translate.html:115
 msgid ""
 "\n"
 "Gammu translation - it's nice to have but not really a high priority.\n"
 msgstr ""
+"\n"
+"překlad Gammu - bylo by pěkné ho mít, ale nemá vysokou prioritu.\n"
 
 #: ext/wammu/html/contribute/translate.html:118
 msgid ""
@@ -1460,6 +1679,9 @@ msgid ""
 "website\n"
 "translated for new users.\n"
 msgstr ""
+"\n"
+"stránky Wammu - je zde mnoho textu, ale překlad stránek pomáhá\n"
+"novým uživatelům.\n"
 
 #: ext/wammu/html/contribute/translate.html:122
 msgid ""
@@ -1467,11 +1689,14 @@ msgid ""
 "Gammu documentation - it would be great to have this translated to many\n"
 "languages, but it is huge amount of text to translate.\n"
 msgstr ""
+"\n"
+"dokumentace Gammu - bylo by dobré mít dokumentaci přeloženou, \n"
+"ale jedná se o obrovské množství textu.\n"
 
 #: ext/wammu/html/contribute/wanted.html:4
 #: ext/wammu/html/contribute/wanted.html:22
 msgid "Wanted Skills for Wammu and Gammu"
-msgstr ""
+msgstr "Hledané schopnosti pro Wammu a Gammu"
 
 #: ext/wammu/html/contribute/wanted.html:33
 msgid ""
@@ -1488,7 +1713,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/wanted.html:42
 msgid "Windows Developer"
-msgstr ""
+msgstr "Vývojář na Windows"
 
 #: ext/wammu/html/contribute/wanted.html:45
 msgid ""
@@ -1501,7 +1726,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/wanted.html:52
 msgid "Translators"
-msgstr ""
+msgstr "Překladatelé"
 
 #: ext/wammu/html/contribute/wanted.html:55
 msgid ""
@@ -1512,7 +1737,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/wanted.html:61
 msgid "Graphics/Designer"
-msgstr ""
+msgstr "Grafik/designer"
 
 #: ext/wammu/html/contribute/wanted.html:64
 msgid ""
@@ -1523,7 +1748,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/wanted.html:70
 msgid "Symbian Developer"
-msgstr ""
+msgstr "Vývojář pro Symbian"
 
 #: ext/wammu/html/contribute/wanted.html:73
 msgid ""
@@ -1541,10 +1766,13 @@ msgid ""
 "The very same probably applies to other modern platforms such as Android,\n"
 "Maemo or Windows Mobile.\n"
 msgstr ""
+"\n"
+"To samé pravděpodobně platí i pro další moderní platformy jako Android,\n"
+"Maemo nebo Windows Mobile.\n"
 
 #: ext/wammu/html/contribute/wanted.html:88
 msgid "Python Developer"
-msgstr ""
+msgstr "Vývojáře v Pythonu"
 
 #: ext/wammu/html/contribute/wanted.html:91
 msgid ""
@@ -1557,7 +1785,7 @@ msgstr ""
 
 #: ext/wammu/html/contribute/wanted.html:98
 msgid "C Developer"
-msgstr ""
+msgstr "Vývojář v C"
 
 #: ext/wammu/html/contribute/wanted.html:101
 msgid ""
@@ -1566,10 +1794,13 @@ msgid ""
 "hands\n"
 "can manage them faster.\n"
 msgstr ""
+"\n"
+"Vždy existuje spousta chyb a nápadů na vylepšení jádra Gammu a více \n"
+"lidí to zvládne rychleji.\n"
 
 #: ext/wammu/html/docs/devel.html:4 ext/wammu/html/docs/devel.html.py:11
 msgid "Wammu and Gammu Developer Documentation"
-msgstr ""
+msgstr "Vývojářská dokumentace Gammu a Wammu"
 
 #: ext/wammu/html/docs/devel.html:14 ext/wammu/html/docs/index.html:54
 msgid ""
@@ -1582,7 +1813,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/devel.html:21
 msgid "Unified Developer Documentation"
-msgstr ""
+msgstr "Sjednocená dokumentace pro vývojáře"
 
 #: ext/wammu/html/docs/devel.html:23
 msgid ""
@@ -1597,7 +1828,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/devel.html:32 ext/wammu/html/docs/faq.html:83
 msgid "Python Bindings"
-msgstr ""
+msgstr "Modul pro Python"
 
 #: ext/wammu/html/docs/devel.html:34
 msgid ""
@@ -1614,7 +1845,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/devel.html:43
 msgid "libGammu API"
-msgstr ""
+msgstr "libGammu API"
 
 #: ext/wammu/html/docs/devel.html:45
 msgid ""
@@ -1633,7 +1864,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/devel.html:55
 msgid "Gammu Internals"
-msgstr ""
+msgstr "Vnitřnosti Gammu"
 
 #: ext/wammu/html/docs/devel.html:57
 msgid ""
@@ -1657,19 +1888,19 @@ msgstr ""
 
 #: ext/wammu/html/docs/faq.html:4
 msgid "FAQ for Wammu and Gammu"
-msgstr ""
+msgstr "ČKD pro Wammu a Gammu"
 
 #: ext/wammu/html/docs/faq.html:12
 msgid "Frequently Asked Questions for Wammu and Gammu"
-msgstr ""
+msgstr "Často kladené dotazy pro Wammu a Gammu"
 
 #: ext/wammu/html/docs/faq.html:14
 msgid "Phones Support"
-msgstr ""
+msgstr "Podpora telefonů"
 
 #: ext/wammu/html/docs/faq.html:16
 msgid "Is my phone supported?"
-msgstr ""
+msgstr "Je můj telefon podporován?"
 
 #: ext/wammu/html/docs/faq.html:18
 msgid ""
@@ -1704,13 +1935,15 @@ msgstr ""
 
 #: ext/wammu/html/docs/faq.html:41
 msgid "Are Symbian phones supported?"
-msgstr ""
+msgstr "Jsou podporovány telefony se Symbianem?"
 
 #: ext/wammu/html/docs/faq.html:43
 msgid ""
 "\n"
 "Short answer: Not really.\n"
 msgstr ""
+"\n"
+"Krátká odpověď: Moc ne.\n"
 
 #: ext/wammu/html/docs/faq.html:48
 msgid ""
@@ -1729,7 +1962,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/faq.html:62
 msgid "Which databases does SMSD support?"
-msgstr ""
+msgstr "Jaké databáze podporuje SMSD?"
 
 #: ext/wammu/html/docs/faq.html:64
 msgid ""
@@ -1746,7 +1979,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/faq.html:74
 msgid "Is there some user interface for SMSD?"
-msgstr ""
+msgstr "Existuje uživatelské rozhraní pro SMSD?"
 
 #: ext/wammu/html/docs/faq.html:76
 msgid ""
@@ -1760,7 +1993,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/faq.html:85
 msgid "Where can I download python-gammu?"
-msgstr ""
+msgstr "Kde si můžu stáhnout python-gammu?"
 
 #: ext/wammu/html/docs/faq.html:87
 msgid ""
@@ -1774,7 +2007,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/faq.html:94
 msgid "How can I use python-gammu?"
-msgstr ""
+msgstr "Jak se používá python-gammu?"
 
 #: ext/wammu/html/docs/faq.html:96
 msgid ""
@@ -1782,14 +2015,17 @@ msgid ""
 "There are lot of examples shipped with Gammu, you can find them in\n"
 "<code>python/examples</code> subdirectory.\n"
 msgstr ""
+"\n"
+"S Gammu je dodáváno mnoho příkladů, naleznete je v podadresáři\n"
+"<code>python/examples</code>.\n"
 
 #: ext/wammu/html/docs/faq.html:102
 msgid "General"
-msgstr ""
+msgstr "Obecné"
 
 #: ext/wammu/html/docs/faq.html:104
 msgid "Will Gammu work on my system?"
-msgstr ""
+msgstr "Bude Gammu fungovat na mém systému?"
 
 #: ext/wammu/html/docs/faq.html:106
 msgid ""
@@ -1802,10 +2038,16 @@ msgid ""
 "you might lack support for some specific kind of devices (eg. Bluetooth or\n"
 "USB).\n"
 msgstr ""
+"\n"
+"O Gammu se ví, že běží na mnoha systémech. Může běžet nativně na\n"
+"Linuxu, Mac OS X, FreeBSD, OpenBSD a Microsoft Windows. Pravděpodobně půjde\n"
+"zkompilovat i jinde, ale nikdo to ještě nezkusil. Na některých platfomách ale\n"
+"můžete postrádat podporu pro některá specifická zařízení (např. Bluetooth nebo\n"
+"USB).\n"
 
 #: ext/wammu/html/docs/faq.html:115
 msgid "How to set sender number in message?"
-msgstr ""
+msgstr "Jak nastavit číslo odesílatele ve zprávě?"
 
 #: ext/wammu/html/docs/faq.html:117
 msgid ""
@@ -1822,11 +2064,11 @@ msgstr ""
 
 #: ext/wammu/html/docs/index.html:4 ext/wammu/html/docs/index.html.py:11
 msgid "Wammu and Gammu Documentation"
-msgstr ""
+msgstr "Dokumentace Wammu a Gammu"
 
 #: ext/wammu/html/docs/index.html:13
 msgid "End User Documentation"
-msgstr ""
+msgstr "Dokumentace pro uživatele"
 
 #: ext/wammu/html/docs/index.html:15
 msgid ""
@@ -1850,6 +2092,10 @@ msgid ""
 "with\n"
 "Gammu and different phone models.\n"
 msgstr ""
+"\n"
+"Pokud chcete zjistit, jak je nějaký telefon podporován, podívejte se do <a\n"
+"href=\"/phones\">Databáze telefonů Gammu</a>, která obsahuje zkušenosti uživatelů\n"
+"s Gammu a různými typy telefonů.\n"
 
 #: ext/wammu/html/docs/index.html:35
 msgid ""
@@ -1858,10 +2104,14 @@ msgid ""
 "href=\"/docs/faq/\"><strong>Frequently Asked Questions</strong></a> before\n"
 "asking on <a href=\"/support/lists/\">mailing list</a>.\n"
 msgstr ""
+"\n"
+"Pokud ještě máte nějaké dotazy, zkuste se podívat do <a\n"
+"href=\"/docs/faq/\"><strong>Často Kladených Dotazů</strong></a> ještě před tím,\n"
+"než se zeptáte na <a href=\"/support/lists/\">mailing listu</a>.\n"
 
 #: ext/wammu/html/docs/index.html:42
 msgid "Developer Documentation"
-msgstr ""
+msgstr "Dokumentace pro vývojáře"
 
 #: ext/wammu/html/docs/index.html:45
 msgid ""
@@ -1874,11 +2124,11 @@ msgstr ""
 
 #: ext/wammu/html/docs/list_man.html:4 ext/wammu/html/docs/list_man.html:11
 msgid "Wammu and Gammu Man Pages"
-msgstr ""
+msgstr "Man stránky Wammu a Gammu"
 
 #: ext/wammu/html/docs/roadmap.html:4 ext/wammu/html/docs/roadmap.html:12
 msgid "Roadmap for Wammu and Gammu"
-msgstr ""
+msgstr "Plán vývoje Wammu a Gammu"
 
 #: ext/wammu/html/docs/roadmap.html:15
 msgid ""
@@ -1889,10 +2139,14 @@ msgid ""
 "expect\n"
 "in future.\n"
 msgstr ""
+"\n"
+"Ani Gammu ani Wammu nemají pevný cyklus vydání. Jsou vydány pokud si\n"
+"myslíme, že nastal ten správný čas. Na této stránce naleznete co\n"
+"přibližně můžete v budoucnu očkávat.\n"
 
 #: ext/wammu/html/docs/roadmap.html:22
 msgid "Gammu Roadmap"
-msgstr ""
+msgstr "Plán vývoje Gammu"
 
 #: ext/wammu/html/docs/roadmap.html:26
 msgid ""
@@ -1911,7 +2165,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/roadmap.html:40 ext/wammu/html/docs/roadmap.html:68
 msgid "Future"
-msgstr ""
+msgstr "Budoucnost"
 
 #: ext/wammu/html/docs/roadmap.html:42
 msgid ""
@@ -1935,7 +2189,7 @@ msgstr ""
 
 #: ext/wammu/html/docs/roadmap.html:58
 msgid "Wammu Roadmap"
-msgstr ""
+msgstr "Plán vývoje Wammu"
 
 #: ext/wammu/html/docs/roadmap.html:62
 msgid ""
@@ -1956,25 +2210,27 @@ msgstr ""
 
 #: ext/wammu/html/docs/show_man.html:9
 msgid "Other man pages"
-msgstr ""
+msgstr "Další man stránky"
 
 #: ext/wammu/html/docs/sidebar.html:8
 msgid "Roadmap"
-msgstr ""
+msgstr "Plán vývoje"
 
 #: ext/wammu/html/docs/sidebar.html:9
 msgid "Wiki"
-msgstr ""
+msgstr "Wiki"
 
 #: ext/wammu/html/downloads/index.html:4
 msgid "Download Wammu and Gammu"
-msgstr ""
+msgstr "Stáhněte Wammu a Gammu"
 
 #: ext/wammu/html/downloads/index.html:12
 msgid ""
 "\n"
 "Download\n"
 msgstr ""
+"\n"
+"Stáhnout\n"
 
 #: ext/wammu/html/downloads/index.html:18
 msgid ""
@@ -1990,31 +2246,31 @@ msgstr ""
 
 #: ext/wammu/html/downloads/index.html:29
 msgid "Download Gammu"
-msgstr ""
+msgstr "Stáhnout Gammu"
 
 #: ext/wammu/html/downloads/index.html:36
 msgid "Download Wammu"
-msgstr ""
+msgstr "Stáhnout Wammu"
 
 #: ext/wammu/html/downloads/index.html:43 ext/wammu/html/phonedb/index.html:29
 msgid "Syndication"
-msgstr ""
+msgstr "Sdílení"
 
 #: ext/wammu/html/downloads/index.html:45
 msgid "DOAP for Wammu"
-msgstr ""
+msgstr "DOAP pro Wammu"
 
 #: ext/wammu/html/downloads/index.html:46
 msgid "DOAP for Gammu"
-msgstr ""
+msgstr "DOAP pro Gammu"
 
 #: ext/wammu/html/downloads/index.html:47
 msgid "PAD for Wammu"
-msgstr ""
+msgstr "PAD pro Wammu"
 
 #: ext/wammu/html/downloads/index.html:48
 msgid "PAD for Gammu"
-msgstr ""
+msgstr "PAD pro Gammu"
 
 #: ext/wammu/html/downloads/list.html:8
 #, python-format
@@ -2022,12 +2278,16 @@ msgid ""
 "\n"
 "Download %(program)s (%(platform)s)\n"
 msgstr ""
+"\n"
+"Stáhnout %(program)s (%(platform)s)\n"
 
 #: ext/wammu/html/downloads/list.html:32
 msgid ""
 "\n"
 "Other platforms\n"
 msgstr ""
+"\n"
+"Další platformy\n"
 
 #: ext/wammu/html/downloads/list.html:38
 msgid ""
@@ -2035,38 +2295,42 @@ msgid ""
 "You can not find your platform here? Choose the correct one <a href=\"../"
 "\">on complete listing</a>.\n"
 msgstr ""
+"\n"
+"Nemůžete zde najít vhodný soubor? Podívejte se na <a href=\"../\">kompletní seznam</a>.\n"
 
 #: ext/wammu/html/downloads/mirror.html:5
 msgid ""
 "\n"
 "Currently downloading from mirror:\n"
 msgstr ""
+"\n"
+"V současné době se bude stahovat ze serveru:\n"
 
 #: ext/wammu/html/downloads/mirror.html:15
 msgid "Change"
-msgstr ""
+msgstr "Změnit"
 
 #: ext/wammu/html/downloads/platformlinks.html:7
 msgid "Debian packages"
-msgstr ""
+msgstr "Balíčky pro Debian"
 
 #: ext/wammu/html/downloads/platformlinks.html:10
 msgid "Ubuntu packages"
-msgstr ""
+msgstr "Balíčky pro Ubuntu"
 
 #: ext/wammu/html/downloads/platformlinks.html:13
 msgid "Ubuntu packages in PPA (latest stable version)"
-msgstr ""
+msgstr "Balíčky pro Ubuntu v PPA (poslední stabilní verze)"
 
 #: ext/wammu/html/downloads/platformlinks.html:17
 msgid ""
 "RPM packages (openSUSE, Fedora, Madriva, SLES, RHEL, CentOS) (latest stable "
 "version)"
-msgstr ""
+msgstr "RPM balíčky (openSUSE, Fedora, Madriva, SLES, RHEL, CentOS) (poslední stabilní verze)"
 
 #: ext/wammu/html/downloads/platformlinks.html:21
 msgid "RPM packages (openSUSE, Fedora, Madriva) (latest testing version)"
-msgstr ""
+msgstr "RPM balíčky (openSUSE, Fedora, Madriva) (poslední testovací verze)"
 
 #: ext/wammu/html/downloads/platformmessage.html:3
 msgid ""
@@ -2084,6 +2348,8 @@ msgid ""
 "\n"
 "Download %(program)s\n"
 msgstr ""
+"\n"
+"Stáhnout %(program)s\n"
 
 #: ext/wammu/html/downloads/program.html:25
 #, python-format
@@ -2092,10 +2358,12 @@ msgid ""
 "Thank you for interest in downloading <a href=\"/%(program_name)s\">"
 "%(program)s</a>.\n"
 msgstr ""
+"\n"
+"Děkujeme vám za zájem o stažení <a href=\"/%(program_name)s\">%(program)s</a>.\n"
 
 #: ext/wammu/html/downloads/program.html:33
 msgid "Current Releases"
-msgstr ""
+msgstr "Aktuální vydání"
 
 #: ext/wammu/html/downloads/release.html:8
 #, python-format
@@ -2103,14 +2371,16 @@ msgid ""
 "\n"
 "%(program)s %(version)s\n"
 msgstr ""
+"\n"
+"%(program)s %(version)s\n"
 
 #: ext/wammu/html/downloads/release.html:15
 msgid "Changes"
-msgstr ""
+msgstr "Změny"
 
 #: ext/wammu/html/downloads/release.html:21
 msgid "Files"
-msgstr ""
+msgstr "Soubory"
 
 #: ext/wammu/html/downloads/relinfo.html:4
 #, python-format
@@ -2118,10 +2388,12 @@ msgid ""
 "\n"
 "Released on %(released)s, see <a href=\"%(url)s\">detailed information</a>.\n"
 msgstr ""
+"\n"
+"Vydáno dne %(released)s, <a href=\"%(url)s\">podrobné informace</a>.\n"
 
 #: ext/wammu/html/downloads/smalldownloads.html:2
 msgid "Source Downloads"
-msgstr ""
+msgstr "Stáhnout zdrojové kódy"
 
 #: ext/wammu/html/downloads/programs/gammu-source.html:3
 msgid ""
@@ -2171,69 +2443,75 @@ msgid ""
 "have installed, you can get just the <strong>Python module\n"
 "(.win32.exe)</strong>.\n"
 msgstr ""
+"\n"
+"Stahujete si binární balíčky Wammu pro Windows. Tyto balíčky jsou dostupné jako\n"
+"<strong>kompletní instalátor (-setup.exe)</strong>, což je to co pravděpodobně chcete.\n"
+"Pokud chcete řešit veškeré závislosti a použít Python, který již máte\n"
+"nainstalovaný, stačí si stáhnout jen <strong>modul pro Python\n"
+"(.win32.exe)</strong>.\n"
 
 #: ext/wammu/html/links/index.html:4 ext/wammu/html/links/index.html.py:7
 msgid "Third Party Applications using Gammu"
-msgstr ""
+msgstr "Aplikace jiných výrobců používající Gammu"
 
 #: ext/wammu/html/links/index.html:22
 msgid "Website:"
-msgstr ""
+msgstr "Stránky:"
 
 #: ext/wammu/html/news/contrib_index.html:4
 #: ext/wammu/html/news/contrib_index.html:6
 msgid "Third Party News"
-msgstr ""
+msgstr "Novinky o dalších aplikacích"
 
 #: ext/wammu/html/news/entry.html:4 ext/wammu/html/news/index.html:4
 #: ext/wammu/html/news/index.html.py:31 ext/wammu/news/feeds.py:9
 msgid "Wammu and Gammu News"
-msgstr ""
+msgstr "Novinky o Wammu a Gammu"
 
 #: ext/wammu/html/news/gammu_index.html:4
 #: ext/wammu/html/news/gammu_index.html:6
 msgid "Gammu News"
-msgstr ""
+msgstr "Novinky o Gammu"
 
 #: ext/wammu/html/news/index.html:7
 msgid "Follow us on"
-msgstr ""
+msgstr "Sledujte nás na"
 
 #: ext/wammu/html/news/index.html:9
 msgid "identi.ca"
-msgstr ""
+msgstr "identi.ca"
 
 #: ext/wammu/html/news/index.html:10
 msgid "Twitter"
-msgstr ""
+msgstr "Twitter"
 
 #: ext/wammu/html/news/index.html:12
 msgid "Feeds"
-msgstr ""
+msgstr "Kanály"
 
 #: ext/wammu/html/news/index.html:14 ext/wammu/html/phonedb/index.html:31
 msgid "RSS"
-msgstr ""
+msgstr "RSS"
 
 #: ext/wammu/html/news/index.html:15 ext/wammu/html/phonedb/index.html:32
 msgid "Atom"
-msgstr ""
+msgstr "Atom"
 
 #: ext/wammu/html/news/index.html:16
 msgid "identi.ca RSS"
-msgstr ""
+msgstr "identi.ca RSS"
 
 #: ext/wammu/html/news/index.html:17
 msgid "Twitter RSS"
-msgstr ""
+msgstr "Twitter RSS"
 
 #: ext/wammu/html/news/index.html:19 ext/wammu/html/screenshots/index.html:7
 msgid "Categories"
-msgstr ""
+msgstr "Kategorie"
 
 #: ext/wammu/html/news/index.html:21
 msgid "All news"
-msgstr ""
+msgstr "Všechny novinky"
 
 #: ext/wammu/html/news/published.html:4
 #, python-format
@@ -2241,59 +2519,61 @@ msgid ""
 "\n"
 "Published on %(date)s by <a href=\"mailto:%(email)s\">%(author)s</a>\n"
 msgstr ""
+"\n"
+"Vydal <a href=\"mailto:%(email)s\">%(author)s</a> dne %(date)s\n"
 
 #: ext/wammu/html/news/wammu_index.html:4
 #: ext/wammu/html/news/wammu_index.html:6
 msgid "Wammu News"
-msgstr ""
+msgstr "Novinky o Wammu"
 
 #: ext/wammu/html/phonedb/body.html:3
 msgid "Supported Features"
-msgstr ""
+msgstr "Podporované funkce"
 
 #: ext/wammu/html/phonedb/body.html:13
 msgid "No features supported!"
-msgstr ""
+msgstr "Nebyly zadány žádné funkce!"
 
 #: ext/wammu/html/phonedb/body.html:16
 msgid "Configuration"
-msgstr ""
+msgstr "Nastavení"
 
 #: ext/wammu/html/phonedb/body.html:27
 msgid "Phone is reported not to be supported!"
-msgstr ""
+msgstr "Tento model je nahlášen jako nepodporovaný!"
 
 #: ext/wammu/html/phonedb/body.html:34
 msgid "Reporter Note"
-msgstr ""
+msgstr "Poznámka zadavatele (anglicky)"
 
 #: ext/wammu/html/phonedb/index.html:4 ext/wammu/html/phonedb/new.html:4
 #: ext/wammu/html/phonedb/phone.html:4 ext/wammu/html/phonedb/search.html:4
 msgid ""
 "Database of supported phones in Gammu and Wammu, the software for managing "
 "GSM cell phones."
-msgstr ""
+msgstr "Databáze telefonů podporovaných Gammu a Wammu, programy pro práci s GSM mobilními telefony."
 
 #: ext/wammu/html/phonedb/index.html:5 ext/wammu/html/phonedb/index.html:39
 #: ext/wammu/html/phonedb/new.html:5 ext/wammu/html/phonedb/phone.html:6
 #: ext/wammu/html/phonedb/search.html:5 ext/wammu/html/phonedb/vendor.html:6
 msgid "Gammu Phone Database "
-msgstr ""
+msgstr "Databáze telefonů Gammu "
 
 #: ext/wammu/html/phonedb/index.html:11 ext/wammu/html/phonedb/index.html:24
 #: ext/wammu/html/phonedb/new.html:50 ext/wammu/html/phonedb/search.html:22
 #: ext/wammu/html/tools/pdudecode.html:20
 #: ext/wammu/html/tools/pduencode.html:20
 msgid "Go"
-msgstr ""
+msgstr "Odeslat"
 
 #: ext/wammu/html/phonedb/index.html:13
 msgid "Feature Search"
-msgstr ""
+msgstr "Hledání podle vlastností"
 
 #: ext/wammu/html/phonedb/index.html:33
 msgid "CSV"
-msgstr ""
+msgstr "CSV"
 
 #: ext/wammu/html/phonedb/index.html:42
 msgid ""
@@ -2315,6 +2595,12 @@ msgid ""
 "users\n"
 "mailing list</a> is open to questions about supported phones.\n"
 msgstr ""
+"\n"
+"Tento seznam je vyplňován uživateli a z toho důvodu nemůže být žádná záruka, že\n"
+"informace jsou správné a přesné. Pokud se autor rozhodl zveřejnit svůj email, můžete mu\n"
+"zkusit napsat a požádat o podrobnosti. V případě pochybností se můžete obrátit na\n"
+"<a href=\"https://lists.sourceforge.net/lists/listinfo/gammu-users\">mailing list\n"
+"gammu-users</a>, kde vám určitě někdo rád poradí.\n"
 
 #: ext/wammu/html/phonedb/index.html:58
 msgid ""
@@ -2322,6 +2608,8 @@ msgid ""
 "As this list is updated by users, you are welcome to <strong><a href=\"/"
 "phones/new/\">add new records</a></strong>.\n"
 msgstr ""
+"\n"
+"Protože je tato databáze aktualizována uživateli, budeme rádi, pokud <strong><a href=\"/phones/new/\">přidáte nové záznamy</a></strong>.\n"
 
 #: ext/wammu/html/phonedb/index.html:63
 msgid ""
@@ -2336,15 +2624,15 @@ msgstr ""
 
 #: ext/wammu/html/phonedb/index.html:71
 msgid "Manufacturers"
-msgstr ""
+msgstr "Výrobci"
 
 #: ext/wammu/html/phonedb/index.html:80
 msgid "Recently Added Phones"
-msgstr ""
+msgstr "Nedávno přidané telefony"
 
 #: ext/wammu/html/phonedb/index.html:83
 msgid "Phone Records Summary"
-msgstr ""
+msgstr "Souhrn záznamů v databázi"
 
 #: ext/wammu/html/phonedb/index.html:87
 msgid ""
@@ -2353,31 +2641,35 @@ msgid ""
 "evolves over time. The rough step at the beginning is caused by absence of\n"
 "timestamp data.\n"
 msgstr ""
+"\n"
+"Na následujícím grafu vidíte, jak se vyvíjí počet záznamů během\n"
+"času. Příkrý schod na začátku je způsoben\n"
+"chybějícími daty.\n"
 
 #: ext/wammu/html/phonedb/list.html:5
 msgid "Name"
-msgstr ""
+msgstr "Název"
 
 #: ext/wammu/html/phonedb/list.html:5
 msgid "Connection"
-msgstr ""
+msgstr "Připojení"
 
 #: ext/wammu/html/phonedb/list.html:5
 msgid "Supported features"
-msgstr ""
+msgstr "Podporované funkce"
 
 #: ext/wammu/html/phonedb/list.html:22
 msgid "Not supported"
-msgstr ""
+msgstr "Není podporován"
 
 #: ext/wammu/html/phonedb/new.html:5 ext/wammu/html/phonedb/new.html.py:16
 msgid "Create New Record"
-msgstr ""
+msgstr "Vytvořit nový záznam"
 
 #: ext/wammu/html/phonedb/new.html:8 ext/wammu/html/phonedb/phone.html:9
 #: ext/wammu/html/phonedb/search.html:8 ext/wammu/html/phonedb/vendor.html:9
 msgid "Navigation"
-msgstr ""
+msgstr "Navigace"
 
 #: ext/wammu/html/phonedb/new.html:19
 msgid ""
@@ -2386,6 +2678,10 @@ msgid ""
 "not bug tracking system. Should you have any problems with Gammu, please\n"
 "<a href=\"/support/bugs/\">report them in the bug tracker</a>.\n"
 msgstr ""
+"\n"
+"Děkujeme vám za vylepšování databáze telefonů Gammu. Jedná se o databázi\n"
+"zkušeností a ne o systém sledování chyb. Pokud jste narazili na nějaké problémy, prosím\n"
+"<a href=\"/support/bugs/\">nahlašte je v systému sledování chyb</a>.\n"
 
 #: ext/wammu/html/phonedb/new.html:27
 msgid ""
@@ -2398,31 +2694,31 @@ msgstr ""
 
 #: ext/wammu/html/phonedb/new.html:40
 msgid "Please enter text 'nospam':"
-msgstr ""
+msgstr "Prosím zapište zde 'nospam':"
 
 #: ext/wammu/html/phonedb/phone.html:13 ext/wammu/html/phonedb/vendor.html:12
 msgid "Add new record"
-msgstr ""
+msgstr "Přidat nový záznam"
 
 #: ext/wammu/html/phonedb/phone.html:15
 msgid "Edit"
-msgstr ""
+msgstr "Upravit"
 
 #: ext/wammu/html/phonedb/phone.html:17
 msgid "Delete"
-msgstr ""
+msgstr "Smazat"
 
 #: ext/wammu/html/phonedb/phone.html:20
 msgid "Approve"
-msgstr ""
+msgstr "Schválit"
 
 #: ext/wammu/html/phonedb/phone.html:24
 msgid "Similar Phones"
-msgstr ""
+msgstr "Podobné telefony"
 
 #: ext/wammu/html/phonedb/phone.html:35
 msgid "None found."
-msgstr ""
+msgstr "Žádný telefon nenalezen."
 
 #: ext/wammu/html/phonedb/phone.html:48
 msgid ""
@@ -2431,6 +2727,9 @@ msgid ""
 "other\n"
 "records for same model (you can see them on right side).\n"
 msgstr ""
+"\n"
+"Tento záznam byl z nějakých důvodů zamítnut. Podívejte se na záznamy\n"
+"podobných telefonů (jsou vypsány na pravé straně).\n"
 
 #: ext/wammu/html/phonedb/phone.html:56
 msgid ""
@@ -2441,6 +2740,10 @@ msgid ""
 "them\n"
 "on right side).\n"
 msgstr ""
+"\n"
+"Tento záznam ještě nebyl schválen. To může znamenat, že obsahuje chybné informace\n"
+"nebo že zde existuje lepší záznam pro stejný telefon (můžete je\n"
+"vidět na pravé straně).\n"
 
 #: ext/wammu/html/phonedb/phone.html:65
 #, python-format
@@ -2459,10 +2762,12 @@ msgid ""
 "\n"
 "More information about phone might be available on following sites:\n"
 msgstr ""
+"\n"
+"Více informací o telefonu může být na následujících stránkách:\n"
 
 #: ext/wammu/html/phonedb/phone.html:88
 msgid "About entry"
-msgstr ""
+msgstr "O záznamu"
 
 #: ext/wammu/html/phonedb/phone.html:91
 #, python-format
@@ -2470,6 +2775,8 @@ msgid ""
 "\n"
 "Created by %(author)s on %(created)s.\n"
 msgstr ""
+"\n"
+"Vytvořil %(author)s dne %(created)s.\n"
 
 #: ext/wammu/html/phonedb/phone.html:97
 #, python-format
@@ -2477,6 +2784,8 @@ msgid ""
 "\n"
 "Created on %(created)s.\n"
 msgstr ""
+"\n"
+"Vytvořeno dne %(created)s.\n"
 
 #: ext/wammu/html/phonedb/phone.html:104
 #, python-format
@@ -2484,10 +2793,12 @@ msgid ""
 "\n"
 "Tested with Gammu %(version)s.\n"
 msgstr ""
+"\n"
+"Testováno na Gammu %(version)s.\n"
 
 #: ext/wammu/html/phonedb/search.html:5 ext/wammu/html/phonedb/search.html:16
 msgid "Search Results"
-msgstr ""
+msgstr "Výsledky hledání"
 
 #: ext/wammu/html/phonedb/search.html:26
 #, python-format
@@ -2495,17 +2806,19 @@ msgid ""
 "\n"
 "Found %(count)s results matching your query.\n"
 msgstr ""
+"\n"
+"Nalezeno %(count)s záznamů odpovídajících vašemu dotazu.\n"
 
 #: ext/wammu/html/phonedb/vendor.html:4
 #, python-format
 msgid ""
 "Database of supported phones from %(vendor_name)s in Gammu and Wammu, the "
 "software for managing GSM cell phones."
-msgstr ""
+msgstr "Databáze telefonů od %(vendor_name)s podporovaných Gammu a Wammu, programy pro práci s GSM mobilními telefony."
 
 #: ext/wammu/html/phonedb/vendor.html:21
 msgid "Website"
-msgstr ""
+msgstr "Stránky"
 
 #: ext/wammu/html/phonedb/vendor.html:26
 #, python-format
@@ -2514,6 +2827,9 @@ msgid ""
 "Information about phones from this manufacturer is also available on <a\n"
 "href=\"http://tuxmobil.org/phones_survey_%(tuxurl)s.html\">TuxMobil</a>.\n"
 msgstr ""
+"\n"
+"Informace o telefonech tohoto výrobce je také dostupná na serveru <a\n"
+"href=\"http://tuxmobil.org/phones_survey_%(tuxurl)s.html\">TuxMobil</a>.\n"
 
 #: ext/wammu/html/phonedb/vendor.html:35
 #, python-format
@@ -2521,12 +2837,16 @@ msgid ""
 "\n"
 "There is currently %(count)s approved phone records from this vendor.\n"
 msgstr ""
+"\n"
+"V současné době je zde %(count)s schválených záznamů od tohoto výrobce.\n"
 
 #: ext/wammu/html/phonedb/vendor.html:39
 msgid ""
 "\n"
 "There is currently none phone record from this vendor!\n"
 msgstr ""
+"\n"
+"Není zde žádný záznam od tohoto výrobce!\n"
 
 #: ext/wammu/html/phonedb/vendor.html:44
 #, python-format
@@ -2540,34 +2860,34 @@ msgstr ""
 #: ext/wammu/html/screenshots/contrib_index.html:4
 #: ext/wammu/html/screenshots/contrib_index.html:6
 msgid "Third Party Screenshots"
-msgstr ""
+msgstr "Obrázky dalších aplikací"
 
 #: ext/wammu/html/screenshots/gammu_index.html:4
 #: ext/wammu/html/screenshots/gammu_index.html:6
 msgid "Gammu Screenshots"
-msgstr ""
+msgstr "Obrázky Gammu"
 
 #: ext/wammu/html/screenshots/index.html:4
 #: ext/wammu/html/screenshots/index.html:19
 msgid "Wammu and Gammu Screenshots"
-msgstr ""
+msgstr "Obrázky Gammu a Wammu"
 
 #: ext/wammu/html/screenshots/index.html:9
 msgid "All screenshots"
-msgstr ""
+msgstr "Všechny obrázky"
 
 #: ext/wammu/html/screenshots/wammu_index.html:4
 #: ext/wammu/html/screenshots/wammu_index.html:6
 msgid "Wammu Screenshots"
-msgstr ""
+msgstr "Obrázky Wammu"
 
 #: ext/wammu/html/sidebars/common.html:4
 msgid "How to contribute"
-msgstr ""
+msgstr "Jak přispět"
 
 #: ext/wammu/html/support/bugs.html:4 ext/wammu/html/support/bugs.html:12
 msgid "Reporting Bugs in Wammu and Gammu"
-msgstr ""
+msgstr "Hlášení chyb ve Wammu a Gammu"
 
 #: ext/wammu/html/support/bugs.html:15
 msgid ""
@@ -2578,6 +2898,11 @@ msgid ""
 "for the developer to investigate the problem. The most important things to\n"
 "include are:\n"
 msgstr ""
+"\n"
+"Pro hlášení chyb nebo nápadů navylepšení používejte <a href=\"http://bugs.cihar.com/\">bug tracker</a>.\n"
+"Prosím věnujte pozornost abyste poskytli všechny důležité informace, které\n"
+"vývojáři umožní analyzovat problém. Nejdůležitější věci \n"
+"jsou:\n"
 
 #: ext/wammu/html/support/bugs.html:25
 msgid ""
@@ -2585,6 +2910,8 @@ msgid ""
 "<strong>Phone information</strong> such as manufacturer and model are really "
 "necessary.\n"
 msgstr ""
+"\n"
+"<strong>Informace o telefonu</strong> jako výrobce a model jsou opravdu nezbytné.\n"
 
 #: ext/wammu/html/support/bugs.html:30
 msgid ""
@@ -2593,6 +2920,9 @@ msgid ""
 "do you use Windows, some Linux\n"
 "distribution, Mac OS X, BSD?\n"
 msgstr ""
+"\n"
+"Informace o <strong>operačním systému</strong> a jeho verzi, používáte Windows, nějakou distribuci Linuxu,\n"
+"Mac OS X, BSD?\n"
 
 #: ext/wammu/html/support/bugs.html:36
 msgid ""
@@ -2600,6 +2930,9 @@ msgid ""
 "Configuration you use, you can just include Gammu <strong>configuration\n"
 "file</strong>.\n"
 msgstr ""
+"\n"
+"Jakou konfiguraci používáte, stačí jen připojit <strong>konfigurační\n"
+"soubor</strong> Gammu.\n"
 
 #: ext/wammu/html/support/bugs.html:42
 msgid ""
@@ -2607,10 +2940,12 @@ msgid ""
 "<strong>Debugging log</strong> of the communication, please see bellow how "
 "to obtain that.\n"
 msgstr ""
+"\n"
+"<strong>Ladicí záznam</strong> komunikace, níže naleznete více informací, jak ho získat.\n"
 
 #: ext/wammu/html/support/bugs.html:48
 msgid "Obtaining Debugging Log"
-msgstr ""
+msgstr "Získání ladicího záznamu"
 
 #: ext/wammu/html/support/bugs.html:51
 msgid ""
@@ -2632,6 +2967,10 @@ msgid ""
 "either by command line (<code>gammu --debug textalldate --debug-file\n"
 "/tmp/gammu.log identify</code>) or using configuration file:\n"
 msgstr ""
+"\n"
+"Aby Gammu vytvořilo ladicí log, musíte mu to říci. To je možné buď na\n"
+"příkazové řádce (<code>gammu --debug textalldate --debug-file\n"
+"/tmp/gammu.log identify</code>) nebo v konfiguračním souboru:\n"
 
 #: ext/wammu/html/support/bugs.html:77
 msgid ""
@@ -2651,6 +2990,9 @@ msgid ""
 "set\n"
 "<code>debuglevel</code> to 255:\n"
 msgstr ""
+"\n"
+"Logování Gammu SMSD se nastavuje ve více úrovních. Pro logování všecho nastavte\n"
+"<code>debuglevel</code> na 255:\n"
 
 #: ext/wammu/html/support/bugs.html:99
 msgid "Troubleshooting Windows Service"
@@ -2687,7 +3029,7 @@ msgstr ""
 
 #: ext/wammu/html/support/buy.html:4 ext/wammu/html/support/buy.html.py:12
 msgid "Commercial Support for Wammu and Gammu"
-msgstr ""
+msgstr "Komerční podpora pro Wammu a Gammu"
 
 #: ext/wammu/html/support/buy.html:15
 msgid ""
@@ -2720,6 +3062,10 @@ msgid ""
 "to\n"
 "match everybody needs.\n"
 msgstr ""
+"\n"
+"Nenabízíme žádné balíčky podpory za pevnou cenu, hlavně z důvodu, že\n"
+"každý projekt je úplně jiný, a je lepší vždy dohodnout podmínky individuálně,\n"
+"aby odpovídaly všem požadavkům.\n"
 
 #: ext/wammu/html/support/buy.html:43
 msgid ""
@@ -2728,10 +3074,13 @@ msgid ""
 "also\n"
 "<a href=\"/donate\">donate</a> some money to the project.\n"
 msgstr ""
+"\n"
+"Pokud jen chcete ocenit úroveň podpory, kterou jste dostali zadarmo, můžete\n"
+"také projektu <a href=\"/donate\">přispět</a> nějaké peníze.\n"
 
 #: ext/wammu/html/support/index.html:4 ext/wammu/html/support/index.html:14
 msgid "Support for Wammu and Gammu"
-msgstr ""
+msgstr "Podpora pro Wammu a Gammu"
 
 #: ext/wammu/html/support/index.html:17
 msgid ""
@@ -2759,7 +3108,7 @@ msgstr ""
 
 #: ext/wammu/html/support/index.html:34
 msgid "Communication with Community"
-msgstr ""
+msgstr "Komunikace s komunitou"
 
 #: ext/wammu/html/support/index.html:37
 msgid ""
@@ -2776,7 +3125,7 @@ msgstr ""
 
 #: ext/wammu/html/support/index.html:46
 msgid "Reporting Bugs"
-msgstr ""
+msgstr "Hlášení chyb"
 
 #: ext/wammu/html/support/index.html:49
 msgid ""
@@ -2790,7 +3139,7 @@ msgstr ""
 
 #: ext/wammu/html/support/index.html:57
 msgid "Commercial Support"
-msgstr ""
+msgstr "Komerční podpora"
 
 #: ext/wammu/html/support/index.html:60
 msgid ""
@@ -2802,7 +3151,7 @@ msgstr ""
 
 #: ext/wammu/html/support/lists.html:4 ext/wammu/html/support/lists.html:12
 msgid "Mailing Lists for Wammu and Gammu"
-msgstr ""
+msgstr "Mailing listy pro Wammu a Gammu"
 
 #: ext/wammu/html/support/lists.html:16
 msgid ""
@@ -2843,7 +3192,7 @@ msgstr ""
 
 #: ext/wammu/html/support/lists.html:46
 msgid "Other Mailing Lists"
-msgstr ""
+msgstr "Další mailing listy"
 
 #: ext/wammu/html/support/lists.html:49
 msgid ""
@@ -2870,7 +3219,7 @@ msgstr ""
 
 #: ext/wammu/html/support/online.html:4 ext/wammu/html/support/online.html:12
 msgid "Online Communication for Wammu and Gammu"
-msgstr ""
+msgstr "Online komunikace pro Wammu a Gammu"
 
 #: ext/wammu/html/support/online.html:15
 msgid ""
@@ -2886,7 +3235,7 @@ msgstr ""
 
 #: ext/wammu/html/support/online.html:24
 msgid "Jabber conference room"
-msgstr ""
+msgstr "Konference přes Jabber"
 
 #: ext/wammu/html/support/online.html:27
 msgid ""
@@ -2900,10 +3249,17 @@ msgid ""
 "You can also use web based access to this room using <a\n"
 "href=\"http://jabber.cihar.com/muckl/\">MUCkl</a>.\n"
 msgstr ""
+"\n"
+"Pokud chcete problémy řešit interaktivně, můžete použít konferenční místnost\n"
+"na Jabberu <a href=\"xmpp:gammu@conference.cihar.com?join\">gammu@conference.cihar.com</a>,\n"
+"záznamy komunikace jsou dostupné na\n"
+"<a href=\"http://logs.cihar.com/jabber/gammu@conference.cihar.com/\">logs.cihar.com</a>.\n"
+"Pro přístup můžete použít také webové rozhraní <a\n"
+"href=\"http://jabber.cihar.com/muckl/\">MUCkl</a>.\n"
 
 #: ext/wammu/html/support/online.html:37
 msgid "IRC"
-msgstr ""
+msgstr "IRC"
 
 #: ext/wammu/html/support/online.html:40
 msgid ""
@@ -2913,6 +3269,11 @@ msgid ""
 "patiently wait until someone answers. The channel is low volume and it may\n"
 "take a while until someone notices your question.\n"
 msgstr ""
+"\n"
+"Rádi vás uvidíme na kanále #gammu v síti irc.freenode.net. Ptejte se na cokoliv co vás\n"
+"zajíma. Pokud nedostanete odpověď okamžitě, neděste se a počkejte dokud někdo\n"
+"odpoví. Na kanále se toho moc neděje a může chvíli trvat, než si nikdo všimne vašeho\n"
+"dotazu.\n"
 
 #: ext/wammu/html/support/online.html:50
 msgid ""
@@ -2921,22 +3282,25 @@ msgid ""
 "notifications\n"
 "there about every commit made to the Gammu source repository.\n"
 msgstr ""
+"\n"
+"Také tam naleznete robota se jménem jako CIA-42, který posílá upozornění\n"
+"na každou změnu provedenou ve veřejném repozítáři se zdrojovými kódy Gammu.\n"
 
 #: ext/wammu/html/support/sidebar.html:2
 msgid "Support links"
-msgstr ""
+msgstr "Odkazy na podporu"
 
 #: ext/wammu/html/support/sidebar.html:5
 msgid "Mailing list"
-msgstr ""
+msgstr "Mailing listy"
 
 #: ext/wammu/html/support/sidebar.html:6
 msgid "Bug tracker"
-msgstr ""
+msgstr "Sledování chyb"
 
 #: ext/wammu/html/support/sidebar.html:7
 msgid "Jabber chat room"
-msgstr ""
+msgstr "Jabber konference"
 
 #: ext/wammu/html/tools/countries.html:4
 #: ext/wammu/html/tools/countries.html:12
@@ -2953,7 +3317,7 @@ msgstr ""
 
 #: ext/wammu/html/tools/index.html:4 ext/wammu/html/tools/index.html.py:12
 msgid "Tools for Wammu and Gammu"
-msgstr ""
+msgstr "Nástroje pro Wammu a Gammu"
 
 #: ext/wammu/html/tools/index.html:15
 msgid ""
@@ -2984,7 +3348,7 @@ msgstr ""
 
 #: ext/wammu/html/tools/index.html:40
 msgid "Other tools"
-msgstr ""
+msgstr "Další nástroje"
 
 #: ext/wammu/html/tools/index.html:43
 msgid "List of GSM codes for countries"
@@ -3044,27 +3408,27 @@ msgstr ""
 
 #: ext/wammu/html/tools/pdudecode.html:43
 msgid "UDH header"
-msgstr ""
+msgstr "UDH hlavička"
 
 #: ext/wammu/html/tools/pdudecode.html:44
 msgid "Message part"
-msgstr ""
+msgstr "Část zprávy"
 
 #: ext/wammu/html/tools/pdudecode.html:46
 msgid "SMSC"
-msgstr ""
+msgstr "SMSC"
 
 #: ext/wammu/html/tools/pdudecode.html:47
 msgid "Validity"
-msgstr ""
+msgstr "Platnost"
 
 #: ext/wammu/html/tools/pdudecode.html:48
 msgid "Type"
-msgstr ""
+msgstr "Typ"
 
 #: ext/wammu/html/tools/pdudecode.html:49
 msgid "Message Reference"
-msgstr ""
+msgstr "Reference zprávy"
 
 #: ext/wammu/html/tools/pdudecode.html:57
 msgid "SMS Data Decoding Result"
@@ -3072,31 +3436,31 @@ msgstr ""
 
 #: ext/wammu/html/tools/pdudecode.html:66
 msgid "MMS indicator"
-msgstr ""
+msgstr "Indikace MMS"
 
 #: ext/wammu/html/tools/pdudecode.html:67
 msgid "Title"
-msgstr ""
+msgstr "Předmět"
 
 #: ext/wammu/html/tools/pdudecode.html:68
 msgid "Sender"
-msgstr ""
+msgstr "Odesílatel"
 
 #: ext/wammu/html/tools/pdudecode.html:69
 msgid "Address"
-msgstr ""
+msgstr "Adresa"
 
 #: ext/wammu/html/tools/pdudecode.html:70 ext/wammu/tools/forms.py:14
 msgid "Class"
-msgstr ""
+msgstr "Třída"
 
 #: ext/wammu/html/tools/pdudecode.html:73
 msgid "Bitmap"
-msgstr ""
+msgstr "Obrázek"
 
 #: ext/wammu/html/tools/pdudecode.html:74
 msgid "Bitmaps"
-msgstr ""
+msgstr "Obrázky"
 
 #: ext/wammu/html/tools/pduencode.html:5
 #: ext/wammu/html/tools/pduencode.html:13
@@ -3105,12 +3469,12 @@ msgstr ""
 
 #: ext/wammu/html/tools/pduencode.html:27
 msgid "PDU data"
-msgstr ""
+msgstr "PDU data"
 
 #: ext/wammu/html/tools/sidebar.html:2
 #: ext/wammu/wammu/context_processors.py:36
 msgid "Tools"
-msgstr ""
+msgstr "Nástroje"
 
 #: ext/wammu/html/tools/sidebar.html:4
 msgid "PDU encoder"
@@ -3122,218 +3486,218 @@ msgstr ""
 
 #: ext/wammu/html/tools/sidebar.html:6
 msgid "Countries"
-msgstr ""
+msgstr "Země"
 
 #: ext/wammu/html/tools/sidebar.html:7
 msgid "Networks"
-msgstr ""
+msgstr "Sítě"
 
 #: ext/wammu/manpages/views.py:12
 msgid "Czech"
-msgstr ""
+msgstr "Česky"
 
 #: ext/wammu/manpages/views.py:13
 msgid "English"
-msgstr ""
+msgstr "Anglicky"
 
 #: ext/wammu/manpages/views.py:14
 msgid "English (Great Britain)"
-msgstr ""
+msgstr "Anglicky (Velká británie)"
 
 #: ext/wammu/manpages/views.py:15
 msgid "German"
-msgstr ""
+msgstr "Německy"
 
 #: ext/wammu/manpages/views.py:16
 msgid "French"
-msgstr ""
+msgstr "Francouzsky"
 
 #: ext/wammu/manpages/views.py:17
 msgid "Italian"
-msgstr ""
+msgstr "Italsky"
 
 #: ext/wammu/manpages/views.py:18
 msgid "Dutch"
-msgstr ""
+msgstr "Holandsky"
 
 #: ext/wammu/manpages/views.py:19
 msgid "Slovak"
-msgstr ""
+msgstr "Slovensky"
 
 #: ext/wammu/manpages/views.py:20
 msgid "Russian"
-msgstr ""
+msgstr "Rusky"
 
 #: ext/wammu/manpages/views.py:21
 msgid "Spanish"
-msgstr ""
+msgstr "Španělsky"
 
 #: ext/wammu/manpages/views.py:51
 msgid ""
 "This man page is not translated to selected language, displaying English "
 "version instead."
-msgstr ""
+msgstr "Zvolená man stránka není přeložena do tohoto jazyka, zobrazuji místo něj anglickou verzi."
 
 #: ext/wammu/news/feeds.py:11
 msgid "Updates about Wammu and Gammu programs."
-msgstr ""
+msgstr "Novinky o programech Wammu a Gammu."
 
 #: ext/wammu/phonedb/feeds.py:9
 msgid "Gammu Phone Database"
-msgstr ""
+msgstr "Databáze telefonů Gammu"
 
 #: ext/wammu/phonedb/feeds.py:11
 msgid "Gammu phone database updates."
-msgstr ""
+msgstr "Aktualizace databáze telefonů Gammu."
 
 #: ext/wammu/phonedb/forms.py:12
 msgid "Search text"
-msgstr ""
+msgstr "Hledaný text"
 
 #: ext/wammu/phonedb/forms.py:14 ext/wammu/phonedb/forms.py:25
 msgid "Features"
-msgstr ""
+msgstr "Vlastnosti"
 
 #: ext/wammu/phonedb/forms.py:17
 #, python-format
 msgid "%(description)s [<a href=\"%(url)s\">Link</a>]"
-msgstr ""
+msgstr "%(description)s [<a href=\"%(url)s\">Odkaz</a>]"
 
 #: ext/wammu/phonedb/forms.py:27 ext/wammu/phonedb/models.py:91
 msgid "Features which are working in Gammu."
-msgstr ""
+msgstr "Funkcionalita, která je podporována Gammu."
 
 #: ext/wammu/phonedb/forms.py:29
 #, python-format
 msgid "%(description)s (%(name)s)"
-msgstr ""
+msgstr "%(description)s (%(name)s)"
 
 #: ext/wammu/phonedb/models.py:20
 msgid "Use [at] and [dot]"
-msgstr ""
+msgstr "Použít [at] a [dot]"
 
 #: ext/wammu/phonedb/models.py:21
 msgid "Display it normally"
-msgstr ""
+msgstr "Zobrazit normálně"
 
 #: ext/wammu/phonedb/models.py:22
 msgid "Don't show email at all"
-msgstr ""
+msgstr "Vůbec email nezobrazovat"
 
 #: ext/wammu/phonedb/models.py:23
 msgid "Insert NOSPAM text at random position"
-msgstr ""
+msgstr "Vložit text NOSPAM na náhodnou pozici"
 
 #: ext/wammu/phonedb/models.py:27
 msgid "Draft"
-msgstr ""
+msgstr "Návrh"
 
 #: ext/wammu/phonedb/models.py:28
 msgid "Approved"
-msgstr ""
+msgstr "Schváleno"
 
 #: ext/wammu/phonedb/models.py:29
 msgid "Deleted"
-msgstr ""
+msgstr "Smazané"
 
 #: ext/wammu/phonedb/models.py:33
 msgid "Phone information"
-msgstr ""
+msgstr "Informace o telefonu"
 
 #: ext/wammu/phonedb/models.py:34
 msgid "Sending and saving SMS"
-msgstr ""
+msgstr "Posílání a ukládání SMS"
 
 #: ext/wammu/phonedb/models.py:35
 msgid "Multimedia messaging"
-msgstr ""
+msgstr "Multimediální zprávy"
 
 #: ext/wammu/phonedb/models.py:36
 msgid "Basic phonebook functions (name and phone number)"
-msgstr ""
+msgstr "Základní funkce seznamu (jméno a telefonní číslo)"
 
 #: ext/wammu/phonedb/models.py:37
 msgid "Enhanced phonebook entries (eg. several numbers per entry)"
-msgstr ""
+msgstr "Rozšířené záznamy v seznamu (např. více čísel na záznam)"
 
 #: ext/wammu/phonedb/models.py:38
 msgid "Calendar entries"
-msgstr ""
+msgstr "Kalendář"
 
 #: ext/wammu/phonedb/models.py:39
 msgid "Todos"
-msgstr ""
+msgstr "Úkoly"
 
 #: ext/wammu/phonedb/models.py:40
 msgid "Filesystem manipulation"
-msgstr ""
+msgstr "Práce se soubory"
 
 #: ext/wammu/phonedb/models.py:41
 msgid "Reading and making calls"
-msgstr ""
+msgstr "Čtení a provádění hovorů"
 
 #: ext/wammu/phonedb/models.py:42
 msgid "Logos"
-msgstr ""
+msgstr "Loga"
 
 #: ext/wammu/phonedb/models.py:43
 msgid "Ringtones"
-msgstr ""
+msgstr "Melodie"
 
 #: ext/wammu/phonedb/models.py:84
 #, python-format
 msgid "Phone name should not include vendor name: %s"
-msgstr ""
+msgstr "Jméno telefonu, by nemělo obsahovat jméno výrobce: %s"
 
 #: ext/wammu/phonedb/models.py:89
 msgid "Phone name, please exclude vendor name."
-msgstr ""
+msgstr "Jméno telefonu, bez jména výrobce."
 
 #: ext/wammu/phonedb/models.py:90
 msgid "Connection used in Gammu configuration."
-msgstr ""
+msgstr "Připojení použité v nastaveních Gammu."
 
 #: ext/wammu/phonedb/models.py:92
 msgid "Model used in Gammu configuration, usually empty."
-msgstr ""
+msgstr "Model použitý v nastaveních Gammu, obvykle prázdné."
 
 #: ext/wammu/phonedb/models.py:93
 msgid "Gammu version where you tested this phone."
-msgstr ""
+msgstr "Verze Gammu se kterou byl telefon testován."
 
 #: ext/wammu/phonedb/models.py:94
 msgid ""
 "Any note about this phone and Gammu support for it. You can use <a href="
 "\"http://daringfireball.net/projects/markdown/syntax\">markdown markup</a>."
-msgstr ""
+msgstr "Jakákoliv poznámka o tomto telefonu a o jeho podpoře v Gammu. Můžete použít <a href=\"http://daringfireball.net/projects/markdown/syntax\">značky markdown</a>."
 
 #: ext/wammu/phonedb/models.py:97
 msgid "Please choose how will be email handled in next field."
-msgstr ""
+msgstr "Prosím zvolte si v následující položce, jak bude email zobrazen."
 
 #: ext/wammu/phonedb/views.py:102
 msgid "Approved records"
-msgstr ""
+msgstr "Schválených záznamů"
 
 #: ext/wammu/phonedb/views.py:103
 msgid "Total records"
-msgstr ""
+msgstr "Celkem záznamů"
 
 #: ext/wammu/phonedb/views.py:121
 msgid "Gammu Phone Database Feed (RSS)"
-msgstr ""
+msgstr "Databáze telefonů Gammu (RSS)"
 
 #: ext/wammu/phonedb/views.py:122
 msgid "Gammu Phone Database Feed (Atom)"
-msgstr ""
+msgstr "Databáze telefonů Gammu (Atom)"
 
 #: ext/wammu/phonedb/views.py:443
 msgid "Phone record has been created."
-msgstr ""
+msgstr "Záznam v databázi byl vytvořen."
 
 #: ext/wammu/tools/forms.py:7
 msgid "PDU text"
-msgstr ""
+msgstr "PDU text"
 
 #: ext/wammu/tools/forms.py:10
 msgid "You can provide more messages, each on seaprate line."
@@ -3341,23 +3705,23 @@ msgstr ""
 
 #: ext/wammu/tools/forms.py:15
 msgid "Unicode"
-msgstr ""
+msgstr "Unicode"
 
 #: ext/wammu/tools/forms.py:16
 msgid "Recipient"
-msgstr ""
+msgstr "Příjemce"
 
 #: ext/wammu/tools/forms.py:17
 msgid "SMSC number"
-msgstr ""
+msgstr "Číslo SMSC"
 
 #: ext/wammu/wammu/context_processors.py:54
 msgid "Gammu and Wammu News Feed (RSS)"
-msgstr ""
+msgstr "Novinky o Gammu a Wammu (RSS)"
 
 #: ext/wammu/wammu/context_processors.py:55
 msgid "Gammu and Wammu News Feed (Atom)"
-msgstr ""
+msgstr "Novinky o Gammu a Wammu (Atom)"
 
 #: software/views.py:10
 msgid ""
