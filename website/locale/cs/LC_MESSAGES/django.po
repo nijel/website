@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 14:01+0200\n"
+"POT-Creation-Date: 2010-10-24 14:19+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -30,7 +30,7 @@ msgstr "Licence"
 msgid "Search"
 msgstr "Hledej"
 
-#: urls.py:15 html/index.html:84
+#: urls.py:15 html/index.html:104
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -74,23 +74,56 @@ msgstr "Jabber"
 msgid "Snail mail"
 msgstr "Klasická pošta"
 
-#: html/donate_page.html:12
+#: html/donate_page.html:7
+msgid ""
+"\n"
+"If you want to give me some bounty for project I work on or you wish to\n"
+"sponsor some specific feature, you're welcome to send me a donation. There\n"
+"are several ways to do so, it's up to you what you choose.\n"
+msgstr ""
+
+#: html/donate_page.html:14
 msgid "Amazon"
 msgstr "Amazon"
 
-#: html/donate_page.html:18
+#: html/donate_page.html:17
+msgid ""
+"\n"
+"I have created \n"
+"<a href=\"http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1\">wishlist</a> \n"
+"on Amazon, feel free to buy me something from that.\n"
+msgstr ""
+
+#: html/donate_page.html:24
 msgid "Micropayments"
 msgstr "Mikroplatby"
 
-#: html/donate_page.html:22
+#: html/donate_page.html:27
+msgid ""
+"\n"
+"You can appreciate my work using micropayments as well, by flattring some "
+"of\n"
+"<a href=\"https://flattr.com/profile/nijel\">my projects</a>.\n"
+msgstr ""
+
+#: html/donate_page.html:33
 msgid "PayPal"
 msgstr "PayPal"
 
-#: html/donate_page.html:37
+#: html/donate_page.html:36
+msgid ""
+"\n"
+"<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
+"finally allows me to accept payments. You can send me money to\n"
+"michal@cihar.com or use button bellow to donate me. You don't need PayPal\n"
+"account for that, credit card is also accepted.\n"
+msgstr ""
+
+#: html/donate_page.html:53
 msgid "Wire transfer"
 msgstr ""
 
-#: html/donate_page.html:40
+#: html/donate_page.html:56
 msgid ""
 "\n"
 "If you want, you can use wire transfer as well to send me money. Use "
@@ -98,7 +131,7 @@ msgid ""
 "information to make the payment:\n"
 msgstr ""
 
-#: html/donate_page.html:48
+#: html/donate_page.html:64
 msgid ""
 "\n"
 "If you have an account in Czech Republic, you can use local (and cheaper) "
@@ -106,11 +139,11 @@ msgid ""
 "transfer to account 2300081892 / 2010.\n"
 msgstr ""
 
-#: html/donate_page.html:54
+#: html/donate_page.html:70
 msgid "Advertisement"
 msgstr "Reklama"
 
-#: html/donate_page.html:57
+#: html/donate_page.html:73
 msgid ""
 "\n"
 "This website currently participates in <a href=\"http://adbard.net\">The Ad "
@@ -130,13 +163,29 @@ msgstr ""
 "programy.\n"
 "Koupí reklamy v této síti podpoříte různé svobodné programy včetně tohoto.\n"
 
-#: html/donate_page.html:67
+#: html/donate_page.html:83
 #, fuzzy
 msgid "Other possibilities"
 msgstr "Další možnosti"
 
+#: html/donate_page.html:86
+msgid ""
+"\n"
+"As most of my development is related to Gammu project, I will welcome any\n"
+"phone for testing purposes. If you can provide one, I will do my best to get "
+"full\n"
+"support for that phone in future Gammu versions.\n"
+msgstr ""
+
 #: html/donate_thanks.html:6
 msgid "Thanks"
+msgstr ""
+
+#: html/donate_thanks.html:8
+msgid ""
+"\n"
+"Thanks a lot for your donation, feel free to send me some requests for "
+"improvement of my software!\n"
 msgstr ""
 
 #: html/index.html:7
@@ -144,38 +193,159 @@ msgstr ""
 msgid "About me"
 msgstr "Informace"
 
-#: html/index.html:26 software/views.py:124
+#: html/index.html:10
+msgid ""
+"\n"
+"Welcome, my name Michal Čihař and I live in \n"
+"<a href=\"http://www.praha.eu/\">Prague</a> \n"
+"(<a href=\"http://www.czechtourism.com/\">Czech republic</a>).\n"
+"I contribute to various free software projects like\n"
+"<a href=\"http://www.debian.org/\">Debian</a>, \n"
+"<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
+"or <a href=\"http://wammu.eu/\">Gammu and Wammu</a>.\n"
+"Besides that I've also written some other \n"
+"<a href=\"/software/\">small tools</a>, \n"
+"which you can find on this website.\n"
+"If you want to know what I'm working on currently, you can check\n"
+"my <a href=\"http://blog.cihar.com/\">weblog</a>.\n"
+msgstr ""
+
+#: html/index.html:26
+msgid "Recent blog posts"
+msgstr ""
+
+#: html/index.html:28 software/views.py:124
 msgid "Software"
 msgstr ""
 
-#: html/index.html:33
+#: html/index.html:31
+msgid ""
+"\n"
+"I've created various software during past years, some of these are still\n"
+"alive, while others are not really developed or used anymore:\n"
+msgstr ""
+
+#: html/index.html:37
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr ""
 
-#: html/index.html:41
+#: html/index.html:39
+#, fuzzy
+msgid ""
+"\n"
+"<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
+"cell phone such as contacts,\n"
+"calendar or messages. It is built on <a href=\"http://wammu.eu/libgammu/"
+"\">Gammu library</a>, which provides abstraction\n"
+"layer to work with different cell phones from different vendors (including\n"
+"Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).\n"
+msgstr ""
+"\n"
+"<a href=\"/wammu\">Wammu</a> je program pro spravování údajů ve vašem "
+"mobilním telefonu. Umí spravovat kontakty,\n"
+"kalendář nebo zprávy. Wammu používá <a href=\"/libgammu\">knihovnu Gammu</"
+"a>, která\n"
+"poskytuje abstrakci pro práci s různými telefony od mnoha\n"
+"výrobců (například Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei\n"
+"a další).\n"
+
+#: html/index.html:47
 msgid "phpMyAdmin"
 msgstr "phpMyAdmin"
 
-#: html/index.html:51
+#: html/index.html:49
+msgid ""
+"\n"
+"<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
+"tool written in PHP intended to handle the\n"
+"administration of MySQL over the World Wide Web. phpMyAdmin supports a wide\n"
+"range of operations with MySQL. The most frequently used operations are\n"
+"supported by the user interface (managing databases, tables, fields,\n"
+"relations, indexes, users, permissions, etc), while you still have the "
+"ability\n"
+"to directly execute any SQL statement.\n"
+msgstr ""
+
+#: html/index.html:59
 msgid "Ukolovnik"
 msgstr ""
 
-#: html/index.html:58
+#: html/index.html:61
+#, fuzzy
+msgid ""
+"\n"
+"Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
+"MySQL. It does not provide user\n"
+"authentication, only simple task sorting into categories and personal/work\n"
+"issues. It automatically detects links and formats text of entries.\n"
+msgstr ""
+"Jednoduchý správce úkolů napsaný v PHP a používající MySQL. Neumí "
+"přihlašování uživatelů, jen rozdělení úkolů do kategorií a na pracovní a "
+"soukromé. Text je automaticky formátován a jsou detekovány odkazy."
+
+#: html/index.html:68
 msgid "Stardict dictionaries"
 msgstr ""
 
-#: html/index.html:64
+#: html/index.html:70
+msgid ""
+"\n"
+"As I like StarDict much, I decided to hack scripts that will convert some\n"
+"<a href=\"/software/slovnik/\">useful dictionaries</a> to it's format.\n"
+msgstr ""
+
+#: html/index.html:76
 msgid "Enca"
 msgstr ""
 
-#: html/index.html:72
+#: html/index.html:78
+msgid ""
+"\n"
+"Enca is an <a href=\"http://gitorious.org/enca\">Extremely Naive Charset "
+"Analyser</a>. It detects character set and\n"
+"encoding of text files and can also convert them to other encodings using\n"
+"either a built-in converter or external libraries and tools like libiconv,\n"
+"librecode, or cstocs.\n"
+msgstr ""
+
+#: html/index.html:86
 msgid "See more&hellip;"
 msgstr ""
 
-#: html/index.html:75
+#: html/index.html:88
+msgid ""
+"\n"
+"Check out other <a href=\"/software/\">my software</a>!\n"
+msgstr ""
+
+#: html/index.html:93
 #, fuzzy
 msgid "Other Contents"
 msgstr "Licence obsahu stránek"
+
+#: html/index.html:96
+msgid ""
+"\n"
+"Besides above mentioned software, you can find here some \n"
+"<a href=\"/publications/\">publications</a> I've made or materials\n"
+"for my <a href=\"/talks/\">presentations</a>.\n"
+msgstr ""
+
+#: html/index.html:107
+msgid ""
+"\n"
+"Did I help you? Want to appreciate my work on free software? <a\n"
+"href=\"/donate\">Donate to me</a>.\n"
+msgstr ""
+
+#: html/index.html:112
+msgid ""
+"\n"
+"Just like Web Hosting Search, the guide to <a\n"
+"href=\"http://www.webhostingsearch.com/cheap-web-hosting.php\">affordable "
+"web\n"
+"hosting</a> providers did.\n"
+msgstr ""
 
 #: html/publications/index.html:52 html/publications/misc/index.html:6
 #, fuzzy
@@ -199,63 +369,601 @@ msgstr "Návod na repository pro Debian"
 msgid "About"
 msgstr "Informace"
 
-#: html/software/codeconv.html:22 html/software/gitlink.html:2
+#: html/software/codeconv.html:8
+msgid ""
+"\n"
+"Program for charset conversion on Windows- CodeConv. Although this program "
+"is\n"
+"not maintained anymore, many people still find it useful as it has some\n"
+"advantages compared to others:\n"
+msgstr ""
+
+#: html/software/codeconv.html:16
+msgid "Unlimited file size"
+msgstr ""
+
+#: html/software/codeconv.html:18
+msgid "Optimised for conversion of large files"
+msgstr ""
+
+#: html/software/codeconv.html:19
+msgid "Explorer context menu extension"
+msgstr ""
+
+#: html/software/codeconv.html:20
+msgid "Very fast on large files due to intelligent prereading"
+msgstr ""
+
+#: html/software/codeconv.html:21
+msgid ""
+"Supports all 8-bit charsets ever used for Czech (however unicode is not "
+"supported)"
+msgstr ""
+
+#: html/software/codeconv.html:22
+msgid "Provides simple input charset detection which works in most cases"
+msgstr ""
+
+#: html/software/codeconv.html:23
+msgid "Conversion of all files in folders"
+msgstr ""
+
+#: html/software/codeconv.html:25
+msgid "Support for removing accents"
+msgstr ""
+
+#: html/software/codeconv.html:28 html/software/gitlink.html:2
 #: html/software/svnlink.html:2
 #, fuzzy
 msgid "Sources"
 msgstr "Zdrojový kód"
 
-#: html/software/codeconv.html:31 html/software/diva.html:14
-#: html/software/filebrowser.html:12 html/software/hotsanic.html:15
-#: html/software/imap-utils.html:30 html/software/photo-uploader.html:40
-#: html/software/polld.html:12 html/software/ukolovnik.html:39
+#: html/software/codeconv.html:31
+msgid ""
+"\n"
+"As I do not use Windows anymore, this program looks for new maintainer. "
+"There\n"
+"is still quite larger user base and with some improvements, it can be\n"
+"definitely increased.\n"
+msgstr ""
+
+#: html/software/codeconv.html:39
+msgid ""
+"\n"
+"For compiling sources you will need some more Delphi components, these\n"
+"written by me are available <a href=\"http://dl.cihar.com/codeconv/source"
+"\">here\n"
+"on one place</a>.\n"
+msgstr ""
+
+#: html/software/codeconv.html:47 html/software/diva.html:16
+#: html/software/filebrowser.html:14 html/software/hotsanic.html:17
+#: html/software/imap-utils.html:34 html/software/photo-uploader.html:58
+#: html/software/polld.html:16 html/software/ukolovnik.html:51
 msgid "Download"
 msgstr "Stáhnout"
+
+#: html/software/codeconv.html:50
+#, fuzzy
+msgid ""
+"\n"
+"The latest version 2.7 is available in following variants:\n"
+msgstr ""
+"\n"
+"Více informací o telefonu může být na následujících stránkách:\n"
+
+#: html/software/codeconv.html:56
+msgid "English installer"
+msgstr ""
 
 #: html/software/contribute.html:2
 msgid "Contribute"
 msgstr "Přispějte"
+
+#: html/software/contribute.html:5
+#, python-format
+msgid ""
+"\n"
+"Please send your contributions directly to the author - \n"
+"<a href=\"mailto:michal@cihar.com?subject=%(subject)s\">Michal Čihař</a>.\n"
+msgstr ""
+
+#: html/software/diva.html:9
+msgid ""
+"\n"
+"I've owned Diva MP3 player and wrote some shell scripts to ease uploading\n"
+"files to it and managing playlists. These are quite old and not maintained,\n"
+"but you can still find them useful.\n"
+msgstr ""
+
+#: html/software/diva.html:19
+msgid "Playlist generator"
+msgstr ""
+
+#: html/software/diva.html:20
+msgid "MP3 uploader and recompressor"
+msgstr ""
 
 #: html/software/donate.html:2
 #, fuzzy
 msgid "Support this project"
 msgstr "Podporované telefony"
 
-#: html/software/photo-uploader.html:29 html/software/ukolovnik.html:32
+#: html/software/donate.html:5
+msgid ""
+"\n"
+"Do you like this project? You can contribute to it either using your work\n"
+"(patches are welcome) or you can <a href=\"/donate/\">donate to the author</"
+"a>.\n"
+msgstr ""
+
+#: html/software/filebrowser.html:8
+msgid ""
+"\n"
+"This is just simple PHP script to display nicely listing of folder, "
+"optionally\n"
+"showing descriptions and MD5 sums of files.\n"
+msgstr ""
+
+#: html/software/filebrowser.html:17
+msgid "Bzipped sources tarball (2.7&nbsp;KiB)"
+msgstr ""
+
+#: html/software/gitlink.html:4
+msgid ""
+"\n"
+"Development uses <a href=\"http://git-scm.com/\">Git</a> as a version "
+"control system.\n"
+msgstr ""
+
+#: html/software/gitlink.html:9 html/software/svnlink.html:9
+#, fuzzy
+msgid "Repository checkout:"
+msgstr "Návod na repository pro Debian"
+
+#: html/software/gitlink.html:10 html/software/svnlink.html:10
+msgid "Web browser:"
+msgstr ""
+
+#: html/software/gitlink.html:11 html/software/svnlink.html:11
+#, fuzzy
+msgid "Daily snapshots:"
+msgstr "Snapshoty zdrojového kódu"
+
+#: html/software/gitlink.html:11 html/software/svnlink.html:11
+#, fuzzy
+msgid "download here"
+msgstr "Stáhnout"
+
+#: html/software/gitlink.html:12 html/software/svnlink.html:12
+msgid "Statistics:"
+msgstr ""
+
+#: html/software/gitlink.html:18 html/software/svnlink.html:18
+msgid "Commit notifications:"
+msgstr ""
+
+#: html/software/hotsanic.html:9
+msgid ""
+"\n"
+"I've used HotSaNIC for monitoring my server/router in CZFree network and\n"
+"I've written some additional modules.\n"
+"These are quite old and not maintained,\n"
+"but you can still find them useful.\n"
+msgstr ""
+
+#: html/software/hotsanic.html:20
+msgid "Hard disk temperature monitoring"
+msgstr ""
+
+#: html/software/hotsanic.html:21
+msgid "Outside temperature monitoring using Papouch sensor"
+msgstr ""
+
+#: html/software/imap-utils.html:10
+msgid ""
+"\n"
+"Set of simple utilities for managing IMAP emails.\n"
+msgstr ""
+
+#: html/software/imap-utils.html:18
+msgid "Purges old read and unread mails from folders."
+msgstr ""
+
+#: html/software/imap-utils.html:20
+msgid "Creates folders on IMAP."
+msgstr ""
+
+#: html/software/imap-utils.html:22
+msgid "Shows summary about unread and unseen mails."
+msgstr ""
+
+#: html/software/imap-utils.html:25
+msgid "Downloads messages from specified folder."
+msgstr ""
+
+#: html/software/imap-utils.html:27
+msgid "Pipes messages from specified folder to custom command."
+msgstr ""
+
+#: html/software/imap-utils.html:29
+msgid "Stores message in specified folder."
+msgstr ""
+
+#: html/software/imap-utils.html:37 html/software/photo-uploader.html:68
+msgid "Sources tarball, bzip2 compressed"
+msgstr ""
+
+#: html/software/imap-utils.html:38 html/software/photo-uploader.html:69
+msgid "Sources tarball, gzip compressed"
+msgstr ""
+
+#: html/software/imap-utils.html:39 html/software/photo-uploader.html:70
+msgid "Sources, zip compressed"
+msgstr ""
+
+#: html/software/index.html:7
+msgid ""
+"\n"
+"Here is various software on which I work. Some of it are just quick\n"
+"implementations of some missing functionality, but there are also big "
+"projects\n"
+"like phpMyAdmin or Gammu.\n"
+msgstr ""
+
+#: html/software/index.html:20
+msgid "Website:"
+msgstr "Stránky:"
+
+#: html/software/photo-uploader.html:10
+#, fuzzy
+msgid ""
+"\n"
+"Simple Python script to upload photos to minilab.\n"
+msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
+
+#: html/software/photo-uploader.html:15
+msgid ""
+"\n"
+"Currently supported digilabs or other sites:\n"
+msgstr ""
+
+#: html/software/photo-uploader.html:33
+msgid "Recent blog posts about Photo uploader"
+msgstr ""
+
+#: html/software/photo-uploader.html:35 html/software/ukolovnik.html:36
 msgid "Requirements"
 msgstr "Požadavky"
 
-#: html/software/photo-uploader.html:33
+#: html/software/photo-uploader.html:37
+msgid ""
+"\n"
+"For running this tool, you need Python with PycURL installed.\n"
+msgstr ""
+
+#: html/software/photo-uploader.html:42
 msgid "Usage"
 msgstr "Použití"
 
-#: html/software/slovnik.html:13
+#: html/software/photo-uploader.html:44
+msgid ""
+"\n"
+"For basic uploading, just run <code>photo-upload -s service *.jpg</code>, "
+"more\n"
+"detailed options are described in <a href=\"photo-upload.1.html\">man page</"
+"a>.\n"
+msgstr ""
+
+#: html/software/photo-uploader.html:51
+msgid ""
+"\n"
+"This tool does not currently attempt to make any complicated thinks like\n"
+"selecting format of photos. All it does is that it uploads photos and then\n"
+"allows you to open web browser to finish and customise your order.\n"
+msgstr ""
+
+#: html/software/photo-uploader.html:61
+msgid ""
+"\n"
+"You can download current version 0.9:\n"
+msgstr ""
+
+#: html/software/polld.html:8
+msgid ""
+"\n"
+"This is simple daemon which periodically opens files (defined in /etc/"
+"polld).\n"
+"I use this for scanning partitions in card reader, which does not report "
+"card\n"
+"insertion/removal. With polld, they appear in 10 seconds after insertion "
+"and\n"
+"udev will then create appripriate device nodes.\n"
+msgstr ""
+
+#: html/software/polld.html:18
+msgid ""
+"\n"
+"Debian users might want to check <a href=\"http://debian.cihar.com\">APT "
+"repository</a>.\n"
+msgstr ""
+
+#: html/software/polld.html:24
+msgid ""
+"\n"
+"You can download current version 0.2:\n"
+msgstr ""
+
+#: html/software/slovnik.html:10
+msgid ""
+"\n"
+"As I like <a href=\"http://stardict.sourceforge.net/\">StarDict</a> much, I\n"
+"decided to hack scripts that will convert some useful dictionaries to it's\n"
+"format.\n"
+msgstr ""
+
+#: html/software/slovnik.html:17
+msgid "Recent blog posts about StarDict"
+msgstr ""
+
+#: html/software/slovnik.html:19
 #, fuzzy
 msgid "English-Czech dictionary for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: html/software/slovnik.html:19
+#: html/software/slovnik.html:21
+msgid ""
+"\n"
+"These are snapshots of <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
+"Český\n"
+"slovník</a> in <a href=\"http://stardict.sourceforge.net/\">StarDict</a> "
+"format.\n"
+"To see how it looks like in StarDict, you can look at <a\n"
+"href=\"stardict-1.png\">screenshot</a>.\n"
+msgstr ""
+
+#: html/software/slovnik.html:29
+msgid ""
+"\n"
+"You can add translation online on dictionary site - <a\n"
+"href=\"http://slovnik.zcu.cz\">http://slovnik.zcu.cz</a>.\n"
+msgstr ""
+
+#: html/software/slovnik.html:35
 #, fuzzy
 msgid "German-Czech dictionary for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: html/software/slovnik.html:25
+#: html/software/slovnik.html:37
+msgid ""
+"\n"
+"These are snapshots of <a href=\"http://slovnik.hrach.eu/\">Česko-německý\n"
+"GNU/FDL slovník</a> in <a href=\"http://stardict.sourceforge.net/"
+"\">StarDict</a>\n"
+"format. To see how it looks like in StarDict, you can look at <a\n"
+"href=\"stardict-1.png\">screenshot</a>.\n"
+msgstr ""
+
+#: html/software/slovnik.html:45
+msgid ""
+"\n"
+"You can add translation online on dictionary site - <a\n"
+"href=\"http://slovnik.hrach.eu\">http://slovnik.hrach.eu</a>.\n"
+msgstr ""
+
+#: html/software/slovnik.html:51
 #, fuzzy
 msgid "Czech foreign words dictionary for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: html/software/slovnik.html:31
+#: html/software/slovnik.html:53
+msgid ""
+"\n"
+"These are snapshots of <a href=\"http://slovnik-cizich-slov.abz.cz/\">ABZ."
+"cz:\n"
+"slovník cizích slov</a> in <a\n"
+"href=\"http://stardict.sourceforge.net/\">StarDict</a> format.\n"
+msgstr ""
+
+#: html/software/slovnik.html:60
+msgid ""
+"\n"
+"You can add translation online on dictionary site - <a\n"
+"href=\"http://slovnik-cizich-slov.abz.cz/\">http://slovnik-cizich-slov.abz."
+"cz/</a>.\n"
+msgstr ""
+
+#: html/software/slovnik.html:66
 msgid "Dicts.info dictionaries"
 msgstr "Slovníky z Dicts.info"
 
-#: html/software/slovnik.html:35
+#: html/software/slovnik.html:68
+msgid ""
+"\n"
+"<a href=\"http://dicts.info/\">Dicts.info</a> website provide variety of\n"
+"dictionaries. You can download them there, but they prohibit further\n"
+"distribution, so I can not provide prevuilt dictionaries here. However you "
+"can\n"
+"download conversion tool bellow and use it to do conversion yourself.\n"
+msgstr ""
+
+#: html/software/slovnik.html:76
 msgid "Installation"
 msgstr "Instalace"
 
-#: html/software/ukolovnik.html:36
+#: html/software/slovnik.html:78
+msgid ""
+"\n"
+"You can download builds from <a href=\"http://dl.cihar.com/slovnik/"
+"\">download server</a>.\n"
+"Content of files can be verified against <a href=\"http://dl.cihar.com/"
+"slovnik/md5.sums\">MD5 checksums</a>.\n"
+"Then just unpack file content to directory where StarDict looks for "
+"dictionaries (<code>/usr/share/stardict/dic</code> by default, or <code>~/."
+"stardict/dic</code>).\n"
+msgstr ""
+
+#: html/software/slovnik.html:86
+#, fuzzy
+msgid "English-Czech dictionary"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:88
+#, fuzzy
+msgid "English-Czech dictionary without accents"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:89
+#, fuzzy
+msgid "English-Czech dictionary without accents and tags"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:90
+#, fuzzy
+msgid "English-Czech dictionary without tags"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:92
+#, fuzzy
+msgid "German-Czech dictionary"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:93
+#, fuzzy
+msgid "German-Czech dictionary without accents"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:94
+#, fuzzy
+msgid "German-Czech dictionary without accents and tags"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:95
+#, fuzzy
+msgid "German-Czech dictionary without tags"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:97
+#, fuzzy
+msgid "Czech foreign words dictionary"
+msgstr "Slovníky pro StarDict"
+
+#: html/software/slovnik.html:101
+msgid ""
+"\n"
+"Debian GNU/Linux users can use <code>non-free</code> section on any Debian\n"
+"mirror for monthly releases or daily builds on <a\n"
+"href=\"http://debian.cihar.com/\">debian.cihar.com</a>.\n"
+msgstr ""
+
+#: html/software/slovnik.html:108
+msgid ""
+"\n"
+"If you want to create package for your favorite distribution, you might be\n"
+"interested in <a href=\"http://dl.cihar.com/slovnik/stable\">\"stable\"</a>\n"
+"builds which are added each month.\n"
+msgstr ""
+
+#: html/software/svnlink.html:4
+msgid ""
+"\n"
+"Development uses <a href=\"http://subversion.tigris.org/\">subversion</a> as "
+"a version control system.\n"
+msgstr ""
+
+#: html/software/ukolovnik.html:9
+#, fuzzy
+msgid ""
+"\n"
+"Simple todo application using PHP and MySQL. It does not provide user\n"
+"authentication, only simple task sorting into categories and personal/work\n"
+"issues. It automatically detects links and formats text of entries.\n"
+msgstr ""
+"Jednoduchý správce úkolů napsaný v PHP a používající MySQL. Neumí "
+"přihlašování uživatelů, jen rozdělení úkolů do kategorií a na pracovní a "
+"soukromé. Text je automaticky formátován a jsou detekovány odkazy."
+
+#: html/software/ukolovnik.html:17
+msgid ""
+"\n"
+"You probably ask why another todo application. I just wasn't able to find "
+"any\n"
+"that fits my needs, look at features:\n"
+msgstr ""
+
+#: html/software/ukolovnik.html:23
+msgid "Flawlesly work with international alphabets"
+msgstr ""
+
+#: html/software/ukolovnik.html:24
+msgid "Automatically detect URLs in text and make them clickable"
+msgstr ""
+
+#: html/software/ukolovnik.html:25
+msgid "Light XHTML + CSS layout"
+msgstr ""
+
+#: html/software/ukolovnik.html:26
+msgid "Color highlighting of important items"
+msgstr ""
+
+#: html/software/ukolovnik.html:27
+msgid "User defined categories"
+msgstr ""
+
+#: html/software/ukolovnik.html:28
+msgid ""
+"Split of categories to personal and non personal to allow tracking personal "
+"issues as well as work related"
+msgstr ""
+
+#: html/software/ukolovnik.html:29
+msgid "Displays statistics about tasks"
+msgstr ""
+
+#: html/software/ukolovnik.html:30
+msgid "PHP script"
+msgstr ""
+
+#: html/software/ukolovnik.html:31
+msgid ""
+"Use MySQL for storing data (with support for charsets in recent versions)"
+msgstr ""
+
+#: html/software/ukolovnik.html:39
+msgid ""
+"\n"
+"You need PHP and MySQL, any recent version should be okay.\n"
+msgstr ""
+
+#: html/software/ukolovnik.html:43
 #, fuzzy
 msgid "Demo and screenshots"
 msgstr "Všechny obrázky"
+
+#: html/software/ukolovnik.html:45
+msgid ""
+"\n"
+"You can try <a href=\"http://ukolovnik.cihar.com/\">testing installation</"
+"a>\n"
+"(login with demo:demo) or view some <a href=\"screenshots\">screenshots</a>\n"
+"showing this application.\n"
+msgstr ""
+
+#: html/software/ukolovnik.html:54
+msgid ""
+"\n"
+"You can download current version 1.3:\n"
+msgstr ""
+
+#: html/software/wessie.html:10
+msgid ""
+"\n"
+"This is my attempt on CMS written in PHP using MySQL. It was never "
+"finalised,\n"
+"however it runs some sites, eg. <a href=\"/alcatel\">site about Alcatel\n"
+"phones</a>.\n"
+msgstr ""
 
 #: html/talks/index-2006.html:7 html/talks/index.html:7
 msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
@@ -795,28 +1503,6 @@ msgstr "Slovníky pro StarDict"
 
 #~ msgid ""
 #~ "\n"
-#~ "<a href=\"/wammu\">Wammu</a> is a program to manage data in your cell "
-#~ "phone such as contacts,\n"
-#~ "calendar or messages. It is built on <a href=\"/libgammu\">Gammu library</"
-#~ "a>, which\n"
-#~ "provides abstraction layer to work with different cell phones from "
-#~ "different\n"
-#~ "vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, "
-#~ "Huawei\n"
-#~ "and others).\n"
-#~ msgstr ""
-#~ "\n"
-#~ "<a href=\"/wammu\">Wammu</a> je program pro spravování údajů ve vašem "
-#~ "mobilním telefonu. Umí spravovat kontakty,\n"
-#~ "kalendář nebo zprávy. Wammu používá <a href=\"/libgammu\">knihovnu Gammu</"
-#~ "a>, která\n"
-#~ "poskytuje abstrakci pro práci s různými telefony od mnoha\n"
-#~ "výrobců (například Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, "
-#~ "Huawei\n"
-#~ "a další).\n"
-
-#~ msgid ""
-#~ "\n"
 #~ "Lot of people contribute to Gammu, you can see the major contributors on "
 #~ "<a\n"
 #~ "href=\"/authors/\">separate page</a>. If you want to join us, please "
@@ -1300,9 +1986,6 @@ msgstr "Slovníky pro StarDict"
 #~ "Návod pro kompilaci a instalaci je obsažen v souboru\n"
 #~ "<code>INSTALL.cs</code> jak v Gammu tak i v Wammu. Pro kompilaci Gammu\n"
 #~ "budete potřebovat <a href=\"http://www.cmake.org/\">CMake</a>.\n"
-
-#~ msgid "Code Snapshots"
-#~ msgstr "Snapshoty zdrojového kódu"
 
 #~ msgid "Patch Submission"
 #~ msgstr "Posílání patchů"
@@ -1810,9 +2493,6 @@ msgstr "Slovníky pro StarDict"
 #~ msgid "Third Party Applications using Gammu"
 #~ msgstr "Aplikace jiných výrobců používající Gammu"
 
-#~ msgid "Website:"
-#~ msgstr "Stránky:"
-
 #~ msgid "Third Party News"
 #~ msgstr "Novinky o dalších aplikacích"
 
@@ -2022,13 +2702,6 @@ msgstr "Slovníky pro StarDict"
 #~ "informace\n"
 #~ "nebo že zde existuje lepší záznam pro stejný telefon (můžete je\n"
 #~ "vidět na pravé straně).\n"
-
-#~ msgid ""
-#~ "\n"
-#~ "More information about phone might be available on following sites:\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Více informací o telefonu může být na následujících stránkách:\n"
 
 #~ msgid "About entry"
 #~ msgstr "O záznamu"
