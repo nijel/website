@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>About</h2>
+<p>
+Program for charset conversion on Windows- CodeConv. Although this program is not maintained anymore, many people still find it useful as it has some advantages compared to others:</p>
+<ul>
+    <li>Unlimited file size</li>
+
+    <li>Optimised for conversion of large files</li>
+    <li>Explorer context menu extension</li>
+    <li>Very fast on large files due to intelligent prereading</li>
+    <li>Supports all 8-bit charsets ever used for Czech (however unicode is not supported)</li>
+    <li>Provides simple input charset detection which works in most cases</li>
+    <li>Conversion of all files in folders</li>
+
+    <li>Support for removing accents</li>
+</ul>
+
+<h2>Sources</h2>
+
+<p>
+As I do not use Windows anymore, this program looks for new maintainer. There is still quite larger user base and with some improvements, it can be definitely increased.</p>
+<p>
+For compiling sources you will need some more Delphi components, these
+written by me are available <a href="http://dl.cihar.com/codeconv/source">here on one place</a>.</p>
+
+
+<h2>Download</h2>
+
+<p>The latest version 2.7 is available in following variants:</p>
+
+<ul>
+<li><a href="http://dl.cihar.com/codeconv/CodeConv-2.7-setup.exe">English
+installer (1.1&nbsp;MiB)</a></li>
+<li><a href="http://dl.cihar.com/codeconv/CodeConv_CZ-2.7-setup.exe">Czech
+installer (1.1&nbsp;MiB)</a></li>
+</ul>
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+

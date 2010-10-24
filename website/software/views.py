@@ -91,6 +91,9 @@ PAGES = {
     'photo-uploader': {
         'title': 'Photo uploader',
         'flattr': '76195/Photo-uploader',
+    },
+    'codeconv': {
+        'title': 'CodeConv',
     }
 }
 
