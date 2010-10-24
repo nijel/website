@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-10-24 15:07+0200\n"
-"PO-Revision-Date: 2010-10-24 15:08+0200\n"
+"PO-Revision-Date: 2010-10-24 15:26+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -504,6 +504,9 @@ msgid ""
 "Debian packaging guide in Czech, published on <a href=\"http://www.abclinuxu."
 "cz/serialy/balicky-pro-debian\">AbcLinuxu.cz</a>.\n"
 msgstr ""
+"\n"
+"Návod na vytváření balíčků pro Debian, vydaný na <a href=\"http://www."
+"abclinuxu.cz/serialy/balicky-pro-debian\">AbcLinuxu.cz</a>.\n"
 
 #: html/publications/index.html:34
 msgid ""
@@ -511,6 +514,9 @@ msgid ""
 "phpMyAdmin guide in Czech, published on <a href=\"http://www.linuxsoft.cz/"
 "article_list.php?id_kategory=215\">Linuxsoft.cz</a>.\n"
 msgstr ""
+"\n"
+"Návod na používání phpMyAdmina, vydaný na <a href=\"http://www.linuxsoft.cz/"
+"article_list.php?id_kategory=215\">Linuxsoft.cz</a>.\n"
 
 #: html/publications/index.html:53
 msgid ""
@@ -518,6 +524,9 @@ msgid ""
 "Various guides in Czech, published on <a href=\"http://www.linuxsoft.cz/"
 "user_page.php?user_id=477&amp;part=article\">Linuxsoft.cz</a>.\n"
 msgstr ""
+"\n"
+"Různé další návody, vydané na <a href=\"http://www.linuxsoft.cz/user_page."
+"php?user_id=477&amp;part=article\">Linuxsoft.cz</a>.\n"
 
 #: html/publications/index.html:64 html/publications/misc/index.html:6
 msgid "Various publications"
@@ -532,10 +541,12 @@ msgid ""
 "\n"
 "You can find other things I have published on follwing places:\n"
 msgstr ""
+"\n"
+"Další mnou napsané texty můžete nalézt na následujících místech:\n"
 
 #: html/publications/index.html:80
 msgid "Talks and presentations I took"
-msgstr ""
+msgstr "Přednášky které jsem vedl"
 
 #: html/publications/index.html:81
 msgid "My weblog"
@@ -543,7 +554,7 @@ msgstr "Můj blog"
 
 #: html/publications/index.html:82
 msgid "Czech weblog (no longer updated)"
-msgstr ""
+msgstr "Český blog (už nepoužívaný)"
 
 #: html/publications/index.html:83
 msgid "Czech phpMyAdmin website"
@@ -737,7 +748,7 @@ msgstr "Generátor playlistu"
 
 #: html/software/diva.html:20
 msgid "MP3 uploader and recompressor"
-msgstr ""
+msgstr "Nahrávač MP3 s možností změny komprese"
 
 #: html/software/donate.html:2
 msgid "Support this project"
@@ -810,11 +821,11 @@ msgstr ""
 
 #: html/software/hotsanic.html:20
 msgid "Hard disk temperature monitoring"
-msgstr ""
+msgstr "Monitorování teploty disku"
 
 #: html/software/hotsanic.html:21
 msgid "Outside temperature monitoring using Papouch sensor"
-msgstr ""
+msgstr "Monitorování venkovní teploty pomocí čidla Papouch"
 
 #: html/software/imap-utils.html:10
 msgid ""
@@ -998,7 +1009,6 @@ msgid "English-Czech dictionary for StarDict"
 msgstr "Anglicko-Český slovník pro StarDict"
 
 #: html/software/slovnik.html:21
-#, fuzzy
 msgid ""
 "\n"
 "These are snapshots of <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
@@ -1008,17 +1018,21 @@ msgid ""
 "To see how it looks like in StarDict, you can look at <a\n"
 "href=\"stardict-1.png\">screenshot</a>.\n"
 msgstr ""
-"Jsou zde snapshoty %sGNU/FDL Anglicko-Českého slovníku%s ve formátu pro "
-"%sStarDict%s. Pokud chcete vidět, jak slovník vypadá po instalaci, můžete se "
-"podívat na %sobrázek%s."
+"\n"
+"Jsou zde snapshoty <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
+"Českého slovníku</a> ve formátu pro <a href=\"http://stardict.sourceforge."
+"net/\">StarDict</a>. Pokud chcete vidět, jak slovník vypadá po instalaci, "
+"můžete se podívat na <a href=\"stardict-1.png\">obrázek</a>.\n"
 
 #: html/software/slovnik.html:29
-#, fuzzy
 msgid ""
 "\n"
 "You can add translation online on dictionary site - <a\n"
 "href=\"http://slovnik.zcu.cz\">http://slovnik.zcu.cz</a>.\n"
-msgstr "Překlady můžete upravovat online na stránkách slovníku - %s."
+msgstr ""
+"\n"
+"Překlady můžete upravovat online na stránkách slovníku - <a\n"
+"href=\"http://slovnik.zcu.cz\">http://slovnik.zcu.cz</a>.\n"
 
 #: html/software/slovnik.html:35
 msgid "German-Czech dictionary for StarDict"
@@ -1376,16 +1390,14 @@ msgstr ""
 "částí.\n"
 
 #: software/views.py:10
-#, fuzzy
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
 "use to control your phone. It is written in C and built on top of libGammu."
 msgstr ""
-"\n"
-"Gammu je název projektu a také utilita pro příkazovou řádku,\n"
-"kterou můžete ovládat váš telefon. Je napsaná v C a používá knihovnu\n"
-"<a href=\"/libgammu\">libGammu</a>.\n"
+"Program pro správu mobilního telefonu a vytvoření SMS brány. Gammu je název "
+"projektu a také utilita pro příkazovou řádku, kterou můžete ovládat váš "
+"telefon. Je napsaná v C a používá knihovnu libGammu."
 
 #: software/views.py:19
 msgid ""
