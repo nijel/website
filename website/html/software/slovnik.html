@@ -1,37 +1,38 @@
 {% extends "base.html" %}
 {% load vcslinks %}
 {% load blogposts %}
+{% load i18n %}
 
 {% block content %}
-<h2>About</h2>
+<h2>{% trans "About" %}</h2>
   <p>
 As I like <a href="http://stardict.sourceforge.net/">StarDict</a> much, I decided to hack scripts that will convert some useful dictionaries to it's format.  </p>
 
 {% blogposts "stardict" "Recent blog posts about StarDict" %}
 
-<h2>English-Czech dictionary for StarDict</h2>
+<h2>{% trans "English-Czech dictionary for StarDict" %}</h2>
   <p>
 These are snapshots of <a href="http://slovnik.zcu.cz/">GNU/FDL Anglicko-Český slovník</a> in <a href="http://stardict.sourceforge.net/">StarDict</a> format. To see how it looks like in StarDict, you can look at <a href="stardict-1.png">screenshot</a>.  </p>
 <p>
 You can add translation online on dictionary site - <a href="http://slovnik.zcu.cz">http://slovnik.zcu.cz</a>.</p>
 
-<h2>German-Czech dictionary for StarDict</h2>
+<h2>{% trans "German-Czech dictionary for StarDict" %}</h2>
   <p>
 These are snapshots of <a href="http://slovnik.hrach.eu/">Česko-německý GNU/FDL slovník</a> in <a href="http://stardict.sourceforge.net/">StarDict</a> format. To see how it looks like in StarDict, you can look at <a href="stardict-1.png">screenshot</a>.  </p>
 <p>
 You can add translation online on dictionary site - <a href="http://slovnik.hrach.eu">http://slovnik.hrach.eu</a>.</p>
 
-<h2>Czech foreign words dictionary for StarDict</h2>
+<h2>{% trans "Czech foreign words dictionary for StarDict" %}</h2>
   <p>
 These are snapshots of <a href="http://slovnik-cizich-slov.abz.cz/">ABZ.cz: slovník cizích slov</a> in <a href="http://stardict.sourceforge.net/">StarDict</a> format.  </p>
 <p>
 You can add translation online on dictionary site - <a href="http://slovnik-cizich-slov.abz.cz/">http://slovnik-cizich-slov.abz.cz/</a>.</p>
 
-<h2>Dicts.info dictionaries</h2>
+<h2>{% trans "Dicts.info dictionaries" %}</h2>
 <p>
 <a href="http://dicts.info/">Dicts.info</a> website provide variety of dictionaries. You can download them there, but they prohibit further distribution, so I can not provide prevuilt dictionaries here. However you can download conversion tool bellow and use it to do conversion yourself.</p>
 
-<h2>Installation</h2>
+<h2>{% trans "Installation" %}</h2>
 <p>
 You can download builds from <a href="http://dl.cihar.com/slovnik/">download server</a>.
 Content of files can be verified against <a href="http://dl.cihar.com/slovnik/md5.sums">MD5 checksums</a>.

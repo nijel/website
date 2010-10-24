@@ -1,9 +1,10 @@
 {% extends "base.html" %}
 {% load vcslinks %}
 {% load blogposts %}
+{% load i18n %}
 
 {% block content %}
-<h2>About</h2>
+<h2>{% trans "About" %}</h2>
 <p>
 Simple todo application using PHP and MySQL. It does not provide user
 authentication, only simple task sorting into categories and personal/work
@@ -28,14 +29,14 @@ that fits my needs, look at features:
 
 {% blogposts "ukolovnik" "Recent blog posts about Ukolovnik" %}
 
-<h2>Requirements</h2>
+<h2>{% trans "Requirements" %}</h2>
 
 <p>
 You need PHP and MySQL, any recent version should be okay.</p>
-<h2>Demo and screenshots</h2>
+<h2>{% trans "Demo and screenshots" %}</h2>
 <p>
 You can try <a href="http://ukolovnik.cihar.com/">testing installation</a> (login with demo:demo) or view some <a href="screenshots">screenshots</a> showing this application.</p>
-<h2>Download</h2>
+<h2>{% trans "Download" %}</h2>
 
 <p>
 You can download current version 1.3:

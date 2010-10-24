@@ -1,8 +1,9 @@
 {% extends "base.html" %}
+{% load i18n %}
 
 {% block content %}
 
-<h2>About</h2>
+<h2>{% trans "About" %}</h2>
 <p>
 Program for charset conversion on Windows- CodeConv. Although this program is not maintained anymore, many people still find it useful as it has some advantages compared to others:</p>
 <ul>
@@ -18,7 +19,7 @@ Program for charset conversion on Windows- CodeConv. Although this program is no
     <li>Support for removing accents</li>
 </ul>
 
-<h2>Sources</h2>
+<h2>{% trans "Sources" %}</h2>
 
 <p>
 As I do not use Windows anymore, this program looks for new maintainer. There is still quite larger user base and with some improvements, it can be definitely increased.</p>
@@ -27,7 +28,7 @@ For compiling sources you will need some more Delphi components, these
 written by me are available <a href="http://dl.cihar.com/codeconv/source">here on one place</a>.</p>
 
 
-<h2>Download</h2>
+<h2>{% trans "Download" %}</h2>
 
 <p>The latest version 2.7 is available in following variants:</p>
 

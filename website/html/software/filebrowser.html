@@ -1,14 +1,15 @@
 {% extends "base.html" %}
+{% load i18n %}
 
 {% block content %}
 
-<h2>About</h2>
+<h2>{% trans "About" %}</h2>
 <p>
 This is just simple PHP script to display nicely listing of folder, optionally
 showing descriptions and MD5 sums of files.
 </p>
 
-<h2>Download</h2>
+<h2>{% trans "Download" %}</h2>
 
 <ul>
 <li><a href="http://dl.cihar.com/filebrowser/filebrowser.tar.bz2">Bzipped

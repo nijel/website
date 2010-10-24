@@ -1,10 +1,11 @@
 {% extends "base.html" %}
 {% load vcslinks %}
 {% load blogposts %}
+{% load i18n %}
 
 {% block content %}
 
-<h2>About</h2>
+<h2>{% trans "About" %}</h2>
 <p>
 Set of simple utilities for managing IMAP emails.</p>
 <dl>
@@ -26,7 +27,7 @@ Set of simple utilities for managing IMAP emails.</p>
 
 {% blogposts "imap" "Recent blog posts about IMAP utils" %}
 
-<h2>Download</h2>
+<h2>{% trans "Download" %}</h2>
 
 <ul>
 <li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.tar.bz2">Sources tarball, bzip2 compressed (11&nbsp;KiB)</a></li>

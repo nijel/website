@@ -1,8 +1,9 @@
 {% extends "base.html" %}
+{% load i18n %}
 
 {% block content %}
 
-<h2>About</h2>
+<h2>{% trans "About" %}</h2>
 
 <p>
 I've used HotSaNIC for monitoring my server/router in CZFree network and
@@ -11,7 +12,7 @@ These are quite old and not maintained,
 but you can still find them useful.
 </p>
 
-<h2>Download</h2>
+<h2>{% trans "Download" %}</h2>
 
 <ul>
 <li><a href="http://dl.cihar.com/hotsanic/hotsanic-hddtemp.tar.bz2">Hard disk temperature monitoring</a></li>

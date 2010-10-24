@@ -1,14 +1,15 @@
 {% extends "base.html" %}
 {% load vcslinks %}
+{% load i18n %}
 
 {% block content %}
-<h2>About</h2>
+<h2>{% trans "About" %}</h2>
 <p>
 This is simple daemon which periodically opens files (defined in /etc/polld).
 I use this for scanning partitions in card reader, which does not report card
 insertion/removal. With polld, they appear in 10 seconds after insertion and
 udev will then create appripriate device nodes.</p>
-<h2>Download</h2>
+<h2>{% trans "Download" %}</h2>
 <p>
 Debian users might want to check <a href="http://debian.cihar.com">APT repository</a>.
 </p>

@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load i18n %}
 
 {% block content %}
 
@@ -48,7 +49,7 @@
 <li><a href="/publications/linuxsoft/prechod-na-softwarovy-raid-1-snadno-a-rychle.html">Přechod na softwarový RAID 1 snadno a rychle</a></li>
 </ul>
 
-<h2>Various publications</h2>
+<h2>{% trans "Various publications" %}</h2>
 
 <ul>
 <li><a href="/publications/misc/debian-repository-howto-cs/">Jak na vlastní Debian repozitář</a></li>
@@ -56,7 +57,7 @@
 <li><a href="/publications/misc/mobilni-telefony/">Mobilní telefony v Linuxu</a></li>
 </ul>
 
-<h2>Others</h2>
+<h2>{% trans "Others" %}</h2>
 
 <p>
 You can find other things I have published on follwing places:
