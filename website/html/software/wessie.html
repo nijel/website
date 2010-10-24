@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% load vcslinks %}
+
+{% block content %}
+
+<h2>About</h2>
+
+<p>
+This is my attempt on CMS written in PHP using MySQL. It was never finalised,
+however it runs some sites, eg. <a href="/alcatel">site about Alcatel
+phones</a>.
+</p>
+
+{% svnlink "wessie" 4912 %}
+
+{% with "Wessie contribution" as subject %}
+{% include "software/contribute.html" %}
+{% endwith %}
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+

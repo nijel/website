@@ -96,6 +96,9 @@ PAGES = {
         'title': 'CodeConv',
     },
     'filebrowser': {},
+    'wessie': {
+        'title': 'Wessie',
+    },
 }
 
 def index(request):
