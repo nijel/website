@@ -1,5 +1,6 @@
 # -*- coding: UTF-8 -*-
 from django.conf.urls.defaults import *
+from django.utils.translation import ugettext as _
 
 from django.contrib import admin
 admin.autodiscover()
@@ -8,18 +9,18 @@ urlpatterns = patterns('',
     # Example:
     # (r'^website/', include('website.foo.urls')),
 
-    (r'^$', 'django.views.generic.simple.direct_to_template', {'template': 'index.html', 'extra_context': {'title': 'cihar.com'}}),
-    (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': 'License'}}),
-    (r'^search/$', 'django.views.generic.simple.direct_to_template', {'template': 'search.html', 'extra_context': {'title': 'Search'}}),
-    (r'^donate/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_page.html', 'extra_context': {'title': 'Donate'}}),
-    (r'^donate/thanks/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_thanks.html', 'extra_context': {'title': 'Thanks for donation'}}),
-    (r'^contact/$', 'django.views.generic.simple.direct_to_template', {'template': 'contact.html', 'extra_context': {'title': 'Contact'}}),
+    (r'^$', 'django.views.generic.simple.direct_to_template', {'template': 'index.html', 'extra_context': {'title': _('cihar.com')}}),
+    (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': _('License')}}),
+    (r'^search/$', 'django.views.generic.simple.direct_to_template', {'template': 'search.html', 'extra_context': {'title': _('Search')}}),
+    (r'^donate/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_page.html', 'extra_context': {'title': _('Donate')}}),
+    (r'^donate/thanks/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_thanks.html', 'extra_context': {'title': _('Thanks for donation')}}),
+    (r'^contact/$', 'django.views.generic.simple.direct_to_template', {'template': 'contact.html', 'extra_context': {'title': _('Contact')}}),
 
     (r'^software/$', 'software.views.index'),
 
     (r'^software/(?P<software>[a-z_-]*)/$', 'software.views.page'),
 
-    (r'^publications/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/index.html', 'extra_context': {'title': 'Publications'}}),
+    (r'^publications/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/index.html', 'extra_context': {'title': _('Publications')}}),
     (r'^publications/debian/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/debian/index.html', 'extra_context': {'title': u'Balíčky pro Debian'}}),
     (r'^publications/debian/01-uvod.html$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/debian/01-uvod.html', 'extra_context': {'title': u'Balíčky pro Debian - 1. Úvod'}}),
     (r'^publications/debian/02-control.html$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/debian/02-control.html', 'extra_context': {'title': u'Balíčky pro Debian - 2. Popisy balíčků'}}),
