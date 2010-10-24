@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 15:03+0200\n"
-"PO-Revision-Date: 2010-10-24 15:02+0200\n"
+"POT-Creation-Date: 2010-10-24 15:07+0200\n"
+"PO-Revision-Date: 2010-10-24 15:08+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -51,15 +51,20 @@ msgstr "Publikace"
 msgid "Various articles"
 msgstr "Různé články"
 
-#: urls.py:57
+#: urls.py:52 html/publications/index.html:67
+#: html/publications/misc/debian-repository-howto.html:6
+msgid "Debian repository howto"
+msgstr "Návod na repository pro Debian"
+
+#: urls.py:56
 msgid "Talks"
 msgstr "Přednášky"
 
-#: urls.py:58
+#: urls.py:57
 msgid "Talks 2006"
 msgstr "Přednášky 2006"
 
-#: urls.py:59
+#: urls.py:58
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
 
@@ -518,37 +523,84 @@ msgstr ""
 msgid "Various publications"
 msgstr "Různé publikace"
 
-#: html/publications/index.html:72
+#: html/publications/index.html:71
 msgid "Others"
 msgstr "Další"
 
-#: html/publications/index.html:75
+#: html/publications/index.html:74
 msgid ""
 "\n"
 "You can find other things I have published on follwing places:\n"
 msgstr ""
 
-#: html/publications/index.html:81
+#: html/publications/index.html:80
 msgid "Talks and presentations I took"
 msgstr ""
 
-#: html/publications/index.html:82
-#, fuzzy
+#: html/publications/index.html:81
 msgid "My weblog"
-msgstr "Nijelův blog"
+msgstr "Můj blog"
 
-#: html/publications/index.html:83
+#: html/publications/index.html:82
 msgid "Czech weblog (no longer updated)"
 msgstr ""
 
-#: html/publications/index.html:84
-#, fuzzy
+#: html/publications/index.html:83
 msgid "Czech phpMyAdmin website"
-msgstr "Ukázky phpMyAdmina"
+msgstr "České stránky phpMyAdminovi"
 
-#: html/publications/misc/debian-repository-howto.html:6
-msgid "Debian repository howto"
-msgstr "Návod na repository pro Debian"
+#: html/publications/misc/debian-repository-howto.html:8
+msgid ""
+"Structure of repository is simmilar to official repositories - packages are "
+"stored  in pool, package lists in dists. So here is apt-ftparchive "
+"configuration for my setup:"
+msgstr ""
+"Strukturu jsem zvolil podobnou jako mají oficiální repository - balíčky jsou "
+"v adresáři pool, seznamy pro jednotlivé distribuce v dist. Tomu odpovídá "
+"konfigurace apt-ftparchive:"
+
+#: html/publications/misc/debian-repository-howto.html:38
+msgid ""
+"Using this configuration file, we can generate package lists and content "
+"lists (for searching using apt-file):"
+msgstr ""
+"Teď již můžeme vygenerovat seznamy balíčků a jejich obsahy (pro vyhledávání "
+"pomocí apt-file):"
+
+#: html/publications/misc/debian-repository-howto.html:46
+msgid ""
+"I want my archive to be signed, so it is necessary to create Release file "
+"(it's also useful when somebody wants to use pinning). With help of apt-"
+"ftparchive, it's also an easy task. First we need to specify information "
+"about repository into configuration file:"
+msgstr ""
+"Protože archív chci mít podepsaný, tak nezbývá než ještě vytvořit soubor "
+"Release, který budeme podepisovat. K tomu nám opět pomůže apt-ftparchive. Je "
+"vhodné do tohoto souboru uvést některé informace o tom co distribuujeme, "
+"takže je zadáme do konfiguračního souboru:"
+
+#: html/publications/misc/debian-repository-howto.html:57
+msgid ""
+"Now we can generate Release, content of this file is printed by issuing:"
+msgstr ""
+"A pak již jen vygenerovat Release, obsah tohoto souboru získáme pomocí "
+"příkazu:"
+
+#: html/publications/misc/debian-repository-howto.html:64
+msgid ""
+"Final step is to sign this file using GnuPG, so that users of <a href="
+"\"http://www.enyo.de/fw/software/apt-secure/\">APT 0.6</a> and newer can "
+"verify origin of packages:"
+msgstr ""
+"Záverečným krokem je podepsat tento soubor, aby si uživatelé <a href="
+"\"http://www.enyo.de/fw/software/apt-secure/\">APT 0.6</a> a novějšího mohli "
+"ověřit původ balíčků:"
+
+#: html/publications/misc/debian-repository-howto.html:72
+msgid "The repository itself is <a href=\"http://debian.cihar.com\">here</a>."
+msgstr ""
+"Toť vše :-). Výsledek naleznete na <a href=\"http://debian.cihar.com"
+"\">debian.cihar.com</a>"
 
 #: html/software/codeconv.html:6 html/software/diva.html:6
 #: html/software/filebrowser.html:6 html/software/hotsanic.html:6

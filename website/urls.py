@@ -49,8 +49,7 @@ urlpatterns = patterns('',
     (r'^publications/linuxsoft/prechod-na-softwarovy-raid-1-snadno-a-rychle.html$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/linuxsoft/prechod-na-softwarovy-raid-1-snadno-a-rychle.html', 'extra_context': {'title': u'Přechod na softwarový RAID 1 snadno a rychle'}}),
 
     (r'^publications/misc/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/index.html', 'extra_context': {'title': ugettext_lazy('Various articles')}}),
-    (r'^publications/misc/debian-repository-howto-cs/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/debian-repository-howto-cs.html', 'extra_context': {'title': u'Jak na vlastní Debian repozitář'}}),
-    (r'^publications/misc/debian-repository-howto/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/debian-repository-howto.html', 'extra_context': {'title': u'Debian repository howto'}}),
+    (r'^publications/misc/debian-repository-howto/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/debian-repository-howto.html', 'extra_context': {'title': ugettext_lazy('Debian repository howto')}}),
     (r'^publications/misc/mobilni-telefony/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/mobilni-telefony.html', 'extra_context': {'title': u'Mobilní telefony v Linuxu'}}),
 
 

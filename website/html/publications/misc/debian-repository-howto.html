@@ -5,9 +5,7 @@
 
 <h2>{% trans "Debian repository howto" %}</h2>
 
-<p>Česká verze je <a href="/publications/misc/debian-repository-howto-cs/">zde</a>.</p>
-
-<p>Structure of repository is simmilar to official repositories - packages are stored  in pool, package lists in dists. So here is apt-ftparchive configuration for my setup:</p>
+<p>{% blocktrans %}Structure of repository is simmilar to official repositories - packages are stored  in pool, package lists in dists. So here is apt-ftparchive configuration for my setup:{% endblocktrans %}</p>
 
 <pre>
 Dir {
@@ -37,7 +35,7 @@ Tree "dists/unstable" {
 </pre>
 
 <p>
-Using this configuration file, we can generate package lists and content lists (for searching using apt-file):
+{% blocktrans %}Using this configuration file, we can generate package lists and content lists (for searching using apt-file):{% endblocktrans %}
 </p>
 
 <pre>
@@ -45,7 +43,7 @@ apt-ftparchive generate configuration_file
 </pre>
 
 <p>
-I want my archive to be signed, so it is necessary to create Release file (it's also useful when somebody wants to use pinning). With help of apt-ftparchive, it's also an easy task. First we need to specify information about repository into configuration file:</p>
+{% blocktrans %}I want my archive to be signed, so it is necessary to create Release file (it's also useful when somebody wants to use pinning). With help of apt-ftparchive, it's also an easy task. First we need to specify information about repository into configuration file:{% endblocktrans %}</p>
 
 <pre>
 APT::FTPArchive::Release::Codename "sid";
@@ -56,14 +54,14 @@ APT::FTPArchive::Release::Architectures "i386 all";
 APT::FTPArchive::Release::Suite "unstable";
 </pre>
 
-<p>Now we can generate Release, content of this file is printed by issuing:</p>
+<p>{% blocktrans %}Now we can generate Release, content of this file is printed by issuing:{% endblocktrans %}</p>
 
 <pre>
 apt-ftparchive -c configuration_for_release release /home/debbuild/packages/dists/unstable 
 </pre>
 
 <p>
-Final step is to sign this file using GnuPG, so that users of <a href="http://www.enyo.de/fw/software/apt-secure/">APT 0.6</a> and newer can verify origin of packages:
+{% blocktrans %}Final step is to sign this file using GnuPG, so that users of <a href="http://www.enyo.de/fw/software/apt-secure/">APT 0.6</a> and newer can verify origin of packages:{% endblocktrans %}
 
 </p>
 
@@ -71,6 +69,6 @@ Final step is to sign this file using GnuPG, so that users of <a href="http://ww
 gpg --output Release.gpg -ba Release
 </pre>
 
-<p>The repository itself is <a href="http://debian.cihar.com">here</a>.</p>
+<p>{% blocktrans %}The repository itself is <a href="http://debian.cihar.com">here</a>.{% endblocktrans %}</p>
 
 {% endblock %}

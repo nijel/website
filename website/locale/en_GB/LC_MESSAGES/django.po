@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 15:03+0200\n"
+"POT-Creation-Date: 2010-10-24 15:07+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -49,15 +49,20 @@ msgstr ""
 msgid "Various articles"
 msgstr ""
 
-#: urls.py:57
+#: urls.py:52 html/publications/index.html:67
+#: html/publications/misc/debian-repository-howto.html:6
+msgid "Debian repository howto"
+msgstr ""
+
+#: urls.py:56
 msgid "Talks"
 msgstr ""
 
-#: urls.py:58
+#: urls.py:57
 msgid "Talks 2006"
 msgstr ""
 
-#: urls.py:59
+#: urls.py:58
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr ""
 
@@ -443,34 +448,67 @@ msgstr ""
 msgid "Various publications"
 msgstr ""
 
-#: html/publications/index.html:72
+#: html/publications/index.html:71
 msgid "Others"
 msgstr ""
 
-#: html/publications/index.html:75
+#: html/publications/index.html:74
 msgid ""
 "\n"
 "You can find other things I have published on follwing places:\n"
 msgstr ""
 
-#: html/publications/index.html:81
+#: html/publications/index.html:80
 msgid "Talks and presentations I took"
 msgstr ""
 
-#: html/publications/index.html:82
+#: html/publications/index.html:81
 msgid "My weblog"
 msgstr ""
 
-#: html/publications/index.html:83
+#: html/publications/index.html:82
 msgid "Czech weblog (no longer updated)"
 msgstr ""
 
-#: html/publications/index.html:84
+#: html/publications/index.html:83
 msgid "Czech phpMyAdmin website"
 msgstr ""
 
-#: html/publications/misc/debian-repository-howto.html:6
-msgid "Debian repository howto"
+#: html/publications/misc/debian-repository-howto.html:8
+msgid ""
+"Structure of repository is simmilar to official repositories - packages are "
+"stored  in pool, package lists in dists. So here is apt-ftparchive "
+"configuration for my setup:"
+msgstr ""
+
+#: html/publications/misc/debian-repository-howto.html:38
+msgid ""
+"Using this configuration file, we can generate package lists and content "
+"lists (for searching using apt-file):"
+msgstr ""
+
+#: html/publications/misc/debian-repository-howto.html:46
+msgid ""
+"I want my archive to be signed, so it is necessary to create Release file "
+"(it's also useful when somebody wants to use pinning). With help of apt-"
+"ftparchive, it's also an easy task. First we need to specify information "
+"about repository into configuration file:"
+msgstr ""
+
+#: html/publications/misc/debian-repository-howto.html:57
+msgid ""
+"Now we can generate Release, content of this file is printed by issuing:"
+msgstr ""
+
+#: html/publications/misc/debian-repository-howto.html:64
+msgid ""
+"Final step is to sign this file using GnuPG, so that users of <a href="
+"\"http://www.enyo.de/fw/software/apt-secure/\">APT 0.6</a> and newer can "
+"verify origin of packages:"
+msgstr ""
+
+#: html/publications/misc/debian-repository-howto.html:72
+msgid "The repository itself is <a href=\"http://debian.cihar.com\">here</a>."
 msgstr ""
 
 #: html/software/codeconv.html:6 html/software/diva.html:6
