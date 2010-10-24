@@ -94,7 +94,8 @@ PAGES = {
     },
     'codeconv': {
         'title': 'CodeConv',
-    }
+    },
+    'filebrowser': {},
 }
 
 def index(request):
