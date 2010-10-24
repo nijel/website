@@ -6,17 +6,17 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: cihar.com web\n"
+"Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 14:24+0200\n"
-"PO-Revision-Date: 2010-10-24 14:23+0200\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
+"POT-Creation-Date: 2010-10-24 14:28+0200\n"
+"PO-Revision-Date: 2010-09-22 14:55+0200\n"
+"Last-Translator: Michal Čihař <michal@cihar.com>\n"
+"Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n>1 && n<5 ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
 #: urls.py:12
 msgid "cihar.com"
@@ -362,7 +362,7 @@ msgstr "Návod na repository pro Debian"
 #: html/software/polld.html:6 html/software/slovnik.html:7
 #: html/software/ukolovnik.html:7 html/software/wessie.html:7
 msgid "About"
-msgstr "Informace"
+msgstr "O programu"
 
 #: html/software/codeconv.html:8
 msgid ""
@@ -412,7 +412,7 @@ msgstr "Podpora pro odstranění háčků a čárek"
 #: html/software/codeconv.html:28 html/software/gitlink.html:2
 #: html/software/svnlink.html:2
 msgid "Sources"
-msgstr "Zdrojový kód"
+msgstr "Zdrojové kódy"
 
 #: html/software/codeconv.html:31
 msgid ""
@@ -702,9 +702,8 @@ msgid "Recent blog posts about StarDict"
 msgstr ""
 
 #: html/software/slovnik.html:19
-#, fuzzy
 msgid "English-Czech dictionary for StarDict"
-msgstr "Slovníky pro StarDict"
+msgstr "Anglicko-Český slovník pro StarDict"
 
 #: html/software/slovnik.html:21
 msgid ""
@@ -725,9 +724,8 @@ msgid ""
 msgstr ""
 
 #: html/software/slovnik.html:35
-#, fuzzy
 msgid "German-Czech dictionary for StarDict"
-msgstr "Slovníky pro StarDict"
+msgstr "Německo-Český slovník pro StarDict"
 
 #: html/software/slovnik.html:37
 msgid ""
@@ -747,9 +745,8 @@ msgid ""
 msgstr ""
 
 #: html/software/slovnik.html:51
-#, fuzzy
 msgid "Czech foreign words dictionary for StarDict"
-msgstr "Slovníky pro StarDict"
+msgstr "Český slovník cizích slov pro StarDict"
 
 #: html/software/slovnik.html:53
 msgid ""
@@ -799,49 +796,40 @@ msgid ""
 msgstr ""
 
 #: html/software/slovnik.html:86
-#, fuzzy
 msgid "English-Czech dictionary"
-msgstr "Slovníky pro StarDict"
+msgstr "Anglicko-Český slovník"
 
 #: html/software/slovnik.html:88
-#, fuzzy
 msgid "English-Czech dictionary without accents"
-msgstr "Slovníky pro StarDict"
+msgstr "Anglicko-Český slovník bez diakritiky"
 
 #: html/software/slovnik.html:89
-#, fuzzy
 msgid "English-Czech dictionary without accents and tags"
-msgstr "Slovníky pro StarDict"
+msgstr "Anglicko-Český slovník bez diakritiky a tagů"
 
 #: html/software/slovnik.html:90
-#, fuzzy
 msgid "English-Czech dictionary without tags"
-msgstr "Slovníky pro StarDict"
+msgstr "Anglicko-Český slovník bez tagů"
 
 #: html/software/slovnik.html:92
-#, fuzzy
 msgid "German-Czech dictionary"
-msgstr "Slovníky pro StarDict"
+msgstr "Německo-Český slovník"
 
 #: html/software/slovnik.html:93
-#, fuzzy
 msgid "German-Czech dictionary without accents"
-msgstr "Slovníky pro StarDict"
+msgstr "Německo-Český slovník bez diakritiky"
 
 #: html/software/slovnik.html:94
-#, fuzzy
 msgid "German-Czech dictionary without accents and tags"
-msgstr "Slovníky pro StarDict"
+msgstr "Německo-Český slovník bez diakritiky a tagů"
 
 #: html/software/slovnik.html:95
-#, fuzzy
 msgid "German-Czech dictionary without tags"
-msgstr "Slovníky pro StarDict"
+msgstr "Německo-Český slovník bez tagů"
 
 #: html/software/slovnik.html:97
-#, fuzzy
 msgid "Czech foreign words dictionary"
-msgstr "Slovníky pro StarDict"
+msgstr "Český slovník cizích slov"
 
 #: html/software/slovnik.html:101
 msgid ""
@@ -935,9 +923,8 @@ msgid ""
 msgstr ""
 
 #: html/software/ukolovnik.html:43
-#, fuzzy
 msgid "Demo and screenshots"
-msgstr "Všechny obrázky"
+msgstr "Ukázka a obrázky"
 
 #: html/software/ukolovnik.html:45
 msgid ""
@@ -972,14 +959,12 @@ msgid "Summary"
 msgstr "Shrnutí"
 
 #: html/talks/linuxalt-2006.html:10
-#, fuzzy
 msgid "Documents"
-msgstr "Dokumentace"
+msgstr "Dokumenty"
 
 #: html/talks/linuxalt-2006.html:15
-#, fuzzy
 msgid "Presentations"
-msgstr "Dokumentace"
+msgstr "Prezentace"
 
 #: html/talks/linuxalt-2006.html:21
 msgid "Videos"
