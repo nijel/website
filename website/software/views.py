@@ -77,6 +77,11 @@ PROGRAMS = [
         'url': '/software/diva/',
         'description': 'Shell scripts for managing Diva MP3 player.',
     },
+    {
+        'name': 'HotSaNIC modules',
+        'url': '/software/hotsanic/',
+        'description': 'Simple monitoring modules gor HotSaNIC',
+    },
 ]
 
 PAGES = {
@@ -106,6 +111,9 @@ PAGES = {
     },
     'diva': {
         'title': 'Diva',
+    },
+    'hotsanic': {
+        'title': 'HotSaNIC modules',
     },
 }
 
