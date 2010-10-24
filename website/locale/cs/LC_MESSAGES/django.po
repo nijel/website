@@ -64,19 +64,19 @@ msgstr ""
 
 #: html/contact.html:5
 msgid "Email"
-msgstr ""
+msgstr "Email"
 
 #: html/contact.html:12
 msgid "Jabber"
-msgstr ""
+msgstr "Jabber"
 
 #: html/contact.html:18
 msgid "Snail mail"
-msgstr ""
+msgstr "Klasická pošta"
 
 #: html/donate_page.html:12
 msgid "Amazon"
-msgstr ""
+msgstr "Amazon"
 
 #: html/donate_page.html:18
 msgid "Micropayments"
@@ -84,7 +84,7 @@ msgstr "Mikroplatby"
 
 #: html/donate_page.html:22
 msgid "PayPal"
-msgstr ""
+msgstr "PayPal"
 
 #: html/donate_page.html:37
 msgid "Wire transfer"
@@ -154,7 +154,7 @@ msgstr ""
 
 #: html/index.html:41
 msgid "phpMyAdmin"
-msgstr ""
+msgstr "phpMyAdmin"
 
 #: html/index.html:51
 msgid "Ukolovnik"
@@ -189,7 +189,7 @@ msgstr "Další nástroje"
 
 #: html/publications/misc/debian-repository-howto.html:6
 msgid "Debian repository howto"
-msgstr ""
+msgstr "Návod na repository pro Debian"
 
 #: html/software/codeconv.html:6 html/software/diva.html:6
 #: html/software/filebrowser.html:6 html/software/hotsanic.html:6
@@ -223,11 +223,11 @@ msgstr "Podporované telefony"
 
 #: html/software/photo-uploader.html:29 html/software/ukolovnik.html:32
 msgid "Requirements"
-msgstr ""
+msgstr "Požadavky"
 
 #: html/software/photo-uploader.html:33
 msgid "Usage"
-msgstr ""
+msgstr "Použití"
 
 #: html/software/slovnik.html:13
 #, fuzzy
@@ -246,11 +246,11 @@ msgstr "Slovníky pro StarDict"
 
 #: html/software/slovnik.html:31
 msgid "Dicts.info dictionaries"
-msgstr ""
+msgstr "Slovníky z Dicts.info"
 
 #: html/software/slovnik.html:35
 msgid "Installation"
-msgstr ""
+msgstr "Instalace"
 
 #: html/software/ukolovnik.html:36
 #, fuzzy
@@ -263,7 +263,7 @@ msgstr ""
 
 #: html/talks/linuxalt-2006.html:7
 msgid "Summary"
-msgstr ""
+msgstr "Shrnutí"
 
 #: html/talks/linuxalt-2006.html:10
 #, fuzzy
@@ -277,11 +277,11 @@ msgstr "Dokumentace"
 
 #: html/talks/linuxalt-2006.html:21
 msgid "Videos"
-msgstr ""
+msgstr "Videa"
 
 #: html/talks/linuxalt-2006.html:29
 msgid "Related links"
-msgstr ""
+msgstr "Související odkazy"
 
 #: software/views.py:10
 msgid ""
