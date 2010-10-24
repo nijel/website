@@ -41,11 +41,11 @@ msgstr ""
 
 #: urls.py:17
 msgid "Contact"
-msgstr ""
+msgstr "Kontakt"
 
 #: urls.py:23
 msgid "Publications"
-msgstr ""
+msgstr "Publikace"
 
 #: ext/blog/fccv/models.py:20
 msgid ""
@@ -368,7 +368,7 @@ msgstr "Přispějte na Gammu"
 
 #: ext/wammu/html/donate.html:13
 msgid "Micropayments"
-msgstr ""
+msgstr "Mikroplatby"
 
 #: ext/wammu/html/donate.html:16
 msgid ""
@@ -3754,7 +3754,7 @@ msgid ""
 "Simple todo application using PHP and MySQL. It does not provide user "
 "authentication, only simple task sorting into categories and personal/work "
 "issues. It automatically detects links and formats text of entries."
-msgstr ""
+msgstr "Jednoduchý správce úkolů napsaný v PHP a používající MySQL. Neumí přihlašování uživatelů, jen rozdělení úkolů do kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou detekovány odkazy."
 
 #: software/views.py:39
 msgid ""
@@ -3772,23 +3772,23 @@ msgstr ""
 
 #: software/views.py:49
 msgid "Simple IMAP utilities written in Python."
-msgstr ""
+msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
 #: software/views.py:54
 msgid "Simple application to upload photos to minilab."
-msgstr ""
+msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
 #: software/views.py:59
 msgid "Charset conversion program for Windows."
-msgstr ""
+msgstr "Program pro převod kódování češtiny ve Windows."
 
 #: software/views.py:64
 msgid "Tool for displaying directory listing in PHP pages."
-msgstr ""
+msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
 #: software/views.py:69
 msgid "Simple polling daemon."
-msgstr ""
+msgstr "Jednoduchý čtecí démon."
 
 #: software/views.py:74
 msgid "Web site system written in PHP."
@@ -3800,7 +3800,7 @@ msgstr ""
 
 #: software/views.py:82 software/views.py:117
 msgid "HotSaNIC modules"
-msgstr ""
+msgstr "Moduly pro HotSaNIC"
 
 #: software/views.py:84
 msgid "Simple monitoring modules gor HotSaNIC"
@@ -3808,11 +3808,11 @@ msgstr ""
 
 #: software/views.py:91
 msgid "Ukolovnik todo manager"
-msgstr ""
+msgstr "Správce úkolů Ukolovnik"
 
 #: software/views.py:95
 msgid "Dictionaries for StarDict"
-msgstr ""
+msgstr "Slovníky pro StarDict"
 
 #: software/views.py:124
 msgid "Software"
