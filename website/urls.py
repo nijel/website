@@ -1,6 +1,6 @@
 # -*- coding: UTF-8 -*-
 from django.conf.urls.defaults import *
-from django.utils.translation import ugettext as _
+from django.utils.translation import ugettext as _, ugettext_lazy
 
 from django.contrib import admin
 admin.autodiscover()
@@ -9,18 +9,18 @@ urlpatterns = patterns('',
     # Example:
     # (r'^website/', include('website.foo.urls')),
 
-    (r'^$', 'django.views.generic.simple.direct_to_template', {'template': 'index.html', 'extra_context': {'title': _('cihar.com')}}),
-    (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': _('License')}}),
-    (r'^search/$', 'django.views.generic.simple.direct_to_template', {'template': 'search.html', 'extra_context': {'title': _('Search')}}),
-    (r'^donate/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_page.html', 'extra_context': {'title': _('Donate')}}),
-    (r'^donate/thanks/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_thanks.html', 'extra_context': {'title': _('Thanks for donation')}}),
-    (r'^contact/$', 'django.views.generic.simple.direct_to_template', {'template': 'contact.html', 'extra_context': {'title': _('Contact')}}),
+    (r'^$', 'django.views.generic.simple.direct_to_template', {'template': 'index.html', 'extra_context': {'title': ugettext_lazy('cihar.com')}}),
+    (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': ugettext_lazy('License')}}),
+    (r'^search/$', 'django.views.generic.simple.direct_to_template', {'template': 'search.html', 'extra_context': {'title': ugettext_lazy('Search')}}),
+    (r'^donate/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_page.html', 'extra_context': {'title': ugettext_lazy('Donate')}}),
+    (r'^donate/thanks/$', 'django.views.generic.simple.direct_to_template', {'template': 'donate_thanks.html', 'extra_context': {'title': ugettext_lazy('Thanks for donation')}}),
+    (r'^contact/$', 'django.views.generic.simple.direct_to_template', {'template': 'contact.html', 'extra_context': {'title': ugettext_lazy('Contact')}}),
 
     (r'^software/$', 'software.views.index'),
 
     (r'^software/(?P<software>[a-z_-]*)/$', 'software.views.page'),
 
-    (r'^publications/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/index.html', 'extra_context': {'title': _('Publications')}}),
+    (r'^publications/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/index.html', 'extra_context': {'title': ugettext_lazy('Publications')}}),
     (r'^publications/debian/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/debian/index.html', 'extra_context': {'title': u'Balíčky pro Debian'}}),
     (r'^publications/debian/01-uvod.html$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/debian/01-uvod.html', 'extra_context': {'title': u'Balíčky pro Debian - 1. Úvod'}}),
     (r'^publications/debian/02-control.html$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/debian/02-control.html', 'extra_context': {'title': u'Balíčky pro Debian - 2. Popisy balíčků'}}),
@@ -48,15 +48,15 @@ urlpatterns = patterns('',
     (r'^publications/linuxsoft/munin-monitorovani-serveru.html$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/linuxsoft/munin-monitorovani-serveru.html', 'extra_context': {'title': u'Munin - monitorování serverů'}}),
     (r'^publications/linuxsoft/prechod-na-softwarovy-raid-1-snadno-a-rychle.html$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/linuxsoft/prechod-na-softwarovy-raid-1-snadno-a-rychle.html', 'extra_context': {'title': u'Přechod na softwarový RAID 1 snadno a rychle'}}),
 
-    (r'^publications/misc/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/index.html', 'extra_context': {'title': u'Various articles'}}),
+    (r'^publications/misc/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/index.html', 'extra_context': {'title': ugettext_lazy('Various articles')}}),
     (r'^publications/misc/debian-repository-howto-cs/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/debian-repository-howto-cs.html', 'extra_context': {'title': u'Jak na vlastní Debian repozitář'}}),
     (r'^publications/misc/debian-repository-howto/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/debian-repository-howto.html', 'extra_context': {'title': u'Debian repository howto'}}),
     (r'^publications/misc/mobilni-telefony/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/mobilni-telefony.html', 'extra_context': {'title': u'Mobilní telefony v Linuxu'}}),
 
 
-    (r'^talks/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index.html', 'extra_context': {'title': u'Talks'}}),
-    (r'^talks/2006/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index-2006.html', 'extra_context': {'title': u'Talks 2006'}}),
-    (r'^talks/2006/linuxalt/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/linuxalt-2006.html', 'extra_context': {'title': u'Mobile phones in Linux - LinuxAlt 2006'}}),
+    (r'^talks/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index.html', 'extra_context': {'title': ugettext_lazy('Talks')}}),
+    (r'^talks/2006/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index-2006.html', 'extra_context': {'title': ugettext_lazy('Talks 2006')}}),
+    (r'^talks/2006/linuxalt/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/linuxalt-2006.html', 'extra_context': {'title': ugettext_lazy('Mobile phones in Linux - LinuxAlt 2006')}}),
 
     (r'^admin/doc/', include('django.contrib.admindocs.urls')),
     (r'^admin/', include(admin.site.urls)),
