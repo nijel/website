@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-10-24 15:40+0200\n"
-"PO-Revision-Date: 2010-10-24 15:40+0200\n"
+"PO-Revision-Date: 2010-10-25 13:39+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -970,15 +970,14 @@ msgid ""
 msgstr ""
 
 #: html/software/polld.html:18
-#, fuzzy
 msgid ""
 "\n"
 "Debian users might want to check <a href=\"http://debian.cihar.com\">APT "
 "repository</a>.\n"
 msgstr ""
-"%s je již obsaženo v Debianu. Pokud ovšem chcete novější (nebo\n"
-"testovací) balíčky, můžete se podívat do mého <a\n"
-"href=\"http://cz.debian.cihar.com\">APT repozitáře</a>."
+"\n"
+"Uživatelé Debianu naleznou balíčky v mém <a href=\"http://cz.debian.cihar.com"
+"\">APT repozitáři</a>.\n"
 
 #: html/software/polld.html:24
 msgid ""
@@ -1129,16 +1128,16 @@ msgid "Czech foreign words dictionary"
 msgstr "Český slovník cizích slov"
 
 #: html/software/slovnik.html:84
-#, fuzzy
 msgid ""
 "\n"
 "Debian GNU/Linux users can use <code>non-free</code> section on any Debian\n"
 "mirror for monthly releases or daily builds on <a\n"
 "href=\"http://debian.cihar.com/\">debian.cihar.com</a>.\n"
 msgstr ""
+"\n"
 "Uživatelé Debian GNU/Linuxu mohou použít měsíční verze v <code>non-free</"
-"code> sekci na libovolném mirroru Debianu a nebo každodenní verze na "
-"%sdebian.cihar.com%s."
+"code> sekci na libovolném mirroru Debianu a nebo každodenní verze na <a href="
+"\"http://cz.debian.cihar.com/\">debian.cihar.com</a>.\n"
 
 #: html/software/slovnik.html:91
 msgid ""
