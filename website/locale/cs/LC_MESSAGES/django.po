@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-10-24 15:40+0200\n"
+"POT-Creation-Date: 2010-11-01 11:33+0100\n"
 "PO-Revision-Date: 2010-10-25 13:39+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -128,7 +128,7 @@ msgstr "Blog"
 msgid "http://cihar.com/software/"
 msgstr "/software/"
 
-#: html/core.html:27 html/index.html:28 software/views.py:124
+#: html/core.html:27 html/index.html:28 software/views.py:132
 msgid "Software"
 msgstr "Programy"
 
@@ -888,6 +888,10 @@ msgstr ""
 msgid "Website:"
 msgstr "Stránky:"
 
+#: html/software/index.html:33
+msgid "Flattr:"
+msgstr ""
+
 #: html/software/photo-uploader.html:10
 msgid ""
 "\n"
@@ -1369,7 +1373,7 @@ msgstr ""
 "projektu a také utilita pro příkazovou řádku, kterou můžete ovládat váš "
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
-#: software/views.py:19
+#: software/views.py:20
 msgid ""
 "Wammu is a program to manage data in your cell phone such as contacts, "
 "calendar or messages. It is built on Gammu library, which provides "
@@ -1382,7 +1386,7 @@ msgstr ""
 "která poskytuje abstrakci pro práci s různými telefony od mnoha výrobců "
 "(například Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/views.py:24
+#: software/views.py:26
 msgid ""
 "phpMyAdmin is a free software tool written in PHP intended to handle the "
 "administration of MySQL over the World Wide Web. phpMyAdmin supports a wide "
@@ -1392,7 +1396,7 @@ msgid ""
 "ability to directly execute any SQL statement."
 msgstr ""
 
-#: software/views.py:34
+#: software/views.py:37
 msgid ""
 "Simple todo application using PHP and MySQL. It does not provide user "
 "authentication, only simple task sorting into categories and personal/work "
@@ -1402,7 +1406,11 @@ msgstr ""
 "přihlašování uživatelů, jen rozdělení úkolů do kategorií a na pracovní a "
 "soukromé. Text je automaticky formátován a jsou detekovány odkazy."
 
-#: software/views.py:39
+#: software/views.py:41 software/views.py:103
+msgid "Dictionaries for StarDict"
+msgstr "Slovníky pro StarDict"
+
+#: software/views.py:43
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some "
 "useful dictionaries to it's format."
@@ -1410,7 +1418,7 @@ msgstr ""
 "Protože se mi líbí StarDict, rozhodl jsem se napsat pár skriptů, které "
 "převedou užitečné slovníky do jeho formátu."
 
-#: software/views.py:44
+#: software/views.py:49
 msgid ""
 "Enca is an Extremely Naive Charset Analyser. It detects character set and "
 "encoding of text files and can also convert them to other encodings using "
@@ -1418,49 +1426,45 @@ msgid ""
 "librecode, or cstocs."
 msgstr ""
 
-#: software/views.py:49
+#: software/views.py:55
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/views.py:54
+#: software/views.py:61
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/views.py:59
+#: software/views.py:67
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/views.py:64
+#: software/views.py:72
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/views.py:69
+#: software/views.py:77
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/views.py:74
+#: software/views.py:82
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/views.py:79
+#: software/views.py:87
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/views.py:82 software/views.py:117
+#: software/views.py:90 software/views.py:125
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/views.py:84
+#: software/views.py:92
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/views.py:91
+#: software/views.py:99
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
-
-#: software/views.py:95
-msgid "Dictionaries for StarDict"
-msgstr "Slovníky pro StarDict"
 
 #~ msgid ""
 #~ "\n"
