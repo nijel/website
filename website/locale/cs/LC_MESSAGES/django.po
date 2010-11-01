@@ -763,7 +763,7 @@ msgid ""
 msgstr ""
 "\n"
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
-"vítany) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
+"vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
 #: html/software/filebrowser.html:8
 msgid ""
