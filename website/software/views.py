@@ -12,11 +12,13 @@ PROGRAMS = [
             {'name': 'Gammu SMSD', 'url': 'http://wammu.eu/smsd/'},
             {'name': 'python-gammu', 'url': 'http://wammu.eu/python-gammu/'},
             ],
+        'flattr': '56984/Gammu',
     },
     {
         'name': 'Wammu',
         'url': 'http://wammu.eu/wammu/',
         'description': ugettext_lazy('Wammu is a program to manage data in your cell phone such as contacts, calendar or messages. It is built on Gammu library, which provides abstraction layer to work with different cell phones from different vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).'),
+        'flattr': '56970/Wammu',
     },
     {
         'name': 'phpMyAdmin',
@@ -27,31 +29,37 @@ PROGRAMS = [
             {'name': 'Wiki', 'url': 'http://wiki.phpmyadmin.net/'},
             {'name': 'Planet', 'url': 'http://planet.phpmyadmin.net/'},
             ],
+        'flattr': '56976/phpMyAdmin',
     },
     {
         'name': 'Ukolovnik',
         'url': '/software/ukolovnik/',
         'description': ugettext_lazy('Simple todo application using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.'),
+        'flattr': '56990/Ukolovnik',
     },
     {
-        'name': 'Slovnik',
+        'name': ugettext_lazy('Dictionaries for StarDict'),
         'url': '/software/slovnik/',
         'description': ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some useful dictionaries to it\'s format.'),
+        'flattr': '75685/Dictionaries-for-StarDict',
     },
     {
         'name': 'Enca',
         'url': 'http://gitorious.org/enca/',
         'description': ugettext_lazy('Enca is an Extremely Naive Charset Analyser. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.'),
+        'flattr': '56995/Enca-text-encoding-detection',
     },
     {
         'name': 'IMAP utils',
         'url': '/software/imap-utils/',
         'description': ugettext_lazy('Simple IMAP utilities written in Python.'),
+        'flattr': '76178/IMAP-utils',
     },
     {
         'name': 'Photo uploader',
         'url': '/software/photo-uploader/',
         'description': ugettext_lazy('Simple application to upload photos to minilab.'),
+        'flattr': '76195/Photo-uploader',
     },
     {
         'name': 'CodeConv',
