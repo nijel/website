@@ -83,6 +83,12 @@ PROGRAMS = [
         'url': '/software/hotsanic/',
         'description': ugettext_lazy('Simple monitoring modules gor HotSaNIC'),
     },
+    {
+        'link': 'kalcatel',
+    },
+    {
+        'link': 'alcasync',
+    },
 ]
 
 PAGES = {
@@ -115,6 +121,14 @@ PAGES = {
     },
     'hotsanic': {
         'title': ugettext_lazy('HotSaNIC modules'),
+    },
+    'kalcatel': {
+        'title': 'KAlcatel',
+        'description': ugettext_lazy('KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is currently tested). It is known to work on Linux, but as well it may work anywhere where KDE 3.x work.'),
+    },
+    'alcasync': {
+        'title': 'AlcaSync',
+        'description': ugettext_lazy('Command line utility and library to work with Alcatel phones.'),
     },
 }
 

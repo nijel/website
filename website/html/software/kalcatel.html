@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block content %}
+
+<h2>{% trans "About" %}</h2>
+
+<p>{% blocktrans %}KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was supported till 0.3.1) to manage Alcatel 50x or 70x phone (only 501 is currently tested). It is known to work on Linux, but as well it may work anywhere where KDE 3.x work. Please report me other systems where KAlcatel works (you are also welcome to make binary packages for that system).{% endblocktrans %}</p>
+
+<p>{% blocktrans %}If you want to be informed about future releases, you can <a href="http://freshmeat.net/subscribe/20816/">subscribe on freshmeat</a>.{% endblocktrans %}</p>
+<p>{% blocktrans %}KAlcatel has also page on sourceforge: <a href="http://sourceforge.net/projects/kalcatel/">sourceforge.net/projects/kalcatel/</a>, you can use it for bugpreporting, sending comments and patches and also as download mirror.{% endblocktrans %}</p>
+
+
+<h2>{% trans "Features" %}</h2>
+
+<p>{% blocktrans %}Read and write support for:{% endblocktrans %}</p>
+<ul>
+<li>{% blocktrans %}calendar{% endblocktrans %}</li>
+<li>{% blocktrans %}todo{% endblocktrans %}</li>
+<li>{% blocktrans %}contacts (in mobile and SIM){% endblocktrans %}</li>
+
+<li>{% blocktrans %}messages (in SIM){% endblocktrans %}</li>
+<li>{% blocktrans %}calls (read only){% endblocktrans %}</li>
+</ul>
+
+<p>{% blocktrans %}Saving, loading and merging of stored items.{% endblocktrans %}</p>
+
+<p>{% blocktrans %}Version 0.3 adds long awaited write and editing support. And also many other new features:{% endblocktrans %}</p>
+
+<ul>
+<li>{% blocktrans %}editing of data - calendar, contacts, todos{% endblocktrans %}</li>
+<li>{% blocktrans %}sending and writing messages{% endblocktrans %}</li>
+<li>{% blocktrans %}write edited data to mobile{% endblocktrans %}</li>
+<li>{% blocktrans %}signal and battery status monitoring{% endblocktrans %}</li>
+
+<li>{% blocktrans %}persistent connections{% endblocktrans %}</li>
+<li>{% blocktrans %}simplified contacts tree{% endblocktrans %}</li>
+</ul>
+
+
+<h2>{% trans "Download" %}</h2>
+
+<ul>
+<li><a href="http://dl.cihar.com/kalcatel/0.3.3/kalcatel-0.3.3.tar.gz">{% trans "Sources tarball, gzip compressed" %}</a></li>
+<li><a href="http://dl.cihar.com/kalcatel/0.3.3/kalcatel-0.3.3.tar.bz2">{% trans "Sources tarball, bzip2 compressed" %}</a></li>
+<li><a href="http://dl.cihar.com/kalcatel/">{% trans "Other download options" %}</a></li>
+</ul>
+
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+
