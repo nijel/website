@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-01 11:33+0100\n"
+"POT-Creation-Date: 2010-11-02 20:37+0100\n"
 "PO-Revision-Date: 2010-10-25 13:39+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -43,30 +43,34 @@ msgstr "Děkuji za příspěvěk"
 msgid "Contact"
 msgstr "Kontakt"
 
-#: urls.py:23 html/core.html:28
+#: urls.py:24 html/core.html:28
 msgid "Publications"
 msgstr "Publikace"
 
-#: urls.py:51
+#: urls.py:52
 msgid "Various articles"
 msgstr "Různé články"
 
-#: urls.py:52 html/publications/index.html:67
+#: urls.py:53 html/publications/index.html:67
 #: html/publications/misc/debian-repository-howto.html:6
 msgid "Debian repository howto"
 msgstr "Návod na repository pro Debian"
 
-#: urls.py:56
+#: urls.py:59
 msgid "Talks"
 msgstr "Přednášky"
 
-#: urls.py:57
+#: urls.py:60
 msgid "Talks 2006"
 msgstr "Přednášky 2006"
 
-#: urls.py:58
+#: urls.py:61
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
+
+#: html/base.html:21
+msgid "Screenshots"
+msgstr "Obrázky"
 
 #: html/contact.html:5
 msgid "Email"
@@ -128,7 +132,7 @@ msgstr "Blog"
 msgid "http://cihar.com/software/"
 msgstr "/software/"
 
-#: html/core.html:27 html/index.html:28 software/views.py:132
+#: html/core.html:27 html/index.html:28 software/views.py:13
 msgid "Software"
 msgstr "Programy"
 
@@ -531,11 +535,11 @@ msgstr ""
 msgid "Various publications"
 msgstr "Různé publikace"
 
-#: html/publications/index.html:71
+#: html/publications/index.html:73
 msgid "Others"
 msgstr "Další"
 
-#: html/publications/index.html:74
+#: html/publications/index.html:76
 msgid ""
 "\n"
 "You can find other things I have published on follwing places:\n"
@@ -543,21 +547,510 @@ msgstr ""
 "\n"
 "Další mnou napsané texty můžete nalézt na následujících místech:\n"
 
-#: html/publications/index.html:80
+#: html/publications/index.html:82
 msgid "Talks and presentations I took"
 msgstr "Přednášky které jsem vedl"
 
-#: html/publications/index.html:81
+#: html/publications/index.html:83
 msgid "My weblog"
 msgstr "Můj blog"
 
-#: html/publications/index.html:82
+#: html/publications/index.html:84
 msgid "Czech weblog (no longer updated)"
 msgstr "Český blog (už nepoužívaný)"
 
-#: html/publications/index.html:83
+#: html/publications/index.html:85
 msgid "Czech phpMyAdmin website"
 msgstr "České stránky phpMyAdminovi"
+
+#: html/publications/misc/alcatel-501-service-menu.html:6
+msgid ""
+"Service menu cas be shown typing 000000* in standby screen. Then menu with 5 "
+"items appears: <a href=\"#tracks\">Tracks</a>, <a href=\"#stops\">Stops</a>, "
+"<a href=\"#clean\">Cleanup stops</a>, <a href=\"#load\">Load Control</a> and "
+"<a href=\"#menu\">Menu 2 access</a>."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:8
+msgid "Tracks"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:9
+msgid ""
+"Information about network, for aech cell are available several calues. For "
+"actual cell are shown all values, for next 6 with best signal only ARF, BSI, "
+"RXL, C1 and C2 and for remaining only BSI and RXL."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:11
+msgid "ARF"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:12
+msgid ""
+"Active channel number (GSM 900MHz between 0001-0124, GSM 1800MHz between "
+"0512-0885)."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:14
+msgid "BSI"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:15
+msgid ""
+"Base Station Identity Code. This 6bit number contains two 3bit parts - Base-"
+"station Color Code (BCC) and National Color Code (NCC). BCC distinguishes "
+"cells of one operator with same ARF and NCC separates cells into regions."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:17
+msgid "RSS"
+msgstr "RSS"
+
+#: html/publications/misc/alcatel-501-service-menu.html:18
+msgid ""
+"Recieved Signal Strength Indicator. After conversion into decimal system, "
+"dividing by 2 and multiply by -1 this shows value in dBm."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:20
+msgid "RXL"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:21
+msgid ""
+"Received Level. Displays same as RSS, only converted into format used in GSM "
+"specification:"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:27
+msgid "less than -110 dBm"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:51
+msgid "-48 dBm and more"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:55
+msgid "L1S"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:56
+msgid "Layer 1 Status. Can have following values:"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:62
+#, fuzzy
+msgid "initialization"
+msgstr "Instalace"
+
+#: html/publications/misc/alcatel-501-service-menu.html:67
+#, fuzzy
+msgid "synchronization"
+msgstr "Sdílení"
+
+#: html/publications/misc/alcatel-501-service-menu.html:72
+msgid "standby"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:78
+msgid "26-Multiframe (used for calls)"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:83
+msgid "51-Multiframe (used for SMS)"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:87
+msgid "L1P"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:88
+msgid "Layer 1 Phase."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:95
+#, fuzzy
+msgid "current phase"
+msgstr "Aktuální vydání"
+
+#: html/publications/misc/alcatel-501-service-menu.html:120
+msgid "DSC"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:121
+msgid "Downlink Signalling Failure Counter."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:123
+msgid "LAC"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:124
+msgid "Local Area Code."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:127
+msgid "C1"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:128
+msgid ""
+"Path Lost Criterion. When this value is negative, phone switches to another "
+"cell, which has highest C2."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:130
+msgid "C2"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:131
+msgid ""
+"Cell Reselection Criterion. According to this value is selected cell that "
+"will be used. ostly same values as in C1, depends of network settings."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:133
+msgid "X"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:134
+msgid "Transmitter status."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:136
+msgid "H"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:137
+msgid "Frequency Hopping."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:140
+msgid "Stops"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:142
+msgid "List of last 10 switch offs or resets with reason:"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:149
+msgid "unknown"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:154
+msgid "normal switch off"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:159
+msgid "switch off when recharging"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:165
+msgid "low battery"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:170
+msgid "unsuccessful power on"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:175
+msgid "batery removal"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:181
+msgid "reset"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:186
+msgid "internal error"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:190
+msgid "Cleanup stops"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:191
+msgid "Clear list of last switch offs and shows \"Operation OK!\". "
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:193
+msgid "Load Control"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:194
+msgid "Information about battery and charging."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:197
+msgid "BTY"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:198
+msgid "Battery type: LiP2 - Li-Polymer (780 mAh), NIX1 - Ni-MH (650 mAh)."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:200
+msgid "DT"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:201
+#: html/publications/misc/alcatel-501-service-menu.html:204
+msgid "Unknown - 000."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:203
+msgid "DV"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:206
+#, fuzzy
+msgid "ICH"
+msgstr "IRC"
+
+#: html/publications/misc/alcatel-501-service-menu.html:207
+msgid ""
+"Battery status in percent. Automatical switch off is made at about 7-8 . "
+"Indicator on standby display show state as described in following table."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:212
+#, fuzzy
+msgid "3 tiles"
+msgstr "Soubory"
+
+#: html/publications/misc/alcatel-501-service-menu.html:218
+#, fuzzy
+msgid "2 tiles"
+msgstr "Soubory"
+
+#: html/publications/misc/alcatel-501-service-menu.html:223
+msgid "1 tile"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:228
+msgid "none tile"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:232
+msgid "NTP"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:233
+msgid "Cycle counter in each state. Values are listed in next section."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:235
+msgid "STA"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:236
+msgid "Battery state."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:243
+msgid "Description"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:251
+msgid "prepair - prepairing for changing, takes around 20 seconds"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:258
+msgid "attached"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:266
+msgid "interrupt - during call etc."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:271
+msgid "0-? (depends on previous battery state)"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:273
+msgid "charging"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:280
+msgid "ending"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:288
+msgid "regular"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:292
+msgid "STD"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:293
+msgid "I havent seen any value yet."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:295
+msgid "TC"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:296
+msgid "Battery temperature during charging (CH), from C9 to DC."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:298
+msgid "TM"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:299
+msgid ""
+"Ambient temperature during any phase of charging. After dividing by 5 we get "
+"value which could be battery temperature."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:302
+msgid "VMX"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:303
+msgid "Battery voltage when charging."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:305
+msgid "VM"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:306
+msgid "Battery voltage."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:308
+msgid "Vm"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:309
+msgid "Charging vooltage."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:311
+msgid "MEA"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:312
+msgid ""
+"There are two values with this name. One shows voltage and second probably "
+"some guess of length of charging."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:314
+msgid "Menu 2 access"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-service-menu.html:315
+msgid ""
+"Probably access to next menu, after entering of same values (25228353, "
+"25228352, 83227423, 12345678)  phone resets."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:6
+msgid ""
+"Most of things here also apply to other Alcatel phones (eg. 715/535/735)."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:8
+#, fuzzy
+msgid "Predefined messages"
+msgstr "Uživatelem definované kategorie"
+
+#: html/publications/misc/alcatel-501-tricks.html:9
+msgid "You can use following special sequences in predefined messages:"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:12
+msgid "Your phone number"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:13
+#, fuzzy
+msgid "Current date"
+msgstr "Aktuální vydání"
+
+#: html/publications/misc/alcatel-501-tricks.html:14
+#, fuzzy
+msgid "Current time"
+msgstr "Aktuální vydání"
+
+#: html/publications/misc/alcatel-501-tricks.html:17
+msgid "Quick access to contacts on SIM"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:18
+msgid "Press number of contact and # in standby to show that contact."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:20
+msgid "Quick dialing of numbers from SIM"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:21
+msgid ""
+"For first 9 contact on SIM you can dial just by pressing number and sending "
+"it."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:23
+#, fuzzy
+msgid "Language change"
+msgstr "Další man stránky"
+
+#: html/publications/misc/alcatel-501-tricks.html:24
+msgid ""
+"To change language dial *#code#. Code is international phone prefix with "
+"prepended 0 to have length 4. Examples are in following table. These codes "
+"can be stored in contacts and can be used in keypad settings."
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:30
+msgid "Automatic"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:36
+msgid "Czech"
+msgstr "Česky"
+
+#: html/publications/misc/alcatel-501-tricks.html:41
+msgid "English"
+msgstr "Anglicky"
+
+#: html/publications/misc/alcatel-501-tricks.html:46
+msgid "German"
+msgstr "Německy"
+
+#: html/publications/misc/alcatel-501-tricks.html:52
+msgid "Slovak"
+msgstr "Slovensky"
+
+#: html/publications/misc/alcatel-501-tricks.html:57
+#, fuzzy
+msgid "Polish"
+msgstr "Anglicky"
+
+#: html/publications/misc/alcatel-501-tricks.html:61
+#, fuzzy
+msgid "Phone reset"
+msgstr "Podpora telefonů"
+
+#: html/publications/misc/alcatel-501-tricks.html:68
+msgid "Locks"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:77
+msgid "Dial numbers from SMS"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:78
+msgid ""
+"When you get SMS with phone number, you can dial it using dial button. If "
+"there are more numbers you will be asked which you want to dial."
+msgstr ""
 
 #: html/publications/misc/debian-repository-howto.html:8
 msgid ""
@@ -612,15 +1105,52 @@ msgstr ""
 "Toť vše :-). Výsledek naleznete na <a href=\"http://debian.cihar.com"
 "\">debian.cihar.com</a>"
 
-#: html/software/codeconv.html:6 html/software/diva.html:6
-#: html/software/filebrowser.html:6 html/software/hotsanic.html:6
-#: html/software/imap-utils.html:8 html/software/photo-uploader.html:8
-#: html/software/polld.html:6 html/software/slovnik.html:7
-#: html/software/ukolovnik.html:7 html/software/wessie.html:7
+#: html/software/alcasync.html:7 html/software/codeconv.html:7
+#: html/software/diva.html:7 html/software/filebrowser.html:7
+#: html/software/hotsanic.html:7 html/software/imap-utils.html:9
+#: html/software/kalcatel.html:7 html/software/photo-uploader.html:9
+#: html/software/polld.html:7 html/software/slovnik.html:8
+#: html/software/ukolovnik.html:8 html/software/wessie.html:7
 msgid "About"
 msgstr "O programu"
 
-#: html/software/codeconv.html:8
+#: html/software/alcasync.html:9
+msgid ""
+"Original name of this library was alcatool, but because there already "
+"existed one <a href=\"http://www.nubz.org/alcatool/Home.html\">AlcaTool</a> "
+"before, I decided to rename this to Alcasync."
+msgstr ""
+
+#: html/software/alcasync.html:11
+msgid ""
+"This code is independant on KAlcatel, i.e. you can install one of them or "
+"both and one doesn't influence other."
+msgstr ""
+
+#: html/software/alcasync.html:13
+msgid ""
+"AlcaSync is code to work with Alcatel phone which is used by KAlcatel. It is "
+"published under GPL licence so it can be also used in other GPL programs. If "
+"you want to use this in non GPLed program you must receive written "
+"permission from author. This package also contains simple application "
+"alcatest which shows how to use it."
+msgstr ""
+
+#: html/software/alcasync.html:15 html/software/codeconv.html:48
+#: html/software/diva.html:17 html/software/filebrowser.html:15
+#: html/software/hotsanic.html:18 html/software/imap-utils.html:35
+#: html/software/kalcatel.html:42 html/software/photo-uploader.html:59
+#: html/software/polld.html:17 html/software/slovnik.html:61
+#: html/software/ukolovnik.html:52
+msgid "Download"
+msgstr "Stáhnout"
+
+#: html/software/alcasync.html:20 html/software/kalcatel.html:47
+#, fuzzy
+msgid "Other download options"
+msgstr "Další obsah"
+
+#: html/software/codeconv.html:9
 msgid ""
 "\n"
 "Program for charset conversion on Windows- CodeConv. Although this program "
@@ -633,23 +1163,23 @@ msgstr ""
 "není udržován, mnoho lidí ho stále používá, protože má oproti jiným několik "
 "výhod:\n"
 
-#: html/software/codeconv.html:16
+#: html/software/codeconv.html:17
 msgid "Unlimited file size"
 msgstr "Neomezená velikost souborů"
 
-#: html/software/codeconv.html:18
+#: html/software/codeconv.html:19
 msgid "Optimised for conversion of large files"
 msgstr "Optimalizováno pro konverzi velkých souborů"
 
-#: html/software/codeconv.html:19
+#: html/software/codeconv.html:20
 msgid "Explorer context menu extension"
 msgstr "Kontextové menu pro Průzkumík"
 
-#: html/software/codeconv.html:20
+#: html/software/codeconv.html:21
 msgid "Very fast on large files due to intelligent prereading"
 msgstr "Velmi rychlý na velkých souborech díky inteligetnímu předčítání"
 
-#: html/software/codeconv.html:21
+#: html/software/codeconv.html:22
 msgid ""
 "Supports all 8-bit charsets ever used for Czech (however unicode is not "
 "supported)"
@@ -657,24 +1187,24 @@ msgstr ""
 "Podporuje všechna 8-bitové kódování, která se kdy pro češtinu používala (ale "
 "unicode není podporován)"
 
-#: html/software/codeconv.html:22
+#: html/software/codeconv.html:23
 msgid "Provides simple input charset detection which works in most cases"
 msgstr "Nabízí jednoduchou detekci vstupního kódování"
 
-#: html/software/codeconv.html:23
+#: html/software/codeconv.html:24
 msgid "Conversion of all files in folders"
 msgstr "Převod všech souborů ve složce"
 
-#: html/software/codeconv.html:25
+#: html/software/codeconv.html:26
 msgid "Support for removing accents"
 msgstr "Podpora pro odstranění háčků a čárek"
 
-#: html/software/codeconv.html:28 html/software/gitlink.html:2
+#: html/software/codeconv.html:29 html/software/gitlink.html:2
 #: html/software/svnlink.html:2
 msgid "Sources"
 msgstr "Zdrojové kódy"
 
-#: html/software/codeconv.html:31
+#: html/software/codeconv.html:32
 msgid ""
 "\n"
 "As I do not use Windows anymore, this program looks for new maintainer. "
@@ -686,7 +1216,7 @@ msgstr ""
 "Protože již Windows nepoužívám, tento program hledá nového správce. Pořád má "
 "poměrně dost uživatelů a po pár vylepšeních by jich určitě ještě přibylo.\n"
 
-#: html/software/codeconv.html:39
+#: html/software/codeconv.html:40
 msgid ""
 "\n"
 "For compiling sources you will need some more Delphi components, these\n"
@@ -699,15 +1229,7 @@ msgstr ""
 "pro Delphi, ty které jsem napsal já jsou dostupné <a href=\"http://dl.cihar."
 "com/codeconv/source\">zde na jednom místě</a>.\n"
 
-#: html/software/codeconv.html:47 html/software/diva.html:16
-#: html/software/filebrowser.html:14 html/software/hotsanic.html:17
-#: html/software/imap-utils.html:34 html/software/photo-uploader.html:58
-#: html/software/polld.html:16 html/software/slovnik.html:60
-#: html/software/ukolovnik.html:51
-msgid "Download"
-msgstr "Stáhnout"
-
-#: html/software/codeconv.html:50
+#: html/software/codeconv.html:51
 msgid ""
 "\n"
 "The latest version 2.7 is available in following variants:\n"
@@ -715,8 +1237,13 @@ msgstr ""
 "\n"
 "Poslední verze 2.7 je dostupná v následujících variantách:\n"
 
-#: html/software/codeconv.html:56
+#: html/software/codeconv.html:57
 msgid "English installer"
+msgstr "Anglický instalátor"
+
+#: html/software/codeconv.html:58
+#, fuzzy
+msgid "Czech installer"
 msgstr "Anglický instalátor"
 
 #: html/software/contribute.html:2
@@ -734,7 +1261,7 @@ msgstr ""
 "Vaše příspěvky můžete posílat přímo autorovi - <a href=\"mailto:michal@cihar."
 "com?subject=%(subject)s\">michal@cihar.com</a>.\n"
 
-#: html/software/diva.html:9
+#: html/software/diva.html:10
 msgid ""
 "\n"
 "I've owned Diva MP3 player and wrote some shell scripts to ease uploading\n"
@@ -742,11 +1269,11 @@ msgid ""
 "but you can still find them useful.\n"
 msgstr ""
 
-#: html/software/diva.html:19
+#: html/software/diva.html:20
 msgid "Playlist generator"
 msgstr "Generátor playlistu"
 
-#: html/software/diva.html:20
+#: html/software/diva.html:21
 msgid "MP3 uploader and recompressor"
 msgstr "Nahrávač MP3 s možností změny komprese"
 
@@ -765,17 +1292,13 @@ msgstr ""
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
 "vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
-#: html/software/filebrowser.html:8
+#: html/software/filebrowser.html:9
 msgid ""
 "\n"
 "This is just simple PHP script to display nicely listing of folder, "
 "optionally\n"
 "showing descriptions and MD5 sums of files.\n"
 msgstr ""
-
-#: html/software/filebrowser.html:17
-msgid "Bzipped sources tarball"
-msgstr "tarball komprimovaný bzipem"
 
 #: html/software/gitlink.html:4
 msgid ""
@@ -810,7 +1333,7 @@ msgstr "Statistiky:"
 msgid "Commit notifications:"
 msgstr "Notifikace o změnách:"
 
-#: html/software/hotsanic.html:9
+#: html/software/hotsanic.html:10
 msgid ""
 "\n"
 "I've used HotSaNIC for monitoring my server/router in CZFree network and\n"
@@ -819,15 +1342,15 @@ msgid ""
 "but you can still find them useful.\n"
 msgstr ""
 
-#: html/software/hotsanic.html:20
+#: html/software/hotsanic.html:21
 msgid "Hard disk temperature monitoring"
 msgstr "Monitorování teploty disku"
 
-#: html/software/hotsanic.html:21
+#: html/software/hotsanic.html:22
 msgid "Outside temperature monitoring using Papouch sensor"
 msgstr "Monitorování venkovní teploty pomocí čidla Papouch"
 
-#: html/software/imap-utils.html:10
+#: html/software/imap-utils.html:11
 msgid ""
 "\n"
 "Set of simple utilities for managing IMAP emails.\n"
@@ -835,41 +1358,29 @@ msgstr ""
 "\n"
 "Pár jednoduchých utilit pro správu emailů přes IMAP.\n"
 
-#: html/software/imap-utils.html:18
+#: html/software/imap-utils.html:19
 msgid "Purges old read and unread mails from folders."
 msgstr "Odstraní staré přečtené a nepřečtené maily ze složek."
 
-#: html/software/imap-utils.html:20
+#: html/software/imap-utils.html:21
 msgid "Creates folders on IMAP."
 msgstr "Vytvoří složky přes IMAP."
 
-#: html/software/imap-utils.html:22
+#: html/software/imap-utils.html:23
 msgid "Shows summary about unread and unseen mails."
 msgstr "Zobrazí souhrnné informace o nepřečtených mailech."
 
-#: html/software/imap-utils.html:25
+#: html/software/imap-utils.html:26
 msgid "Downloads messages from specified folder."
 msgstr "Stáhne zprávy z vybrané složky."
 
-#: html/software/imap-utils.html:27
+#: html/software/imap-utils.html:28
 msgid "Pipes messages from specified folder to custom command."
 msgstr "Předá zprávy z vybrané složky libovolnému programu."
 
-#: html/software/imap-utils.html:29
+#: html/software/imap-utils.html:30
 msgid "Stores message in specified folder."
 msgstr "Uloží zprávu do vybrané složky."
-
-#: html/software/imap-utils.html:37 html/software/photo-uploader.html:68
-msgid "Sources tarball, bzip2 compressed"
-msgstr "Zdrojový tarball, komprimovaný bzipem2"
-
-#: html/software/imap-utils.html:38 html/software/photo-uploader.html:69
-msgid "Sources tarball, gzip compressed"
-msgstr "Zdrojový tarball, komprimový gzipem"
-
-#: html/software/imap-utils.html:39 html/software/photo-uploader.html:70
-msgid "Sources, zip compressed"
-msgstr "Zdrojáky, komprimované zipem"
 
 #: html/software/index.html:7
 msgid ""
@@ -892,7 +1403,93 @@ msgstr "Stránky:"
 msgid "Flattr:"
 msgstr ""
 
-#: html/software/photo-uploader.html:10
+#: html/software/kalcatel.html:9
+msgid ""
+"KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was "
+"supported till 0.3.1) to manage Alcatel 50x or 70x phone (only 501 is "
+"currently tested). It is known to work on Linux, but as well it may work "
+"anywhere where KDE 3.x work. Please report me other systems where KAlcatel "
+"works (you are also welcome to make binary packages for that system)."
+msgstr ""
+
+#: html/software/kalcatel.html:11
+msgid ""
+"If you want to be informed about future releases, you can <a href=\"http://"
+"freshmeat.net/subscribe/20816/\">subscribe on freshmeat</a>."
+msgstr ""
+
+#: html/software/kalcatel.html:12
+msgid ""
+"KAlcatel has also page on sourceforge: <a href=\"http://sourceforge.net/"
+"projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, you can use it "
+"for bugpreporting, sending comments and patches and also as download mirror."
+msgstr ""
+
+#: html/software/kalcatel.html:15
+msgid "Features"
+msgstr "Vlastnosti"
+
+#: html/software/kalcatel.html:17
+msgid "Read and write support for:"
+msgstr ""
+
+#: html/software/kalcatel.html:19
+msgid "calendar"
+msgstr ""
+
+#: html/software/kalcatel.html:20
+msgid "todo"
+msgstr ""
+
+#: html/software/kalcatel.html:21
+msgid "contacts (in mobile and SIM)"
+msgstr ""
+
+#: html/software/kalcatel.html:23
+msgid "messages (in SIM)"
+msgstr ""
+
+#: html/software/kalcatel.html:24
+msgid "calls (read only)"
+msgstr ""
+
+#: html/software/kalcatel.html:27
+msgid "Saving, loading and merging of stored items."
+msgstr ""
+
+#: html/software/kalcatel.html:29
+msgid ""
+"Version 0.3 adds long awaited write and editing support. And also many other "
+"new features:"
+msgstr ""
+
+#: html/software/kalcatel.html:32
+msgid "editing of data - calendar, contacts, todos"
+msgstr ""
+
+#: html/software/kalcatel.html:33
+#, fuzzy
+msgid "sending and writing messages"
+msgstr "Čtení a provádění hovorů"
+
+#: html/software/kalcatel.html:34
+msgid "write edited data to mobile"
+msgstr ""
+
+#: html/software/kalcatel.html:35
+#, fuzzy
+msgid "signal and battery status monitoring"
+msgstr "Monitorování teploty disku"
+
+#: html/software/kalcatel.html:37
+msgid "persistent connections"
+msgstr ""
+
+#: html/software/kalcatel.html:38
+msgid "simplified contacts tree"
+msgstr ""
+
+#: html/software/photo-uploader.html:11
 msgid ""
 "\n"
 "Simple Python script to upload photos to minilab.\n"
@@ -900,7 +1497,7 @@ msgstr ""
 "\n"
 "Jednoduchý skipt v Pythonu pro nahrávání fotografií do minilabu.\n"
 
-#: html/software/photo-uploader.html:15
+#: html/software/photo-uploader.html:16
 msgid ""
 "\n"
 "Currently supported digilabs or other sites:\n"
@@ -908,15 +1505,15 @@ msgstr ""
 "\n"
 "Podporované digilaby a další služby:\n"
 
-#: html/software/photo-uploader.html:33
+#: html/software/photo-uploader.html:34
 msgid "Recent blog posts about Photo uploader"
 msgstr "Poslední zápisky v blogu o Photo uploaderu"
 
-#: html/software/photo-uploader.html:35 html/software/ukolovnik.html:36
+#: html/software/photo-uploader.html:36 html/software/ukolovnik.html:37
 msgid "Requirements"
 msgstr "Požadavky"
 
-#: html/software/photo-uploader.html:37
+#: html/software/photo-uploader.html:38
 msgid ""
 "\n"
 "For running this tool, you need Python with PycURL installed.\n"
@@ -924,11 +1521,11 @@ msgstr ""
 "\n"
 "Pro běh tohoto skriptu potřebujete Python s nainstalovaným PycURL.\n"
 
-#: html/software/photo-uploader.html:42
+#: html/software/photo-uploader.html:43
 msgid "Usage"
 msgstr "Použití"
 
-#: html/software/photo-uploader.html:44
+#: html/software/photo-uploader.html:45
 msgid ""
 "\n"
 "For basic uploading, just run <code>photo-upload -s service *.jpg</code>, "
@@ -941,7 +1538,7 @@ msgstr ""
 "více parametrů je popsáno v <a href=\"photo-upload.1.html\">man stránce</"
 "a>.\n"
 
-#: html/software/photo-uploader.html:51
+#: html/software/photo-uploader.html:52
 msgid ""
 "\n"
 "This tool does not currently attempt to make any complicated thinks like\n"
@@ -953,7 +1550,7 @@ msgstr ""
 "fotografií. Vše co umí je nahrát fotky a otevřít internetový prohlížeč, ve "
 "kterém můžete upravit a dokončit objednávku.\n"
 
-#: html/software/photo-uploader.html:61
+#: html/software/photo-uploader.html:62
 msgid ""
 "\n"
 "You can download current version 0.9:\n"
@@ -961,7 +1558,7 @@ msgstr ""
 "\n"
 "Můžete si stáhnout aktuální verzi 0.9:\n"
 
-#: html/software/polld.html:8
+#: html/software/polld.html:9
 msgid ""
 "\n"
 "This is simple daemon which periodically opens files (defined in /etc/"
@@ -973,7 +1570,7 @@ msgid ""
 "udev will then create appripriate device nodes.\n"
 msgstr ""
 
-#: html/software/polld.html:18
+#: html/software/polld.html:19
 msgid ""
 "\n"
 "Debian users might want to check <a href=\"http://debian.cihar.com\">APT "
@@ -983,7 +1580,7 @@ msgstr ""
 "Uživatelé Debianu naleznou balíčky v mém <a href=\"http://cz.debian.cihar.com"
 "\">APT repozitáři</a>.\n"
 
-#: html/software/polld.html:24
+#: html/software/polld.html:25
 msgid ""
 "\n"
 "You can download current version 0.2:\n"
@@ -991,7 +1588,36 @@ msgstr ""
 "\n"
 "Můžete si stáhnout aktuální verzi 0.2:\n"
 
-#: html/software/slovnik.html:10
+#: html/software/screenshots.html:13
+msgid "Image"
+msgstr ""
+
+#: html/software/screenshots.html:14
+msgid "of"
+msgstr ""
+
+#: html/software/screenshots.html:15
+msgid "Close X"
+msgstr ""
+
+#: html/software/screenshots.html:16
+msgid "You can also click anywhere outside the image to close."
+msgstr ""
+
+#: html/software/screenshots.html:17
+#, fuzzy
+msgid "Download."
+msgstr "Stáhnout"
+
+#: html/software/screenshots.html:19
+msgid "Click to close"
+msgstr ""
+
+#: html/software/screenshots.html:20
+msgid "Hover to interact"
+msgstr ""
+
+#: html/software/slovnik.html:11
 msgid ""
 "\n"
 "As I like <a href=\"http://stardict.sourceforge.net/\">StarDict</a> much, I\n"
@@ -1003,15 +1629,15 @@ msgstr ""
 "a>, rozhodl jsem se napsat pár skriptů, které převedou užitečné slovníky do "
 "jeho formátu.\n"
 
-#: html/software/slovnik.html:17
+#: html/software/slovnik.html:18
 msgid "Recent blog posts about StarDict"
 msgstr "Poslední zápisky v blogu o StarDictu"
 
-#: html/software/slovnik.html:19
+#: html/software/slovnik.html:20
 msgid "English-Czech dictionary for StarDict"
 msgstr "Anglicko-Český slovník pro StarDict"
 
-#: html/software/slovnik.html:21
+#: html/software/slovnik.html:22
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
@@ -1022,11 +1648,11 @@ msgstr ""
 "Každodenní snapshoty <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
 "Českého slovníku</a>.\n"
 
-#: html/software/slovnik.html:27
+#: html/software/slovnik.html:28
 msgid "German-Czech dictionary for StarDict"
 msgstr "Německo-Český slovník pro StarDict"
 
-#: html/software/slovnik.html:29
+#: html/software/slovnik.html:30
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"http://slovnik.hrach.eu/\">Česko-německý\n"
@@ -1036,11 +1662,11 @@ msgstr ""
 "Každodenní snapshoty <a href=\"http://slovnik.hrach.eu/\">Česko-německý GNU/"
 "FDL slovníku</a>.\n"
 
-#: html/software/slovnik.html:35
+#: html/software/slovnik.html:36
 msgid "Czech foreign words dictionary for StarDict"
 msgstr "Český slovník cizích slov pro StarDict"
 
-#: html/software/slovnik.html:37
+#: html/software/slovnik.html:38
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"http://slovnik-cizich-slov.abz.cz/\">ABZ.cz:\n"
@@ -1050,11 +1676,11 @@ msgstr ""
 "Každodenní snapshoty <a href=\"http://slovnik-cizich-slov.abz.cz/\">ABZ.cz:\n"
 "slovníku cizích slov</a>.\n"
 
-#: html/software/slovnik.html:43
+#: html/software/slovnik.html:44
 msgid "Dicts.info dictionaries"
 msgstr "Slovníky z Dicts.info"
 
-#: html/software/slovnik.html:45
+#: html/software/slovnik.html:46
 msgid ""
 "\n"
 "<a href=\"http://dicts.info/\">Dicts.info</a> website provide variety of\n"
@@ -1069,11 +1695,11 @@ msgstr ""
 "takže zde nemůžu nabídnout převedené slovníky. Vy si je ale můžete převést "
 "sami pomocí konverzních skriptů, které můžete stáhnout níže.\n"
 
-#: html/software/slovnik.html:53
+#: html/software/slovnik.html:54
 msgid "Installation"
 msgstr "Instalace"
 
-#: html/software/slovnik.html:55
+#: html/software/slovnik.html:56
 msgid ""
 "\n"
 "Unpack downloaded file content to a directory where StarDict looks for "
@@ -1085,7 +1711,7 @@ msgstr ""
 "(výchozí je <code>/usr/share/stardict/dic</code> nebo <code>~/.stardict/dic</"
 "code>).\n"
 
-#: html/software/slovnik.html:63
+#: html/software/slovnik.html:64
 msgid ""
 "\n"
 "You can download builds from <a href=\"http://dl.cihar.com/slovnik/"
@@ -1095,43 +1721,43 @@ msgstr ""
 "Denní buildy si můžete stáhnout <a href=\"http://dl.cihar.com/slovnik/"
 "\">zde</a>.\n"
 
-#: html/software/slovnik.html:69
+#: html/software/slovnik.html:70
 msgid "English-Czech dictionary"
 msgstr "Anglicko-Český slovník"
 
-#: html/software/slovnik.html:71
+#: html/software/slovnik.html:72
 msgid "English-Czech dictionary without accents"
 msgstr "Anglicko-Český slovník bez diakritiky"
 
-#: html/software/slovnik.html:72
+#: html/software/slovnik.html:73
 msgid "English-Czech dictionary without accents and tags"
 msgstr "Anglicko-Český slovník bez diakritiky a tagů"
 
-#: html/software/slovnik.html:73
+#: html/software/slovnik.html:74
 msgid "English-Czech dictionary without tags"
 msgstr "Anglicko-Český slovník bez tagů"
 
-#: html/software/slovnik.html:75
+#: html/software/slovnik.html:76
 msgid "German-Czech dictionary"
 msgstr "Německo-Český slovník"
 
-#: html/software/slovnik.html:76
+#: html/software/slovnik.html:77
 msgid "German-Czech dictionary without accents"
 msgstr "Německo-Český slovník bez diakritiky"
 
-#: html/software/slovnik.html:77
+#: html/software/slovnik.html:78
 msgid "German-Czech dictionary without accents and tags"
 msgstr "Německo-Český slovník bez diakritiky a tagů"
 
-#: html/software/slovnik.html:78
+#: html/software/slovnik.html:79
 msgid "German-Czech dictionary without tags"
 msgstr "Německo-Český slovník bez tagů"
 
-#: html/software/slovnik.html:80
+#: html/software/slovnik.html:81
 msgid "Czech foreign words dictionary"
 msgstr "Český slovník cizích slov"
 
-#: html/software/slovnik.html:84
+#: html/software/slovnik.html:85
 msgid ""
 "\n"
 "Debian GNU/Linux users can use <code>non-free</code> section on any Debian\n"
@@ -1143,7 +1769,7 @@ msgstr ""
 "code> sekci na libovolném mirroru Debianu a nebo každodenní verze na <a href="
 "\"http://cz.debian.cihar.com/\">debian.cihar.com</a>.\n"
 
-#: html/software/slovnik.html:91
+#: html/software/slovnik.html:92
 msgid ""
 "\n"
 "If you want to create package for your favorite distribution, you might be\n"
@@ -1164,7 +1790,7 @@ msgstr ""
 "\n"
 "Vývoj probíhá v <a href=\"http://subversion.tigris.org/\">subversion</a>.\n"
 
-#: html/software/ukolovnik.html:9
+#: html/software/ukolovnik.html:10
 msgid ""
 "\n"
 "Simple todo application using PHP and MySQL. It does not provide user\n"
@@ -1176,7 +1802,7 @@ msgstr ""
 "přihlašování uživatelů, jen rozdělení úkolů do kategorií a na pracovní a "
 "soukromé. Text je automaticky formátován a jsou detekovány odkazy.\n"
 
-#: html/software/ukolovnik.html:17
+#: html/software/ukolovnik.html:18
 msgid ""
 "\n"
 "You probably ask why another todo application. I just wasn't able to find "
@@ -1187,27 +1813,27 @@ msgstr ""
 "Asi se ptáte proč další správce úkolů. Prostě se mi nepodařilo najít nic co "
 "by splňovalo moje potřeby. Ukolovnik dnes umí toto:\n"
 
-#: html/software/ukolovnik.html:23
+#: html/software/ukolovnik.html:24
 msgid "Flawlesly work with international alphabets"
 msgstr "Bezproblémová práce s mezinárodními abecedami"
 
-#: html/software/ukolovnik.html:24
+#: html/software/ukolovnik.html:25
 msgid "Automatically detect URLs in text and make them clickable"
 msgstr "Automatická detekce URL a vytvoření odkazů"
 
-#: html/software/ukolovnik.html:25
+#: html/software/ukolovnik.html:26
 msgid "Light XHTML + CSS layout"
 msgstr "Jednoduchý vzhled prostřednictvím XHTML a CSS"
 
-#: html/software/ukolovnik.html:26
+#: html/software/ukolovnik.html:27
 msgid "Color highlighting of important items"
 msgstr "Barevné zvýraznění důležitých úkolů"
 
-#: html/software/ukolovnik.html:27
+#: html/software/ukolovnik.html:28
 msgid "User defined categories"
 msgstr "Uživatelem definované kategorie"
 
-#: html/software/ukolovnik.html:28
+#: html/software/ukolovnik.html:29
 msgid ""
 "Split of categories to personal and non personal to allow tracking personal "
 "issues as well as work related"
@@ -1215,21 +1841,21 @@ msgstr ""
 "Rozdělení kategorií na osobní a pracovní a tím umožní sledování soukromých i "
 "pracovních úkolů"
 
-#: html/software/ukolovnik.html:29
+#: html/software/ukolovnik.html:30
 msgid "Displays statistics about tasks"
 msgstr "Zobrazí statistiky o úkolech"
 
-#: html/software/ukolovnik.html:30
+#: html/software/ukolovnik.html:31
 msgid "PHP script"
 msgstr "Skript napsaný v PHP"
 
-#: html/software/ukolovnik.html:31
+#: html/software/ukolovnik.html:32
 msgid ""
 "Use MySQL for storing data (with support for charsets in recent versions)"
 msgstr ""
 "Používá MySQL pro uložení dat (s podporou pro kódování v novějších verzích)"
 
-#: html/software/ukolovnik.html:39
+#: html/software/ukolovnik.html:40
 msgid ""
 "\n"
 "You need PHP and MySQL, any recent version should be okay.\n"
@@ -1237,11 +1863,11 @@ msgstr ""
 "\n"
 "Potřebujete PHP a MySQL, jakákoliv novější verze by měla být podporována.\n"
 
-#: html/software/ukolovnik.html:43
+#: html/software/ukolovnik.html:44
 msgid "Demo and screenshots"
 msgstr "Ukázka a obrázky"
 
-#: html/software/ukolovnik.html:45
+#: html/software/ukolovnik.html:46
 msgid ""
 "\n"
 "You can try <a href=\"http://ukolovnik.cihar.com/\">testing installation</"
@@ -1254,7 +1880,7 @@ msgstr ""
 "instalaci</a> (přihlaste se jako demo:demo) nebo si prohlédnout pár <a href="
 "\"screenshots\">obrázků</a> ukazujících tuto aplikaci.\n"
 
-#: html/software/ukolovnik.html:54
+#: html/software/ukolovnik.html:55
 msgid ""
 "\n"
 "You can download current version 1.3:\n"
@@ -1263,12 +1889,12 @@ msgstr ""
 "Můžete si stáhnout aktuální verzi 1.3:\n"
 
 #: html/software/wessie.html:10
+#, fuzzy
 msgid ""
 "\n"
 "This is my attempt on CMS written in PHP using MySQL. It was never "
-"finalised,\n"
-"however it runs some sites, eg. <a href=\"/alcatel\">site about Alcatel\n"
-"phones</a>.\n"
+"finalised \n"
+"however it was used on some sites.\n"
 msgstr ""
 "\n"
 "Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
@@ -1279,7 +1905,7 @@ msgstr ""
 msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006 (Česky)"
 
-#: html/talks/linuxalt-2006.html:7
+#: html/talks/linuxalt-2006.html:8
 msgid ""
 "\n"
 "This has been presented 4. 11. 2006 on <a href=\"http://www.linuxalt.cz/"
@@ -1289,11 +1915,11 @@ msgstr ""
 "Tato prezentace proběhla 4. 11. 2006 na konferenci <a href=\"http://www."
 "linuxalt.cz/\">LinuxAlt</a> v češtině.\n"
 
-#: html/talks/linuxalt-2006.html:11
+#: html/talks/linuxalt-2006.html:12
 msgid "Summary"
 msgstr "Shrnutí"
 
-#: html/talks/linuxalt-2006.html:13
+#: html/talks/linuxalt-2006.html:14
 msgid ""
 "\n"
 "Almost everybody now has a mobile phone and having access to many "
@@ -1313,47 +1939,63 @@ msgstr ""
 "ostatními systémy si obvykle musíme poradit pomocí jiných nástrojů. V této "
 "přednášce se dozvíte jak je na tom v tomto ohledu Linux.\n"
 
-#: html/talks/linuxalt-2006.html:22
+#: html/talks/linuxalt-2006.html:23
 msgid "Documents"
 msgstr "Dokumenty"
 
-#: html/talks/linuxalt-2006.html:27
+#: html/talks/linuxalt-2006.html:25
+msgid "2006-11-linuxalt-text.odt (OpenDocument text)"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:26
+msgid "2006-11-linuxalt-text.pdf (PDF)"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:28
 msgid "Presentations"
 msgstr "Prezentace"
 
-#: html/talks/linuxalt-2006.html:33
+#: html/talks/linuxalt-2006.html:30
+msgid "2006-11-linuxalt.odp (OpenDocument presentation)"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:31
+msgid "2006-11-linuxalt.pdf (PDF)"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:34
 msgid "Videos"
 msgstr "Videa"
 
-#: html/talks/linuxalt-2006.html:35
+#: html/talks/linuxalt-2006.html:36
 msgid "Low quality"
 msgstr "Nízká kvalita"
 
-#: html/talks/linuxalt-2006.html:37
+#: html/talks/linuxalt-2006.html:38
 msgid "Medium quality"
 msgstr "Střední kvalita"
 
-#: html/talks/linuxalt-2006.html:38
+#: html/talks/linuxalt-2006.html:39
 msgid "High quality"
 msgstr "Vysoká kvalita"
 
-#: html/talks/linuxalt-2006.html:41
+#: html/talks/linuxalt-2006.html:42
 msgid "Related links"
 msgstr "Související odkazy"
 
-#: html/talks/linuxalt-2006.html:43
+#: html/talks/linuxalt-2006.html:44
 msgid "Programs"
 msgstr "Programy"
 
-#: html/talks/linuxalt-2006.html:56
+#: html/talks/linuxalt-2006.html:57
 msgid "Phones and Linux"
 msgstr "Telefony a Linux"
 
-#: html/talks/linuxalt-2006.html:60
+#: html/talks/linuxalt-2006.html:61
 msgid "Documentation"
 msgstr "Dokumentace"
 
-#: html/talks/linuxalt-2006.html:67
+#: html/talks/linuxalt-2006.html:68
 msgid ""
 "\n"
 "All documents on this page are released under GNU FDL without invariant "
@@ -1363,7 +2005,69 @@ msgstr ""
 "Všechny dokumenty na této stránce jsou vydány pod GNU FDL bez neměnných "
 "částí.\n"
 
-#: software/views.py:10
+#: software/data.py:4
+#, fuzzy
+msgid "Ukolovnik 0.1"
+msgstr "Ukolovnik"
+
+#: software/data.py:5
+#, fuzzy
+msgid "Ukolovnik 0.3"
+msgstr "Ukolovnik"
+
+#: software/data.py:6
+msgid "Ukolovnik 1.4 with Oxygen theme"
+msgstr ""
+
+#: software/data.py:7
+msgid "CodeConv running in Wine"
+msgstr ""
+
+#: software/data.py:8
+msgid "CodeConv in Czech language"
+msgstr ""
+
+#: software/data.py:9
+#, fuzzy
+msgid "Calendar display"
+msgstr "Kalendář"
+
+#: software/data.py:10
+msgid "Call listing"
+msgstr ""
+
+#: software/data.py:11
+#, fuzzy
+msgid "Conflict resolution"
+msgstr "Nastavení"
+
+#: software/data.py:12
+#, fuzzy
+msgid "Contact display"
+msgstr "Kontakt"
+
+#: software/data.py:13
+msgid "Phone information"
+msgstr "Informace o telefonu"
+
+#: software/data.py:14
+msgid "Main screen"
+msgstr ""
+
+#: software/data.py:15
+#, fuzzy
+msgid "Message display"
+msgstr "Část zprávy"
+
+#: software/data.py:16
+msgid "Todo display"
+msgstr ""
+
+#: software/data.py:17
+msgid "StarDict showing Czech-English dictionary"
+msgstr ""
+
+#: software/data.py:24
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
@@ -1373,7 +2077,7 @@ msgstr ""
 "projektu a také utilita pro příkazovou řádku, kterou můžete ovládat váš "
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
-#: software/views.py:20
+#: software/data.py:34
 msgid ""
 "Wammu is a program to manage data in your cell phone such as contacts, "
 "calendar or messages. It is built on Gammu library, which provides "
@@ -1386,7 +2090,7 @@ msgstr ""
 "která poskytuje abstrakci pro práci s různými telefony od mnoha výrobců "
 "(například Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/views.py:26
+#: software/data.py:40
 msgid ""
 "phpMyAdmin is a free software tool written in PHP intended to handle the "
 "administration of MySQL over the World Wide Web. phpMyAdmin supports a wide "
@@ -1396,7 +2100,23 @@ msgid ""
 "ability to directly execute any SQL statement."
 msgstr ""
 
-#: software/views.py:37
+#: software/data.py:57
+msgid ""
+"Enca is an Extremely Naive Charset Analyser. It detects character set and "
+"encoding of text files and can also convert them to other encodings using "
+"either a built-in converter or external libraries and tools like libiconv, "
+"librecode, or cstocs."
+msgstr ""
+
+#: software/data.py:95
+msgid "Simple polling daemon."
+msgstr "Jednoduchý čtecí démon."
+
+#: software/data.py:98
+msgid "Ukolovnik todo manager"
+msgstr "Správce úkolů Ukolovnik"
+
+#: software/data.py:100
 msgid ""
 "Simple todo application using PHP and MySQL. It does not provide user "
 "authentication, only simple task sorting into categories and personal/work "
@@ -1406,11 +2126,11 @@ msgstr ""
 "přihlašování uživatelů, jen rozdělení úkolů do kategorií a na pracovní a "
 "soukromé. Text je automaticky formátován a jsou detekovány odkazy."
 
-#: software/views.py:41 software/views.py:103
+#: software/data.py:104
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/views.py:43
+#: software/data.py:106
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some "
 "useful dictionaries to it's format."
@@ -1418,53 +2138,100 @@ msgstr ""
 "Protože se mi líbí StarDict, rozhodl jsem se napsat pár skriptů, které "
 "převedou užitečné slovníky do jeho formátu."
 
-#: software/views.py:49
-msgid ""
-"Enca is an Extremely Naive Charset Analyser. It detects character set and "
-"encoding of text files and can also convert them to other encodings using "
-"either a built-in converter or external libraries and tools like libiconv, "
-"librecode, or cstocs."
-msgstr ""
-
-#: software/views.py:55
+#: software/data.py:112
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/views.py:61
+#: software/data.py:117
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/views.py:67
+#: software/data.py:121
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/views.py:72
+#: software/data.py:126
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/views.py:77
-msgid "Simple polling daemon."
-msgstr "Jednoduchý čtecí démon."
-
-#: software/views.py:82
+#: software/data.py:130
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/views.py:87
+#: software/data.py:134
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/views.py:90 software/views.py:125
+#: software/data.py:137
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/views.py:92
+#: software/data.py:138
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/views.py:99
-msgid "Ukolovnik todo manager"
-msgstr "Správce úkolů Ukolovnik"
+#: software/data.py:142
+msgid ""
+"KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
+"currently tested). It is known to work on Linux, but as well it may work "
+"anywhere where KDE 3.x work."
+msgstr ""
+
+#: software/data.py:147
+msgid "Command line utility and library to work with Alcatel phones."
+msgstr ""
+
+#: software/views.py:81 software/views.py:83
+#, fuzzy, python-format
+msgid "%s screenshots"
+msgstr "Obrázky"
+
+#: software/templatetags/filelinks.py:22
+msgid "0 bytes"
+msgstr ""
+
+#: software/templatetags/filelinks.py:25
+#, python-format
+msgid "%(size)d byte"
+msgid_plural "%(size)d bytes"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: software/templatetags/filelinks.py:27
+#, python-format
+msgid "%.1f KiB"
+msgstr ""
+
+#: software/templatetags/filelinks.py:29
+#, python-format
+msgid "%.1f MiB"
+msgstr ""
+
+#: software/templatetags/filelinks.py:30
+#, python-format
+msgid "%.1f GiB"
+msgstr ""
+
+#: software/templatetags/filelinks.py:44
+msgid "Sources tarball, bzip2 compressed"
+msgstr "Zdrojový tarball, komprimovaný bzipem2"
+
+#: software/templatetags/filelinks.py:46
+msgid "Sources tarball, gzip compressed"
+msgstr "Zdrojový tarball, komprimový gzipem"
+
+#: software/templatetags/filelinks.py:48
+msgid "Sources, zip compressed"
+msgstr "Zdrojáky, komprimované zipem"
+
+#: software/templatetags/filelinks.py:50
+#, fuzzy
+msgid "Sources, 7zip compressed"
+msgstr "Zdrojáky, komprimované zipem"
+
+#~ msgid "Bzipped sources tarball"
+#~ msgstr "tarball komprimovaný bzipem"
 
 #~ msgid ""
 #~ "\n"
@@ -1498,10 +2265,6 @@ msgstr "Správce úkolů Ukolovnik"
 #~ "Po stažení rozbalte obsah do adresáře, kde StarDict hledá slovníky "
 #~ "(výchozí je <code>/usr/share/stardict/dic</code> nebo <code>~/.stardict/"
 #~ "dic</code>).\n"
-
-#, fuzzy
-#~ msgid "or make changes"
-#~ msgstr "Další man stránky"
 
 #~ msgid "Windows binary"
 #~ msgstr "Program pro Windows"
@@ -1616,9 +2379,6 @@ msgstr "Správce úkolů Ukolovnik"
 
 #~ msgid "Media"
 #~ msgstr "Média"
-
-#~ msgid "Screenshots"
-#~ msgstr "Obrázky"
 
 #~ msgid "Third party"
 #~ msgstr "Další aplikace"
@@ -2594,9 +3354,6 @@ msgstr "Správce úkolů Ukolovnik"
 #~ msgid "Frequently Asked Questions for Wammu and Gammu"
 #~ msgstr "Často kladené dotazy pro Wammu a Gammu"
 
-#~ msgid "Phones Support"
-#~ msgstr "Podpora telefonů"
-
 #~ msgid "Is my phone supported?"
 #~ msgstr "Je můj telefon podporován?"
 
@@ -2748,9 +3505,6 @@ msgstr "Správce úkolů Ukolovnik"
 #~ msgid "Download Wammu"
 #~ msgstr "Stáhnout Wammu"
 
-#~ msgid "Syndication"
-#~ msgstr "Sdílení"
-
 #~ msgid "DOAP for Wammu"
 #~ msgstr "DOAP pro Wammu"
 
@@ -2831,9 +3585,6 @@ msgstr "Správce úkolů Ukolovnik"
 #~ "Děkujeme vám za zájem o stažení <a href=\"/%(program_name)s\">%(program)"
 #~ "s</a>.\n"
 
-#~ msgid "Current Releases"
-#~ msgstr "Aktuální vydání"
-
 #~ msgid ""
 #~ "\n"
 #~ "%(program)s %(version)s\n"
@@ -2843,9 +3594,6 @@ msgstr "Správce úkolů Ukolovnik"
 
 #~ msgid "Changes"
 #~ msgstr "Změny"
-
-#~ msgid "Files"
-#~ msgstr "Soubory"
 
 #~ msgid ""
 #~ "\n"
@@ -2893,9 +3641,6 @@ msgstr "Správce úkolů Ukolovnik"
 #~ msgid "Feeds"
 #~ msgstr "Kanály"
 
-#~ msgid "RSS"
-#~ msgstr "RSS"
-
 #~ msgid "identi.ca RSS"
 #~ msgstr "identi.ca RSS"
 
@@ -2923,9 +3668,6 @@ msgstr "Správce úkolů Ukolovnik"
 
 #~ msgid "No features supported!"
 #~ msgstr "Nebyly zadány žádné funkce!"
-
-#~ msgid "Configuration"
-#~ msgstr "Nastavení"
 
 #~ msgid "Phone is reported not to be supported!"
 #~ msgstr "Tento model je nahlášen jako nepodporovaný!"
@@ -3319,9 +4061,6 @@ msgstr "Správce úkolů Ukolovnik"
 #~ "Pro přístup můžete použít také webové rozhraní <a\n"
 #~ "href=\"http://jabber.cihar.com/muckl/\">MUCkl</a>.\n"
 
-#~ msgid "IRC"
-#~ msgstr "IRC"
-
 #~ msgid ""
 #~ "\n"
 #~ "You are very welcome to #gammu at irc.freenode.net. Feel free to ask "
@@ -3369,9 +4108,6 @@ msgstr "Správce úkolů Ukolovnik"
 #~ msgid "UDH header"
 #~ msgstr "UDH hlavička"
 
-#~ msgid "Message part"
-#~ msgstr "Část zprávy"
-
 #~ msgid "SMSC"
 #~ msgstr "SMSC"
 
@@ -3417,17 +4153,8 @@ msgstr "Správce úkolů Ukolovnik"
 #~ msgid "Networks"
 #~ msgstr "Sítě"
 
-#~ msgid "Czech"
-#~ msgstr "Česky"
-
-#~ msgid "English"
-#~ msgstr "Anglicky"
-
 #~ msgid "English (Great Britain)"
 #~ msgstr "Anglicky (Velká británie)"
-
-#~ msgid "German"
-#~ msgstr "Německy"
 
 #~ msgid "French"
 #~ msgstr "Francouzsky"
@@ -3437,9 +4164,6 @@ msgstr "Správce úkolů Ukolovnik"
 
 #~ msgid "Dutch"
 #~ msgstr "Holandsky"
-
-#~ msgid "Slovak"
-#~ msgstr "Slovensky"
 
 #~ msgid "Russian"
 #~ msgstr "Rusky"
@@ -3462,9 +4186,6 @@ msgstr "Správce úkolů Ukolovnik"
 
 #~ msgid "Gammu phone database updates."
 #~ msgstr "Aktualizace databáze telefonů Gammu."
-
-#~ msgid "Features"
-#~ msgstr "Vlastnosti"
 
 #~ msgid "%(description)s [<a href=\"%(url)s\">Link</a>]"
 #~ msgstr "%(description)s [<a href=\"%(url)s\">Odkaz</a>]"
@@ -3496,9 +4217,6 @@ msgstr "Správce úkolů Ukolovnik"
 #~ msgid "Deleted"
 #~ msgstr "Smazané"
 
-#~ msgid "Phone information"
-#~ msgstr "Informace o telefonu"
-
 #~ msgid "Sending and saving SMS"
 #~ msgstr "Posílání a ukládání SMS"
 
@@ -3511,17 +4229,11 @@ msgstr "Správce úkolů Ukolovnik"
 #~ msgid "Enhanced phonebook entries (eg. several numbers per entry)"
 #~ msgstr "Rozšířené záznamy v seznamu (např. více čísel na záznam)"
 
-#~ msgid "Calendar entries"
-#~ msgstr "Kalendář"
-
 #~ msgid "Todos"
 #~ msgstr "Úkoly"
 
 #~ msgid "Filesystem manipulation"
 #~ msgstr "Práce se soubory"
-
-#~ msgid "Reading and making calls"
-#~ msgstr "Čtení a provádění hovorů"
 
 #~ msgid "Logos"
 #~ msgstr "Loga"
