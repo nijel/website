@@ -1,17 +1,46 @@
 {% extends "base.html" %}
 {% load i18n %}
 
+{% block extrahead %}
+<script type="text/javascript">
+$(function(){
+    $.Lightbox.construct({
+        "show_linkback":    false,
+        "show_info": true,
+        "show_extended_info": true,
+        "text": {
+            // For translating
+            "image":        "{% trans "Image" %}",
+            "of":           "{% trans "of" %}",
+            "close":        "{% trans "Close X" %}",
+            "closeInfo":    "{% trans "You can also click anywhere outside the image to close." %}",
+            "download":     "{% trans "Download." %}",
+            "help": {
+                "close":    "{% trans "Click to close" %}",
+                "interact": "{% trans "Hover to interact" %}",
+            },
+            "about": {
+                "text":     "jQuery Lightbox Plugin (balupton edition)",
+                "title":    "Licenced under the GNU Affero General Public License.",
+                "link":     "http://www.balupton.com/projects/jquery-lightbox"
+            }
+        }
+    });
+});
+</script>
+{% endblock %}
 {% block content %}
 
+<div class="gallery">
+<ul class="images">
 {% for item in screenshots %}
-<div class="screenshot">
-    <a href="{{ item.image_url }}"
-    rel="lightbox[screenshots]" title="{{ item.title }}">
-        <img src="{{ item.small_image_url }}"
-        alt="{{ item.title }}" /><br />
-    {{ item.title }}
+<li class="image">
+    <a href="{{ item.image_url }}" rel="lightbox-screenshot" title="{{ item.title }}">
+        <img src="{{ item.small_image_url }}" alt="{{ item.title }}" />
     </a>
-</div>
+</li>
 {% endfor %}
+</ul>
+</div>
 
 {% endblock %}
