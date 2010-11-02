@@ -51,6 +51,8 @@ urlpatterns = patterns('',
     (r'^publications/misc/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/index.html', 'extra_context': {'title': ugettext_lazy('Various articles')}}),
     (r'^publications/misc/debian-repository-howto/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/debian-repository-howto.html', 'extra_context': {'title': ugettext_lazy('Debian repository howto')}}),
     (r'^publications/misc/mobilni-telefony/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/mobilni-telefony.html', 'extra_context': {'title': u'Mobilní telefony v Linuxu'}}),
+    (r'^publications/misc/alcatel-501-tricks/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/alcatel-501-tricks.html', 'extra_context': {'title': u'Tricks for Alcatel 501'}}),
+    (r'^publications/misc/alcatel-501-service-menu/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/alcatel-501-service-menu.html', 'extra_context': {'title': u'Service menu in Alcatel 501'}}),
 
 
     (r'^talks/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index.html', 'extra_context': {'title': ugettext_lazy('Talks')}}),
