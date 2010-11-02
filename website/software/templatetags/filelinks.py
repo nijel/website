@@ -32,11 +32,22 @@ def filesizeformat(bytes):
 class FileLinkNode(Node):
     def __init__(self, name, text):
         self.name = Variable(name)
-        self.text = Variable(text)
+        if text is None:
+            self.text = None
+        else:
+            self.text = Variable(text)
 
     def render(self, context):
         name = self.name.resolve(context)
-        text = self.text.resolve(context)
+        if self.text is None:
+            if name[-8:] == '.tar.bz2':
+                text = _('Sources tarball, bzip2 compressed')
+            elif name[-7:] == '.tar.gz':
+                text = _('Sources tarball, gzip compressed')
+            else:
+                text = os.path.split(name)[1]
+        else:
+            text = self.text.resolve(context)
         try:
             size = filesizeformat(os.path.getsize(os.path.join(settings.FILES_PATH, name)))
         except os.error:
@@ -53,15 +64,18 @@ def filelink(parser, token):
     """
     Usage:
 
-    {% filelink name text %}
+    {% filelink name [text] %}
     """
 
     bits = token.split_contents()
-    if len(bits) != 3:
-        raise TemplateSyntaxError, 'filelink needs 2 arguments (got %d = %s)' % (len(bits), bits)
+    if len(bits) != 3 and len(bits) != 2:
+        raise TemplateSyntaxError, 'filelink needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits)
 
     name = bits[1]
-    text = bits[2]
+    if len(bits) == 3:
+        text = bits[2]
+    else:
+        text = None
 
     return FileLinkNode(name, text)
 
