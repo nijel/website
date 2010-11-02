@@ -1,0 +1,8 @@
+#!/bin/sh
+
+find media/screenshots/ -not -path '*/small/*' -name '*.png' | while read f ; do 
+    thumb=`echo "$f" | sed 's@\(.*\)/@\1/small/@'`
+    if [ ! -f "$thumb" ] ; then
+        convert "$f" -scale 150x "$thumb"
+    fi
+done
