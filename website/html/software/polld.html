@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% load vcslinks %}
+{% load filelinks %}
 {% load i18n %}
 
 {% block content %}
@@ -27,8 +28,8 @@ You can download current version 0.2:
 </p>
 
 <ul>
-<li><a href="http://dl.cihar.com/polld/latest/polld-0.2.tar.bz2">polld-0.2.tar.bz2 (12&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/polld/latest/polld-0.2.tar.gz">polld-0.2.tar.gz (13&nbsp;KiB)</a></li>
+<li>{% filelink "polld/latest/polld-0.2.tar.bz2" %}</li>
+<li>{% filelink "polld/latest/polld-0.2.tar.gz" %}</li>
 </ul>
 
 {% svnlink "polld" 4858 %}

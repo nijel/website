@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% load vcslinks %}
 {% load blogposts %}
+{% load filelinks %}
 {% load i18n %}
 
 {% block content %}
@@ -57,10 +58,10 @@ You can download current version 1.3:
 </p>
 
 <ul>
-<li><a href="http://dl.cihar.com/ukolovnik/latest/ukolovnik-1.3.tar.bz2">ukolovnik-1.3.tar.bz2 (50&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/ukolovnik/latest/ukolovnik-1.3.tar.gz">ukolovnik-1.3.tar.gz (57&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/ukolovnik/latest/ukolovnik-1.3.zip">ukolovnik-1.3.zip (97&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/ukolovnik/latest/ukolovnik-1.3.7z">ukolovnik-1.3.7z (43&nbsp;KiB)</a></li>
+<li>{% filelink "ukolovnik/latest/ukolovnik-1.3.tar.bz2" %}</li>
+<li>{% filelink "ukolovnik/latest/ukolovnik-1.3.tar.gz" %}</li>
+<li>{% filelink "ukolovnik/latest/ukolovnik-1.3.zip" %}</li>
+<li>{% filelink "ukolovnik/latest/ukolovnik-1.3.7z" %}</li>
 </ul>
 
 {% gitlink "ukolovnik" "ukolovnik" 4437 %}

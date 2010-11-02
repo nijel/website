@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% load i18n %}
+{% load filelinks %}
 
 {% block content %}
 
@@ -41,8 +42,8 @@
 <h2>{% trans "Download" %}</h2>
 
 <ul>
-<li><a href="http://dl.cihar.com/kalcatel/0.3.3/kalcatel-0.3.3.tar.gz">{% trans "Sources tarball, gzip compressed" %}</a></li>
-<li><a href="http://dl.cihar.com/kalcatel/0.3.3/kalcatel-0.3.3.tar.bz2">{% trans "Sources tarball, bzip2 compressed" %}</a></li>
+<li>{% filelink "kalcatel/0.3.3/kalcatel-0.3.3.tar.gz" %}</li>
+<li>{% filelink "kalcatel/0.3.3/kalcatel-0.3.3.tar.bz2" %}</li>
 <li><a href="http://dl.cihar.com/kalcatel/">{% trans "Other download options" %}</a></li>
 </ul>
 
