@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-11-02 20:37+0100\n"
-"PO-Revision-Date: 2010-10-25 13:39+0200\n"
+"PO-Revision-Date: 2010-11-02 20:45+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1010,7 +1010,7 @@ msgstr ""
 
 #: html/publications/misc/alcatel-501-tricks.html:30
 msgid "Automatic"
-msgstr ""
+msgstr "Automaticky"
 
 #: html/publications/misc/alcatel-501-tricks.html:36
 msgid "Czech"
@@ -1029,9 +1029,8 @@ msgid "Slovak"
 msgstr "Slovensky"
 
 #: html/publications/misc/alcatel-501-tricks.html:57
-#, fuzzy
 msgid "Polish"
-msgstr "Anglicky"
+msgstr "Polsky"
 
 #: html/publications/misc/alcatel-501-tricks.html:61
 #, fuzzy
@@ -1242,9 +1241,8 @@ msgid "English installer"
 msgstr "Anglický instalátor"
 
 #: html/software/codeconv.html:58
-#, fuzzy
 msgid "Czech installer"
-msgstr "Anglický instalátor"
+msgstr "Český instalátor"
 
 #: html/software/contribute.html:2
 msgid "Contribute"
@@ -1401,7 +1399,7 @@ msgstr "Stránky:"
 
 #: html/software/index.html:33
 msgid "Flattr:"
-msgstr ""
+msgstr "Flattr:"
 
 #: html/software/kalcatel.html:9
 msgid ""
@@ -1435,7 +1433,7 @@ msgstr ""
 
 #: html/software/kalcatel.html:19
 msgid "calendar"
-msgstr ""
+msgstr "kalendář"
 
 #: html/software/kalcatel.html:20
 msgid "todo"
@@ -1590,28 +1588,27 @@ msgstr ""
 
 #: html/software/screenshots.html:13
 msgid "Image"
-msgstr ""
+msgstr "Obrázek"
 
 #: html/software/screenshots.html:14
 msgid "of"
-msgstr ""
+msgstr "z"
 
 #: html/software/screenshots.html:15
 msgid "Close X"
-msgstr ""
+msgstr "Zavřít X"
 
 #: html/software/screenshots.html:16
 msgid "You can also click anywhere outside the image to close."
 msgstr ""
 
 #: html/software/screenshots.html:17
-#, fuzzy
 msgid "Download."
-msgstr "Stáhnout"
+msgstr "Stáhnout."
 
 #: html/software/screenshots.html:19
 msgid "Click to close"
-msgstr ""
+msgstr "Klikněte pro zavření"
 
 #: html/software/screenshots.html:20
 msgid "Hover to interact"
