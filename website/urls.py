@@ -19,6 +19,7 @@ urlpatterns = patterns('',
     (r'^software/$', 'software.views.index'),
 
     (r'^software/(?P<software>[a-z_-]*)/$', 'software.views.page'),
+    (r'^software/(?P<software>[a-z_-]*)/screenshots/$', 'software.views.screenshots'),
 
     (r'^publications/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/index.html', 'extra_context': {'title': ugettext_lazy('Publications')}}),
     (r'^publications/debian/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/debian/index.html', 'extra_context': {'title': u'Balíčky pro Debian'}}),

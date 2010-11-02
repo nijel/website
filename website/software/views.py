@@ -2,6 +2,10 @@ from django.shortcuts import render_to_response
 from django.template import RequestContext
 from django.http import Http404
 from django.utils.translation import ugettext as _, ugettext_lazy
+from django.conf import settings
+import os
+import glob
+from software.data import *
 
 PROGRAMS = [
     {
@@ -167,4 +171,48 @@ def page(request, software):
     return render_to_response(template, RequestContext(request, {
         'title': title,
         'flattr': flattr,
+    }))
+
+def screenshots(request, software):
+    imgroot = os.path.join(settings.MEDIA_ROOT, 'screenshots', software)
+    if not os.path.exists(imgroot):
+        raise Http404('Screenshots %s not found!' % software)
+
+    try:
+        page = PAGES[software]
+    except KeyError:
+        raise Http404('Page %s not found!' % software)
+
+    files = glob.glob(os.path.join(imgroot, '*.png'))
+    filenames = [os.path.split(x)[1] for x in files]
+
+    screenshots = []
+    for name in filenames:
+        try:
+            title = SCREENSHOTS['%s/%s' % (software, name)]
+        except KeyError:
+            title = name
+
+        screenshots.append({
+            'image_url': '/media/screenshots/%s/%s' % (software, name),
+            'small_image_url': '/media/screenshots/%s/small/%s' % (software, name),
+            'title': title,
+        })
+
+    if 'screenshots_title' in page:
+        title = page['screenshots_title']
+    elif 'title' in page:
+        title = _('%s screenshots') % page['title']
+    else:
+        title = _('%s screenshots') % software
+
+    if 'flattr' in page:
+        flattr = page['flattr']
+    else:
+        flattr = None
+
+    return render_to_response('software/screenshots.html', RequestContext(request, {
+        'title': title,
+        'flattr': flattr,
+        'screenshots': screenshots,
     }))
