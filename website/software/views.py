@@ -29,14 +29,10 @@ PROGRAMS = [
             ],
     },
     {
-        'name': 'Ukolovnik',
-        'url': '/software/ukolovnik/',
-        'description': ugettext_lazy('Simple todo application using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.'),
+        'link': 'ukolovnik',
     },
     {
-        'name': 'Slovnik',
-        'url': '/software/slovnik/',
-        'description': ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some useful dictionaries to it\'s format.'),
+        'link': 'slovnik',
     },
     {
         'name': 'Enca',
@@ -44,44 +40,28 @@ PROGRAMS = [
         'description': ugettext_lazy('Enca is an Extremely Naive Charset Analyser. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.'),
     },
     {
-        'name': 'IMAP utils',
-        'url': '/software/imap-utils/',
-        'description': ugettext_lazy('Simple IMAP utilities written in Python.'),
+        'link': 'imap-utils',
     },
     {
-        'name': 'Photo uploader',
-        'url': '/software/photo-uploader/',
-        'description': ugettext_lazy('Simple application to upload photos to minilab.'),
+        'link': 'photo-uploader',
     },
     {
-        'name': 'CodeConv',
-        'url': '/software/codeconv/',
-        'description': ugettext_lazy('Charset conversion program for Windows.'),
+        'link': 'codeconv',
     },
     {
-        'name': 'filebrowser',
-        'url': '/software/filebrowser/',
-        'description': ugettext_lazy('Tool for displaying directory listing in PHP pages.'),
+        'link': 'filebrowser',
     },
     {
-        'name': 'polld',
-        'url': '/software/polld/',
-        'description': ugettext_lazy('Simple polling daemon.'),
+        'link': 'polld',
     },
     {
-        'name': 'Wessie',
-        'url': '/software/wessie/',
-        'description': ugettext_lazy('Web site system written in PHP.'),
+        'link': 'wessie',
     },
     {
-        'name': 'Diva',
-        'url': '/software/diva/',
-        'description': ugettext_lazy('Shell scripts for managing Diva MP3 player.'),
+        'link': 'diva',
     },
     {
-        'name': ugettext_lazy('HotSaNIC modules'),
-        'url': '/software/hotsanic/',
-        'description': ugettext_lazy('Simple monitoring modules gor HotSaNIC'),
+        'link': 'hotsanic',
     },
     {
         'link': 'kalcatel',
@@ -92,35 +72,49 @@ PROGRAMS = [
 ]
 
 PAGES = {
-    'polld': {},
+    'polld': {
+        'title': 'polld',
+        'description': ugettext_lazy('Simple polling daemon.'),
+    },
     'ukolovnik': {
         'title': ugettext_lazy('Ukolovnik todo manager'),
         'flattr': '56990/Ukolovnik',
+        'description': ugettext_lazy('Simple todo application using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.'),
     },
     'slovnik': {
         'title': ugettext_lazy('Dictionaries for StarDict'),
         'flattr': '75685/Dictionaries-for-StarDict',
+        'description': ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some useful dictionaries to it\'s format.'),
     },
     'imap-utils': {
         'title': 'IMAP utils',
         'flattr': '76178/IMAP-utils',
+        'description': ugettext_lazy('Simple IMAP utilities written in Python.'),
     },
     'photo-uploader': {
         'title': 'Photo uploader',
         'flattr': '76195/Photo-uploader',
+        'description': ugettext_lazy('Simple application to upload photos to minilab.'),
     },
     'codeconv': {
         'title': 'CodeConv',
+        'description': ugettext_lazy('Charset conversion program for Windows.'),
     },
-    'filebrowser': {},
+    'filebrowser': {
+        'title': 'filebrowser',
+        'description': ugettext_lazy('Tool for displaying directory listing in PHP pages.'),
+    },
     'wessie': {
         'title': 'Wessie',
+        'description': ugettext_lazy('Web site system written in PHP.'),
     },
     'diva': {
         'title': 'Diva',
+        'description': ugettext_lazy('Shell scripts for managing Diva MP3 player.'),
     },
     'hotsanic': {
         'title': ugettext_lazy('HotSaNIC modules'),
+        'description': ugettext_lazy('Simple monitoring modules gor HotSaNIC'),
     },
     'kalcatel': {
         'title': 'KAlcatel',
