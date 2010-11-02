@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% load vcslinks %}
 {% load blogposts %}
+{% load filelinks %}
 {% load i18n %}
 
 {% block content %}
@@ -34,9 +35,9 @@ Set of simple utilities for managing IMAP emails.
 <h2>{% trans "Download" %}</h2>
 
 <ul>
-<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.tar.bz2">{% trans "Sources tarball, bzip2 compressed" %} (11&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.tar.gz">{% trans "Sources tarball, gzip compressed" %} (12&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/imap-utils/latest/imap-utils-0.4.zip">{% trans "Sources, zip compressed" %} (16&nbsp;KiB)</a></li>
+<li>{% filelink "imap-utils/latest/imap-utils-0.4.tar.bz2" %}</li>
+<li>{% filelink "imap-utils/latest/imap-utils-0.4.tar.gz" %}</li>
+<li>{% filelink "imap-utils/latest/imap-utils-0.4.zip" %}</li>
 </ul>
 
 {% svnlink "imap-utils" 5386 %}

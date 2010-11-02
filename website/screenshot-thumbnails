@@ -1,0 +1,18 @@
+#!/bin/sh
+
+find media/screenshots/ -not -path '*/small/*' -name '*.png' | while read f ; do 
+    thumb=`echo "$f" | sed 's@\(.*\)/@\1/small/@'`
+    if [ ! -f "$thumb" ] ; then
+        if [ ! -d `dirname "$thumb"` ] ; then
+            mkdir `dirname "$thumb"`
+        fi
+        convert "$f" -scale 250x -quality 100 "$thumb"
+    fi
+    tiny=`echo "$f" | sed 's@\(.*\)/@\1/tiny/@'`
+    if [ ! -f "$tiny" ] ; then
+        if [ ! -d `dirname "$tiny"` ] ; then
+            mkdir `dirname "$tiny"`
+        fi
+        convert "$f" -scale 150x -quality 100 "$tiny"
+    fi
+done

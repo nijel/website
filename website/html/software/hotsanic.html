@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% load i18n %}
+{% load filelinks %}
 
 {% block content %}
 
@@ -17,8 +18,8 @@ but you can still find them useful.
 <h2>{% trans "Download" %}</h2>
 
 <ul>
-<li><a href="http://dl.cihar.com/hotsanic/hotsanic-hddtemp.tar.bz2">{% trans "Hard disk temperature monitoring" %}</a></li>
-<li><a href="http://dl.cihar.com/hotsanic/hotsanic-temp.tar.bz2">{% trans "Outside temperature monitoring using Papouch sensor" %}</a></li>
+<li>{% filelink "hotsanic/hotsanic-hddtemp.tar.bz2" _("Hard disk temperature monitoring") %}</li>
+<li>{% filelink "hotsanic/hotsanic-temp.tar.bz2" _("Outside temperature monitoring using Papouch sensor") %}</li>
 </ul>
 
 

@@ -2,6 +2,7 @@
 {% load vcslinks %}
 {% load blogposts %}
 {% load i18n %}
+{% load filelinks %}
 
 {% block content %}
 
@@ -64,10 +65,9 @@ You can download current version 0.9:
 </p>
 
 <ul>
-<li><a
-href="http://dl.cihar.com/photo-uploader/latest/photo-uploader-0.9.tar.bz2">{% trans "Sources tarball, bzip2 compressed" %} (17&nbsp;KiB)</a></li> <li><a
-href="http://dl.cihar.com/photo-uploader/latest/photo-uploader-0.9.tar.gz">{% trans "Sources tarball, gzip compressed" %} (18&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/photo-uploader/latest/photo-uploader-0.9.zip">{% trans "Sources, zip compressed" %} (33&nbsp;KiB)</a></li>
+<li>{% filelink "photo-uploader/latest/photo-uploader-0.9.tar.bz2" %}</li> 
+<li>{% filelink "photo-uploader/latest/photo-uploader-0.9.tar.gz" %}</li>
+<li>{% filelink "photo-uploader/latest/photo-uploader-0.9.zip" %}</li>
 </ul>
 
 {% gitlink "photo-uploader" "photo-uploader" 8741 %}

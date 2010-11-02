@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% load vcslinks %}
 {% load blogposts %}
+{% load filelinks %}
 {% load i18n %}
 
 {% block content %}
@@ -66,18 +67,18 @@ You can download builds from <a href="http://dl.cihar.com/slovnik/">download ser
 </p>
 
 <ul>
-<li><a href="http://dl.cihar.com.nyud.net/slovnik/stardict-english-czech-latest.tar.gz">{% trans "English-Czech dictionary" %}</a></li>
+<li>{% filelink "slovnik/stardict-english-czech-latest.tar.gz" _("English-Czech dictionary") %}</li>
 
-<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-ascii.tar.gz">{% trans "English-Czech dictionary without accents" %}</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-ascii-notags.tar.gz">{% trans "English-Czech dictionary without accents and tags" %}</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-english-czech-latest-notags.tar.gz">{% trans "English-Czech dictionary without tags" %}</a></li>
+<li>{% filelink "slovnik/stardict-english-czech-latest-ascii.tar.gz" _("English-Czech dictionary without accents") %}</li>
+<li>{% filelink "slovnik/stardict-english-czech-latest-ascii-notags.tar.gz" _("English-Czech dictionary without accents and tags") %}</li>
+<li>{% filelink "slovnik/stardict-english-czech-latest-notags.tar.gz" _("English-Czech dictionary without tags") %}</li>
 
-<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest.tar.gz">{% trans "German-Czech dictionary" %}</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-ascii.tar.gz">{% trans "German-Czech dictionary without accents" %}</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-ascii-notags.tar.gz">{% trans "German-Czech dictionary without accents and tags" %}</a></li>
-<li><a href="http://dl.cihar.com/slovnik/stardict-german-czech-latest-notags.tar.gz">{% trans "German-Czech dictionary without tags" %}</a></li>
+<li>{% filelink "slovnik/stardict-german-czech-latest.tar.gz" _("German-Czech dictionary") %}</li>
+<li>{% filelink "slovnik/stardict-german-czech-latest-ascii.tar.gz" _("German-Czech dictionary without accents") %}</li>
+<li>{% filelink "slovnik/stardict-german-czech-latest-ascii-notags.tar.gz" _("German-Czech dictionary without accents and tags") %}</li>
+<li>{% filelink "slovnik/stardict-german-czech-latest-notags.tar.gz" _("German-Czech dictionary without tags") %}</li>
 
-<li><a href="http://dl.cihar.com/slovnik/stardict-czech-latest.tar.gz">{% trans "Czech foreign words dictionary" %}</a></li>
+<li>{% filelink "slovnik/stardict-czech-latest.tar.gz" _("Czech foreign words dictionary") %}</li>
 </ul>
 
 <p>

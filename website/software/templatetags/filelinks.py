@@ -1,0 +1,85 @@
+from django.template import Library, Node, Variable, TemplateSyntaxError
+from django.core.paginator import Paginator
+from posts.models import BlogEntry
+from tagging.models import Tag, TaggedItem
+from django.template.loader import render_to_string
+from django.core.cache import cache
+import os
+from django.utils.translation import ugettext as _, ungettext
+from django.utils.safestring import mark_safe
+from django.conf import settings
+
+register = Library()
+
+def filesizeformat(bytes):
+    """
+    Formats the value like a 'human-readable' file size (i.e. 13 KB, 4.1 MB,
+    102 bytes, etc).
+    """
+    try:
+        bytes = float(bytes)
+    except (TypeError,ValueError,UnicodeDecodeError):
+        return _(u"0 bytes")
+
+    if bytes < 1024:
+        return ungettext("%(size)d byte", "%(size)d bytes", bytes) % {'size': bytes}
+    if bytes < 1024 * 1024:
+        return _("%.1f KiB") % (bytes / 1024)
+    if bytes < 1024 * 1024 * 1024:
+        return _("%.1f MiB") % (bytes / (1024 * 1024))
+    return _("%.1f GiB") % (bytes / (1024 * 1024 * 1024))
+
+class FileLinkNode(Node):
+    def __init__(self, name, text):
+        self.name = Variable(name)
+        if text is None:
+            self.text = None
+        else:
+            self.text = Variable(text)
+
+    def render(self, context):
+        name = self.name.resolve(context)
+        if self.text is None:
+            if name[-8:] == '.tar.bz2':
+                text = _('Sources tarball, bzip2 compressed')
+            elif name[-7:] == '.tar.gz':
+                text = _('Sources tarball, gzip compressed')
+            elif name[-4:] == '.zip':
+                text = _('Sources, zip compressed')
+            elif name[-3:] == '.7z':
+                text = _('Sources, 7zip compressed')
+            else:
+                text = os.path.split(name)[1]
+        else:
+            text = self.text.resolve(context)
+        try:
+            size = filesizeformat(os.path.getsize(os.path.join(settings.FILES_PATH, name)))
+        except os.error:
+            size = filesizeformat(0)
+
+        return mark_safe('<a href="http://dl.cihar.com/%(name)s">%(text)s (%(size)s)</a>' % {
+            'name': name,
+            'text': text,
+            'size': size,
+        })
+
+@register.tag
+def filelink(parser, token):
+    """
+    Usage:
+
+    {% filelink name [text] %}
+    """
+
+    bits = token.split_contents()
+    if len(bits) != 3 and len(bits) != 2:
+        raise TemplateSyntaxError, 'filelink needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits)
+
+    name = bits[1]
+    if len(bits) == 3:
+        text = bits[2]
+    else:
+        text = None
+
+    return FileLinkNode(name, text)
+

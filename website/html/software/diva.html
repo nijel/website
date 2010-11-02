@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% load i18n %}
+{% load filelinks %}
 
 {% block content %}
 
@@ -16,8 +17,8 @@ but you can still find them useful.
 <h2>{% trans "Download" %}</h2>
 
 <ul>
-<li><a href="http://dl.cihar.com/diva/gen_pl.sh">{% trans "Playlist generator" %}</a></li>
-<li><a href="http://dl.cihar.com/diva/to_diva.sh">{% trans "MP3 uploader and recompressor" %}</a></li>
+<li>{% filelink "diva/gen_pl.sh" _("Playlist generator") %}</li>
+<li>{% filelink "diva/to_diva.sh" _("MP3 uploader and recompressor") %}</li>
 </ul>
 
 

@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% load i18n %}
+{% load filelinks %}
 
 {% block content %}
 
@@ -21,21 +22,21 @@ can use on Linux.
 
 <h3>{% trans "Documents" %}</h3>
 <ul>
-<li><a href="http://dl.cihar.com/publications/linuxalt-2006/2006-11-linuxalt-text.odt">2006-11-linuxalt-text.odt (OpenDocument text, 89&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/publications/linuxalt-2006/2006-11-linuxalt-text.pdf">2006-11-linuxalt-text.pdf (PDF, 157&nbsp;KiB)</a></li>
+<li>{% filelink "publications/linuxalt-2006/2006-11-linuxalt-text.odt" _("2006-11-linuxalt-text.odt (OpenDocument text)") %}</li>
+<li>{% filelink "publications/linuxalt-2006/2006-11-linuxalt-text.pdf" _("2006-11-linuxalt-text.pdf (PDF)") %}</li>
 </ul>
 <h3>{% trans "Presentations" %}</h3>
 <ul>
-<li><a href="http://dl.cihar.com/publications/linuxalt-2006/2006-11-linuxalt.odp">2006-11-linuxalt.odp (OpenDocument presentation, 83&nbsp;KiB)</a></li>
-<li><a href="http://dl.cihar.com/publications/linuxalt-2006/2006-11-linuxalt.pdf">2006-11-linuxalt.pdf (PDF, 188&nbsp;KiB)</a></li>
+<li>{% filelink "publications/linuxalt-2006/2006-11-linuxalt.odp" _("2006-11-linuxalt.odp (OpenDocument presentation)") %}</li>
+<li>{% filelink "publications/linuxalt-2006/2006-11-linuxalt.pdf" _("2006-11-linuxalt.pdf (PDF)") %}</li>
 
 </ul>
 <h3>{% trans "Videos" %}</h3>
 <ul>
-<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-low.avi">{% trans "Low quality" %}</a> (71&nbsp;MiB)</li>
+<li>{% filelink "/MIRROR/linuxalt-2006/Mob_2006-11-04-low.avi" _("Low quality") %}</li>
 
-<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-medium.avi">{% trans "Medium quality" %}</a> (221&nbsp;MiB)</li>
-<li><a href="http://dl.cihar.com//MIRROR/linuxalt-2006/Mob_2006-11-04-high.avi">{% trans "High quality" %}</a> (382&nbsp;MiB)</li>
+<li>{% filelink "/MIRROR/linuxalt-2006/Mob_2006-11-04-medium.avi" _("Medium quality") %}</li>
+<li>{% filelink "/MIRROR/linuxalt-2006/Mob_2006-11-04-high.avi" _("High quality") %}</li>
 
 </ul>
 <h3>{% trans "Related links" %}</h3>

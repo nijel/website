@@ -1,4 +1,5 @@
 {% extends "core.html" %}
+{% load i18n %}
 
 {% block core_head %}
   <meta name="google-site-verification" content="MMEu4KD3D2jLqHm-EkEizkdmw85brebSQnS-QhaxVjM" />
@@ -6,7 +7,21 @@
   <meta name="keywords" content="gammu,phpmyadmin,wammu,smsd,pentax,django,python" />
   <link rel="copyright" href="/license/" />
   <title>{% include "title.html" %} - Michal Čihař</title>
+  <script type="text/javascript" src="/media/js/jquery-1.4.3.min.js"></script>
+  <script type="text/javascript" src="/media/js/jquery.color.min.js"></script>
+  <script type="text/javascript" src="/media/js/jquery.lightbox.min.js"></script>
   
 {% block extrahead %}
 {% endblock %}
+{% endblock %}
+
+{% block sidebar %}
+{% if screenshot %}
+<div class="sidebox">
+<div class="boxtitle"><a href="{{ screenshot.link }}">{% trans "Screenshots" %}</a></div>
+<div class="boxcontent boxshot">
+<a href="{{ screenshot.link }}"><img src="{{ screenshot.small }}" title="{{ screenshot.title }}" alt="{{ screenshot.title }}" /></a>
+</div>
+</div>
+{% endif %}
 {% endblock %}
