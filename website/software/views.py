@@ -35,9 +35,19 @@ def page(request, software):
     else:
         flattr = None
 
+    if 'screenshot' in page:
+        screenshot = {
+            'link': '/software/%s/screenshots/' % software,
+            'small': '/media/screenshots/%s/tiny/%s' % (software, page['screenshot']),
+            'title': SCREENSHOTS['%s/%s' % (software, page['screenshot'])],
+        }
+    else:
+        screenshot = None
+
     return render_to_response(template, RequestContext(request, {
         'title': title,
         'flattr': flattr,
+        'screenshot': screenshot,
     }))
 
 def screenshots(request, software):

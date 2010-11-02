@@ -95,11 +95,13 @@ PAGES = {
         'title': ugettext_lazy('Ukolovnik todo manager'),
         'flattr': '56990/Ukolovnik',
         'description': ugettext_lazy('Simple todo application using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.'),
+        'screenshot': 'ukolovnik-oxygen.png',
     },
     'slovnik': {
         'title': ugettext_lazy('Dictionaries for StarDict'),
         'flattr': '75685/Dictionaries-for-StarDict',
         'description': ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some useful dictionaries to it\'s format.'),
+        'screenshot': 'stardict-1.png',
     },
     'imap-utils': {
         'title': 'IMAP utils',
@@ -114,6 +116,7 @@ PAGES = {
     'codeconv': {
         'title': 'CodeConv',
         'description': ugettext_lazy('Charset conversion program for Windows.'),
+        'screenshot': 'codeconv.png',
     },
     'filebrowser': {
         'title': 'filebrowser',
@@ -134,6 +137,7 @@ PAGES = {
     'kalcatel': {
         'title': 'KAlcatel',
         'description': ugettext_lazy('KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is currently tested). It is known to work on Linux, but as well it may work anywhere where KDE 3.x work.'),
+        'screenshot': 'main.png',
     },
     'alcasync': {
         'title': 'AlcaSync',

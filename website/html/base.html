@@ -1,4 +1,5 @@
 {% extends "core.html" %}
+{% load i18n %}
 
 {% block core_head %}
   <meta name="google-site-verification" content="MMEu4KD3D2jLqHm-EkEizkdmw85brebSQnS-QhaxVjM" />
@@ -12,4 +13,15 @@
   
 {% block extrahead %}
 {% endblock %}
+{% endblock %}
+
+{% block sidebar %}
+{% if screenshot %}
+<div class="sidebox">
+<div class="boxtitle"><a href="{{ screenshot.link }}">{% trans "Screenshots" %}</a></div>
+<div class="boxcontent boxshot">
+<a href="{{ screenshot.link }}"><img src="{{ screenshot.small }}" title="{{ screenshot.title }}" alt="{{ screenshot.title }}" /></a>
+</div>
+</div>
+{% endif %}
 {% endblock %}

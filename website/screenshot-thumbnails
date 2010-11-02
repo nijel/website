@@ -8,4 +8,11 @@ find media/screenshots/ -not -path '*/small/*' -name '*.png' | while read f ; do
         fi
         convert "$f" -scale 250x -quality 100 "$thumb"
     fi
+    tiny=`echo "$f" | sed 's@\(.*\)/@\1/tiny/@'`
+    if [ ! -f "$tiny" ] ; then
+        if [ ! -d `dirname "$tiny"` ] ; then
+            mkdir `dirname "$tiny"`
+        fi
+        convert "$f" -scale 150x -quality 100 "$tiny"
+    fi
 done
