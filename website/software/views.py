@@ -134,7 +134,7 @@ for program in PROGRAMS:
         if not 'name' in program:
             program['name'] = program['title']
         if not 'url' in program:
-            program['url'] = '/software/%s' % program['link']
+            program['url'] = '/software/%s/' % program['link']
 
 
 def index(request):
