@@ -118,6 +118,17 @@ PAGES = {
     },
 }
 
+for program in PROGRAMS:
+    if 'link' in program:
+        page = PAGES[program['link']]
+        for key in page:
+            program[key] = page[key]
+        if not 'name' in program:
+            program['name'] = program['title']
+        if not 'url' in program:
+            program['url'] = '/software/%s' % program['link']
+
+
 def index(request):
     return render_to_response('software/index.html', RequestContext(request, {
         'programs': PROGRAMS,
