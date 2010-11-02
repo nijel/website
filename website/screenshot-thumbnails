@@ -6,6 +6,6 @@ find media/screenshots/ -not -path '*/small/*' -name '*.png' | while read f ; do
         if [ ! -d `dirname "$thumb"` ] ; then
             mkdir `dirname "$thumb"`
         fi
-        convert "$f" -scale 250x "$thumb"
+        convert "$f" -scale 250x -quality 100 "$thumb"
     fi
 done
