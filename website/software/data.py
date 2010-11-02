@@ -15,7 +15,6 @@ SCREENSHOTS = {
     'kalcatel/message.png': ugettext_lazy('Message display'),
     'kalcatel/todo.png': ugettext_lazy('Todo display'),
     'slovnik/stardict-1.png': ugettext_lazy('StarDict showing Czech-English dictionary'),
-    '': ugettext_lazy(''),
 }
 
 PROGRAMS = [
