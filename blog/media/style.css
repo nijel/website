@@ -382,7 +382,7 @@ div.blogdate {
 }
 
 
-.gallery ul.images li.image a, div.boxshot a
+.gallery ul.images li.image a, div.boxshot a, a.smallshot
 {
     text-decoration: none;
     color: inherit;
@@ -404,7 +404,7 @@ div.blogdate {
     transition: -webkit-box-shadow 0.1s ease-out;
 }
 
-.gallery ul.images li.image a img, div.boxshot a img
+.gallery ul.images li.image a img, div.boxshot a img, a.smallshot img
 {
     border: none;
     padding: none;
@@ -414,7 +414,7 @@ div.blogdate {
 }
 
 
-.gallery ul.images li.image a:hover, div.boxshot a:hover
+.gallery ul.images li.image a:hover, div.boxshot a:hover, a.smallshot:hover
 {
     -moz-box-shadow: 0px 0px 8px #222;
     -webkit-box-shadow: 0px 0px 8px #222;
