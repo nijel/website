@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-03 10:35+0100\n"
+"POT-Creation-Date: 2010-11-03 12:00+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: urls.py:15 html/core.html:73 html/index.html:104
+#: urls.py:15 html/core.html:73 html/index.html:66
 msgid "Donate"
 msgstr ""
 
@@ -122,7 +122,7 @@ msgstr ""
 msgid "http://cihar.com/software/"
 msgstr ""
 
-#: html/core.html:27 html/index.html:28 software/views.py:13
+#: html/core.html:27 html/index.html:29 software/views.py:13
 msgid "Software"
 msgstr ""
 
@@ -287,11 +287,11 @@ msgid ""
 "improvement of my software!\n"
 msgstr ""
 
-#: html/index.html:7
+#: html/index.html:8
 msgid "About me"
 msgstr ""
 
-#: html/index.html:10
+#: html/index.html:11
 msgid ""
 "\n"
 "Welcome, my name Michal Čihař and I live in \n"
@@ -308,102 +308,36 @@ msgid ""
 "my <a href=\"http://blog.cihar.com/\">weblog</a>.\n"
 msgstr ""
 
-#: html/index.html:26
+#: html/index.html:27
 msgid "Recent blog posts"
 msgstr ""
 
-#: html/index.html:31
+#: html/index.html:32
 msgid ""
 "\n"
 "I've created various software during past years, some of these are still\n"
 "alive, while others are not really developed or used anymore:\n"
 msgstr ""
 
-#: html/index.html:37
+#: html/index.html:38
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr ""
 
-#: html/index.html:39
-msgid ""
-"\n"
-"<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
-"cell phone such as contacts,\n"
-"calendar or messages. It is built on <a href=\"http://wammu.eu/libgammu/"
-"\">Gammu library</a>, which provides abstraction\n"
-"layer to work with different cell phones from different vendors (including\n"
-"Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).\n"
-msgstr ""
-
-#: html/index.html:47
-msgid "phpMyAdmin"
-msgstr ""
-
-#: html/index.html:49
-msgid ""
-"\n"
-"<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
-"tool written in PHP intended to handle the\n"
-"administration of MySQL over the World Wide Web. phpMyAdmin supports a wide\n"
-"range of operations with MySQL. The most frequently used operations are\n"
-"supported by the user interface (managing databases, tables, fields,\n"
-"relations, indexes, users, permissions, etc), while you still have the "
-"ability\n"
-"to directly execute any SQL statement.\n"
-msgstr ""
-
-#: html/index.html:59
-msgid "Ukolovnik"
-msgstr ""
-
-#: html/index.html:61
-msgid ""
-"\n"
-"Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
-"MySQL. It does not provide user\n"
-"authentication, only simple task sorting into categories and personal/work\n"
-"issues. It automatically detects links and formats text of entries.\n"
-msgstr ""
-
-#: html/index.html:68
-msgid "Stardict dictionaries"
-msgstr ""
-
-#: html/index.html:70
-msgid ""
-"\n"
-"As I like StarDict much, I decided to hack scripts that will convert some\n"
-"<a href=\"/software/slovnik/\">useful dictionaries</a> to it's format.\n"
-msgstr ""
-
-#: html/index.html:76
-msgid "Enca"
-msgstr ""
-
-#: html/index.html:78
-msgid ""
-"\n"
-"Enca is an <a href=\"http://gitorious.org/enca\">Extremely Naive Charset "
-"Analyser</a>. It detects character set and\n"
-"encoding of text files and can also convert them to other encodings using\n"
-"either a built-in converter or external libraries and tools like libiconv,\n"
-"librecode, or cstocs.\n"
-msgstr ""
-
-#: html/index.html:86
+#: html/index.html:48
 msgid "See more&hellip;"
 msgstr ""
 
-#: html/index.html:88
+#: html/index.html:50
 msgid ""
 "\n"
 "Check out other <a href=\"/software/\">my software</a>!\n"
 msgstr ""
 
-#: html/index.html:93
+#: html/index.html:55
 msgid "Other Contents"
 msgstr ""
 
-#: html/index.html:96
+#: html/index.html:58
 msgid ""
 "\n"
 "Besides above mentioned software, you can find here some \n"
@@ -411,14 +345,14 @@ msgid ""
 "for my <a href=\"/talks/\">presentations</a>.\n"
 msgstr ""
 
-#: html/index.html:107
+#: html/index.html:69
 msgid ""
 "\n"
 "Did I help you? Want to appreciate my work on free software? <a\n"
 "href=\"/donate\">Donate to me</a>.\n"
 msgstr ""
 
-#: html/index.html:111
+#: html/index.html:73
 msgid ""
 "\n"
 "Just like Web Hosting Search, the guide to <a\n"
@@ -1281,11 +1215,11 @@ msgid ""
 "like phpMyAdmin or Gammu.\n"
 msgstr ""
 
-#: html/software/index.html:20
+#: html/software/index.html:23
 msgid "Website:"
 msgstr ""
 
-#: html/software/index.html:33
+#: html/software/index.html:36 html/software/listing.html:13
 msgid "Flattr:"
 msgstr ""
 
@@ -1484,6 +1418,11 @@ msgstr ""
 
 #: html/software/screenshots.html:20
 msgid "Hover to interact"
+msgstr ""
+
+#: html/software/screenshots.html:34
+#, python-format
+msgid "Back to %(backtext)s"
 msgstr ""
 
 #: html/software/slovnik.html:11
@@ -1804,165 +1743,166 @@ msgid ""
 "sections.\n"
 msgstr ""
 
-#: software/data.py:4
+#: software/data.py:5
 msgid "Ukolovnik 0.1"
 msgstr ""
 
-#: software/data.py:5
+#: software/data.py:6
 msgid "Ukolovnik 0.3"
 msgstr ""
 
-#: software/data.py:6
+#: software/data.py:7
 msgid "Ukolovnik 1.4 with Oxygen theme"
 msgstr ""
 
-#: software/data.py:7
+#: software/data.py:8
 msgid "CodeConv running in Wine"
 msgstr ""
 
-#: software/data.py:8
+#: software/data.py:9
 msgid "CodeConv in Czech language"
 msgstr ""
 
-#: software/data.py:9
+#: software/data.py:10
 msgid "Calendar display"
 msgstr ""
 
-#: software/data.py:10
+#: software/data.py:11
 msgid "Call listing"
 msgstr ""
 
-#: software/data.py:11
+#: software/data.py:12
 msgid "Conflict resolution"
 msgstr ""
 
-#: software/data.py:12
+#: software/data.py:13
 msgid "Contact display"
 msgstr ""
 
-#: software/data.py:13
+#: software/data.py:14
 msgid "Phone information"
 msgstr ""
 
-#: software/data.py:14
+#: software/data.py:15
 msgid "Main screen"
 msgstr ""
 
-#: software/data.py:15
+#: software/data.py:16
 msgid "Message display"
 msgstr ""
 
-#: software/data.py:16
+#: software/data.py:17
 msgid "Todo display"
 msgstr ""
 
-#: software/data.py:17
+#: software/data.py:18
 msgid "StarDict showing Czech-English dictionary"
 msgstr ""
 
-#: software/data.py:24
+#: software/data.py:26
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
 "use to control your phone. It is written in C and built on top of libGammu."
 msgstr ""
 
-#: software/data.py:34
+#: software/data.py:39
 msgid ""
-"Wammu is a program to manage data in your cell phone such as contacts, "
-"calendar or messages. It is built on Gammu library, which provides "
-"abstraction layer to work with different cell phones from different vendors "
-"(including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and "
-"others)."
+"<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
+"cell phone such as contacts, calendar or messages. It is built on <a href="
+"\"http://wammu.eu/libgammu/\">Gammu library</a>, which provides abstraction "
+"layer to work with different cell phones from different vendors (including "
+"Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others)."
 msgstr ""
 
-#: software/data.py:40
+#: software/data.py:48
 msgid ""
-"phpMyAdmin is a free software tool written in PHP intended to handle the "
-"administration of MySQL over the World Wide Web. phpMyAdmin supports a wide "
-"range of operations with MySQL. The most frequently used operations are "
-"supported by the user interface (managing databases, tables, fields, "
-"relations, indexes, users, permissions, etc), while you still have the "
-"ability to directly execute any SQL statement."
+"<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
+"tool written in PHP intended to handle the administration of MySQL over the "
+"World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. "
+"The most frequently used operations are supported by the user interface "
+"(managing databases, tables, fields, relations, indexes, users, permissions, "
+"etc), while you still have the ability to directly execute any SQL statement."
 msgstr ""
 
-#: software/data.py:57
+#: software/data.py:68
 msgid ""
-"Enca is an Extremely Naive Charset Analyser. It detects character set and "
-"encoding of text files and can also convert them to other encodings using "
-"either a built-in converter or external libraries and tools like libiconv, "
-"librecode, or cstocs."
-msgstr ""
-
-#: software/data.py:95
-msgid "Simple polling daemon."
-msgstr ""
-
-#: software/data.py:98
-msgid "Ukolovnik todo manager"
-msgstr ""
-
-#: software/data.py:100
-msgid ""
-"Simple todo application using PHP and MySQL. It does not provide user "
-"authentication, only simple task sorting into categories and personal/work "
-"issues. It automatically detects links and formats text of entries."
-msgstr ""
-
-#: software/data.py:104
-msgid "Dictionaries for StarDict"
+"Enca is an <a href=\"http://gitorious.org/enca\">Extremely Naive Charset "
+"Analyser</a>. It detects character set and encoding of text files and can "
+"also convert them to other encodings using either a built-in converter or "
+"external libraries and tools like libiconv, librecode, or cstocs."
 msgstr ""
 
 #: software/data.py:106
-msgid ""
-"As I like StarDict much, I decided to hack scripts that will convert some "
-"useful dictionaries to it's format."
+msgid "Simple polling daemon."
 msgstr ""
 
-#: software/data.py:112
-msgid "Simple IMAP utilities written in Python."
+#: software/data.py:109
+msgid "Ukolovnik todo manager"
+msgstr ""
+
+#: software/data.py:111
+msgid ""
+"Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
+"MySQL. It does not provide user authentication, only simple task sorting "
+"into categories and personal/work issues. It automatically detects links and "
+"formats text of entries."
+msgstr ""
+
+#: software/data.py:115
+msgid "Dictionaries for StarDict"
 msgstr ""
 
 #: software/data.py:117
+msgid ""
+"As I like StarDict much, I decided to hack scripts that will convert some <a "
+"href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
+msgstr ""
+
+#: software/data.py:123
+msgid "Simple IMAP utilities written in Python."
+msgstr ""
+
+#: software/data.py:128
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: software/data.py:121
+#: software/data.py:132
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: software/data.py:126
+#: software/data.py:137
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: software/data.py:130
+#: software/data.py:141
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: software/data.py:134
+#: software/data.py:145
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: software/data.py:137
+#: software/data.py:148
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: software/data.py:138
+#: software/data.py:149
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: software/data.py:142
+#: software/data.py:153
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: software/data.py:147
+#: software/data.py:158
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: software/views.py:81 software/views.py:83
+#: software/views.py:81
 #, python-format
 msgid "%s screenshots"
 msgstr ""
