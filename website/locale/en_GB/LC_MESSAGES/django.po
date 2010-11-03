@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-03 15:31+0100\n"
+"POT-Creation-Date: 2010-11-03 15:44+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,15 +21,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr ""
 
-#: urls.py:13 html/core.html:72
+#: urls.py:13 html/core.html:85
 msgid "License"
 msgstr ""
 
-#: urls.py:14 html/core.html:74
+#: urls.py:14 html/core.html:87
 msgid "Search"
 msgstr ""
 
-#: urls.py:15 html/core.html:73 html/index.html:66
+#: urls.py:15 html/core.html:86 html/index.html:66
 msgid "Donate"
 msgstr ""
 
@@ -130,47 +130,51 @@ msgstr ""
 msgid "http://cihar.com/publications/"
 msgstr ""
 
-#: html/core.html:43 html/donate_page.html:70
+#: html/core.html:42
+msgid "Translations"
+msgstr ""
+
+#: html/core.html:56 html/donate_page.html:70
 msgid "Advertisement"
 msgstr ""
 
-#: html/core.html:49
+#: html/core.html:62
 msgid "Follow me"
 msgstr ""
 
-#: html/core.html:52
+#: html/core.html:65
 msgid "RSS feed"
 msgstr ""
 
-#: html/core.html:53
+#: html/core.html:66
 msgid "Atom feed"
 msgstr ""
 
-#: html/core.html:54
+#: html/core.html:67
 msgid "Comments feed"
 msgstr ""
 
-#: html/core.html:55
+#: html/core.html:68
 msgid "Identi.ca"
 msgstr ""
 
-#: html/core.html:56
+#: html/core.html:69
 msgid "Twitter"
 msgstr ""
 
-#: html/core.html:61
+#: html/core.html:74
 msgid "Support me"
 msgstr ""
 
-#: html/core.html:73
+#: html/core.html:86
 msgid "Support me by donating money"
 msgstr ""
 
-#: html/core.html:74
+#: html/core.html:87
 msgid "Search this site"
 msgstr ""
 
-#: html/core.html:76
+#: html/core.html:89
 msgid ""
 "Valid <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a href="
 "\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
