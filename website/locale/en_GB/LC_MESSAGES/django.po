@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-02 20:37+0100\n"
+"POT-Creation-Date: 2010-11-03 10:29+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -941,8 +941,38 @@ msgstr ""
 msgid "Phone reset"
 msgstr ""
 
+#: html/publications/misc/alcatel-501-tricks.html:63
+msgid "keeps phone settings, just resets it"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:64
+msgid ""
+"return to factory settings, this deletes <b>everything</b> in mobile, "
+"including contacts and calendar"
+msgstr ""
+
 #: html/publications/misc/alcatel-501-tricks.html:68
 msgid "Locks"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:70
+msgid "Add"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:71
+msgid "Lock"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:72
+msgid "Delete"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:73
+msgid "Unlock"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:74
+msgid "Deactivate (after deactivation this category disappears from all menus)"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-tricks.html:77

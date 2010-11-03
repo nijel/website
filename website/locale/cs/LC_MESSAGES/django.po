@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-02 20:37+0100\n"
+"POT-Creation-Date: 2010-11-03 10:29+0100\n"
 "PO-Revision-Date: 2010-11-03 10:28+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -1072,8 +1072,39 @@ msgstr "Polsky"
 msgid "Phone reset"
 msgstr "Reset telefonu"
 
+#: html/publications/misc/alcatel-501-tricks.html:63
+msgid "keeps phone settings, just resets it"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:64
+msgid ""
+"return to factory settings, this deletes <b>everything</b> in mobile, "
+"including contacts and calendar"
+msgstr ""
+
 #: html/publications/misc/alcatel-501-tricks.html:68
 msgid "Locks"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:70
+#, fuzzy
+msgid "Add"
+msgstr "Adresa"
+
+#: html/publications/misc/alcatel-501-tricks.html:71
+msgid "Lock"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:72
+msgid "Delete"
+msgstr "Smazat"
+
+#: html/publications/misc/alcatel-501-tricks.html:73
+msgid "Unlock"
+msgstr ""
+
+#: html/publications/misc/alcatel-501-tricks.html:74
+msgid "Deactivate (after deactivation this category disappears from all menus)"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-tricks.html:77
@@ -3817,9 +3848,6 @@ msgstr "Zdrojáky, komprimované zipem"
 #~ msgid "Edit"
 #~ msgstr "Upravit"
 
-#~ msgid "Delete"
-#~ msgstr "Smazat"
-
 #~ msgid "Approve"
 #~ msgstr "Schválit"
 
@@ -4160,9 +4188,6 @@ msgstr "Zdrojáky, komprimované zipem"
 
 #~ msgid "Sender"
 #~ msgstr "Odesílatel"
-
-#~ msgid "Address"
-#~ msgstr "Adresa"
 
 #~ msgid "Class"
 #~ msgstr "Třída"
