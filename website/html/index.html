@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% load i18n %}
 {% load blogposts %}
+{% load swinfo %}
 
 {% block content %}
 
@@ -34,54 +35,15 @@ alive, while others are not really developed or used anymore:
 {% endblocktrans %}
 </p>
 
-<h3><a href="http://wammu.eu/">{% trans "Gammu, Gammu SMSD, Wammu and python-gammu" %}</a></h3>
-<p>
-{% blocktrans %}
-<a href="http://wammu.eu/">Wammu</a> is a program to manage data in your cell phone such as contacts,
-calendar or messages. It is built on <a href="http://wammu.eu/libgammu/">Gammu library</a>, which provides abstraction
-layer to work with different cell phones from different vendors (including
-Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).
-{% endblocktrans %}
-</p>
+{% swinfo "wammu" _('Gammu, Gammu SMSD, Wammu and python-gammu') %}
 
-<h3><a href="http://www.phpmyadmin.net/">{% trans "phpMyAdmin" %}</a></h3>
-<p>
-{% blocktrans %}
-<a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the
-administration of MySQL over the World Wide Web. phpMyAdmin supports a wide
-range of operations with MySQL. The most frequently used operations are
-supported by the user interface (managing databases, tables, fields,
-relations, indexes, users, permissions, etc), while you still have the ability
-to directly execute any SQL statement.
-{% endblocktrans %}
-</p>
+{% swinfo "phpmyadmin" %}
 
-<h3><a href="/software/ukolovnik/">{% trans "Ukolovnik" %}</a></h3>
-<p>
-{% blocktrans %}
-Simple <a href="/software/ukolovnik/">todo application</a> using PHP and MySQL. It does not provide user
-authentication, only simple task sorting into categories and personal/work
-issues. It automatically detects links and formats text of entries.
-{% endblocktrans %}
-</p>
+{% swinfo "ukolovnik" %}
 
-<h3><a href="/software/slovnik/">{% trans "Stardict dictionaries" %}</a></h3>
-<p>
-{% blocktrans %}
-As I like StarDict much, I decided to hack scripts that will convert some
-<a href="/software/slovnik/">useful dictionaries</a> to it's format.
-{% endblocktrans %}
-</p>
+{% swinfo "slovnik" %}
 
-<h3><a href="http://gitorious.org/enca">{% trans "Enca" %}</a></h3>
-<p>
-{% blocktrans %}
-Enca is an <a href="http://gitorious.org/enca">Extremely Naive Charset Analyser</a>. It detects character set and
-encoding of text files and can also convert them to other encodings using
-either a built-in converter or external libraries and tools like libiconv,
-librecode, or cstocs.
-{% endblocktrans %}
-</p>
+{% swinfo "enca" %}
 
 <h3><a href="/software/">{% trans "See more&hellip;" %}</a></h3>
 <p>

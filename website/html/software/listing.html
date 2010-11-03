@@ -1,0 +1,17 @@
+{% load i18n %}
+
+<h3><a href="{{ program.url }}">{{ title }}</a></h3>
+{% if program.smallshot %}
+<a class="smallshot" href="{{ program.shotlink }}"><img src="{{ program.smallshot }}" /></a>
+{% endif %}
+<p>
+{{ program.description }}
+</p>
+
+{% if program.flattr %}
+<p>
+<strong>{% trans "Flattr:" %}</strong> 
+<a href="http://flattr.com/thing/{{ program.flattr }}" target="_blank">
+<img src="http://api.flattr.com/button/button-compact-static-100x17.png" alt="Flattr this" title="Flattr this" border="0" /></a>
+</p>
+{% endif %}

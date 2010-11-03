@@ -1,4 +1,5 @@
 from django.utils.translation import ugettext as _, ugettext_lazy
+from django.utils.safestring import mark_safe
 
 SCREENSHOTS = {
     'ukolovnik/ukolovnik-0.1.png': ugettext_lazy('Ukolovnik 0.1'),
@@ -19,6 +20,7 @@ SCREENSHOTS = {
 
 PROGRAMS = [
     {
+        'id': 'gammu',
         'name': 'Gammu',
         'url': 'http://wammu.eu/gammu/',
         'description': ugettext_lazy('Software for managing mobile phones and creating SMS gateway. Gammu is the name of the project as well as name of command line utility, which you can use to control your phone. It is written in C and built on top of libGammu.'),
@@ -27,28 +29,30 @@ PROGRAMS = [
             {'name': 'python-gammu', 'url': 'http://wammu.eu/python-gammu/'},
             ],
         'flattr': '56984/Gammu',
-        'smallshot': '/media/screenshots/gammu/tiny/gammu-screen.png',
+        'screenshot': 'gammu-screen.png',
         'shotlink': 'http://wammu.eu/screenshots/gammu/',
     },
     {
+        'id': 'wammu',
         'name': 'Wammu',
         'url': 'http://wammu.eu/wammu/',
-        'description': ugettext_lazy('Wammu is a program to manage data in your cell phone such as contacts, calendar or messages. It is built on Gammu library, which provides abstraction layer to work with different cell phones from different vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).'),
+        'description': mark_safe(ugettext_lazy('<a href="http://wammu.eu/">Wammu</a> is a program to manage data in your cell phone such as contacts, calendar or messages. It is built on <a href="http://wammu.eu/libgammu/">Gammu library</a>, which provides abstraction layer to work with different cell phones from different vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).')),
         'flattr': '56970/Wammu',
-        'smallshot': '/media/screenshots/wammu/tiny/wammu-displaysms.png',
+        'screenshot': 'wammu-displaysms.png',
         'shotlink': 'http://wammu.eu/screenshots/wammu/',
     },
     {
+        'id': 'phpmyadmin',
         'name': 'phpMyAdmin',
         'url': 'http://www.phpmyadmin.net/',
-        'description': ugettext_lazy('phpMyAdmin is a free software tool written in PHP intended to handle the administration of MySQL over the World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. The most frequently used operations are supported by the user interface (managing databases, tables, fields, relations, indexes, users, permissions, etc), while you still have the ability to directly execute any SQL statement.'),
+        'description': mark_safe(ugettext_lazy('<a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the administration of MySQL over the World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. The most frequently used operations are supported by the user interface (managing databases, tables, fields, relations, indexes, users, permissions, etc), while you still have the ability to directly execute any SQL statement.')),
         'links': [
             {'name': 'Demo server', 'url': 'http://demo.phpmyadmin.net/'},
             {'name': 'Wiki', 'url': 'http://wiki.phpmyadmin.net/'},
             {'name': 'Planet', 'url': 'http://planet.phpmyadmin.net/'},
             ],
         'flattr': '56976/phpMyAdmin',
-        'smallshot': '/media/screenshots/phpmyadmin/tiny/main-page.png',
+        'screenshot': 'main-page.png',
         'shotlink': 'http://www.phpmyadmin.net/home_page/try.php',
     },
     {
@@ -58,9 +62,10 @@ PROGRAMS = [
         'link': 'slovnik',
     },
     {
+        'id': 'enca',
         'name': 'Enca',
         'url': 'http://gitorious.org/enca/',
-        'description': ugettext_lazy('Enca is an Extremely Naive Charset Analyser. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.'),
+        'description': mark_safe(ugettext_lazy('Enca is an <a href="http://gitorious.org/enca">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.')),
         'flattr': '56995/Enca-text-encoding-detection',
     },
     {
@@ -103,13 +108,13 @@ PAGES = {
     'ukolovnik': {
         'title': ugettext_lazy('Ukolovnik todo manager'),
         'flattr': '56990/Ukolovnik',
-        'description': ugettext_lazy('Simple todo application using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.'),
+        'description': mark_safe(ugettext_lazy('Simple <a href="/software/ukolovnik/">todo application</a> using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.')),
         'screenshot': 'ukolovnik-oxygen.png',
     },
     'slovnik': {
         'title': ugettext_lazy('Dictionaries for StarDict'),
         'flattr': '75685/Dictionaries-for-StarDict',
-        'description': ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some useful dictionaries to it\'s format.'),
+        'description': mark_safe(ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some <a href="/software/slovnik/">useful dictionaries</a> to it\'s format.')),
         'screenshot': 'stardict-1.png',
     },
     'imap-utils': {
@@ -163,7 +168,9 @@ for program in PROGRAMS:
             program['name'] = program['title']
         if not 'url' in program:
             program['url'] = '/software/%s/' % program['link']
+        program['id'] = program['link']
     if 'screenshot' in program:
-        program['smallshot'] = '/media/screenshots/%s/tiny/%s' % (program['link'], program['screenshot'])
-        program['shotlink'] = '/software/%s/screenshots/' % program['link']
+        program['smallshot'] = '/media/screenshots/%s/tiny/%s' % (program['id'], program['screenshot'])
+        if not 'shotlink' in program:
+            program['shotlink'] = '/software/%s/screenshots/' % program['id']
 
