@@ -31,6 +31,8 @@ $(function(){
 {% endblock %}
 {% block content %}
 
+<p>&laquo; <a href="{{ backlink }}">{% blocktrans %}Back to {{ backtext }}{% endblocktrans %}</a>.</p>
+
 <div class="gallery">
 <ul class="images">
 {% for item in screenshots %}

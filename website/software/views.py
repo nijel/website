@@ -89,4 +89,6 @@ def screenshots(request, software):
         'title': title,
         'flattr': flattr,
         'screenshots': screenshots,
+        'backlink': '/software/%s/' % software,
+        'backtext': page['title'],
     }))
