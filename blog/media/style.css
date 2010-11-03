@@ -63,6 +63,7 @@ ul#footer {
 
 h2 {
     border-bottom: 1px dotted black;
+    clear: both;
 }
 div.sidebar {
 	width: 15em;
@@ -418,4 +419,9 @@ div.blogdate {
     -moz-box-shadow: 0px 0px 8px #222;
     -webkit-box-shadow: 0px 0px 8px #222;
     box-shadow: 0px 0px 8px #222;
+}
+.smallshot {
+    display: block;
+    float: right;
+    padding-left: 1em;
 }
