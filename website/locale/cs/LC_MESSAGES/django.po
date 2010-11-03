@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-03 12:00+0100\n"
+"POT-Creation-Date: 2010-11-03 15:31+0100\n"
 "PO-Revision-Date: 2010-11-03 12:08+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -1543,12 +1543,13 @@ msgid "Usage"
 msgstr "Použití"
 
 #: html/software/photo-uploader.html:45
+#, fuzzy
 msgid ""
 "\n"
 "For basic uploading, just run <code>photo-upload -s service *.jpg</code>, "
 "more\n"
-"detailed options are described in <a href=\"photo-upload.1.html\">man page</"
-"a>.\n"
+"detailed options are described in the <a href=\"/software/photo-uploader/doc/"
+"\">manual</a>.\n"
 msgstr ""
 "\n"
 "Pro nahrání fotek stačí spustit <code>photo-upload -s služba *.jpg</code>, "
@@ -2087,7 +2088,22 @@ msgstr "Zobrazení úkolů"
 msgid "StarDict showing Czech-English dictionary"
 msgstr "StarDict zobrazující Česko-Anglický slovník"
 
-#: software/data.py:26
+#: software/data.py:19
+#, fuzzy
+msgid "Gammu screenshot"
+msgstr "Obrázky Gammu"
+
+#: software/data.py:20
+#, fuzzy
+msgid "Wammu screenshot"
+msgstr "Obrázky Wammu"
+
+#: software/data.py:21
+#, fuzzy
+msgid "phpMyAdmin screenshot"
+msgstr "phpMyAdmin"
+
+#: software/data.py:29
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
@@ -2097,7 +2113,7 @@ msgstr ""
 "projektu a také utilita pro příkazovou řádku, kterou můžete ovládat váš "
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
-#: software/data.py:39
+#: software/data.py:42
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2111,7 +2127,7 @@ msgstr ""
 "poskytuje abstrakci pro práci s různými telefony od mnoha výrobců (například "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/data.py:48
+#: software/data.py:51
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2121,7 +2137,7 @@ msgid ""
 "etc), while you still have the ability to directly execute any SQL statement."
 msgstr ""
 
-#: software/data.py:68
+#: software/data.py:71
 msgid ""
 "Enca is an <a href=\"http://gitorious.org/enca\">Extremely Naive Charset "
 "Analyser</a>. It detects character set and encoding of text files and can "
@@ -2129,15 +2145,15 @@ msgid ""
 "external libraries and tools like libiconv, librecode, or cstocs."
 msgstr ""
 
-#: software/data.py:106
+#: software/data.py:109
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/data.py:109
+#: software/data.py:112
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
 
-#: software/data.py:111
+#: software/data.py:114
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2149,11 +2165,11 @@ msgstr ""
 "kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
 "detekovány odkazy."
 
-#: software/data.py:115
+#: software/data.py:118
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/data.py:117
+#: software/data.py:120
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
@@ -2162,39 +2178,39 @@ msgstr ""
 "převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
 "formátu."
 
-#: software/data.py:123
+#: software/data.py:126
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/data.py:128
+#: software/data.py:131
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/data.py:132
+#: software/data.py:135
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/data.py:137
+#: software/data.py:140
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/data.py:141
+#: software/data.py:144
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/data.py:145
+#: software/data.py:148
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/data.py:148
+#: software/data.py:151
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/data.py:149
+#: software/data.py:152
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/data.py:153
+#: software/data.py:156
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -2204,7 +2220,7 @@ msgstr ""
 "(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
 "kdekoliv kde funguje KDE 3.x."
 
-#: software/data.py:158
+#: software/data.py:161
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
@@ -2213,11 +2229,11 @@ msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcate
 msgid "%s screenshots"
 msgstr "%s - obrázky"
 
-#: software/templatetags/filelinks.py:22
+#: software/templatetags/filelinks.py:17
 msgid "0 bytes"
 msgstr "0 bajtů"
 
-#: software/templatetags/filelinks.py:25
+#: software/templatetags/filelinks.py:20
 #, python-format
 msgid "%(size)d byte"
 msgid_plural "%(size)d bytes"
@@ -2225,39 +2241,36 @@ msgstr[0] "%(size)d bajt"
 msgstr[1] "%(size)d bajty"
 msgstr[2] "%(size)d bajtů"
 
-#: software/templatetags/filelinks.py:27
+#: software/templatetags/filelinks.py:22
 #, python-format
 msgid "%.1f KiB"
 msgstr "%.1f KiB"
 
-#: software/templatetags/filelinks.py:29
+#: software/templatetags/filelinks.py:24
 #, python-format
 msgid "%.1f MiB"
 msgstr "%.1f MiB"
 
-#: software/templatetags/filelinks.py:30
+#: software/templatetags/filelinks.py:25
 #, python-format
 msgid "%.1f GiB"
 msgstr "%.1f GiB"
 
-#: software/templatetags/filelinks.py:44
+#: software/templatetags/filelinks.py:39
 msgid "Sources tarball, bzip2 compressed"
 msgstr "Zdrojový tarball, komprimovaný bzipem2"
 
-#: software/templatetags/filelinks.py:46
+#: software/templatetags/filelinks.py:41
 msgid "Sources tarball, gzip compressed"
 msgstr "Zdrojový tarball, komprimový gzipem"
 
-#: software/templatetags/filelinks.py:48
+#: software/templatetags/filelinks.py:43
 msgid "Sources, zip compressed"
 msgstr "Zdrojáky, komprimované zipem"
 
-#: software/templatetags/filelinks.py:50
+#: software/templatetags/filelinks.py:45
 msgid "Sources, 7zip compressed"
 msgstr "Zdrojáky, komprimované 7zipem"
-
-#~ msgid "phpMyAdmin"
-#~ msgstr "phpMyAdmin"
 
 #~ msgid "Ukolovnik"
 #~ msgstr "Ukolovnik"
@@ -3955,14 +3968,8 @@ msgstr "Zdrojáky, komprimované 7zipem"
 #~ msgid "Third Party Screenshots"
 #~ msgstr "Obrázky dalších aplikací"
 
-#~ msgid "Gammu Screenshots"
-#~ msgstr "Obrázky Gammu"
-
 #~ msgid "Wammu and Gammu Screenshots"
 #~ msgstr "Obrázky Gammu a Wammu"
-
-#~ msgid "Wammu Screenshots"
-#~ msgstr "Obrázky Wammu"
 
 #~ msgid "How to contribute"
 #~ msgstr "Jak přispět"
