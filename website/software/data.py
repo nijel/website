@@ -27,12 +27,16 @@ PROGRAMS = [
             {'name': 'python-gammu', 'url': 'http://wammu.eu/python-gammu/'},
             ],
         'flattr': '56984/Gammu',
+        'smallshot': '/media/screenshots/gammu/tiny/gammu-screen.png',
+        'shotlink': 'http://wammu.eu/screenshots/gammu/',
     },
     {
         'name': 'Wammu',
         'url': 'http://wammu.eu/wammu/',
         'description': ugettext_lazy('Wammu is a program to manage data in your cell phone such as contacts, calendar or messages. It is built on Gammu library, which provides abstraction layer to work with different cell phones from different vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).'),
         'flattr': '56970/Wammu',
+        'smallshot': '/media/screenshots/wammu/tiny/wammu-displaysms.png',
+        'shotlink': 'http://wammu.eu/screenshots/wammu/',
     },
     {
         'name': 'phpMyAdmin',
@@ -44,6 +48,8 @@ PROGRAMS = [
             {'name': 'Planet', 'url': 'http://planet.phpmyadmin.net/'},
             ],
         'flattr': '56976/phpMyAdmin',
+        'smallshot': '/media/screenshots/phpmyadmin/tiny/main-page.png',
+        'shotlink': 'http://www.phpmyadmin.net/home_page/try.php',
     },
     {
         'link': 'ukolovnik',
