@@ -1,6 +1,5 @@
 from django.template import Library, Node, Variable, TemplateSyntaxError
 from django.core.paginator import Paginator
-import settings
 
 register = Library()
 
