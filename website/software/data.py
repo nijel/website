@@ -157,3 +157,7 @@ for program in PROGRAMS:
             program['name'] = program['title']
         if not 'url' in program:
             program['url'] = '/software/%s/' % program['link']
+    if 'screenshot' in program:
+        program['smallshot'] = '/media/screenshots/%s/tiny/%s' % (program['link'], program['screenshot'])
+        program['shotlink'] = '/software/%s/screenshots/' % program['link']
+
