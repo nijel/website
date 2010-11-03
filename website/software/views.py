@@ -79,8 +79,6 @@ def screenshots(request, software):
         title = page['screenshots_title']
     elif 'title' in page:
         title = _('%s screenshots') % page['title']
-    else:
-        title = _('%s screenshots') % software
 
     if 'flattr' in page:
         flattr = page['flattr']
