@@ -37,6 +37,19 @@
 
 <div class="sidebar">
 
+{% if translations %}
+<div class="sidebox">
+<div class="boxtitle">{% trans "Translations" %}</div>
+<div class="boxcontent">
+<ul>
+{% for lang in translations %}
+<li><a href="{{ lang.url }}">{{ lang.name }}</a></li>
+{% endfor %}
+</ul>
+</div>
+</div>
+{% endif %}
+
 {% block sidebar %}
 {% endblock %}
 <div class="sidebox">
