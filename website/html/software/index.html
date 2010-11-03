@@ -14,7 +14,7 @@ like phpMyAdmin or Gammu.
 {% for program in programs %}
 <h2><a href="{{ program.url }}">{{ program.name }}</a></h2>
 {% if program.smallshot %}
-<a class="smallshot" href="{{ program.shotlink }}"><img src="{{ program.smallshot }}" /></a>
+<a class="smallshot" href="{{ program.shotlink }}"><img src="{{ program.smallshot }}" alt="{{ program.shottitle }}" /></a>
 {% endif %}
 <p>
 {{ program.description }}
