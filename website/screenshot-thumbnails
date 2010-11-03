@@ -1,6 +1,6 @@
 #!/bin/sh
 
-find media/screenshots/ -not -path '*/small/*' -name '*.png' | while read f ; do 
+find media/screenshots/ -not -path '*/tiny/*' -not -path '*/small/*' -name '*.png' | while read f ; do 
     thumb=`echo "$f" | sed 's@\(.*\)/@\1/small/@'`
     if [ ! -f "$thumb" ] ; then
         if [ ! -d `dirname "$thumb"` ] ; then
