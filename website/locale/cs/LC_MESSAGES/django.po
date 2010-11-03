@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-11-03 12:00+0100\n"
-"PO-Revision-Date: 2010-11-03 12:01+0100\n"
+"PO-Revision-Date: 2010-11-03 12:08+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1294,6 +1294,9 @@ msgid ""
 "optionally\n"
 "showing descriptions and MD5 sums of files.\n"
 msgstr ""
+"\n"
+"Jednoduchý skript v PHP pro zobrazování výpisů adresářů v PHP stránkách, "
+"volitelně umí zobrazovat i popisky a MD5 souborů.\n"
 
 #: html/software/gitlink.html:4
 msgid ""
@@ -1583,6 +1586,13 @@ msgid ""
 "and\n"
 "udev will then create appripriate device nodes.\n"
 msgstr ""
+"\n"
+"Jednoduchý démon, který pravidelně otevírá soubory (definované v /etc/"
+"polld).\n"
+"Používal jsem ho pro vynucení zjištění oddílů ve čtečce karet, která\n"
+"nehlásila vložení a vyjmutí karty. Při použití polld se zařízení objeví do "
+"10 sekund\n"
+"a udev poté vytvoří zařízení.\n"
 
 #: html/software/polld.html:19
 msgid ""
@@ -1628,7 +1638,7 @@ msgstr "Klikněte pro zavření"
 
 #: html/software/screenshots.html:20
 msgid "Hover to interact"
-msgstr ""
+msgstr "Najeďte myší pro interakci"
 
 #: html/software/screenshots.html:34
 #, python-format
@@ -2190,6 +2200,9 @@ msgid ""
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
+"KAlcatel je program pro KDE pro správu telefonu Alcatel 50x nebo 70x "
+"(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
+"kdekoliv kde funguje KDE 3.x."
 
 #: software/data.py:158
 msgid "Command line utility and library to work with Alcatel phones."
