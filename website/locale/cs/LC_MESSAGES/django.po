@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-11-02 20:37+0100\n"
-"PO-Revision-Date: 2010-11-02 20:45+0100\n"
+"PO-Revision-Date: 2010-11-03 10:28+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -570,10 +570,14 @@ msgid ""
 "<a href=\"#clean\">Cleanup stops</a>, <a href=\"#load\">Load Control</a> and "
 "<a href=\"#menu\">Menu 2 access</a>."
 msgstr ""
+"Do servisního menu vstoupíte zadáním 000000* v klidovém stavu telefonu. "
+"Objeví se skryté menu s 5 položkami: <a href=\"#tracks\">Tracks</a>, <a href="
+"\"#stops\">Stops</a>, <a href=\"#clean\">Cleanup stops</a>, <a href=\"#load"
+"\">Load Control</a> and <a href=\"#menu\">Menu 2 access</a>."
 
 #: html/publications/misc/alcatel-501-service-menu.html:8
 msgid "Tracks"
-msgstr ""
+msgstr "Tracks"
 
 #: html/publications/misc/alcatel-501-service-menu.html:9
 msgid ""
@@ -581,20 +585,25 @@ msgid ""
 "actual cell are shown all values, for next 6 with best signal only ARF, BSI, "
 "RXL, C1 and C2 and for remaining only BSI and RXL."
 msgstr ""
+"Informace o síti, pro každou buňku je k dispozii několik údajů. Pro aktuální "
+"jsou k dispozici všechny, pro 6 dalších s nejsilnějším signálem pouze ARF, "
+"BSI, RXL, C1 a C2 a pro ostatní jen BSI a RXL."
 
 #: html/publications/misc/alcatel-501-service-menu.html:11
 msgid "ARF"
-msgstr ""
+msgstr "ARF"
 
 #: html/publications/misc/alcatel-501-service-menu.html:12
 msgid ""
 "Active channel number (GSM 900MHz between 0001-0124, GSM 1800MHz between "
 "0512-0885)."
 msgstr ""
+"Číslo aktivního kanálu buňky (GSM 900MHz v rozmezí 0001-0124, GSM 1800MHz v "
+"rozmezí 0512-0885)."
 
 #: html/publications/misc/alcatel-501-service-menu.html:14
 msgid "BSI"
-msgstr ""
+msgstr "BSI"
 
 #: html/publications/misc/alcatel-501-service-menu.html:15
 msgid ""
@@ -602,6 +611,10 @@ msgid ""
 "station Color Code (BCC) and National Color Code (NCC). BCC distinguishes "
 "cells of one operator with same ARF and NCC separates cells into regions."
 msgstr ""
+"Base Station Identity Code - identifikace buňky. Toto 6bitové číslo by se "
+"mělo skládat ze dvou 3bitových částí - Base-station Color Code (BCC) a "
+"National Color Code (NCC). BCC rozlišuje buňky stejného operátora se strjným "
+"ARF a NCC rozděluje buňky do regionů."
 
 #: html/publications/misc/alcatel-501-service-menu.html:17
 msgid "RSS"
@@ -612,394 +625,413 @@ msgid ""
 "Recieved Signal Strength Indicator. After conversion into decimal system, "
 "dividing by 2 and multiply by -1 this shows value in dBm."
 msgstr ""
+"Recieved Signal Strength Indicator - síla přijímaného signálu. Po převodu do "
+"desítkové soustavy, vydělení 2 a vynásobení -1 získáme údaj v dBm."
 
 #: html/publications/misc/alcatel-501-service-menu.html:20
 msgid "RXL"
-msgstr ""
+msgstr "RXL"
 
 #: html/publications/misc/alcatel-501-service-menu.html:21
 msgid ""
 "Received Level. Displays same as RSS, only converted into format used in GSM "
 "specification:"
 msgstr ""
+"Received Level - síla přijímaného signálu. Zobrazuje to samé jako RSS, jen "
+"ve formátu daném specifikací GSM:"
 
 #: html/publications/misc/alcatel-501-service-menu.html:27
 msgid "less than -110 dBm"
-msgstr ""
+msgstr "méně než -110 dBm"
 
 #: html/publications/misc/alcatel-501-service-menu.html:51
 msgid "-48 dBm and more"
-msgstr ""
+msgstr "-48 dBm a více"
 
 #: html/publications/misc/alcatel-501-service-menu.html:55
 msgid "L1S"
-msgstr ""
+msgstr "L1S"
 
 #: html/publications/misc/alcatel-501-service-menu.html:56
 msgid "Layer 1 Status. Can have following values:"
-msgstr ""
+msgstr "Layer 1 Status - stav vrstvy 1. Může nabývat těchto hodnot:"
 
 #: html/publications/misc/alcatel-501-service-menu.html:62
-#, fuzzy
 msgid "initialization"
-msgstr "Instalace"
+msgstr "inicializace"
 
 #: html/publications/misc/alcatel-501-service-menu.html:67
-#, fuzzy
 msgid "synchronization"
-msgstr "Sdílení"
+msgstr "synchronizace"
 
 #: html/publications/misc/alcatel-501-service-menu.html:72
 msgid "standby"
-msgstr ""
+msgstr "pohotovostní režim"
 
 #: html/publications/misc/alcatel-501-service-menu.html:78
 msgid "26-Multiframe (used for calls)"
-msgstr ""
+msgstr "26-Multiframe (používá se pro hovory)"
 
 #: html/publications/misc/alcatel-501-service-menu.html:83
 msgid "51-Multiframe (used for SMS)"
-msgstr ""
+msgstr "51-Multiframe (používá se pro SMS)"
 
 #: html/publications/misc/alcatel-501-service-menu.html:87
 msgid "L1P"
-msgstr ""
+msgstr "L1P"
 
 #: html/publications/misc/alcatel-501-service-menu.html:88
 msgid "Layer 1 Phase."
-msgstr ""
+msgstr "Layer 1 Phase - fáze vrstvy 1."
 
 #: html/publications/misc/alcatel-501-service-menu.html:95
-#, fuzzy
 msgid "current phase"
-msgstr "Aktuální vydání"
+msgstr "aktuální fáze"
 
 #: html/publications/misc/alcatel-501-service-menu.html:120
 msgid "DSC"
-msgstr ""
+msgstr "DSC"
 
 #: html/publications/misc/alcatel-501-service-menu.html:121
 msgid "Downlink Signalling Failure Counter."
 msgstr ""
+"Downlink Signalling Failure Counter - Čítač chyb v Downlink signalizaci."
 
 #: html/publications/misc/alcatel-501-service-menu.html:123
 msgid "LAC"
-msgstr ""
+msgstr "LAC"
 
 #: html/publications/misc/alcatel-501-service-menu.html:124
 msgid "Local Area Code."
-msgstr ""
+msgstr "Local Area Code - kód oblasti."
 
 #: html/publications/misc/alcatel-501-service-menu.html:127
 msgid "C1"
-msgstr ""
+msgstr "C1"
 
 #: html/publications/misc/alcatel-501-service-menu.html:128
 msgid ""
 "Path Lost Criterion. When this value is negative, phone switches to another "
 "cell, which has highest C2."
 msgstr ""
+"Path Lost Criterion - kritérium změny buňky. Pokud je hodnota záporná "
+"telefon se přihlásí do jiné buňky, která má nejvyšší C2."
 
 #: html/publications/misc/alcatel-501-service-menu.html:130
 msgid "C2"
-msgstr ""
+msgstr "C2"
 
 #: html/publications/misc/alcatel-501-service-menu.html:131
 msgid ""
 "Cell Reselection Criterion. According to this value is selected cell that "
 "will be used. ostly same values as in C1, depends of network settings."
 msgstr ""
+"Cell Reselection Criterion - kritérium výběru buňky. Podle této hodnoty "
+"telefon vybírá do které buňky se přihlásí. Většinou jsou zde stejné hodnoty "
+"jako v C1, záleží na nastavení sítě."
 
 #: html/publications/misc/alcatel-501-service-menu.html:133
 msgid "X"
-msgstr ""
+msgstr "X"
 
 #: html/publications/misc/alcatel-501-service-menu.html:134
 msgid "Transmitter status."
-msgstr ""
+msgstr "Stav vysílače."
 
 #: html/publications/misc/alcatel-501-service-menu.html:136
 msgid "H"
-msgstr ""
+msgstr "H"
 
 #: html/publications/misc/alcatel-501-service-menu.html:137
 msgid "Frequency Hopping."
-msgstr ""
+msgstr "Frequency Hopping."
 
 #: html/publications/misc/alcatel-501-service-menu.html:140
 msgid "Stops"
-msgstr ""
+msgstr "Stops"
 
 #: html/publications/misc/alcatel-501-service-menu.html:142
 msgid "List of last 10 switch offs or resets with reason:"
 msgstr ""
+"Seznam posledních 10 vypnutí nebo resetů telefonu, dvojciferný kód určuje "
+"důvod:"
 
 #: html/publications/misc/alcatel-501-service-menu.html:149
 msgid "unknown"
-msgstr ""
+msgstr "neznámo"
 
 #: html/publications/misc/alcatel-501-service-menu.html:154
 msgid "normal switch off"
-msgstr ""
+msgstr "normální vypnutí"
 
 #: html/publications/misc/alcatel-501-service-menu.html:159
 msgid "switch off when recharging"
-msgstr ""
+msgstr "vypnutí při nabíjení"
 
 #: html/publications/misc/alcatel-501-service-menu.html:165
 msgid "low battery"
-msgstr ""
+msgstr "vypnutí kůli slabé baterii"
 
 #: html/publications/misc/alcatel-501-service-menu.html:170
 msgid "unsuccessful power on"
-msgstr ""
+msgstr "nepovedené zapnutí"
 
 #: html/publications/misc/alcatel-501-service-menu.html:175
 msgid "batery removal"
-msgstr ""
+msgstr "vyjmutí baterie"
 
 #: html/publications/misc/alcatel-501-service-menu.html:181
 msgid "reset"
-msgstr ""
+msgstr "reset"
 
 #: html/publications/misc/alcatel-501-service-menu.html:186
 msgid "internal error"
-msgstr ""
+msgstr "interní chyba"
 
 #: html/publications/misc/alcatel-501-service-menu.html:190
 msgid "Cleanup stops"
-msgstr ""
+msgstr "Cleanup stops"
 
 #: html/publications/misc/alcatel-501-service-menu.html:191
 msgid "Clear list of last switch offs and shows \"Operation OK!\". "
 msgstr ""
+"Vymaže položky v seznamu posledních deseti vypnutí telefonu a vypíše hlášku "
+"\"Operation OK!\"."
 
 #: html/publications/misc/alcatel-501-service-menu.html:193
 msgid "Load Control"
-msgstr ""
+msgstr "Load Control"
 
 #: html/publications/misc/alcatel-501-service-menu.html:194
 msgid "Information about battery and charging."
-msgstr ""
+msgstr "Informace o stavu baterie a nabíjení."
 
 #: html/publications/misc/alcatel-501-service-menu.html:197
 msgid "BTY"
-msgstr ""
+msgstr "BTY"
 
 #: html/publications/misc/alcatel-501-service-menu.html:198
 msgid "Battery type: LiP2 - Li-Polymer (780 mAh), NIX1 - Ni-MH (650 mAh)."
-msgstr ""
+msgstr "Typ baterie: LiP2 - Li-Polymerová (780 mAh), NIX1 - Ni-MH (650 mAh)."
 
 #: html/publications/misc/alcatel-501-service-menu.html:200
 msgid "DT"
-msgstr ""
+msgstr "DT"
 
 #: html/publications/misc/alcatel-501-service-menu.html:201
 #: html/publications/misc/alcatel-501-service-menu.html:204
 msgid "Unknown - 000."
-msgstr ""
+msgstr "Neznámo - 000."
 
 #: html/publications/misc/alcatel-501-service-menu.html:203
 msgid "DV"
-msgstr ""
+msgstr "DV"
 
 #: html/publications/misc/alcatel-501-service-menu.html:206
-#, fuzzy
 msgid "ICH"
-msgstr "IRC"
+msgstr "ICH"
 
 #: html/publications/misc/alcatel-501-service-menu.html:207
 msgid ""
 "Battery status in percent. Automatical switch off is made at about 7-8 . "
 "Indicator on standby display show state as described in following table."
 msgstr ""
+"Stav nabití baterie v procentech. Můj telefon se asi nabíjí na víc než 100 % "
+"(zobrazuje 100, ale tato hodnota vydrží až 3 dny), k automatickému vypnutí "
+"dojde při cca 7-8 %. Indikátor na pohotovostním displeji zobrazuje stav "
+"nabití takto:"
 
 #: html/publications/misc/alcatel-501-service-menu.html:212
-#, fuzzy
 msgid "3 tiles"
-msgstr "Soubory"
+msgstr "3 dílky"
 
 #: html/publications/misc/alcatel-501-service-menu.html:218
-#, fuzzy
 msgid "2 tiles"
-msgstr "Soubory"
+msgstr "2 dílky"
 
 #: html/publications/misc/alcatel-501-service-menu.html:223
 msgid "1 tile"
-msgstr ""
+msgstr "1 dílek"
 
 #: html/publications/misc/alcatel-501-service-menu.html:228
 msgid "none tile"
-msgstr ""
+msgstr "žádný dílek"
 
 #: html/publications/misc/alcatel-501-service-menu.html:232
 msgid "NTP"
-msgstr ""
+msgstr "NTP"
 
 #: html/publications/misc/alcatel-501-service-menu.html:233
 msgid "Cycle counter in each state. Values are listed in next section."
-msgstr ""
+msgstr "Počítadlo cyklů v jednotlivých stavech. Hodnoty jsou uvedeny u STA."
 
 #: html/publications/misc/alcatel-501-service-menu.html:235
 msgid "STA"
-msgstr ""
+msgstr "STA"
 
 #: html/publications/misc/alcatel-501-service-menu.html:236
 msgid "Battery state."
-msgstr ""
+msgstr "Stav baterie."
 
 #: html/publications/misc/alcatel-501-service-menu.html:243
 msgid "Description"
-msgstr ""
+msgstr "Popis"
 
 #: html/publications/misc/alcatel-501-service-menu.html:251
 msgid "prepair - prepairing for changing, takes around 20 seconds"
-msgstr ""
+msgstr "prepair - příprava nabíjení - trvá cca 20 sekund"
 
 #: html/publications/misc/alcatel-501-service-menu.html:258
 msgid "attached"
-msgstr ""
+msgstr "attached - připojení nabíječky"
 
 #: html/publications/misc/alcatel-501-service-menu.html:266
 msgid "interrupt - during call etc."
-msgstr ""
+msgstr "interrupt - přerušení nabíjení - při hovoru apod."
 
 #: html/publications/misc/alcatel-501-service-menu.html:271
 msgid "0-? (depends on previous battery state)"
-msgstr ""
+msgstr "0-? (závisí na vybití baterie)"
 
 #: html/publications/misc/alcatel-501-service-menu.html:273
 msgid "charging"
-msgstr ""
+msgstr "charging - nabíjení baterie"
 
 #: html/publications/misc/alcatel-501-service-menu.html:280
 msgid "ending"
-msgstr ""
+msgstr "ending - nabíjení dokončeno"
 
 #: html/publications/misc/alcatel-501-service-menu.html:288
 msgid "regular"
-msgstr ""
+msgstr "regular - provoz na baterii"
 
 #: html/publications/misc/alcatel-501-service-menu.html:292
 msgid "STD"
-msgstr ""
+msgstr "STD"
 
 #: html/publications/misc/alcatel-501-service-menu.html:293
 msgid "I havent seen any value yet."
-msgstr ""
+msgstr "Zarím jsem neviděl žádnou hodnotu."
 
 #: html/publications/misc/alcatel-501-service-menu.html:295
 msgid "TC"
-msgstr ""
+msgstr "TC"
 
 #: html/publications/misc/alcatel-501-service-menu.html:296
 msgid "Battery temperature during charging (CH), from C9 to DC."
-msgstr ""
+msgstr "Teplota baterie při nabíjení (od C9 do DC)."
 
 #: html/publications/misc/alcatel-501-service-menu.html:298
 msgid "TM"
-msgstr ""
+msgstr "TM"
 
 #: html/publications/misc/alcatel-501-service-menu.html:299
 msgid ""
 "Ambient temperature during any phase of charging. After dividing by 5 we get "
 "value which could be battery temperature."
 msgstr ""
+"Teplota okolí při nabíjení. Po vydělení 5 vychází číslo které by mohlo "
+"odpovídat teplotě baterie."
 
 #: html/publications/misc/alcatel-501-service-menu.html:302
 msgid "VMX"
-msgstr ""
+msgstr "VMX"
 
 #: html/publications/misc/alcatel-501-service-menu.html:303
 msgid "Battery voltage when charging."
-msgstr ""
+msgstr "Napětí baterie při nabíjení."
 
 #: html/publications/misc/alcatel-501-service-menu.html:305
 msgid "VM"
-msgstr ""
+msgstr "VM"
 
 #: html/publications/misc/alcatel-501-service-menu.html:306
 msgid "Battery voltage."
-msgstr ""
+msgstr "Napětí baterie."
 
 #: html/publications/misc/alcatel-501-service-menu.html:308
 msgid "Vm"
-msgstr ""
+msgstr "Vm"
 
 #: html/publications/misc/alcatel-501-service-menu.html:309
 msgid "Charging vooltage."
-msgstr ""
+msgstr "Nabíjecí napětí."
 
 #: html/publications/misc/alcatel-501-service-menu.html:311
 msgid "MEA"
-msgstr ""
+msgstr "MEA"
 
 #: html/publications/misc/alcatel-501-service-menu.html:312
 msgid ""
 "There are two values with this name. One shows voltage and second probably "
 "some guess of length of charging."
 msgstr ""
+"Dvě hodnoty s tímto označením. Jedna určuje napětí a druhá pravděpodobně "
+"nějaký odhad délky nabíjení."
 
 #: html/publications/misc/alcatel-501-service-menu.html:314
 msgid "Menu 2 access"
-msgstr ""
+msgstr "Menu 2 access"
 
 #: html/publications/misc/alcatel-501-service-menu.html:315
 msgid ""
 "Probably access to next menu, after entering of same values (25228353, "
 "25228352, 83227423, 12345678)  phone resets."
 msgstr ""
+"Pravděpodobně přístup do dalšího menu, při zadání některých kódů (25228353, "
+"25228352, 83227423, 12345678) dojde k resetu telefonu."
 
 #: html/publications/misc/alcatel-501-tricks.html:6
 msgid ""
 "Most of things here also apply to other Alcatel phones (eg. 715/535/735)."
 msgstr ""
+"Většina věcí zde uvedených funguje i pro další telefony Alcatel (např. "
+"715/535/735)."
 
 #: html/publications/misc/alcatel-501-tricks.html:8
-#, fuzzy
 msgid "Predefined messages"
-msgstr "Uživatelem definované kategorie"
+msgstr "Předdefinované zprávy"
 
 #: html/publications/misc/alcatel-501-tricks.html:9
 msgid "You can use following special sequences in predefined messages:"
-msgstr ""
+msgstr "V předdefinovaných zprávách lze použít následující sekvence:"
 
 #: html/publications/misc/alcatel-501-tricks.html:12
 msgid "Your phone number"
-msgstr ""
+msgstr "Vaše telefonní číslo"
 
 #: html/publications/misc/alcatel-501-tricks.html:13
-#, fuzzy
 msgid "Current date"
-msgstr "Aktuální vydání"
+msgstr "Aktuální datum"
 
 #: html/publications/misc/alcatel-501-tricks.html:14
-#, fuzzy
 msgid "Current time"
-msgstr "Aktuální vydání"
+msgstr "Aktuální čas"
 
 #: html/publications/misc/alcatel-501-tricks.html:17
 msgid "Quick access to contacts on SIM"
-msgstr ""
+msgstr "Rychlý přístup ke kontaktům na SIM"
 
 #: html/publications/misc/alcatel-501-tricks.html:18
 msgid "Press number of contact and # in standby to show that contact."
 msgstr ""
+"Stiskněte číslo kontaktu a # v pohotovostním režimu pro zobrazení daného "
+"kontaktu."
 
 #: html/publications/misc/alcatel-501-tricks.html:20
 msgid "Quick dialing of numbers from SIM"
-msgstr ""
+msgstr "Rychlé vytáčení čísel ze SIM"
 
 #: html/publications/misc/alcatel-501-tricks.html:21
 msgid ""
 "For first 9 contact on SIM you can dial just by pressing number and sending "
 "it."
 msgstr ""
+"Prvních 9 čísel ze SIM lze vytočit jen stisknutím čísla kontaktu a odesláním."
 
 #: html/publications/misc/alcatel-501-tricks.html:23
-#, fuzzy
 msgid "Language change"
-msgstr "Další man stránky"
+msgstr "Změna jazyka"
 
 #: html/publications/misc/alcatel-501-tricks.html:24
 msgid ""
@@ -1007,6 +1039,10 @@ msgid ""
 "prepended 0 to have length 4. Examples are in following table. These codes "
 "can be stored in contacts and can be used in keypad settings."
 msgstr ""
+"Pro změnu jazyka vytočte *#kód#. Kód je mezinárodní kód dané země doplněný "
+"zleva nulami na délku 4. Příklady jsou uvedeny v následující tabulky. Tyto "
+"kódy mohou být uloženy v kontaktech a použity pro rychlou volbu dlouhým "
+"stiskem kláves."
 
 #: html/publications/misc/alcatel-501-tricks.html:30
 msgid "Automatic"
@@ -1033,9 +1069,8 @@ msgid "Polish"
 msgstr "Polsky"
 
 #: html/publications/misc/alcatel-501-tricks.html:61
-#, fuzzy
 msgid "Phone reset"
-msgstr "Podpora telefonů"
+msgstr "Reset telefonu"
 
 #: html/publications/misc/alcatel-501-tricks.html:68
 msgid "Locks"
