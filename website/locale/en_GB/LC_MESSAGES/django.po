@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-03 10:29+0100\n"
+"POT-Creation-Date: 2010-11-03 10:35+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1056,13 +1056,13 @@ msgstr ""
 #: html/software/alcasync.html:15 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/filebrowser.html:15
 #: html/software/hotsanic.html:18 html/software/imap-utils.html:35
-#: html/software/kalcatel.html:42 html/software/photo-uploader.html:59
+#: html/software/kalcatel.html:45 html/software/photo-uploader.html:59
 #: html/software/polld.html:17 html/software/slovnik.html:61
 #: html/software/ukolovnik.html:52
 msgid "Download"
 msgstr ""
 
-#: html/software/alcasync.html:20 html/software/kalcatel.html:47
+#: html/software/alcasync.html:20 html/software/kalcatel.html:50
 msgid "Other download options"
 msgstr ""
 
@@ -1291,6 +1291,13 @@ msgstr ""
 
 #: html/software/kalcatel.html:9
 msgid ""
+"This software is not maintained anymore, so please use <a href=\"http://"
+"wammu.eu/\">Wammu</a> instead. You will also get more features, stability "
+"and supported phones."
+msgstr ""
+
+#: html/software/kalcatel.html:12
+msgid ""
 "KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was "
 "supported till 0.3.1) to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -1298,78 +1305,78 @@ msgid ""
 "works (you are also welcome to make binary packages for that system)."
 msgstr ""
 
-#: html/software/kalcatel.html:11
+#: html/software/kalcatel.html:14
 msgid ""
 "If you want to be informed about future releases, you can <a href=\"http://"
 "freshmeat.net/subscribe/20816/\">subscribe on freshmeat</a>."
 msgstr ""
 
-#: html/software/kalcatel.html:12
+#: html/software/kalcatel.html:15
 msgid ""
 "KAlcatel has also page on sourceforge: <a href=\"http://sourceforge.net/"
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, you can use it "
 "for bugpreporting, sending comments and patches and also as download mirror."
 msgstr ""
 
-#: html/software/kalcatel.html:15
+#: html/software/kalcatel.html:18
 msgid "Features"
 msgstr ""
 
-#: html/software/kalcatel.html:17
+#: html/software/kalcatel.html:20
 msgid "Read and write support for:"
 msgstr ""
 
-#: html/software/kalcatel.html:19
+#: html/software/kalcatel.html:22
 msgid "calendar"
 msgstr ""
 
-#: html/software/kalcatel.html:20
+#: html/software/kalcatel.html:23
 msgid "todo"
 msgstr ""
 
-#: html/software/kalcatel.html:21
+#: html/software/kalcatel.html:24
 msgid "contacts (in mobile and SIM)"
 msgstr ""
 
-#: html/software/kalcatel.html:23
+#: html/software/kalcatel.html:26
 msgid "messages (in SIM)"
 msgstr ""
 
-#: html/software/kalcatel.html:24
+#: html/software/kalcatel.html:27
 msgid "calls (read only)"
 msgstr ""
 
-#: html/software/kalcatel.html:27
+#: html/software/kalcatel.html:30
 msgid "Saving, loading and merging of stored items."
 msgstr ""
 
-#: html/software/kalcatel.html:29
+#: html/software/kalcatel.html:32
 msgid ""
 "Version 0.3 adds long awaited write and editing support. And also many other "
 "new features:"
 msgstr ""
 
-#: html/software/kalcatel.html:32
+#: html/software/kalcatel.html:35
 msgid "editing of data - calendar, contacts, todos"
 msgstr ""
 
-#: html/software/kalcatel.html:33
+#: html/software/kalcatel.html:36
 msgid "sending and writing messages"
 msgstr ""
 
-#: html/software/kalcatel.html:34
+#: html/software/kalcatel.html:37
 msgid "write edited data to mobile"
 msgstr ""
 
-#: html/software/kalcatel.html:35
+#: html/software/kalcatel.html:38
 msgid "signal and battery status monitoring"
 msgstr ""
 
-#: html/software/kalcatel.html:37
+#: html/software/kalcatel.html:40
 msgid "persistent connections"
 msgstr ""
 
-#: html/software/kalcatel.html:38
+#: html/software/kalcatel.html:41
 msgid "simplified contacts tree"
 msgstr ""
 

@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-03 10:29+0100\n"
-"PO-Revision-Date: 2010-11-03 10:33+0100\n"
+"POT-Creation-Date: 2010-11-03 10:35+0100\n"
+"PO-Revision-Date: 2010-11-03 10:38+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1219,13 +1219,13 @@ msgstr ""
 #: html/software/alcasync.html:15 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/filebrowser.html:15
 #: html/software/hotsanic.html:18 html/software/imap-utils.html:35
-#: html/software/kalcatel.html:42 html/software/photo-uploader.html:59
+#: html/software/kalcatel.html:45 html/software/photo-uploader.html:59
 #: html/software/polld.html:17 html/software/slovnik.html:61
 #: html/software/ukolovnik.html:52
 msgid "Download"
 msgstr "Stáhnout"
 
-#: html/software/alcasync.html:20 html/software/kalcatel.html:47
+#: html/software/alcasync.html:20 html/software/kalcatel.html:50
 msgid "Other download options"
 msgstr "Další možnosti stažení"
 
@@ -1483,6 +1483,16 @@ msgstr "Flattr:"
 
 #: html/software/kalcatel.html:9
 msgid ""
+"This software is not maintained anymore, so please use <a href=\"http://"
+"wammu.eu/\">Wammu</a> instead. You will also get more features, stability "
+"and supported phones."
+msgstr ""
+"KAlcatel již není udržován, prosím použijte místo něj <a href=\"http://cs."
+"wammu.eu/\">Wammu</a>. Získáte tím mnoho dalších funkcí, větší stabilitu a "
+"podporu pro více modelů telefonů."
+
+#: html/software/kalcatel.html:12
+msgid ""
 "KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was "
 "supported till 0.3.1) to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -1496,7 +1506,7 @@ msgstr ""
 "prosím informujte mě o tom (uvítám vaši spolupráci. pokud pokud chcete "
 "vytvářet binární balíčky pro vaši platformu)."
 
-#: html/software/kalcatel.html:11
+#: html/software/kalcatel.html:14
 msgid ""
 "If you want to be informed about future releases, you can <a href=\"http://"
 "freshmeat.net/subscribe/20816/\">subscribe on freshmeat</a>."
@@ -1504,7 +1514,7 @@ msgstr ""
 "Pokud chcete být informováni o nových verzích, můžete <a href=\"http://"
 "freshmeat.net/subscribe/20816/\">se přihlásit na freshmeatu</a>."
 
-#: html/software/kalcatel.html:12
+#: html/software/kalcatel.html:15
 msgid ""
 "KAlcatel has also page on sourceforge: <a href=\"http://sourceforge.net/"
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, you can use it "
@@ -1514,65 +1524,65 @@ msgstr ""
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, můžete je "
 "používat na ohlašování chyb, posílaní komentářů a oprav a také pro stahovaní."
 
-#: html/software/kalcatel.html:15
+#: html/software/kalcatel.html:18
 msgid "Features"
 msgstr "Vlastnosti"
 
-#: html/software/kalcatel.html:17
+#: html/software/kalcatel.html:20
 msgid "Read and write support for:"
 msgstr "Podpora pro zápis a čtení:"
 
-#: html/software/kalcatel.html:19
+#: html/software/kalcatel.html:22
 msgid "calendar"
 msgstr "kalendář"
 
-#: html/software/kalcatel.html:20
+#: html/software/kalcatel.html:23
 msgid "todo"
 msgstr "úkoly"
 
-#: html/software/kalcatel.html:21
+#: html/software/kalcatel.html:24
 msgid "contacts (in mobile and SIM)"
 msgstr "kontakty (z telefonu i ze SIM)"
 
-#: html/software/kalcatel.html:23
+#: html/software/kalcatel.html:26
 msgid "messages (in SIM)"
 msgstr "zprávy (ze SIM)"
 
-#: html/software/kalcatel.html:24
+#: html/software/kalcatel.html:27
 msgid "calls (read only)"
 msgstr "hovory (jen pro čtení)"
 
-#: html/software/kalcatel.html:27
+#: html/software/kalcatel.html:30
 msgid "Saving, loading and merging of stored items."
 msgstr "Umožňuje uložit, nahrát a sloučit data."
 
-#: html/software/kalcatel.html:29
+#: html/software/kalcatel.html:32
 msgid ""
 "Version 0.3 adds long awaited write and editing support. And also many other "
 "new features:"
 msgstr "Verze 0.3 přidává dlouho očekávaný zápis a několik dalších vlastností:"
 
-#: html/software/kalcatel.html:32
+#: html/software/kalcatel.html:35
 msgid "editing of data - calendar, contacts, todos"
 msgstr "editace dat - kalendář, kontakty, úkoly"
 
-#: html/software/kalcatel.html:33
+#: html/software/kalcatel.html:36
 msgid "sending and writing messages"
 msgstr "posílání a zápis zpráv"
 
-#: html/software/kalcatel.html:34
+#: html/software/kalcatel.html:37
 msgid "write edited data to mobile"
 msgstr "zápis dat do telefonu"
 
-#: html/software/kalcatel.html:35
+#: html/software/kalcatel.html:38
 msgid "signal and battery status monitoring"
 msgstr "monitorování síly signálu a stavu baterie"
 
-#: html/software/kalcatel.html:37
+#: html/software/kalcatel.html:40
 msgid "persistent connections"
 msgstr "trvalé připojení"
 
-#: html/software/kalcatel.html:38
+#: html/software/kalcatel.html:41
 msgid "simplified contacts tree"
 msgstr "zjednodušený strom kontaktů"
 
@@ -1975,7 +1985,6 @@ msgstr ""
 "Můžete si stáhnout aktuální verzi 1.3:\n"
 
 #: html/software/wessie.html:10
-#, fuzzy
 msgid ""
 "\n"
 "This is my attempt on CMS written in PHP using MySQL. It was never "
@@ -1984,8 +1993,7 @@ msgid ""
 msgstr ""
 "\n"
 "Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
-"dokončen, ale už ho používají některé stránky, například <a href=\"/alcatel"
-"\">stránky o telefonech Alcatel</a>.\n"
+"dokončen, ale už ho používaly některé stránky.\n"
 
 #: html/talks/index-2006.html:7 html/talks/index.html:7
 msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
@@ -2031,11 +2039,11 @@ msgstr "Dokumenty"
 
 #: html/talks/linuxalt-2006.html:25
 msgid "2006-11-linuxalt-text.odt (OpenDocument text)"
-msgstr ""
+msgstr "2006-11-linuxalt-text.odt (OpenDocument text)"
 
 #: html/talks/linuxalt-2006.html:26
 msgid "2006-11-linuxalt-text.pdf (PDF)"
-msgstr ""
+msgstr "2006-11-linuxalt-text.pdf (PDF)"
 
 #: html/talks/linuxalt-2006.html:28
 msgid "Presentations"
@@ -2043,11 +2051,11 @@ msgstr "Prezentace"
 
 #: html/talks/linuxalt-2006.html:30
 msgid "2006-11-linuxalt.odp (OpenDocument presentation)"
-msgstr ""
+msgstr "2006-11-linuxalt.odp (OpenDocument presentation)"
 
 #: html/talks/linuxalt-2006.html:31
 msgid "2006-11-linuxalt.pdf (PDF)"
-msgstr ""
+msgstr "2006-11-linuxalt.pdf (PDF)"
 
 #: html/talks/linuxalt-2006.html:34
 msgid "Videos"
@@ -2092,45 +2100,40 @@ msgstr ""
 "částí.\n"
 
 #: software/data.py:4
-#, fuzzy
 msgid "Ukolovnik 0.1"
-msgstr "Ukolovnik"
+msgstr "Ukolovnik 0.1"
 
 #: software/data.py:5
-#, fuzzy
 msgid "Ukolovnik 0.3"
-msgstr "Ukolovnik"
+msgstr "Ukolovnik 0.3"
 
 #: software/data.py:6
 msgid "Ukolovnik 1.4 with Oxygen theme"
-msgstr ""
+msgstr "Ukolovnik 1.4 s tématem Oxygen"
 
 #: software/data.py:7
 msgid "CodeConv running in Wine"
-msgstr ""
+msgstr "CodeConv běžící ve Wine"
 
 #: software/data.py:8
 msgid "CodeConv in Czech language"
-msgstr ""
+msgstr "CodeConv v češtině"
 
 #: software/data.py:9
-#, fuzzy
 msgid "Calendar display"
-msgstr "Kalendář"
+msgstr "Zobrazení kalendáře"
 
 #: software/data.py:10
 msgid "Call listing"
-msgstr ""
+msgstr "Výpis hovorů"
 
 #: software/data.py:11
-#, fuzzy
 msgid "Conflict resolution"
-msgstr "Nastavení"
+msgstr "Řešení konfliktu"
 
 #: software/data.py:12
-#, fuzzy
 msgid "Contact display"
-msgstr "Kontakt"
+msgstr "Zobrazení kontaktů"
 
 #: software/data.py:13
 msgid "Phone information"
@@ -2138,20 +2141,19 @@ msgstr "Informace o telefonu"
 
 #: software/data.py:14
 msgid "Main screen"
-msgstr ""
+msgstr "Hlavní obrazovka"
 
 #: software/data.py:15
-#, fuzzy
 msgid "Message display"
-msgstr "Část zprávy"
+msgstr "Zobrazení zpráv"
 
 #: software/data.py:16
 msgid "Todo display"
-msgstr ""
+msgstr "Zobrazení úkolů"
 
 #: software/data.py:17
 msgid "StarDict showing Czech-English dictionary"
-msgstr ""
+msgstr "StarDict zobrazující Česko-Anglický slovník"
 
 #: software/data.py:24
 msgid ""
@@ -2265,39 +2267,39 @@ msgstr ""
 
 #: software/data.py:147
 msgid "Command line utility and library to work with Alcatel phones."
-msgstr ""
+msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
 #: software/views.py:81 software/views.py:83
-#, fuzzy, python-format
+#, python-format
 msgid "%s screenshots"
-msgstr "Obrázky"
+msgstr "%s - obrázky"
 
 #: software/templatetags/filelinks.py:22
 msgid "0 bytes"
-msgstr ""
+msgstr "0 bajtů"
 
 #: software/templatetags/filelinks.py:25
 #, python-format
 msgid "%(size)d byte"
 msgid_plural "%(size)d bytes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%(size)d bajt"
+msgstr[1] "%(size)d bajty"
+msgstr[2] "%(size)d bajtů"
 
 #: software/templatetags/filelinks.py:27
 #, python-format
 msgid "%.1f KiB"
-msgstr ""
+msgstr "%.1f KiB"
 
 #: software/templatetags/filelinks.py:29
 #, python-format
 msgid "%.1f MiB"
-msgstr ""
+msgstr "%.1f MiB"
 
 #: software/templatetags/filelinks.py:30
 #, python-format
 msgid "%.1f GiB"
-msgstr ""
+msgstr "%.1f GiB"
 
 #: software/templatetags/filelinks.py:44
 msgid "Sources tarball, bzip2 compressed"
@@ -2312,9 +2314,8 @@ msgid "Sources, zip compressed"
 msgstr "Zdrojáky, komprimované zipem"
 
 #: software/templatetags/filelinks.py:50
-#, fuzzy
 msgid "Sources, 7zip compressed"
-msgstr "Zdrojáky, komprimované zipem"
+msgstr "Zdrojáky, komprimované 7zipem"
 
 #~ msgid "Bzipped sources tarball"
 #~ msgstr "tarball komprimovaný bzipem"
