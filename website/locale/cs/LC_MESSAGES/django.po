@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-11-03 10:29+0100\n"
-"PO-Revision-Date: 2010-11-03 10:28+0100\n"
+"PO-Revision-Date: 2010-11-03 10:33+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1074,26 +1074,27 @@ msgstr "Reset telefonu"
 
 #: html/publications/misc/alcatel-501-tricks.html:63
 msgid "keeps phone settings, just resets it"
-msgstr ""
+msgstr "uchová nastavení telefonu, jen ho resetuje"
 
 #: html/publications/misc/alcatel-501-tricks.html:64
 msgid ""
 "return to factory settings, this deletes <b>everything</b> in mobile, "
 "including contacts and calendar"
 msgstr ""
+"návrat k továrním nastavením, to vymaže <b>všechno</b> v telefonu, včetně "
+"kontektů a kalendáře"
 
 #: html/publications/misc/alcatel-501-tricks.html:68
 msgid "Locks"
-msgstr ""
+msgstr "Zámky"
 
 #: html/publications/misc/alcatel-501-tricks.html:70
-#, fuzzy
 msgid "Add"
-msgstr "Adresa"
+msgstr "Přidat"
 
 #: html/publications/misc/alcatel-501-tricks.html:71
 msgid "Lock"
-msgstr ""
+msgstr "Zamknout"
 
 #: html/publications/misc/alcatel-501-tricks.html:72
 msgid "Delete"
@@ -1101,21 +1102,24 @@ msgstr "Smazat"
 
 #: html/publications/misc/alcatel-501-tricks.html:73
 msgid "Unlock"
-msgstr ""
+msgstr "Odemknout"
 
 #: html/publications/misc/alcatel-501-tricks.html:74
 msgid "Deactivate (after deactivation this category disappears from all menus)"
-msgstr ""
+msgstr "Vypnout (po vypnutí zmizí kategorie ze všech menu)"
 
 #: html/publications/misc/alcatel-501-tricks.html:77
 msgid "Dial numbers from SMS"
-msgstr ""
+msgstr "Vytáčení čísel z SMS"
 
 #: html/publications/misc/alcatel-501-tricks.html:78
 msgid ""
 "When you get SMS with phone number, you can dial it using dial button. If "
 "there are more numbers you will be asked which you want to dial."
 msgstr ""
+"Pokud přijde v SMS telefonní číslo, je možné ho vytočit pomocí tlačítka pro "
+"vytáčení. Pokud je ve zprávě více čísel objeví se výběr čísla, které chceme "
+"vytočit."
 
 #: html/publications/misc/debian-repository-howto.html:8
 msgid ""
@@ -1185,12 +1189,17 @@ msgid ""
 "existed one <a href=\"http://www.nubz.org/alcatool/Home.html\">AlcaTool</a> "
 "before, I decided to rename this to Alcasync."
 msgstr ""
+"Tato knihovna se původně jmenovala alcatool, ale protože již dříve existoval "
+"jiný program se stejným jménem <a href=\"http://www.nubz.org/alcatool/Home."
+"html\">AlcaTool</a>, rozhodl jsem se pro přejmenování na AlcaSync."
 
 #: html/software/alcasync.html:11
 msgid ""
 "This code is independant on KAlcatel, i.e. you can install one of them or "
 "both and one doesn't influence other."
 msgstr ""
+"Tento program je nezávislý na KAlcatelu, tzn. že můžete nainstalovat jeden z "
+"nich nebo oba a nijak se nebudou ovlivňovat."
 
 #: html/software/alcasync.html:13
 msgid ""
@@ -1200,6 +1209,12 @@ msgid ""
 "permission from author. This package also contains simple application "
 "alcatest which shows how to use it."
 msgstr ""
+"AlcaSync je zdrojový kód pro práci s telefonem Alcatel, která je využívána "
+"programem KAlcatel. Zdrojové kódy jsou zveřejněny pod licencí GPL, takže "
+"mohou být použity v dalších GPL programech. Pokud je chcete použít v "
+"programu, který není šířed pod GPL licencí, musíte získat písemné povolení "
+"od autora. Archív obsahuje i ukázkový program alcatest, který ukazuje "
+"jednoduché použití."
 
 #: html/software/alcasync.html:15 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/filebrowser.html:15
@@ -1211,9 +1226,8 @@ msgid "Download"
 msgstr "Stáhnout"
 
 #: html/software/alcasync.html:20 html/software/kalcatel.html:47
-#, fuzzy
 msgid "Other download options"
-msgstr "Další obsah"
+msgstr "Další možnosti stažení"
 
 #: html/software/codeconv.html:9
 msgid ""
@@ -1475,12 +1489,20 @@ msgid ""
 "anywhere where KDE 3.x work. Please report me other systems where KAlcatel "
 "works (you are also welcome to make binary packages for that system)."
 msgstr ""
+"KAlcatel je program pro KDE (K Desktop Environment) 3.x (KDE 2.x byla "
+"porporována do verze 0.3.1) pro správu telefonu Alcatel 50x nebo 70x "
+"(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
+"kdekoliv kde funguje KDE 3.x. Pokud Vám program funguje na jiné platformě, "
+"prosím informujte mě o tom (uvítám vaši spolupráci. pokud pokud chcete "
+"vytvářet binární balíčky pro vaši platformu)."
 
 #: html/software/kalcatel.html:11
 msgid ""
 "If you want to be informed about future releases, you can <a href=\"http://"
 "freshmeat.net/subscribe/20816/\">subscribe on freshmeat</a>."
 msgstr ""
+"Pokud chcete být informováni o nových verzích, můžete <a href=\"http://"
+"freshmeat.net/subscribe/20816/\">se přihlásit na freshmeatu</a>."
 
 #: html/software/kalcatel.html:12
 msgid ""
@@ -1488,6 +1510,9 @@ msgid ""
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, you can use it "
 "for bugpreporting, sending comments and patches and also as download mirror."
 msgstr ""
+"KAlcatel má také stránky na sourceforge: <a href=\"http://sourceforge.net/"
+"projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, můžete je "
+"používat na ohlašování chyb, posílaní komentářů a oprav a také pro stahovaní."
 
 #: html/software/kalcatel.html:15
 msgid "Features"
@@ -1495,7 +1520,7 @@ msgstr "Vlastnosti"
 
 #: html/software/kalcatel.html:17
 msgid "Read and write support for:"
-msgstr ""
+msgstr "Podpora pro zápis a čtení:"
 
 #: html/software/kalcatel.html:19
 msgid "calendar"
@@ -1503,55 +1528,53 @@ msgstr "kalendář"
 
 #: html/software/kalcatel.html:20
 msgid "todo"
-msgstr ""
+msgstr "úkoly"
 
 #: html/software/kalcatel.html:21
 msgid "contacts (in mobile and SIM)"
-msgstr ""
+msgstr "kontakty (z telefonu i ze SIM)"
 
 #: html/software/kalcatel.html:23
 msgid "messages (in SIM)"
-msgstr ""
+msgstr "zprávy (ze SIM)"
 
 #: html/software/kalcatel.html:24
 msgid "calls (read only)"
-msgstr ""
+msgstr "hovory (jen pro čtení)"
 
 #: html/software/kalcatel.html:27
 msgid "Saving, loading and merging of stored items."
-msgstr ""
+msgstr "Umožňuje uložit, nahrát a sloučit data."
 
 #: html/software/kalcatel.html:29
 msgid ""
 "Version 0.3 adds long awaited write and editing support. And also many other "
 "new features:"
-msgstr ""
+msgstr "Verze 0.3 přidává dlouho očekávaný zápis a několik dalších vlastností:"
 
 #: html/software/kalcatel.html:32
 msgid "editing of data - calendar, contacts, todos"
-msgstr ""
+msgstr "editace dat - kalendář, kontakty, úkoly"
 
 #: html/software/kalcatel.html:33
-#, fuzzy
 msgid "sending and writing messages"
-msgstr "Čtení a provádění hovorů"
+msgstr "posílání a zápis zpráv"
 
 #: html/software/kalcatel.html:34
 msgid "write edited data to mobile"
-msgstr ""
+msgstr "zápis dat do telefonu"
 
 #: html/software/kalcatel.html:35
-#, fuzzy
 msgid "signal and battery status monitoring"
-msgstr "Monitorování teploty disku"
+msgstr "monitorování síly signálu a stavu baterie"
 
 #: html/software/kalcatel.html:37
 msgid "persistent connections"
-msgstr ""
+msgstr "trvalé připojení"
 
 #: html/software/kalcatel.html:38
 msgid "simplified contacts tree"
-msgstr ""
+msgstr "zjednodušený strom kontaktů"
 
 #: html/software/photo-uploader.html:11
 msgid ""
