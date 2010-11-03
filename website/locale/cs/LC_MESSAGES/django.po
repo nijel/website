@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-11-03 15:31+0100\n"
-"PO-Revision-Date: 2010-11-03 12:08+0100\n"
+"PO-Revision-Date: 2010-11-03 15:32+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1543,7 +1543,6 @@ msgid "Usage"
 msgstr "Použití"
 
 #: html/software/photo-uploader.html:45
-#, fuzzy
 msgid ""
 "\n"
 "For basic uploading, just run <code>photo-upload -s service *.jpg</code>, "
@@ -1553,8 +1552,8 @@ msgid ""
 msgstr ""
 "\n"
 "Pro nahrání fotek stačí spustit <code>photo-upload -s služba *.jpg</code>, "
-"více parametrů je popsáno v <a href=\"photo-upload.1.html\">man stránce</"
-"a>.\n"
+"více parametrů je popsáno v <a href=\"/software/photo-uploader/doc/"
+"\">manuálu</a>.\n"
 
 #: html/software/photo-uploader.html:52
 msgid ""
@@ -2089,19 +2088,16 @@ msgid "StarDict showing Czech-English dictionary"
 msgstr "StarDict zobrazující Česko-Anglický slovník"
 
 #: software/data.py:19
-#, fuzzy
 msgid "Gammu screenshot"
-msgstr "Obrázky Gammu"
+msgstr "Obrázek Gammu"
 
 #: software/data.py:20
-#, fuzzy
 msgid "Wammu screenshot"
-msgstr "Obrázky Wammu"
+msgstr "Obrázek Wammu"
 
 #: software/data.py:21
-#, fuzzy
 msgid "phpMyAdmin screenshot"
-msgstr "phpMyAdmin"
+msgstr "Obrázek phpMyAdmina"
 
 #: software/data.py:29
 msgid ""
