@@ -16,6 +16,9 @@ SCREENSHOTS = {
     'kalcatel/message.png': ugettext_lazy('Message display'),
     'kalcatel/todo.png': ugettext_lazy('Todo display'),
     'slovnik/stardict-1.png': ugettext_lazy('StarDict showing Czech-English dictionary'),
+    'gammu/gammu-screen.png': ugettext_lazy('Gammu screenshot'),
+    'wammu/wammu-displaysms.png': ugettext_lazy('Wammu screenshot'),
+    'phpmyadmin/main-page.png': ugettext_lazy('phpMyAdmin screenshot'),
 }
 
 PROGRAMS = [
@@ -173,4 +176,6 @@ for program in PROGRAMS:
         program['smallshot'] = '/media/screenshots/%s/tiny/%s' % (program['id'], program['screenshot'])
         if not 'shotlink' in program:
             program['shotlink'] = '/software/%s/screenshots/' % program['id']
+        if not 'shottitle' in program:
+            program['shottitle'] = SCREENSHOTS['%s/%s' % (program['id'], program['screenshot'])]
 
