@@ -61,7 +61,7 @@ ul#footer {
     color: #333;
 }
 
-h2 {
+h2, h3 {
     border-bottom: 1px dotted black;
     clear: both;
 }
@@ -144,7 +144,7 @@ ul.metainfo li.last {
 a { 
     color: black;
 }
-h2 a {
+h2 a, h3 a {
     text-decoration: none;
 }
 div.adbard, div.boxshot {
