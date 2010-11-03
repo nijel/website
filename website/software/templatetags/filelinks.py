@@ -1,9 +1,4 @@
 from django.template import Library, Node, Variable, TemplateSyntaxError
-from django.core.paginator import Paginator
-from posts.models import BlogEntry
-from tagging.models import Tag, TaggedItem
-from django.template.loader import render_to_string
-from django.core.cache import cache
 import os
 from django.utils.translation import ugettext as _, ungettext
 from django.utils.safestring import mark_safe
