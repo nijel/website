@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 15:01+0100\n"
-"PO-Revision-Date: 2010-11-04 15:54+0100\n"
+"POT-Creation-Date: 2010-11-04 15:56+0100\n"
+"PO-Revision-Date: 2010-11-04 15:57+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -464,8 +464,8 @@ msgid "Content License"
 msgstr "Licence obsahu"
 
 #: html/license.html:9 html/license.html.py:46
-msgid "Copyright &copy; Michal Čihař. All rights reserved."
-msgstr "Copyright &copy; Michal Čihař. Všechna práva vyhrazena."
+msgid "Copyright &copy; 2001 - 2010, Michal Čihař. All rights reserved."
+msgstr "Copyright &copy; 2001 - 2010, Michal Čihař. Všechna práva vyhrazena."
 
 #: html/license.html:12
 msgid ""
@@ -603,7 +603,17 @@ msgstr ""
 "seznam podmínek a níže uvedené zřeknutí se odpovědnosti ve své dokumentaci a/"
 "nebo dalších poskytovaných materiálech."
 
-#: html/license.html:63
+#: html/license.html:61
+msgid ""
+"Neither the name of the Michal Čihař nor the names of its contributors may "
+"be used to endorse or promote products derived from this software without "
+"specific prior written permission."
+msgstr ""
+"Ani jméno vlastníka práv, ani jména přispěvatelů nemohou být použita při "
+"podpoře nebo právních aktech souvisejících s produkty odvozenými z tohoto "
+"software bez výslovného písemného povolení."
+
+#: html/license.html:66
 msgid ""
 "THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
 "\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "
