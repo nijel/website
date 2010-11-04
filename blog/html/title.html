@@ -12,6 +12,12 @@
             {% else %}
                 {% if year %}
                     Archive for {{ year }}
+                {% else %}
+                    {% if request %}
+                        Page Not Found
+                    {% else %}
+                        Server Error
+                    {% endif %}
                 {% endif %}
             {% endif %}
         {% endif %}
