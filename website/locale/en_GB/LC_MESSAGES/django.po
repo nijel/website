@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 09:41+0100\n"
+"POT-Creation-Date: 2010-11-04 10:36+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -368,6 +368,141 @@ msgid ""
 "href=\"http://www.webhostingsearch.com/cheap-web-hosting.php\">affordable "
 "web\n"
 "hosting</a> providers did.\n"
+msgstr ""
+
+#: html/license.html:6
+msgid "Content License"
+msgstr ""
+
+#: html/license.html:9 html/license.html.py:46
+msgid "Copyright &copy; Michal Čihař. All rights reserved."
+msgstr ""
+
+#: html/license.html:12
+msgid ""
+"Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
+"sa/3.0/\">CC BY-SA 3.0</a>."
+msgstr ""
+
+#: html/license.html:14
+msgid "You are free"
+msgstr ""
+
+#: html/license.html:17
+msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
+msgstr ""
+
+#: html/license.html:18
+msgid "<strong>to Remix</strong> — to adapt the work"
+msgstr ""
+
+#: html/license.html:21
+msgid "Under the following conditions:"
+msgstr ""
+
+#: html/license.html:24
+msgid ""
+"<strong>Attribution</strong> — You must attribute the work in the manner "
+"specified by the author or licensor (but not in any way that suggests that "
+"they endorse you or your use of the work)."
+msgstr ""
+
+#: html/license.html:25
+msgid ""
+"<strong>Share Alike</strong> — If you alter, transform, or build upon this "
+"work, you may distribute the resulting work only under the same or similar "
+"license to this one."
+msgstr ""
+
+#: html/license.html:28
+msgid "With the understanding that:"
+msgstr ""
+
+#: html/license.html:31
+msgid ""
+"<strong>Waiver</strong> — Any of the above conditions can be waived if you "
+"get permission from the copyright holder."
+msgstr ""
+
+#: html/license.html:32
+msgid ""
+"<strong>Public Domain</strong> — Where the work or any of its elements is in "
+"the public domain under applicable law, that status is in no way affected by "
+"the license."
+msgstr ""
+
+#: html/license.html:33
+msgid ""
+"<strong>Other Rights</strong> — In no way are any of the following rights "
+"affected by the license:"
+msgstr ""
+
+#: html/license.html:35
+msgid ""
+"Your fair dealing or <strong>fair use</strong> rights, or other applicable "
+"copyright exceptions and limitations;"
+msgstr ""
+
+#: html/license.html:36
+msgid "The author's <strong>moral</strong> rights;"
+msgstr ""
+
+#: html/license.html:37
+msgid ""
+"Rights other persons may have either in the work itself or in how the work "
+"is used, such as <strong>publicity</strong> or privacy rights."
+msgstr ""
+
+#: html/license.html:40
+msgid ""
+"<strong>Notice</strong> — For any reuse or distribution, you must make clear "
+"to others the license terms of this work. The best way to do this is with a "
+"link to this web page."
+msgstr ""
+
+#: html/license.html:43
+msgid "Engine License"
+msgstr ""
+
+#: html/license.html:50
+msgid ""
+"Redistribution and use in source and binary forms, with or without "
+"modification, are permitted provided that the following conditions are met:"
+msgstr ""
+
+#: html/license.html:55
+msgid ""
+"Redistributions of source code must retain the above copyright notice, this "
+"list of conditions and the following disclaimer."
+msgstr ""
+
+#: html/license.html:58
+msgid ""
+"Redistributions in binary form must reproduce the above copyright notice, "
+"this list of conditions and the following disclaimer in the documentation "
+"and/or other materials provided with the distribution."
+msgstr ""
+
+#: html/license.html:61
+msgid ""
+"Neither the name of Django nor the names of its contributors may be used to "
+"endorse or promote products derived from this software without specific "
+"prior written permission."
+msgstr ""
+
+#: html/license.html:66
+msgid ""
+"THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
+"\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "
+"IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE "
+"ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE "
+"LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR "
+"CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF "
+"SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS "
+"INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN "
+"CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) "
+"ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE "
+"POSSIBILITY OF SUCH DAMAGE."
 msgstr ""
 
 #: html/title.html:19
