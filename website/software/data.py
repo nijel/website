@@ -70,11 +70,7 @@ PROGRAMS = [
         'link': 'slovnik',
     },
     {
-        'id': 'enca',
-        'name': 'Enca',
-        'url': 'http://gitorious.org/enca/',
-        'description': mark_safe(ugettext_lazy('Enca is an <a href="http://gitorious.org/enca">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.')),
-        'flattr': '56995/Enca-text-encoding-detection',
+        'link': 'enca',
     },
     {
         'link': 'imap-utils',
@@ -124,6 +120,11 @@ PAGES = {
         'flattr': '75685/Dictionaries-for-StarDict',
         'description': mark_safe(ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some <a href="/software/slovnik/">useful dictionaries</a> to it\'s format.')),
         'screenshot': 'stardict-1.png',
+    },
+    'enca': {
+        'title': 'Enca',
+        'flattr': '56995/Enca-text-encoding-detection',
+        'description': mark_safe(ugettext_lazy('Enca is an <a href="/software/enca">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.')),
     },
     'imap-utils': {
         'title': 'IMAP utils',
