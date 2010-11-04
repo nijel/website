@@ -124,7 +124,7 @@ PAGES = {
     'enca': {
         'title': 'Enca',
         'flattr': '56995/Enca-text-encoding-detection',
-        'description': mark_safe(ugettext_lazy('Enca is an <a href="/software/enca">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.')),
+        'description': mark_safe(ugettext_lazy('Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.')),
     },
     'imap-utils': {
         'title': 'IMAP utils',
