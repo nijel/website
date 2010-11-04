@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 11:00+0100\n"
+"POT-Creation-Date: 2010-11-04 13:47+0100\n"
 "PO-Revision-Date: 2010-11-04 11:00+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -1297,11 +1297,12 @@ msgstr ""
 "\">debian.cihar.com</a>"
 
 #: html/software/alcasync.html:7 html/software/codeconv.html:7
-#: html/software/diva.html:7 html/software/filebrowser.html:7
-#: html/software/hotsanic.html:7 html/software/imap-utils.html:9
-#: html/software/kalcatel.html:7 html/software/photo-uploader.html:9
-#: html/software/polld.html:7 html/software/slovnik.html:8
-#: html/software/ukolovnik.html:8 html/software/wessie.html:7
+#: html/software/diva.html:7 html/software/enca.html:8
+#: html/software/filebrowser.html:7 html/software/hotsanic.html:7
+#: html/software/imap-utils.html:9 html/software/kalcatel.html:7
+#: html/software/photo-uploader.html:9 html/software/polld.html:7
+#: html/software/slovnik.html:8 html/software/ukolovnik.html:8
+#: html/software/wessie.html:7
 msgid "About"
 msgstr "O programu"
 
@@ -1339,11 +1340,11 @@ msgstr ""
 "jednoduché použití."
 
 #: html/software/alcasync.html:15 html/software/codeconv.html:48
-#: html/software/diva.html:17 html/software/filebrowser.html:15
-#: html/software/hotsanic.html:18 html/software/imap-utils.html:35
-#: html/software/kalcatel.html:45 html/software/photo-uploader.html:59
-#: html/software/polld.html:17 html/software/slovnik.html:61
-#: html/software/ukolovnik.html:52
+#: html/software/diva.html:17 html/software/enca.html:19
+#: html/software/filebrowser.html:15 html/software/hotsanic.html:18
+#: html/software/imap-utils.html:35 html/software/kalcatel.html:45
+#: html/software/photo-uploader.html:59 html/software/polld.html:17
+#: html/software/slovnik.html:61 html/software/ukolovnik.html:52
 msgid "Download"
 msgstr "Stáhnout"
 
@@ -1496,6 +1497,38 @@ msgstr ""
 "\n"
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
 "vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
+
+#: html/software/enca.html:10 software/data.py:127
+#, fuzzy
+msgid ""
+"Enca is an <a href=\"/software/enca\">Extremely Naive Charset Analyser</a>. "
+"It detects character set and encoding of text files and can also convert "
+"them to other encodings using either a built-in converter or external "
+"libraries and tools like libiconv, librecode, or cstocs."
+msgstr ""
+"Enca je <a href=\"http://gitorious.org/enca\">extrémně naivní analyzátor "
+"znakových sad</a>. Detekuje znakové sady a kódování textových souborů a také "
+"je umožňuje převádět buď pomocí vlastního převaděče nebo externích knihoven "
+"a nástrojů jako třeba libiconv, librecode nebo cstocs."
+
+#: html/software/enca.html:13 html/talks/linuxalt-2006.html:61
+msgid "Documentation"
+msgstr "Dokumentace"
+
+#: html/software/enca.html:16
+msgid ""
+"The API documentation is available in the sources or <a href=\"/software/"
+"enca/doc/\">here</a>."
+msgstr ""
+
+#: html/software/enca.html:22
+#, fuzzy
+msgid ""
+"\n"
+"You can download current version 1.13:\n"
+msgstr ""
+"\n"
+"Můžete si stáhnout aktuální verzi 1.3:\n"
 
 #: html/software/filebrowser.html:9
 msgid ""
@@ -2232,10 +2265,6 @@ msgstr "Programy"
 msgid "Phones and Linux"
 msgstr "Telefony a Linux"
 
-#: html/talks/linuxalt-2006.html:61
-msgid "Documentation"
-msgstr "Dokumentace"
-
 #: html/talks/linuxalt-2006.html:68
 msgid ""
 "\n"
@@ -2314,7 +2343,27 @@ msgstr "Obrázek Wammu"
 msgid "phpMyAdmin screenshot"
 msgstr "Obrázek phpMyAdmina"
 
-#: software/data.py:29
+#: software/data.py:22
+msgid "Alcatel theme"
+msgstr ""
+
+#: software/data.py:23
+msgid "Default theme"
+msgstr ""
+
+#: software/data.py:24
+msgid "Languages administration"
+msgstr ""
+
+#: software/data.py:25
+msgid "Plugin management"
+msgstr ""
+
+#: software/data.py:26
+msgid "Supermarket theme"
+msgstr ""
+
+#: software/data.py:34
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
@@ -2324,7 +2373,7 @@ msgstr ""
 "projektu a také utilita pro příkazovou řádku, kterou můžete ovládat váš "
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
-#: software/data.py:42
+#: software/data.py:47
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2338,7 +2387,7 @@ msgstr ""
 "poskytuje abstrakci pro práci s různými telefony od mnoha výrobců (například "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/data.py:51
+#: software/data.py:56
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2354,27 +2403,15 @@ msgstr ""
 "relací, indexů, uživatelů, oprávnění atd.), ale strále máte možnost přímo "
 "zadávat SQL dotazy."
 
-#: software/data.py:71
-msgid ""
-"Enca is an <a href=\"http://gitorious.org/enca\">Extremely Naive Charset "
-"Analyser</a>. It detects character set and encoding of text files and can "
-"also convert them to other encodings using either a built-in converter or "
-"external libraries and tools like libiconv, librecode, or cstocs."
-msgstr ""
-"Enca je <a href=\"http://gitorious.org/enca\">extrémně naivní analyzátor "
-"znakových sad</a>. Detekuje znakové sady a kódování textových souborů a také "
-"je umožňuje převádět buď pomocí vlastního převaděče nebo externích knihoven "
-"a nástrojů jako třeba libiconv, librecode nebo cstocs."
-
-#: software/data.py:109
+#: software/data.py:110
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/data.py:112
+#: software/data.py:113
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
 
-#: software/data.py:114
+#: software/data.py:115
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2386,11 +2423,11 @@ msgstr ""
 "kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
 "detekovány odkazy."
 
-#: software/data.py:118
+#: software/data.py:119
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/data.py:120
+#: software/data.py:121
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
@@ -2399,39 +2436,39 @@ msgstr ""
 "převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
 "formátu."
 
-#: software/data.py:126
+#: software/data.py:132
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/data.py:131
+#: software/data.py:137
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/data.py:135
+#: software/data.py:141
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/data.py:140
+#: software/data.py:146
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/data.py:144
+#: software/data.py:150
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/data.py:148
+#: software/data.py:155
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/data.py:151
+#: software/data.py:158
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/data.py:152
+#: software/data.py:159
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/data.py:156
+#: software/data.py:163
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -2441,7 +2478,7 @@ msgstr ""
 "(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
 "kdekoliv kde funguje KDE 3.x."
 
-#: software/data.py:161
+#: software/data.py:168
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
@@ -2486,10 +2523,15 @@ msgid "Sources tarball, gzip compressed"
 msgstr "Zdrojový tarball, komprimový gzipem"
 
 #: software/templatetags/filelinks.py:43
+#, fuzzy
+msgid "Sources tarball, lzma compressed"
+msgstr "Zdrojový tarball, komprimový gzipem"
+
+#: software/templatetags/filelinks.py:45
 msgid "Sources, zip compressed"
 msgstr "Zdrojáky, komprimované zipem"
 
-#: software/templatetags/filelinks.py:45
+#: software/templatetags/filelinks.py:47
 msgid "Sources, 7zip compressed"
 msgstr "Zdrojáky, komprimované 7zipem"
 
