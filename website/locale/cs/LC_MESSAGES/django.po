@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 09:35+0100\n"
-"PO-Revision-Date: 2010-11-04 09:39+0100\n"
+"POT-Creation-Date: 2010-11-04 09:41+0100\n"
+"PO-Revision-Date: 2010-11-04 09:42+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -201,6 +201,11 @@ msgstr ""
 "<a href=\"/donate/\">Přispějte mi</a> a podpořte moje aktivity na svoboném "
 "software nebo\n"
 "můžete také použít flattr:"
+
+#: html/donate.html:7 html/software/donate.html:14 html/software/index.html:38
+#: html/software/listing.html:14
+msgid "Flattr this"
+msgstr "Oflatrujte toto"
 
 #: html/donate_page.html:7
 msgid ""
@@ -1434,7 +1439,7 @@ msgstr ""
 msgid "Website:"
 msgstr "Stránky:"
 
-#: html/software/index.html:36 html/software/listing.html:13
+#: html/software/index.html:36
 msgid "Flattr:"
 msgstr "Flattr:"
 
