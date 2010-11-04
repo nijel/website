@@ -1,3 +1,5 @@
+{% load i18n %}
+
 {% if title %}
     {{ title }}
 {% else %}
@@ -14,9 +16,9 @@
                     Archive for {{ year }}
                 {% else %}
                     {% if request %}
-                        Page Not Found
+                        {% trans "Page Not Found" %}
                     {% else %}
-                        Server Error
+                        {% trans "Server Error" %}
                     {% endif %}
                 {% endif %}
             {% endif %}
