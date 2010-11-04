@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 10:45+0100\n"
-"PO-Revision-Date: 2010-11-04 10:42+0100\n"
+"POT-Creation-Date: 2010-11-04 10:48+0100\n"
+"PO-Revision-Date: 2010-11-04 10:49+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -29,7 +29,7 @@ msgstr "Licence"
 
 #: urls.py:14 html/core.html:89
 msgid "Search"
-msgstr "Hledej"
+msgstr "Vyhledávání"
 
 #: urls.py:15 html/core.html:88 html/index.html:66
 msgid "Donate"
@@ -112,7 +112,7 @@ msgstr ""
 "\n"
 "Poslední možnost která (občas) funguje je klasická pošta:\n"
 
-#: html/core.html:4
+#: html/core.html:4 html/search.html:9
 msgid "en"
 msgstr "cs"
 
@@ -603,6 +603,10 @@ msgid ""
 "ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE "
 "POSSIBILITY OF SUCH DAMAGE."
 msgstr ""
+
+#: html/search.html:6
+msgid "Loading"
+msgstr "Nahrávám"
 
 #: html/title.html:19
 msgid "Page Not Found"
