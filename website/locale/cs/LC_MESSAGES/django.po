@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-03 15:44+0100\n"
+"POT-Creation-Date: 2010-11-04 09:35+0100\n"
 "PO-Revision-Date: 2010-11-03 15:54+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -23,15 +23,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr "cihar.com"
 
-#: urls.py:13 html/core.html:85
+#: urls.py:13 html/core.html:87
 msgid "License"
 msgstr "Licence"
 
-#: urls.py:14 html/core.html:87
+#: urls.py:14 html/core.html:89
 msgid "Search"
 msgstr "Hledej"
 
-#: urls.py:15 html/core.html:86 html/index.html:66
+#: urls.py:15 html/core.html:88 html/index.html:66
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -153,15 +153,18 @@ msgid "Follow me"
 msgstr "Sledujte mě"
 
 #: html/core.html:65
-msgid "RSS feed"
+#, fuzzy
+msgid "Blog RSS feed"
 msgstr "RSS kanál"
 
 #: html/core.html:66
-msgid "Atom feed"
+#, fuzzy
+msgid "Blog Atom feed"
 msgstr "Atom kanál"
 
 #: html/core.html:67
-msgid "Comments feed"
+#, fuzzy
+msgid "Blog comments feed"
 msgstr "Kanál s komentáři"
 
 #: html/core.html:68
@@ -172,19 +175,19 @@ msgstr "Identi.ca"
 msgid "Twitter"
 msgstr "Twitter"
 
-#: html/core.html:74
+#: html/core.html:76
 msgid "Support me"
 msgstr "Podpořte mě"
 
-#: html/core.html:86
+#: html/core.html:88
 msgid "Support me by donating money"
 msgstr "Support me by donating money"
 
-#: html/core.html:87
+#: html/core.html:89
 msgid "Search this site"
 msgstr "Hledat na těchto stránkách"
 
-#: html/core.html:89
+#: html/core.html:91
 msgid ""
 "Valid <a href=\"http://validator.w3.org/check/referer\">HTML</a> and <a href="
 "\"http://jigsaw.w3.org/css-validator/check/referer\">CSS</a>"
@@ -446,6 +449,14 @@ msgstr ""
 "Podobně jako to udělali Web Hosting Search, průvodci po <a\n"
 "href=\"http://www.webhostingsearch.com/cheap-web-hosting.php\">dostupném\n"
 "hostingu</a>.\n"
+
+#: html/title.html:19
+msgid "Page Not Found"
+msgstr "Stránka nebyla nalezena"
+
+#: html/title.html:21
+msgid "Server Error"
+msgstr "Chyba serveru"
 
 #: html/publications/index.html:9
 msgid ""
@@ -2401,12 +2412,6 @@ msgstr "Zdrojáky, komprimované 7zipem"
 #~ "\n"
 #~ "Tyto stránky obsahují informace o Gammu a Wammu, můžete chtít pokračovat\n"
 #~ "na stránky následujících projektů:\n"
-
-#~ msgid "Page Not Found"
-#~ msgstr "Stránka nebyla nalezena"
-
-#~ msgid "Server Error"
-#~ msgstr "Chyba serveru"
 
 #~ msgid ""
 #~ "\n"
