@@ -100,4 +100,50 @@ def gitlink(parser, token):
     return GitLinkNode(project, repository, ohloh, snapshots)
 
 
+class RepoLinkNode(Node):
+    def __init__(self, project, ohlohid = None, snapshots = None):
+        self.project = Variable(project)
+        self.ohlohid = ohlohid
+        if snapshots is None:
+            self.snapshots = Variable(project)
+        else:
+            self.snapshots = Variable(snapshots)
+
+    def render(self, context):
+        project = self.project.resolve(context)
+        snapshots = self.snapshots.resolve(context)
+
+        return render_to_string('software/repolink.html', {
+            'project': project,
+            'snapshots': snapshots,
+            'ohlohid': self.ohlohid,
+            })
+
+@register.tag
+def repolink(parser, token):
+    """
+    Usage:
+
+    {% repolink project [ohloh] [snapshots] %}
+    """
+
+    bits = token.split_contents()
+    if len(bits) > 5 or len(bits) < 3:
+        raise TemplateSyntaxError, 'repolink needs 1 or 2 or 3 arguments (got %d = %s)' % (len(bits), bits)
+
+    project = bits[1]
+
+    if len(bits) >= 4:
+        snapshots = bits[3]
+    else:
+        snapshots = None
+
+    if len(bits) >= 3:
+        ohloh = bits[2]
+    else:
+        ohloh = None
+
+    return RepoLinkNode(project, ohloh, snapshots)
+
+
 
