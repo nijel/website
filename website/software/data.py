@@ -19,6 +19,11 @@ SCREENSHOTS = {
     'gammu/gammu-screen.png': ugettext_lazy('Gammu screenshot'),
     'wammu/wammu-displaysms.png': ugettext_lazy('Wammu screenshot'),
     'phpmyadmin/main-page.png': ugettext_lazy('phpMyAdmin screenshot'),
+    'wessie/alcatel.png': ugettext_lazy('Alcatel theme'),
+    'wessie/default.png': ugettext_lazy('Default theme'),
+    'wessie/languages.png': ugettext_lazy('Languages administration'),
+    'wessie/plugins.png': ugettext_lazy('Plugin management'),
+    'wessie/supermarket.png': ugettext_lazy('Supermarket theme'),
 }
 
 PROGRAMS = [
@@ -142,6 +147,7 @@ PAGES = {
     'wessie': {
         'title': 'Wessie',
         'description': ugettext_lazy('Web site system written in PHP.'),
+        'screenshot': 'languages.png',
     },
     'diva': {
         'title': 'Diva',
