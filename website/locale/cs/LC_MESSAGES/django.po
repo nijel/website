@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 10:36+0100\n"
-"PO-Revision-Date: 2010-11-04 10:29+0100\n"
+"POT-Creation-Date: 2010-11-04 10:45+0100\n"
+"PO-Revision-Date: 2010-11-04 10:42+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -453,41 +453,40 @@ msgstr ""
 "hostingu</a>.\n"
 
 #: html/license.html:6
-#, fuzzy
 msgid "Content License"
-msgstr "Licence těchto stránek"
+msgstr "Licence obsahu"
 
 #: html/license.html:9 html/license.html.py:46
 msgid "Copyright &copy; Michal Čihař. All rights reserved."
-msgstr ""
+msgstr "Copyright &copy; Michal Čihař. Všechna práva vyhrazena."
 
 #: html/license.html:12
-#, fuzzy
 msgid ""
 "Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
 "sa/3.0/\">CC BY-SA 3.0</a>."
 msgstr ""
-"\n"
-"Obsah těchto stránek je vydán pod licencí \n"
-"<a href=\"http://creativecommons.org/licenses/by-sa/3.0/deed.cs\">Creative "
-"Commons\n"
-"Uveďte autora-Zachovejte licenci 3.0 Unported</a>.\n"
+"Obsah těchto stránek je vydán pod licencí <a href=\"http://creativecommons."
+"org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte autora-Zachovejte "
+"licenci 3.0 Unported</a>."
 
 #: html/license.html:14
 msgid "You are free"
-msgstr ""
+msgstr "Dílo smíte"
 
 #: html/license.html:17
 msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
 msgstr ""
+"<strong>Šířit</strong> — kopírovat, distribuovat a  sdělovat dílo veřejnosti"
 
 #: html/license.html:18
 msgid "<strong>to Remix</strong> — to adapt the work"
 msgstr ""
+"<strong>Upravovat</strong> — pozměňovat, doplňovat, využívat celé nebo "
+"částečně v jiných dílech"
 
 #: html/license.html:21
 msgid "Under the following conditions:"
-msgstr ""
+msgstr "Za těchto podmínek:"
 
 #: html/license.html:24
 msgid ""
@@ -495,6 +494,9 @@ msgid ""
 "specified by the author or licensor (but not in any way that suggests that "
 "they endorse you or your use of the work)."
 msgstr ""
+"<strong>Uveďte autora</strong> — Máte povinnost uvést údaje o autorovi a "
+"tomto díle způsobem, který stanovil autor nebo poskytovatel licence (ne však "
+"tak, aby vznikl dojem, že podporují vás nebo způsob, jakým dílo užíváte)."
 
 #: html/license.html:25
 msgid ""
@@ -502,16 +504,21 @@ msgid ""
 "work, you may distribute the resulting work only under the same or similar "
 "license to this one."
 msgstr ""
+"<strong>Zachovejte licenci</strong> — Pokud toto dílo jakkoliv  upravíte "
+"nebo použijete ve svém díle, máte povinnost výsledek své práce šířit pod "
+"stejnou nebo slučitelnou licencí."
 
 #: html/license.html:28
 msgid "With the understanding that:"
-msgstr ""
+msgstr "Dále berete na vědomí:"
 
 #: html/license.html:31
 msgid ""
 "<strong>Waiver</strong> — Any of the above conditions can be waived if you "
 "get permission from the copyright holder."
 msgstr ""
+"<strong>Jiné podmínky</strong> &mdash; Výše uvedené podmínky se na vás "
+"nevztahují, pokud jste k tomu získali souhlas nositele autorských práv."
 
 #: html/license.html:32
 msgid ""
@@ -519,28 +526,35 @@ msgid ""
 "the public domain under applicable law, that status is in no way affected by "
 "the license."
 msgstr ""
+"<strong>Volná díla</strong> &mdash; Je-li dílo nebo jeho část volným dílem "
+"dle příslušného právního řádu, má status volného díla před licencí přednost."
 
 #: html/license.html:33
 msgid ""
 "<strong>Other Rights</strong> — In no way are any of the following rights "
 "affected by the license:"
 msgstr ""
+" <strong>Další práva</strong> &mdash; Touto licencí nejsou dotčena "
+"následující práva:"
 
 #: html/license.html:35
 msgid ""
 "Your fair dealing or <strong>fair use</strong> rights, or other applicable "
 "copyright exceptions and limitations;"
 msgstr ""
+"Volná užití díla, zákonné licence nebo jiná zákonná omezení autorského práva."
 
 #: html/license.html:36
 msgid "The author's <strong>moral</strong> rights;"
-msgstr ""
+msgstr "Autorova osobnostní práva;"
 
 #: html/license.html:37
 msgid ""
 "Rights other persons may have either in the work itself or in how the work "
 "is used, such as <strong>publicity</strong> or privacy rights."
 msgstr ""
+"Případná práva třetích osob k dílu samotnému nebo způsobům jeho užití, jako "
+"například práva na ochranu osobnosti a soukromí."
 
 #: html/license.html:40
 msgid ""
@@ -548,11 +562,13 @@ msgid ""
 "to others the license terms of this work. The best way to do this is with a "
 "link to this web page."
 msgstr ""
+"<strong>Poznámka</strong> &mdash; Pokud budete toto dílo šířit, máte "
+"povinnost ostatní seznámit s podmínkami této licence. Nejjednodušším "
+"způsobem je uvedení odkazu na tuto webovou stránku."
 
 #: html/license.html:43
-#, fuzzy
 msgid "Engine License"
-msgstr "Licence těchto stránek"
+msgstr "Licence systému těchto stránek"
 
 #: html/license.html:50
 msgid ""
@@ -573,14 +589,7 @@ msgid ""
 "and/or other materials provided with the distribution."
 msgstr ""
 
-#: html/license.html:61
-msgid ""
-"Neither the name of Django nor the names of its contributors may be used to "
-"endorse or promote products derived from this software without specific "
-"prior written permission."
-msgstr ""
-
-#: html/license.html:66
+#: html/license.html:63
 msgid ""
 "THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
 "\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "

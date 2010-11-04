@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 10:36+0100\n"
+"POT-Creation-Date: 2010-11-04 10:45+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -483,14 +483,7 @@ msgid ""
 "and/or other materials provided with the distribution."
 msgstr ""
 
-#: html/license.html:61
-msgid ""
-"Neither the name of Django nor the names of its contributors may be used to "
-"endorse or promote products derived from this software without specific "
-"prior written permission."
-msgstr ""
-
-#: html/license.html:66
+#: html/license.html:63
 msgid ""
 "THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
 "\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "
