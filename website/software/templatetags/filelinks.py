@@ -39,6 +39,8 @@ class FileLinkNode(Node):
                 text = _('Sources tarball, bzip2 compressed')
             elif name[-7:] == '.tar.gz':
                 text = _('Sources tarball, gzip compressed')
+            elif name[-9:] == '.tar.lzma':
+                text = _('Sources tarball, lzma compressed')
             elif name[-4:] == '.zip':
                 text = _('Sources, zip compressed')
             elif name[-3:] == '.7z':
