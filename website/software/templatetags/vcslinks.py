@@ -42,7 +42,7 @@ def svnlink(parser, token):
         snapshots = None
 
     if len(bits) >= 3:
-        ohloh = int(bits[2])
+        ohloh = bits[2]
     else:
         ohloh = None
 
@@ -93,7 +93,7 @@ def gitlink(parser, token):
         snapshots = None
 
     if len(bits) >= 4:
-        ohloh = int(bits[3])
+        ohloh = bits[3]
     else:
         ohloh = None
 
