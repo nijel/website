@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 13:51+0100\n"
-"PO-Revision-Date: 2010-11-04 13:49+0100\n"
+"POT-Creation-Date: 2010-11-04 15:01+0100\n"
+"PO-Revision-Date: 2010-11-04 15:01+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -470,11 +470,11 @@ msgstr "Copyright &copy; Michal Čihař. Všechna práva vyhrazena."
 #: html/license.html:12
 msgid ""
 "Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
-"sa/3.0/\">CC BY-SA 3.0</a>."
+"sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
 msgstr ""
 "Obsah těchto stránek je vydán pod licencí <a href=\"http://creativecommons."
 "org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte autora-Zachovejte "
-"licenci 3.0 Unported</a>."
+"licenci 3.0 Unported</a> pokud není uvedeno jinak."
 
 #: html/license.html:14
 msgid "You are free"
@@ -1510,7 +1510,7 @@ msgstr ""
 "umožňuje převádět buď pomocí vlastního převaděče nebo externích knihoven a "
 "nástrojů jako třeba libiconv, librecode nebo cstocs."
 
-#: html/software/enca.html:13 html/talks/linuxalt-2006.html:61
+#: html/software/enca.html:13 html/talks/linuxalt-2006.html:63
 msgid "Documentation"
 msgstr "Dokumentace"
 
@@ -2261,11 +2261,11 @@ msgstr "Související odkazy"
 msgid "Programs"
 msgstr "Programy"
 
-#: html/talks/linuxalt-2006.html:57
+#: html/talks/linuxalt-2006.html:58
 msgid "Phones and Linux"
 msgstr "Telefony a Linux"
 
-#: html/talks/linuxalt-2006.html:68
+#: html/talks/linuxalt-2006.html:70
 msgid ""
 "\n"
 "All documents on this page are released under GNU FDL without invariant "

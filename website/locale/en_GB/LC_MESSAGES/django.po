@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 13:51+0100\n"
+"POT-Creation-Date: 2010-11-04 15:01+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -390,7 +390,7 @@ msgstr ""
 #: html/license.html:12
 msgid ""
 "Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
-"sa/3.0/\">CC BY-SA 3.0</a>."
+"sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
 msgstr ""
 
 #: html/license.html:14
@@ -1287,7 +1287,7 @@ msgid ""
 "libraries and tools like libiconv, librecode, or cstocs."
 msgstr ""
 
-#: html/software/enca.html:13 html/talks/linuxalt-2006.html:61
+#: html/software/enca.html:13 html/talks/linuxalt-2006.html:63
 msgid "Documentation"
 msgstr ""
 
@@ -1911,11 +1911,11 @@ msgstr ""
 msgid "Programs"
 msgstr ""
 
-#: html/talks/linuxalt-2006.html:57
+#: html/talks/linuxalt-2006.html:58
 msgid "Phones and Linux"
 msgstr ""
 
-#: html/talks/linuxalt-2006.html:68
+#: html/talks/linuxalt-2006.html:70
 msgid ""
 "\n"
 "All documents on this page are released under GNU FDL without invariant "
