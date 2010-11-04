@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 10:48+0100\n"
-"PO-Revision-Date: 2010-11-04 10:49+0100\n"
+"POT-Creation-Date: 2010-11-04 10:56+0100\n"
+"PO-Revision-Date: 2010-11-04 10:56+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -53,8 +53,19 @@ msgstr "Různé články"
 
 #: urls.py:53 html/publications/index.html:67
 #: html/publications/misc/debian-repository-howto.html:6
+#: html/publications/misc/index.html:9
 msgid "Debian repository howto"
 msgstr "Návod na repository pro Debian"
+
+#: urls.py:55 html/publications/index.html:69
+#: html/publications/misc/index.html:11
+msgid "Tricks for Alcatel 501"
+msgstr "Triky pro Alcatel 501"
+
+#: urls.py:56 html/publications/index.html:70
+#: html/publications/misc/index.html:12
+msgid "Service menu in Alcatel 501"
+msgstr "Servisní menu Alcatel 501"
 
 #: urls.py:59
 msgid "Talks"

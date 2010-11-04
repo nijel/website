@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 10:48+0100\n"
+"POT-Creation-Date: 2010-11-04 10:56+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -51,7 +51,18 @@ msgstr ""
 
 #: urls.py:53 html/publications/index.html:67
 #: html/publications/misc/debian-repository-howto.html:6
+#: html/publications/misc/index.html:9
 msgid "Debian repository howto"
+msgstr ""
+
+#: urls.py:55 html/publications/index.html:69
+#: html/publications/misc/index.html:11
+msgid "Tricks for Alcatel 501"
+msgstr ""
+
+#: urls.py:56 html/publications/index.html:70
+#: html/publications/misc/index.html:12
+msgid "Service menu in Alcatel 501"
 msgstr ""
 
 #: urls.py:59
