@@ -29,7 +29,7 @@ class LoadPMAVersionsNode(Node):
         theme = glob(os.path.join(basepath, 'themes'))
 
         versions = []
-        for x in qa + maint + master + theme:
+        for x in master + theme + qa + maint:
             tagname = os.path.basename(x)
             versions.append({
                 'tag': tagname,
