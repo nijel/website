@@ -107,7 +107,7 @@ PROGRAMS = [
 PAGES = {
     'phpmyadmin': {
         'title': ugettext_lazy('phpMyAdmin daily snapshots'),
-        'flattr': '56976/phpMyAdmin',
+        'flattr': '80799/phpMyAdmin-daily-snapshots',
     },
     'polld': {
         'title': 'polld',
