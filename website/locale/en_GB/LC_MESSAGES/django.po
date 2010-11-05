@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-05 10:26+0100\n"
+"POT-Creation-Date: 2010-11-05 10:31+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1154,7 +1154,7 @@ msgid ""
 msgstr ""
 
 #: html/software/alcasync.html:16 html/software/codeconv.html:48
-#: html/software/diva.html:17 html/software/enca.html:19
+#: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:46
 #: html/software/photo-uploader.html:59 html/software/polld.html:17
@@ -1294,17 +1294,21 @@ msgid ""
 "libraries and tools like libiconv, librecode, or cstocs."
 msgstr ""
 
-#: html/software/enca.html:13 html/talks/linuxalt-2006.html:63
+#: html/software/enca.html:13
+msgid "Recent blog posts about Enca"
+msgstr ""
+
+#: html/software/enca.html:15 html/talks/linuxalt-2006.html:63
 msgid "Documentation"
 msgstr ""
 
-#: html/software/enca.html:16
+#: html/software/enca.html:18
 msgid ""
 "The API documentation is available in the sources or <a href=\"/software/"
 "enca/doc/\">here</a>."
 msgstr ""
 
-#: html/software/enca.html:22
+#: html/software/enca.html:24
 msgid ""
 "\n"
 "You can download current version 1.13:\n"

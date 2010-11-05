@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-05 10:26+0100\n"
-"PO-Revision-Date: 2010-11-05 10:26+0100\n"
+"POT-Creation-Date: 2010-11-05 10:31+0100\n"
+"PO-Revision-Date: 2010-11-05 10:31+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1368,7 +1368,7 @@ msgstr ""
 "jednoduché použití."
 
 #: html/software/alcasync.html:16 html/software/codeconv.html:48
-#: html/software/diva.html:17 html/software/enca.html:19
+#: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:46
 #: html/software/photo-uploader.html:59 html/software/polld.html:17
@@ -1538,11 +1538,15 @@ msgstr ""
 "umožňuje převádět buď pomocí vlastního převaděče nebo externích knihoven a "
 "nástrojů jako třeba libiconv, librecode nebo cstocs."
 
-#: html/software/enca.html:13 html/talks/linuxalt-2006.html:63
+#: html/software/enca.html:13
+msgid "Recent blog posts about Enca"
+msgstr "Poslední zápisky v blogu o Ence"
+
+#: html/software/enca.html:15 html/talks/linuxalt-2006.html:63
 msgid "Documentation"
 msgstr "Dokumentace"
 
-#: html/software/enca.html:16
+#: html/software/enca.html:18
 msgid ""
 "The API documentation is available in the sources or <a href=\"/software/"
 "enca/doc/\">here</a>."
@@ -1550,7 +1554,7 @@ msgstr ""
 "API dokumentace je dostupná ve zdrojových kódech nebo <a href=\"/software/"
 "enca/doc/\">zde</a>."
 
-#: html/software/enca.html:22
+#: html/software/enca.html:24
 msgid ""
 "\n"
 "You can download current version 1.13:\n"
