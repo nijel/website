@@ -25,11 +25,11 @@ class LoadPMAVersionsNode(Node):
         basepath = os.path.join(settings.FILES_PATH, 'phpMyAdmin')
         qa = glob(os.path.join(basepath, 'QA_*'))
         maint = glob(os.path.join(basepath, 'MAINT_*'))
-        maint = glob(os.path.join(basepath, 'master'))
-        maint = glob(os.path.join(basepath, 'themes'))
+        master = glob(os.path.join(basepath, 'master'))
+        theme = glob(os.path.join(basepath, 'themes'))
 
         versions = []
-        for x in qa + maint:
+        for x in qa + maint + master + theme:
             tagname = os.path.basename(x)
             versions.append({
                 'tag': tagname,
