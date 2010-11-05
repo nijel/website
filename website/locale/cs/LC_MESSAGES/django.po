@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 15:56+0100\n"
-"PO-Revision-Date: 2010-11-04 15:57+0100\n"
+"POT-Creation-Date: 2010-11-05 09:55+0100\n"
+"PO-Revision-Date: 2010-11-05 09:55+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1324,17 +1324,17 @@ msgstr ""
 "Toť vše :-). Výsledek naleznete na <a href=\"http://debian.cihar.com"
 "\">debian.cihar.com</a>"
 
-#: html/software/alcasync.html:7 html/software/codeconv.html:7
+#: html/software/alcasync.html:8 html/software/codeconv.html:7
 #: html/software/diva.html:7 html/software/enca.html:8
 #: html/software/filebrowser.html:7 html/software/hotsanic.html:7
-#: html/software/imap-utils.html:9 html/software/kalcatel.html:7
+#: html/software/imap-utils.html:9 html/software/kalcatel.html:8
 #: html/software/photo-uploader.html:9 html/software/polld.html:7
 #: html/software/slovnik.html:8 html/software/ukolovnik.html:8
 #: html/software/wessie.html:7
 msgid "About"
 msgstr "O programu"
 
-#: html/software/alcasync.html:9
+#: html/software/alcasync.html:10
 msgid ""
 "Original name of this library was alcatool, but because there already "
 "existed one <a href=\"http://www.nubz.org/alcatool/Home.html\">AlcaTool</a> "
@@ -1344,7 +1344,7 @@ msgstr ""
 "jiný program se stejným jménem <a href=\"http://www.nubz.org/alcatool/Home."
 "html\">AlcaTool</a>, rozhodl jsem se pro přejmenování na AlcaSync."
 
-#: html/software/alcasync.html:11
+#: html/software/alcasync.html:12
 msgid ""
 "This code is independant on KAlcatel, i.e. you can install one of them or "
 "both and one doesn't influence other."
@@ -1352,7 +1352,7 @@ msgstr ""
 "Tento program je nezávislý na KAlcatelu, tzn. že můžete nainstalovat jeden z "
 "nich nebo oba a nijak se nebudou ovlivňovat."
 
-#: html/software/alcasync.html:13
+#: html/software/alcasync.html:14
 msgid ""
 "AlcaSync is code to work with Alcatel phone which is used by KAlcatel. It is "
 "published under GPL licence so it can be also used in other GPL programs. If "
@@ -1367,16 +1367,16 @@ msgstr ""
 "od autora. Archív obsahuje i ukázkový program alcatest, který ukazuje "
 "jednoduché použití."
 
-#: html/software/alcasync.html:15 html/software/codeconv.html:48
+#: html/software/alcasync.html:16 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/enca.html:19
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
-#: html/software/imap-utils.html:35 html/software/kalcatel.html:45
+#: html/software/imap-utils.html:35 html/software/kalcatel.html:46
 #: html/software/photo-uploader.html:59 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
 msgid "Download"
 msgstr "Stáhnout"
 
-#: html/software/alcasync.html:20 html/software/kalcatel.html:50
+#: html/software/alcasync.html:21 html/software/kalcatel.html:51
 msgid "Other download options"
 msgstr "Další možnosti stažení"
 
@@ -1430,7 +1430,7 @@ msgid "Support for removing accents"
 msgstr "Podpora pro odstranění háčků a čárek"
 
 #: html/software/codeconv.html:29 html/software/gitlink.html:2
-#: html/software/svnlink.html:2
+#: html/software/repolink.html:2 html/software/svnlink.html:2
 msgid "Sources"
 msgstr "Zdrojové kódy"
 
@@ -1569,7 +1569,7 @@ msgstr ""
 "Jednoduchý skript v PHP pro zobrazování výpisů adresářů v PHP stránkách, "
 "volitelně umí zobrazovat i popisky a MD5 souborů.\n"
 
-#: html/software/gitlink.html:4
+#: html/software/gitlink.html:4 html/software/repolink.html:4
 msgid ""
 "\n"
 "Development uses <a href=\"http://git-scm.com/\">Git</a> as a version "
@@ -1578,23 +1578,28 @@ msgstr ""
 "\n"
 "Vývoj probíhá v <a href=\"http://git-scm.com/\">Gitu</a>.\n"
 
-#: html/software/gitlink.html:9 html/software/svnlink.html:9
+#: html/software/gitlink.html:9 html/software/repolink.html:9
+#: html/software/svnlink.html:9
 msgid "Repository checkout:"
 msgstr "Checkout:"
 
-#: html/software/gitlink.html:10 html/software/svnlink.html:10
+#: html/software/gitlink.html:10 html/software/repolink.html:10
+#: html/software/svnlink.html:10
 msgid "Web browser:"
 msgstr "Webový prohlížeč:"
 
-#: html/software/gitlink.html:11 html/software/svnlink.html:11
+#: html/software/gitlink.html:11 html/software/repolink.html:11
+#: html/software/svnlink.html:11
 msgid "Daily snapshots:"
 msgstr "Denní snapshoty:"
 
-#: html/software/gitlink.html:11 html/software/svnlink.html:11
+#: html/software/gitlink.html:11 html/software/repolink.html:11
+#: html/software/svnlink.html:11
 msgid "download here"
 msgstr "stáhnout zde"
 
-#: html/software/gitlink.html:12 html/software/svnlink.html:12
+#: html/software/gitlink.html:12 html/software/repolink.html:12
+#: html/software/svnlink.html:12
 msgid "Statistics:"
 msgstr "Statistiky:"
 
@@ -1673,7 +1678,7 @@ msgstr "Stránky:"
 msgid "Flattr:"
 msgstr "Flattr:"
 
-#: html/software/kalcatel.html:9
+#: html/software/kalcatel.html:10
 msgid ""
 "This software is not maintained anymore, so please use <a href=\"http://"
 "wammu.eu/\">Wammu</a> instead. You will also get more features, stability "
@@ -1683,7 +1688,7 @@ msgstr ""
 "wammu.eu/\">Wammu</a>. Získáte tím mnoho dalších funkcí, větší stabilitu a "
 "podporu pro více modelů telefonů."
 
-#: html/software/kalcatel.html:12
+#: html/software/kalcatel.html:13
 msgid ""
 "KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was "
 "supported till 0.3.1) to manage Alcatel 50x or 70x phone (only 501 is "
@@ -1698,7 +1703,7 @@ msgstr ""
 "prosím informujte mě o tom (uvítám vaši spolupráci. pokud pokud chcete "
 "vytvářet binární balíčky pro vaši platformu)."
 
-#: html/software/kalcatel.html:14
+#: html/software/kalcatel.html:15
 msgid ""
 "If you want to be informed about future releases, you can <a href=\"http://"
 "freshmeat.net/subscribe/20816/\">subscribe on freshmeat</a>."
@@ -1706,7 +1711,7 @@ msgstr ""
 "Pokud chcete být informováni o nových verzích, můžete <a href=\"http://"
 "freshmeat.net/subscribe/20816/\">se přihlásit na freshmeatu</a>."
 
-#: html/software/kalcatel.html:15
+#: html/software/kalcatel.html:16
 msgid ""
 "KAlcatel has also page on sourceforge: <a href=\"http://sourceforge.net/"
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, you can use it "
@@ -1716,65 +1721,65 @@ msgstr ""
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, můžete je "
 "používat na ohlašování chyb, posílaní komentářů a oprav a také pro stahovaní."
 
-#: html/software/kalcatel.html:18
+#: html/software/kalcatel.html:19
 msgid "Features"
 msgstr "Vlastnosti"
 
-#: html/software/kalcatel.html:20
+#: html/software/kalcatel.html:21
 msgid "Read and write support for:"
 msgstr "Podpora pro zápis a čtení:"
 
-#: html/software/kalcatel.html:22
+#: html/software/kalcatel.html:23
 msgid "calendar"
 msgstr "kalendář"
 
-#: html/software/kalcatel.html:23
+#: html/software/kalcatel.html:24
 msgid "todo"
 msgstr "úkoly"
 
-#: html/software/kalcatel.html:24
+#: html/software/kalcatel.html:25
 msgid "contacts (in mobile and SIM)"
 msgstr "kontakty (z telefonu i ze SIM)"
 
-#: html/software/kalcatel.html:26
+#: html/software/kalcatel.html:27
 msgid "messages (in SIM)"
 msgstr "zprávy (ze SIM)"
 
-#: html/software/kalcatel.html:27
+#: html/software/kalcatel.html:28
 msgid "calls (read only)"
 msgstr "hovory (jen pro čtení)"
 
-#: html/software/kalcatel.html:30
+#: html/software/kalcatel.html:31
 msgid "Saving, loading and merging of stored items."
 msgstr "Umožňuje uložit, nahrát a sloučit data."
 
-#: html/software/kalcatel.html:32
+#: html/software/kalcatel.html:33
 msgid ""
 "Version 0.3 adds long awaited write and editing support. And also many other "
 "new features:"
 msgstr "Verze 0.3 přidává dlouho očekávaný zápis a několik dalších vlastností:"
 
-#: html/software/kalcatel.html:35
+#: html/software/kalcatel.html:36
 msgid "editing of data - calendar, contacts, todos"
 msgstr "editace dat - kalendář, kontakty, úkoly"
 
-#: html/software/kalcatel.html:36
+#: html/software/kalcatel.html:37
 msgid "sending and writing messages"
 msgstr "posílání a zápis zpráv"
 
-#: html/software/kalcatel.html:37
+#: html/software/kalcatel.html:38
 msgid "write edited data to mobile"
 msgstr "zápis dat do telefonu"
 
-#: html/software/kalcatel.html:38
+#: html/software/kalcatel.html:39
 msgid "signal and battery status monitoring"
 msgstr "monitorování síly signálu a stavu baterie"
 
-#: html/software/kalcatel.html:40
+#: html/software/kalcatel.html:41
 msgid "persistent connections"
 msgstr "trvalé připojení"
 
-#: html/software/kalcatel.html:41
+#: html/software/kalcatel.html:42
 msgid "simplified contacts tree"
 msgstr "zjednodušený strom kontaktů"
 
@@ -1856,7 +1861,7 @@ msgid ""
 "card\n"
 "insertion/removal. With polld, they appear in 10 seconds after insertion "
 "and\n"
-"udev will then create appripriate device nodes.\n"
+"udev will then create appropriate device nodes.\n"
 msgstr ""
 "\n"
 "Jednoduchý démon, který pravidelně otevírá soubory (definované v /etc/"

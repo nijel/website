@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-04 15:56+0100\n"
+"POT-Creation-Date: 2010-11-05 09:55+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1121,30 +1121,30 @@ msgstr ""
 msgid "The repository itself is <a href=\"http://debian.cihar.com\">here</a>."
 msgstr ""
 
-#: html/software/alcasync.html:7 html/software/codeconv.html:7
+#: html/software/alcasync.html:8 html/software/codeconv.html:7
 #: html/software/diva.html:7 html/software/enca.html:8
 #: html/software/filebrowser.html:7 html/software/hotsanic.html:7
-#: html/software/imap-utils.html:9 html/software/kalcatel.html:7
+#: html/software/imap-utils.html:9 html/software/kalcatel.html:8
 #: html/software/photo-uploader.html:9 html/software/polld.html:7
 #: html/software/slovnik.html:8 html/software/ukolovnik.html:8
 #: html/software/wessie.html:7
 msgid "About"
 msgstr ""
 
-#: html/software/alcasync.html:9
+#: html/software/alcasync.html:10
 msgid ""
 "Original name of this library was alcatool, but because there already "
 "existed one <a href=\"http://www.nubz.org/alcatool/Home.html\">AlcaTool</a> "
 "before, I decided to rename this to Alcasync."
 msgstr ""
 
-#: html/software/alcasync.html:11
+#: html/software/alcasync.html:12
 msgid ""
 "This code is independant on KAlcatel, i.e. you can install one of them or "
 "both and one doesn't influence other."
 msgstr ""
 
-#: html/software/alcasync.html:13
+#: html/software/alcasync.html:14
 msgid ""
 "AlcaSync is code to work with Alcatel phone which is used by KAlcatel. It is "
 "published under GPL licence so it can be also used in other GPL programs. If "
@@ -1153,16 +1153,16 @@ msgid ""
 "alcatest which shows how to use it."
 msgstr ""
 
-#: html/software/alcasync.html:15 html/software/codeconv.html:48
+#: html/software/alcasync.html:16 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/enca.html:19
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
-#: html/software/imap-utils.html:35 html/software/kalcatel.html:45
+#: html/software/imap-utils.html:35 html/software/kalcatel.html:46
 #: html/software/photo-uploader.html:59 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
 msgid "Download"
 msgstr ""
 
-#: html/software/alcasync.html:20 html/software/kalcatel.html:50
+#: html/software/alcasync.html:21 html/software/kalcatel.html:51
 msgid "Other download options"
 msgstr ""
 
@@ -1210,7 +1210,7 @@ msgid "Support for removing accents"
 msgstr ""
 
 #: html/software/codeconv.html:29 html/software/gitlink.html:2
-#: html/software/svnlink.html:2
+#: html/software/repolink.html:2 html/software/svnlink.html:2
 msgid "Sources"
 msgstr ""
 
@@ -1318,30 +1318,35 @@ msgid ""
 "showing descriptions and MD5 sums of files.\n"
 msgstr ""
 
-#: html/software/gitlink.html:4
+#: html/software/gitlink.html:4 html/software/repolink.html:4
 msgid ""
 "\n"
 "Development uses <a href=\"http://git-scm.com/\">Git</a> as a version "
 "control system.\n"
 msgstr ""
 
-#: html/software/gitlink.html:9 html/software/svnlink.html:9
+#: html/software/gitlink.html:9 html/software/repolink.html:9
+#: html/software/svnlink.html:9
 msgid "Repository checkout:"
 msgstr ""
 
-#: html/software/gitlink.html:10 html/software/svnlink.html:10
+#: html/software/gitlink.html:10 html/software/repolink.html:10
+#: html/software/svnlink.html:10
 msgid "Web browser:"
 msgstr ""
 
-#: html/software/gitlink.html:11 html/software/svnlink.html:11
+#: html/software/gitlink.html:11 html/software/repolink.html:11
+#: html/software/svnlink.html:11
 msgid "Daily snapshots:"
 msgstr ""
 
-#: html/software/gitlink.html:11 html/software/svnlink.html:11
+#: html/software/gitlink.html:11 html/software/repolink.html:11
+#: html/software/svnlink.html:11
 msgid "download here"
 msgstr ""
 
-#: html/software/gitlink.html:12 html/software/svnlink.html:12
+#: html/software/gitlink.html:12 html/software/repolink.html:12
+#: html/software/svnlink.html:12
 msgid "Statistics:"
 msgstr ""
 
@@ -1409,14 +1414,14 @@ msgstr ""
 msgid "Flattr:"
 msgstr ""
 
-#: html/software/kalcatel.html:9
+#: html/software/kalcatel.html:10
 msgid ""
 "This software is not maintained anymore, so please use <a href=\"http://"
 "wammu.eu/\">Wammu</a> instead. You will also get more features, stability "
 "and supported phones."
 msgstr ""
 
-#: html/software/kalcatel.html:12
+#: html/software/kalcatel.html:13
 msgid ""
 "KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was "
 "supported till 0.3.1) to manage Alcatel 50x or 70x phone (only 501 is "
@@ -1425,78 +1430,78 @@ msgid ""
 "works (you are also welcome to make binary packages for that system)."
 msgstr ""
 
-#: html/software/kalcatel.html:14
+#: html/software/kalcatel.html:15
 msgid ""
 "If you want to be informed about future releases, you can <a href=\"http://"
 "freshmeat.net/subscribe/20816/\">subscribe on freshmeat</a>."
 msgstr ""
 
-#: html/software/kalcatel.html:15
+#: html/software/kalcatel.html:16
 msgid ""
 "KAlcatel has also page on sourceforge: <a href=\"http://sourceforge.net/"
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, you can use it "
 "for bugpreporting, sending comments and patches and also as download mirror."
 msgstr ""
 
-#: html/software/kalcatel.html:18
+#: html/software/kalcatel.html:19
 msgid "Features"
 msgstr ""
 
-#: html/software/kalcatel.html:20
+#: html/software/kalcatel.html:21
 msgid "Read and write support for:"
 msgstr ""
 
-#: html/software/kalcatel.html:22
+#: html/software/kalcatel.html:23
 msgid "calendar"
 msgstr ""
 
-#: html/software/kalcatel.html:23
+#: html/software/kalcatel.html:24
 msgid "todo"
 msgstr ""
 
-#: html/software/kalcatel.html:24
+#: html/software/kalcatel.html:25
 msgid "contacts (in mobile and SIM)"
 msgstr ""
 
-#: html/software/kalcatel.html:26
+#: html/software/kalcatel.html:27
 msgid "messages (in SIM)"
 msgstr ""
 
-#: html/software/kalcatel.html:27
+#: html/software/kalcatel.html:28
 msgid "calls (read only)"
 msgstr ""
 
-#: html/software/kalcatel.html:30
+#: html/software/kalcatel.html:31
 msgid "Saving, loading and merging of stored items."
 msgstr ""
 
-#: html/software/kalcatel.html:32
+#: html/software/kalcatel.html:33
 msgid ""
 "Version 0.3 adds long awaited write and editing support. And also many other "
 "new features:"
 msgstr ""
 
-#: html/software/kalcatel.html:35
+#: html/software/kalcatel.html:36
 msgid "editing of data - calendar, contacts, todos"
 msgstr ""
 
-#: html/software/kalcatel.html:36
+#: html/software/kalcatel.html:37
 msgid "sending and writing messages"
 msgstr ""
 
-#: html/software/kalcatel.html:37
+#: html/software/kalcatel.html:38
 msgid "write edited data to mobile"
 msgstr ""
 
-#: html/software/kalcatel.html:38
+#: html/software/kalcatel.html:39
 msgid "signal and battery status monitoring"
 msgstr ""
 
-#: html/software/kalcatel.html:40
+#: html/software/kalcatel.html:41
 msgid "persistent connections"
 msgstr ""
 
-#: html/software/kalcatel.html:41
+#: html/software/kalcatel.html:42
 msgid "simplified contacts tree"
 msgstr ""
 
@@ -1562,7 +1567,7 @@ msgid ""
 "card\n"
 "insertion/removal. With polld, they appear in 10 seconds after insertion "
 "and\n"
-"udev will then create appripriate device nodes.\n"
+"udev will then create appropriate device nodes.\n"
 msgstr ""
 
 #: html/software/polld.html:19
