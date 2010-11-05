@@ -58,6 +58,7 @@ PROGRAMS = [
             {'name': 'Demo server', 'url': 'http://demo.phpmyadmin.net/'},
             {'name': 'Wiki', 'url': 'http://wiki.phpmyadmin.net/'},
             {'name': 'Planet', 'url': 'http://planet.phpmyadmin.net/'},
+            {'name': ugettext_lazy('Daily snapshots'), 'url': '/software/phpmyadmin/'},
             ],
         'flattr': '56976/phpMyAdmin',
         'screenshot': 'main-page.png',
