@@ -14,9 +14,9 @@ def get_tag_name(tag):
         return _('phpMyAdmin addon themes all in one file.')
     parts = tag.split('_')
     if parts[0] == 'QA':
-        return _('Branch for %s.%s releases.') % (parts[1], parts[2])
+        return _('Branch for %s releases.') % ('%s.%s' % (parts[1], parts[2]))
     elif parts[0] == 'MAINT':
-        return _('Maintenance branch for %s.%s.%s releases.') % (parts[1], parts[2], parts[3])
+        return _('Maintenance branch for %s releases.') % ('%s.%s.%s' % (parts[1], parts[2], parts[3]))
     else:
         return tag
 
