@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-05 10:31+0100\n"
+"POT-Creation-Date: 2010-11-05 10:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1133,18 +1133,25 @@ msgstr ""
 
 #: html/software/alcasync.html:10
 msgid ""
+"This software is not maintained anymore, so please use <a href=\"http://"
+"wammu.eu/\">Gammu</a> instead. You will also get more features, stability "
+"and supported phones."
+msgstr ""
+
+#: html/software/alcasync.html:12
+msgid ""
 "Original name of this library was alcatool, but because there already "
 "existed one <a href=\"http://www.nubz.org/alcatool/Home.html\">AlcaTool</a> "
 "before, I decided to rename this to Alcasync."
 msgstr ""
 
-#: html/software/alcasync.html:12
+#: html/software/alcasync.html:14
 msgid ""
 "This code is independant on KAlcatel, i.e. you can install one of them or "
 "both and one doesn't influence other."
 msgstr ""
 
-#: html/software/alcasync.html:14
+#: html/software/alcasync.html:16
 msgid ""
 "AlcaSync is code to work with Alcatel phone which is used by KAlcatel. It is "
 "published under GPL licence so it can be also used in other GPL programs. If "
@@ -1153,7 +1160,7 @@ msgid ""
 "alcatest which shows how to use it."
 msgstr ""
 
-#: html/software/alcasync.html:16 html/software/codeconv.html:48
+#: html/software/alcasync.html:18 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:46
@@ -1162,7 +1169,7 @@ msgstr ""
 msgid "Download"
 msgstr ""
 
-#: html/software/alcasync.html:21 html/software/kalcatel.html:51
+#: html/software/alcasync.html:23 html/software/kalcatel.html:51
 msgid "Other download options"
 msgstr ""
 

@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-05 10:31+0100\n"
-"PO-Revision-Date: 2010-11-05 10:31+0100\n"
+"POT-Creation-Date: 2010-11-05 10:34+0100\n"
+"PO-Revision-Date: 2010-11-05 10:34+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1336,6 +1336,16 @@ msgstr "O programu"
 
 #: html/software/alcasync.html:10
 msgid ""
+"This software is not maintained anymore, so please use <a href=\"http://"
+"wammu.eu/\">Gammu</a> instead. You will also get more features, stability "
+"and supported phones."
+msgstr ""
+"AlcaSync již není udržován, prosím použijte místo něj <a href=\"http://cs."
+"wammu.eu/\">Gammu</a>. Získáte tím mnoho dalších funkcí, větší stabilitu a "
+"podporu pro více modelů telefonů."
+
+#: html/software/alcasync.html:12
+msgid ""
 "Original name of this library was alcatool, but because there already "
 "existed one <a href=\"http://www.nubz.org/alcatool/Home.html\">AlcaTool</a> "
 "before, I decided to rename this to Alcasync."
@@ -1344,7 +1354,7 @@ msgstr ""
 "jiný program se stejným jménem <a href=\"http://www.nubz.org/alcatool/Home."
 "html\">AlcaTool</a>, rozhodl jsem se pro přejmenování na AlcaSync."
 
-#: html/software/alcasync.html:12
+#: html/software/alcasync.html:14
 msgid ""
 "This code is independant on KAlcatel, i.e. you can install one of them or "
 "both and one doesn't influence other."
@@ -1352,7 +1362,7 @@ msgstr ""
 "Tento program je nezávislý na KAlcatelu, tzn. že můžete nainstalovat jeden z "
 "nich nebo oba a nijak se nebudou ovlivňovat."
 
-#: html/software/alcasync.html:14
+#: html/software/alcasync.html:16
 msgid ""
 "AlcaSync is code to work with Alcatel phone which is used by KAlcatel. It is "
 "published under GPL licence so it can be also used in other GPL programs. If "
@@ -1367,7 +1377,7 @@ msgstr ""
 "od autora. Archív obsahuje i ukázkový program alcatest, který ukazuje "
 "jednoduché použití."
 
-#: html/software/alcasync.html:16 html/software/codeconv.html:48
+#: html/software/alcasync.html:18 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:46
@@ -1376,7 +1386,7 @@ msgstr ""
 msgid "Download"
 msgstr "Stáhnout"
 
-#: html/software/alcasync.html:21 html/software/kalcatel.html:51
+#: html/software/alcasync.html:23 html/software/kalcatel.html:51
 msgid "Other download options"
 msgstr "Další možnosti stažení"
 
