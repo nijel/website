@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-05 11:10+0100\n"
-"PO-Revision-Date: 2010-11-05 11:10+0100\n"
+"POT-Creation-Date: 2010-11-05 11:25+0100\n"
+"PO-Revision-Date: 2010-11-05 11:25+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1536,7 +1536,7 @@ msgstr ""
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
 "vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
-#: html/software/enca.html:10 software/data.py:131
+#: html/software/enca.html:10 software/data.py:132
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -2470,19 +2470,23 @@ msgstr ""
 "poskytuje abstrakci pro práci s různými telefony od mnoha výrobců (například "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/data.py:109
+#: software/data.py:61
+msgid "Daily snapshots"
+msgstr "Denní snapshoty"
+
+#: software/data.py:110
 msgid "phpMyAdmin daily snapshots"
 msgstr "Denní snapshoty phpMyAdmina"
 
-#: software/data.py:114
+#: software/data.py:115
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/data.py:117
+#: software/data.py:118
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
 
-#: software/data.py:119
+#: software/data.py:120
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2494,11 +2498,11 @@ msgstr ""
 "kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
 "detekovány odkazy."
 
-#: software/data.py:123
+#: software/data.py:124
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/data.py:125
+#: software/data.py:126
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
@@ -2507,39 +2511,39 @@ msgstr ""
 "převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
 "formátu."
 
-#: software/data.py:136
+#: software/data.py:137
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/data.py:141
+#: software/data.py:142
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/data.py:145
+#: software/data.py:146
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/data.py:150
+#: software/data.py:151
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/data.py:154
+#: software/data.py:155
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/data.py:159
+#: software/data.py:160
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/data.py:162
+#: software/data.py:163
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/data.py:163
+#: software/data.py:164
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/data.py:167
+#: software/data.py:168
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -2549,7 +2553,7 @@ msgstr ""
 "(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
 "kdekoliv kde funguje KDE 3.x."
 
-#: software/data.py:172
+#: software/data.py:173
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
