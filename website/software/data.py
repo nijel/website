@@ -105,6 +105,10 @@ PROGRAMS = [
 ]
 
 PAGES = {
+    'phpmyadmin': {
+        'title': 'phpMyAdmin',
+        'flattr': '56976/phpMyAdmin',
+    },
     'polld': {
         'title': 'polld',
         'description': ugettext_lazy('Simple polling daemon.'),

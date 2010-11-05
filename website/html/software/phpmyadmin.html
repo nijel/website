@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+{% load phpmyadmin %}
+
+{% block content %}
+<h2>{% trans "About" %}</h2>
+<p>
+{% blocktrans %}<a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the administration of MySQL over the World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. The most frequently used operations are supported by the user interface (managing databases, tables, fields, relations, indexes, users, permissions, etc), while you still have the ability to directly execute any SQL statement.{% endblocktrans %}
+</p>
+
+{% blogposts "phpmyadmin" _("Recent blog posts about phpMyAdmin") %}
+
+
+<h2>{% trans "Daily snapshots download" %}</h2>
+
+<p>
+{% blocktrans %}You can get here daily snapshots from <a href="http://www.phpmyadmin.net/home_page/improve.php#devel">phpMyAdmin git repository</a>. For released version please go to <a href="http://www.phpmyadmin.net/home_page/downloads.php">official download page</a>.{% endblocktrans %}
+</p>
+
+{% load_pma_versions %}
+
+{% for version in pma_versions %}
+<h3>{{ version.tag }}</h3>
+<p>{{ version.name }}</p>
+
+<ul>
+{% for file in version.files %}
+<li>{% filelink file %}</li>
+{% endfor %}
+</ul>
+{% endfor %}
+
+{% include "software/donate.html" %}
+
+{% endblock %}
