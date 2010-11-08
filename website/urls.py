@@ -60,6 +60,8 @@ urlpatterns = patterns('',
     (r'^talks/2006/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index-2006.html', 'extra_context': {'title': ugettext_lazy('Talks 2006')}}),
     (r'^talks/2006/linuxalt/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/linuxalt-2006.html', 'extra_context': {'title': ugettext_lazy('Mobile phones in Linux - LinuxAlt 2006')}}),
 
+    (r'^TCDJTCJVDANCF.html$', 'django.views.generic.simple.direct_to_template', {'template': 'TCDJTCJVDANCF.html', 'extra_context': {'title': 'TCDJTCJVDANCF'}}),
+
     (r'^admin/doc/', include('django.contrib.admindocs.urls')),
     (r'^admin/', include(admin.site.urls)),
     (r'^media/(?P<path>.*)$', 'django.views.static.serve',
