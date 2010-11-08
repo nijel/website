@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-05 11:25+0100\n"
+"POT-Creation-Date: 2010-11-08 10:34+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1147,29 +1147,29 @@ msgstr ""
 
 #: html/software/alcasync.html:14
 msgid ""
-"This code is independant on KAlcatel, i.e. you can install one of them or "
-"both and one doesn't influence other."
+"This code is independant on <a href=\"/software/kalcatel/\">KAlcatel</a>, i."
+"e. you can install one of them or both and one doesn't influence other."
 msgstr ""
 
 #: html/software/alcasync.html:16
 msgid ""
-"AlcaSync is code to work with Alcatel phone which is used by KAlcatel. It is "
-"published under GPL licence so it can be also used in other GPL programs. If "
-"you want to use this in non GPLed program you must receive written "
-"permission from author. This package also contains simple application "
-"alcatest which shows how to use it."
+"AlcaSync is code to work with Alcatel phone which is used by <a href=\"/"
+"software/kalcatel/\">KAlcatel</a>. It is published under GPL licence so it "
+"can be also used in other GPL programs. If you want to use this in non GPLed "
+"program you must receive written permission from author. This package also "
+"contains simple application alcatest which shows how to use it."
 msgstr ""
 
 #: html/software/alcasync.html:18 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
-#: html/software/imap-utils.html:35 html/software/kalcatel.html:46
+#: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:59 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
 msgid "Download"
 msgstr ""
 
-#: html/software/alcasync.html:23 html/software/kalcatel.html:51
+#: html/software/alcasync.html:23 html/software/kalcatel.html:53
 msgid "Other download options"
 msgstr ""
 
@@ -1454,65 +1454,71 @@ msgid ""
 "for bugpreporting, sending comments and patches and also as download mirror."
 msgstr ""
 
-#: html/software/kalcatel.html:19
-msgid "Features"
+#: html/software/kalcatel.html:18
+msgid ""
+"There is also command line utility and library called <a href=\"/software/"
+"alcasync\">AlcaSync</a> exposing access to Alcatel phones."
 msgstr ""
 
 #: html/software/kalcatel.html:21
-msgid "Read and write support for:"
+msgid "Features"
 msgstr ""
 
 #: html/software/kalcatel.html:23
-msgid "calendar"
-msgstr ""
-
-#: html/software/kalcatel.html:24
-msgid "todo"
+msgid "Read and write support for:"
 msgstr ""
 
 #: html/software/kalcatel.html:25
-msgid "contacts (in mobile and SIM)"
+msgid "calendar"
+msgstr ""
+
+#: html/software/kalcatel.html:26
+msgid "todo"
 msgstr ""
 
 #: html/software/kalcatel.html:27
+msgid "contacts (in mobile and SIM)"
+msgstr ""
+
+#: html/software/kalcatel.html:29
 msgid "messages (in SIM)"
 msgstr ""
 
-#: html/software/kalcatel.html:28
+#: html/software/kalcatel.html:30
 msgid "calls (read only)"
 msgstr ""
 
-#: html/software/kalcatel.html:31
+#: html/software/kalcatel.html:33
 msgid "Saving, loading and merging of stored items."
 msgstr ""
 
-#: html/software/kalcatel.html:33
+#: html/software/kalcatel.html:35
 msgid ""
 "Version 0.3 adds long awaited write and editing support. And also many other "
 "new features:"
 msgstr ""
 
-#: html/software/kalcatel.html:36
+#: html/software/kalcatel.html:38
 msgid "editing of data - calendar, contacts, todos"
 msgstr ""
 
-#: html/software/kalcatel.html:37
+#: html/software/kalcatel.html:39
 msgid "sending and writing messages"
 msgstr ""
 
-#: html/software/kalcatel.html:38
+#: html/software/kalcatel.html:40
 msgid "write edited data to mobile"
 msgstr ""
 
-#: html/software/kalcatel.html:39
+#: html/software/kalcatel.html:41
 msgid "signal and battery status monitoring"
 msgstr ""
 
-#: html/software/kalcatel.html:41
+#: html/software/kalcatel.html:43
 msgid "persistent connections"
 msgstr ""
 
-#: html/software/kalcatel.html:42
+#: html/software/kalcatel.html:44
 msgid "simplified contacts tree"
 msgstr ""
 

@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-05 11:25+0100\n"
-"PO-Revision-Date: 2010-11-05 11:25+0100\n"
+"POT-Creation-Date: 2010-11-08 10:33+0100\n"
+"PO-Revision-Date: 2010-11-08 10:38+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1356,37 +1356,38 @@ msgstr ""
 
 #: html/software/alcasync.html:14
 msgid ""
-"This code is independant on KAlcatel, i.e. you can install one of them or "
-"both and one doesn't influence other."
+"This code is independant on <a href=\"/software/kalcatel/\">KAlcatel</a>, i."
+"e. you can install one of them or both and one doesn't influence other."
 msgstr ""
-"Tento program je nezávislý na KAlcatelu, tzn. že můžete nainstalovat jeden z "
-"nich nebo oba a nijak se nebudou ovlivňovat."
+"Tento program je nezávislý na <a href=\"/software/kalcatel/\">KAlcatelu</a>, "
+"tzn. že můžete nainstalovat jeden z nich nebo oba a nijak se nebudou "
+"ovlivňovat."
 
 #: html/software/alcasync.html:16
 msgid ""
-"AlcaSync is code to work with Alcatel phone which is used by KAlcatel. It is "
-"published under GPL licence so it can be also used in other GPL programs. If "
-"you want to use this in non GPLed program you must receive written "
-"permission from author. This package also contains simple application "
-"alcatest which shows how to use it."
+"AlcaSync is code to work with Alcatel phone which is used by <a href=\"/"
+"software/kalcatel/\">KAlcatel</a>. It is published under GPL licence so it "
+"can be also used in other GPL programs. If you want to use this in non GPLed "
+"program you must receive written permission from author. This package also "
+"contains simple application alcatest which shows how to use it."
 msgstr ""
 "AlcaSync je zdrojový kód pro práci s telefonem Alcatel, která je využívána "
-"programem KAlcatel. Zdrojové kódy jsou zveřejněny pod licencí GPL, takže "
-"mohou být použity v dalších GPL programech. Pokud je chcete použít v "
-"programu, který není šířed pod GPL licencí, musíte získat písemné povolení "
-"od autora. Archív obsahuje i ukázkový program alcatest, který ukazuje "
-"jednoduché použití."
+"programem <a href=\"/software/kalcatel/\">KAlcatel</a>. Zdrojové kódy jsou "
+"zveřejněny pod licencí GPL, takže mohou být použity v dalších GPL "
+"programech. Pokud je chcete použít v programu, který není šířed pod GPL "
+"licencí, musíte získat písemné povolení od autora. Archív obsahuje i "
+"ukázkový program alcatest, který ukazuje jednoduché použití."
 
 #: html/software/alcasync.html:18 html/software/codeconv.html:48
 #: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
-#: html/software/imap-utils.html:35 html/software/kalcatel.html:46
+#: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:59 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
 msgid "Download"
 msgstr "Stáhnout"
 
-#: html/software/alcasync.html:23 html/software/kalcatel.html:51
+#: html/software/alcasync.html:23 html/software/kalcatel.html:53
 msgid "Other download options"
 msgstr "Další možnosti stažení"
 
@@ -1735,65 +1736,73 @@ msgstr ""
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, můžete je "
 "používat na ohlašování chyb, posílaní komentářů a oprav a také pro stahovaní."
 
-#: html/software/kalcatel.html:19
+#: html/software/kalcatel.html:18
+msgid ""
+"There is also command line utility and library called <a href=\"/software/"
+"alcasync\">AlcaSync</a> exposing access to Alcatel phones."
+msgstr ""
+"Je také k dispozici utilita a knihovna <a href=\"/software/alcasync"
+"\">AlcaSync</a>, která také umožňuje přístup k telefonům Alcatel."
+
+#: html/software/kalcatel.html:21
 msgid "Features"
 msgstr "Vlastnosti"
 
-#: html/software/kalcatel.html:21
+#: html/software/kalcatel.html:23
 msgid "Read and write support for:"
 msgstr "Podpora pro zápis a čtení:"
 
-#: html/software/kalcatel.html:23
+#: html/software/kalcatel.html:25
 msgid "calendar"
 msgstr "kalendář"
 
-#: html/software/kalcatel.html:24
+#: html/software/kalcatel.html:26
 msgid "todo"
 msgstr "úkoly"
 
-#: html/software/kalcatel.html:25
+#: html/software/kalcatel.html:27
 msgid "contacts (in mobile and SIM)"
 msgstr "kontakty (z telefonu i ze SIM)"
 
-#: html/software/kalcatel.html:27
+#: html/software/kalcatel.html:29
 msgid "messages (in SIM)"
 msgstr "zprávy (ze SIM)"
 
-#: html/software/kalcatel.html:28
+#: html/software/kalcatel.html:30
 msgid "calls (read only)"
 msgstr "hovory (jen pro čtení)"
 
-#: html/software/kalcatel.html:31
+#: html/software/kalcatel.html:33
 msgid "Saving, loading and merging of stored items."
 msgstr "Umožňuje uložit, nahrát a sloučit data."
 
-#: html/software/kalcatel.html:33
+#: html/software/kalcatel.html:35
 msgid ""
 "Version 0.3 adds long awaited write and editing support. And also many other "
 "new features:"
 msgstr "Verze 0.3 přidává dlouho očekávaný zápis a několik dalších vlastností:"
 
-#: html/software/kalcatel.html:36
+#: html/software/kalcatel.html:38
 msgid "editing of data - calendar, contacts, todos"
 msgstr "editace dat - kalendář, kontakty, úkoly"
 
-#: html/software/kalcatel.html:37
+#: html/software/kalcatel.html:39
 msgid "sending and writing messages"
 msgstr "posílání a zápis zpráv"
 
-#: html/software/kalcatel.html:38
+#: html/software/kalcatel.html:40
 msgid "write edited data to mobile"
 msgstr "zápis dat do telefonu"
 
-#: html/software/kalcatel.html:39
+#: html/software/kalcatel.html:41
 msgid "signal and battery status monitoring"
 msgstr "monitorování síly signálu a stavu baterie"
 
-#: html/software/kalcatel.html:41
+#: html/software/kalcatel.html:43
 msgid "persistent connections"
 msgstr "trvalé připojení"
 
-#: html/software/kalcatel.html:42
+#: html/software/kalcatel.html:44
 msgid "simplified contacts tree"
 msgstr "zjednodušený strom kontaktů"
 
