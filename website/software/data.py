@@ -24,6 +24,7 @@ SCREENSHOTS = {
     'wessie/languages.png': ugettext_lazy('Languages administration'),
     'wessie/plugins.png': ugettext_lazy('Plugin management'),
     'wessie/supermarket.png': ugettext_lazy('Supermarket theme'),
+    'winexit/winexit.png': ugettext_lazy('Help window'),
 }
 
 PROGRAMS = [
@@ -178,6 +179,7 @@ PAGES = {
     'winexit': {
         'title': 'WinExit',
         'description': ugettext_lazy('Utility for shutting down, rebooting, hibernating and suspending computer and logging of user.'),
+        'screenshot': 'winexit.png',
     },
 }
 
