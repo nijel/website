@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-08 10:34+0100\n"
+"POT-Creation-Date: 2010-11-13 18:21+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1128,6 +1128,7 @@ msgstr ""
 #: html/software/photo-uploader.html:9 html/software/phpmyadmin.html:9
 #: html/software/polld.html:7 html/software/slovnik.html:8
 #: html/software/ukolovnik.html:8 html/software/wessie.html:7
+#: html/software/winexit.html:7
 msgid "About"
 msgstr ""
 
@@ -1166,6 +1167,7 @@ msgstr ""
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:59 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
+#: html/software/winexit.html:37
 msgid "Download"
 msgstr ""
 
@@ -1218,10 +1220,11 @@ msgstr ""
 
 #: html/software/codeconv.html:29 html/software/gitlink.html:2
 #: html/software/repolink.html:2 html/software/svnlink.html:2
+#: html/software/winexit.html:20
 msgid "Sources"
 msgstr ""
 
-#: html/software/codeconv.html:32
+#: html/software/codeconv.html:32 html/software/winexit.html:23
 msgid ""
 "\n"
 "As I do not use Windows anymore, this program looks for new maintainer. "
@@ -1293,7 +1296,7 @@ msgid ""
 "a>.\n"
 msgstr ""
 
-#: html/software/enca.html:10 software/data.py:132
+#: html/software/enca.html:10 software/data.py:136
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1575,7 +1578,7 @@ msgid ""
 "You can download current version 0.9:\n"
 msgstr ""
 
-#: html/software/phpmyadmin.html:11 software/data.py:56
+#: html/software/phpmyadmin.html:11 software/data.py:57
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -1889,6 +1892,31 @@ msgid ""
 "however it was used on some sites.\n"
 msgstr ""
 
+#: html/software/winexit.html:9 software/data.py:181
+msgid ""
+"Utility for shutting down, rebooting, hibernating and suspending computer "
+"and logging of user."
+msgstr ""
+
+#: html/software/winexit.html:13
+msgid ""
+"\n"
+"Just type <code>WinExit /x</code> to perform some action. You can use "
+"included shortcuts\n"
+"to make it easier, but don't forget to modify path if they are located in\n"
+"other directory than WinExit.exe is.\n"
+msgstr ""
+
+#: html/software/winexit.html:31
+msgid ""
+"\n"
+"The sources are available within the zip file.\n"
+msgstr ""
+
+#: html/software/winexit.html:40
+msgid "Program with sources"
+msgstr ""
+
 #: html/talks/index-2006.html:7 html/talks/index.html:7
 msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
 msgstr ""
@@ -2065,14 +2093,18 @@ msgstr ""
 msgid "Supermarket theme"
 msgstr ""
 
-#: software/data.py:34
+#: software/data.py:27
+msgid "Help window"
+msgstr ""
+
+#: software/data.py:35
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
 "use to control your phone. It is written in C and built on top of libGammu."
 msgstr ""
 
-#: software/data.py:47
+#: software/data.py:48
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2081,23 +2113,23 @@ msgid ""
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others)."
 msgstr ""
 
-#: software/data.py:61
+#: software/data.py:62
 msgid "Daily snapshots"
 msgstr ""
 
-#: software/data.py:110
+#: software/data.py:114
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: software/data.py:115
+#: software/data.py:119
 msgid "Simple polling daemon."
 msgstr ""
 
-#: software/data.py:118
+#: software/data.py:122
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: software/data.py:120
+#: software/data.py:124
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2105,56 +2137,56 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: software/data.py:124
+#: software/data.py:128
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: software/data.py:126
+#: software/data.py:130
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: software/data.py:137
+#: software/data.py:141
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: software/data.py:142
+#: software/data.py:146
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: software/data.py:146
+#: software/data.py:150
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: software/data.py:151
+#: software/data.py:155
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: software/data.py:155
+#: software/data.py:159
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: software/data.py:160
+#: software/data.py:164
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: software/data.py:163
+#: software/data.py:167
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: software/data.py:164
+#: software/data.py:168
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: software/data.py:168
+#: software/data.py:172
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: software/data.py:173
+#: software/data.py:177
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 

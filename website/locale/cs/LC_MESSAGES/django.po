@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-08 10:33+0100\n"
-"PO-Revision-Date: 2010-11-08 10:38+0100\n"
+"POT-Creation-Date: 2010-11-13 18:21+0100\n"
+"PO-Revision-Date: 2010-11-13 18:24+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1331,6 +1331,7 @@ msgstr ""
 #: html/software/photo-uploader.html:9 html/software/phpmyadmin.html:9
 #: html/software/polld.html:7 html/software/slovnik.html:8
 #: html/software/ukolovnik.html:8 html/software/wessie.html:7
+#: html/software/winexit.html:7
 msgid "About"
 msgstr "O programu"
 
@@ -1384,6 +1385,7 @@ msgstr ""
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:59 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
+#: html/software/winexit.html:37
 msgid "Download"
 msgstr "Stáhnout"
 
@@ -1442,10 +1444,11 @@ msgstr "Podpora pro odstranění háčků a čárek"
 
 #: html/software/codeconv.html:29 html/software/gitlink.html:2
 #: html/software/repolink.html:2 html/software/svnlink.html:2
+#: html/software/winexit.html:20
 msgid "Sources"
 msgstr "Zdrojové kódy"
 
-#: html/software/codeconv.html:32
+#: html/software/codeconv.html:32 html/software/winexit.html:23
 msgid ""
 "\n"
 "As I do not use Windows anymore, this program looks for new maintainer. "
@@ -1537,7 +1540,7 @@ msgstr ""
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
 "vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
-#: html/software/enca.html:10 software/data.py:132
+#: html/software/enca.html:10 software/data.py:136
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1875,7 +1878,7 @@ msgstr ""
 "\n"
 "Můžete si stáhnout aktuální verzi 0.9:\n"
 
-#: html/software/phpmyadmin.html:11 software/data.py:56
+#: html/software/phpmyadmin.html:11 software/data.py:57
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2267,6 +2270,40 @@ msgstr ""
 "Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
 "dokončen, ale už ho používaly některé stránky.\n"
 
+#: html/software/winexit.html:9 software/data.py:181
+msgid ""
+"Utility for shutting down, rebooting, hibernating and suspending computer "
+"and logging of user."
+msgstr ""
+"Nástroj pro odlogování uživatele, vypnutí, usínání, hybernaci a restartování "
+"počítače."
+
+#: html/software/winexit.html:13
+msgid ""
+"\n"
+"Just type <code>WinExit /x</code> to perform some action. You can use "
+"included shortcuts\n"
+"to make it easier, but don't forget to modify path if they are located in\n"
+"other directory than WinExit.exe is.\n"
+msgstr ""
+"\n"
+"Pro provedení akce stačí napsat <code>WinExit /x</code>. Můžete také použít "
+"přiložené zástupce \n"
+"pro snadnější použití, ale nezapomeňte upravit cestu k programu\n"
+"pokud je umístíte do jiného adresáře než WinExit.exe.\n"
+
+#: html/software/winexit.html:31
+msgid ""
+"\n"
+"The sources are available within the zip file.\n"
+msgstr ""
+"\n"
+"Zdrojový kód je dostupný v zip archívu.\n"
+
+#: html/software/winexit.html:40
+msgid "Program with sources"
+msgstr "Program se zdrojovými kódy"
+
 #: html/talks/index-2006.html:7 html/talks/index.html:7
 msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006 (Česky)"
@@ -2455,7 +2492,11 @@ msgstr "Správa rozšíření"
 msgid "Supermarket theme"
 msgstr "Téma Supermarket"
 
-#: software/data.py:34
+#: software/data.py:27
+msgid "Help window"
+msgstr "Okno s nápovědou"
+
+#: software/data.py:35
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
@@ -2465,7 +2506,7 @@ msgstr ""
 "projektu a také utilita pro příkazovou řádku, kterou můžete ovládat váš "
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
-#: software/data.py:47
+#: software/data.py:48
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2479,23 +2520,23 @@ msgstr ""
 "poskytuje abstrakci pro práci s různými telefony od mnoha výrobců (například "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/data.py:61
+#: software/data.py:62
 msgid "Daily snapshots"
 msgstr "Denní snapshoty"
 
-#: software/data.py:110
+#: software/data.py:114
 msgid "phpMyAdmin daily snapshots"
 msgstr "Denní snapshoty phpMyAdmina"
 
-#: software/data.py:115
+#: software/data.py:119
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/data.py:118
+#: software/data.py:122
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
 
-#: software/data.py:120
+#: software/data.py:124
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2507,11 +2548,11 @@ msgstr ""
 "kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
 "detekovány odkazy."
 
-#: software/data.py:124
+#: software/data.py:128
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/data.py:126
+#: software/data.py:130
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
@@ -2520,39 +2561,39 @@ msgstr ""
 "převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
 "formátu."
 
-#: software/data.py:137
+#: software/data.py:141
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/data.py:142
+#: software/data.py:146
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/data.py:146
+#: software/data.py:150
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/data.py:151
+#: software/data.py:155
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/data.py:155
+#: software/data.py:159
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/data.py:160
+#: software/data.py:164
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/data.py:163
+#: software/data.py:167
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/data.py:164
+#: software/data.py:168
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/data.py:168
+#: software/data.py:172
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -2562,7 +2603,7 @@ msgstr ""
 "(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
 "kdekoliv kde funguje KDE 3.x."
 
-#: software/data.py:173
+#: software/data.py:177
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
