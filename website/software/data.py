@@ -103,6 +103,9 @@ PROGRAMS = [
     {
         'link': 'alcasync',
     },
+    {
+        'link': 'winexit',
+    },
 ]
 
 PAGES = {
@@ -171,6 +174,10 @@ PAGES = {
     'alcasync': {
         'title': 'AlcaSync',
         'description': ugettext_lazy('Command line utility and library to work with Alcatel phones.'),
+    },
+    'winexit': {
+        'title': 'WinExit',
+        'description': ugettext_lazy('Utility for shutting down, rebooting, hibernating and suspending computer and logging of user.'),
     },
 }
 
