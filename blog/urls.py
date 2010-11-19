@@ -91,7 +91,7 @@ urlpatterns = patterns(
 
 	(r'^archives/$',
         'django.views.generic.list_detail.object_list', {
-            'queryset': BlogEntry.objects.order_by('-date'),
+            'queryset': BlogEntry.objects.filter(date__lte = datetime.date.today()).order_by('-date'),
             'paginate_by': 10,
             'template_name': 'list/archive.html',
             'extra_context': {

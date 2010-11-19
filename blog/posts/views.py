@@ -7,9 +7,11 @@ from tagging.models import Tag,TaggedItem
 
 from models import BlogEntry
 
+import datetime
+
 def index(request):
 
-    paginator = Paginator(BlogEntry.objects.all().order_by('-date'), 10, orphans = 1)
+    paginator = Paginator(BlogEntry.objects.filter(date__lte = datetime.date.today()).order_by('-date'), 10, orphans = 1)
 
     try:
         page = int(request.GET.get('page', '1'))
@@ -28,7 +30,7 @@ def index(request):
 def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
     tag = get_object_or_404(Tag, name=unslug)
-    qs = TaggedItem.objects.get_by_model(BlogEntry, tag).order_by('-date')
+    qs = TaggedItem.objects.get_by_model(BlogEntry, tag).filter(date__lte = datetime.date.today()).order_by('-date')
     return object_list(request, queryset=qs, extra_context={
             'tag': slug,
             'tags': Tag.objects.usage_for_model(BlogEntry),

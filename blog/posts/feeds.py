@@ -9,6 +9,8 @@ from django.utils.feedgenerator import Atom1Feed, Rss201rev2Feed, RssUserland091
 from django.contrib.comments.feeds import LatestCommentFeed
 from django.template.loader import render_to_string
 
+import datetime
+
 class LatestEntriesFeedRSS2(Feed):
     feed_type = Rss201rev2Feed
     title = u"Michal Čihař's Weblog"
@@ -19,7 +21,7 @@ class LatestEntriesFeedRSS2(Feed):
         return [t.name for t in Tag.objects.usage_for_model(BlogEntry)]
 
     def items(self):
-        return BlogEntry.objects.order_by('-date')[:10]
+        return BlogEntry.objects.filter(date__lte = datetime.datetime.now()).order_by('-date')[:10]
 
     def item_title(self, item):
         return item.title
@@ -52,7 +54,7 @@ class CategoryFeedRSS2(LatestEntriesFeedRSS2):
         return get_object_or_404(Tag, name=unslug)
 
     def items(self, obj):
-        return TaggedItem.objects.get_by_model(BlogEntry, obj).order_by('-date')[:10]
+        return TaggedItem.objects.get_by_model(BlogEntry, obj).filter(date__lte = datetime.datetime.now()).order_by('-date')[:10]
 
     def title(self, obj):
         return u"Michal Čihař's Weblog, posts tagged by %s" % title(obj.name)
