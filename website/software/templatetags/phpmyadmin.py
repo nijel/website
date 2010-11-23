@@ -9,7 +9,7 @@ register = Library()
 
 def get_tag_name(tag):
     if tag == 'master':
-        return _('Development version, it will later become %s.') % '3.4.0'
+        return _('Development version, it will later become %s.') % '3.5.0'
     if tag == 'themes':
         return _('phpMyAdmin addon themes all in one file.')
     parts = tag.split('_')
