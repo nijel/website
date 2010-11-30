@@ -62,10 +62,10 @@ deb-src ftp://dl.cihar.com/debian unstable main contrib non-free
     <td>{{ package.name }}</td>
     <td>
 {% if package.path_all %}
-    {% debfilelink package.path_all %}
+    {% debfilelink package.path_all "FILENAME" %}
 {% else %}
-    {% debfilelink package.path_i386 %}<br />
-    {% debfilelink package.path_amd64 %}
+    {% debfilelink package.path_i386 "FILENAME" %}<br />
+    {% debfilelink package.path_amd64 "FILENAME" %}
 {% endif %}
     </td>
     <td>{{ package.version }}</td>
@@ -95,9 +95,12 @@ deb-src ftp://dl.cihar.com/debian unstable main contrib non-free
 <tr>
     <td>{{ package.name }}</td>
     <td>
-    {% debfilelink package.dsc %}<br />
-    {% debfilelink package.tar %}<br />
-    {% debfilelink package.deb %}
+    {% debfilelink package.dsc "FILENAME" %}<br />
+    {% debfilelink package.tar "FILENAME" %}
+{% if package.deb %}
+    <br />
+    {% debfilelink package.deb "FILENAME" %}
+{% endif %}
     </td>
     <td>{{ package.version }}</td>
     <td>{% if package.vcs %}<a href="{{ package.vcs }}">VCS</a>{% endif %}</td>
