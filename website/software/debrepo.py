@@ -36,6 +36,8 @@ def debrepo_context(request):
                 srcsection.append({
                     'name': pkg['package'],
                     'dsc': os.path.join(pkg['directory'], pkg['files'].split('\n')[1].split()[2]),
+                    'tar': os.path.join(pkg['directory'], pkg['files'].split('\n')[2].split()[2]),
+                    'deb': os.path.join(pkg['directory'], pkg['files'].split('\n')[3].split()[2]),
                     'version': pkg['version'],
                 })
                 if 'vcs-browser' in pkg:
