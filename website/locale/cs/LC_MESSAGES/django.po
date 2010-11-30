@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-13 18:21+0100\n"
+"POT-Creation-Date: 2010-11-30 15:07+0100\n"
 "PO-Revision-Date: 2010-11-13 18:24+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -23,15 +23,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr "cihar.com"
 
-#: urls.py:13 html/core.html:87
+#: urls.py:13 ext/blog/html/core.html:87 html/core.html:87
 msgid "License"
 msgstr "Licence"
 
-#: urls.py:14 html/core.html:89
+#: urls.py:14 ext/blog/html/core.html:89 html/core.html:89
 msgid "Search"
 msgstr "Vyhledávání"
 
-#: urls.py:15 html/core.html:88 html/index.html:66
+#: urls.py:15 ext/blog/html/core.html:88 html/core.html:88 html/index.html:66
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -43,7 +43,7 @@ msgstr "Děkuji za příspěvěk"
 msgid "Contact"
 msgstr "Kontakt"
 
-#: urls.py:24 html/core.html:28
+#: urls.py:24 ext/blog/html/core.html:28 html/core.html:28
 msgid "Publications"
 msgstr "Publikace"
 
@@ -78,6 +78,323 @@ msgstr "Přednášky 2006"
 #: urls.py:61
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
+
+#: ext/blog/fccv/models.py:20
+msgid ""
+"Any score from this blacklist will be multiplied by this value; the default "
+"of 1 means the score will be used as is."
+msgstr ""
+
+#: ext/blog/html/base.html:19
+msgid "Planets"
+msgstr ""
+
+#: ext/blog/html/base.html:22
+msgid "Planet Debian"
+msgstr ""
+
+#: ext/blog/html/base.html:23
+msgid "Planet phpMyAdmin"
+msgstr ""
+
+#: ext/blog/html/core.html:4 html/core.html:4 html/search.html:9
+msgid "en"
+msgstr "cs"
+
+#: ext/blog/html/core.html:25 html/core.html:25
+msgid "http://cihar.com/"
+msgstr "/"
+
+#: ext/blog/html/core.html:25 html/core.html:25
+msgid "Home"
+msgstr "Domů"
+
+#: ext/blog/html/core.html:26 html/core.html:26
+msgid "Blog"
+msgstr "Blog"
+
+#: ext/blog/html/core.html:27 html/core.html:27
+msgid "http://cihar.com/software/"
+msgstr "/software/"
+
+#: ext/blog/html/core.html:27 html/core.html:27 html/index.html:29
+#: software/views.py:13
+msgid "Software"
+msgstr "Programy"
+
+#: ext/blog/html/core.html:28 html/core.html:28
+msgid "http://cihar.com/publications/"
+msgstr "/publications/"
+
+#: ext/blog/html/core.html:42 html/core.html:42
+msgid "Translations"
+msgstr "Překlad"
+
+#: ext/blog/html/core.html:56 html/core.html:56 html/donate_page.html:70
+msgid "Advertisement"
+msgstr "Reklama"
+
+#: ext/blog/html/core.html:62 html/core.html:62
+msgid "Follow me"
+msgstr "Sledujte mě"
+
+#: ext/blog/html/core.html:65 html/core.html:65
+msgid "Blog RSS feed"
+msgstr "RSS kanál blogu"
+
+#: ext/blog/html/core.html:66 html/core.html:66
+msgid "Blog Atom feed"
+msgstr "Atom kanál blogu"
+
+#: ext/blog/html/core.html:67 html/core.html:67
+msgid "Blog comments feed"
+msgstr "Kanál s komentáři blogu"
+
+#: ext/blog/html/core.html:68 html/core.html:68
+msgid "Identi.ca"
+msgstr "Identi.ca"
+
+#: ext/blog/html/core.html:69 html/core.html:69
+msgid "Twitter"
+msgstr "Twitter"
+
+#: ext/blog/html/core.html:76 html/core.html:76
+msgid "Support me"
+msgstr "Podpořte mě"
+
+#: ext/blog/html/core.html:88 html/core.html:88
+msgid "Support me by donating money"
+msgstr "Support me by donating money"
+
+#: ext/blog/html/core.html:89 html/core.html:89
+msgid "Search this site"
+msgstr "Hledat na těchto stránkách"
+
+#: ext/blog/html/core.html:91 html/core.html:91
+msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
+msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
+
+#: ext/blog/html/license.html:6 html/license.html:6
+msgid "Content License"
+msgstr "Licence obsahu"
+
+#: ext/blog/html/license.html:9 ext/blog/html/license.html.py:46
+#: html/license.html:9 html/license.html.py:46
+msgid "Copyright &copy; 2001 - 2010, Michal Čihař. All rights reserved."
+msgstr "Copyright &copy; 2001 - 2010, Michal Čihař. Všechna práva vyhrazena."
+
+#: ext/blog/html/license.html:12 html/license.html:12
+msgid ""
+"Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
+"sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
+msgstr ""
+"Obsah těchto stránek je vydán pod licencí <a href=\"http://creativecommons."
+"org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte autora-Zachovejte "
+"licenci 3.0 Unported</a> pokud není uvedeno jinak."
+
+#: ext/blog/html/license.html:14 html/license.html:14
+msgid "You are free"
+msgstr "Dílo smíte"
+
+#: ext/blog/html/license.html:17 html/license.html:17
+msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
+msgstr ""
+"<strong>Šířit</strong> — kopírovat, distribuovat a  sdělovat dílo veřejnosti"
+
+#: ext/blog/html/license.html:18 html/license.html:18
+msgid "<strong>to Remix</strong> — to adapt the work"
+msgstr ""
+"<strong>Upravovat</strong> — pozměňovat, doplňovat, využívat celé nebo "
+"částečně v jiných dílech"
+
+#: ext/blog/html/license.html:21 html/license.html:21
+msgid "Under the following conditions:"
+msgstr "Za těchto podmínek:"
+
+#: ext/blog/html/license.html:24 html/license.html:24
+msgid ""
+"<strong>Attribution</strong> — You must attribute the work in the manner "
+"specified by the author or licensor (but not in any way that suggests that "
+"they endorse you or your use of the work)."
+msgstr ""
+"<strong>Uveďte autora</strong> — Máte povinnost uvést údaje o autorovi a "
+"tomto díle způsobem, který stanovil autor nebo poskytovatel licence (ne však "
+"tak, aby vznikl dojem, že podporují vás nebo způsob, jakým dílo užíváte)."
+
+#: ext/blog/html/license.html:25 html/license.html:25
+msgid ""
+"<strong>Share Alike</strong> — If you alter, transform, or build upon this "
+"work, you may distribute the resulting work only under the same or similar "
+"license to this one."
+msgstr ""
+"<strong>Zachovejte licenci</strong> — Pokud toto dílo jakkoliv  upravíte "
+"nebo použijete ve svém díle, máte povinnost výsledek své práce šířit pod "
+"stejnou nebo slučitelnou licencí."
+
+#: ext/blog/html/license.html:28 html/license.html:28
+msgid "With the understanding that:"
+msgstr "Dále berete na vědomí:"
+
+#: ext/blog/html/license.html:31 html/license.html:31
+msgid ""
+"<strong>Waiver</strong> — Any of the above conditions can be waived if you "
+"get permission from the copyright holder."
+msgstr ""
+"<strong>Jiné podmínky</strong> &mdash; Výše uvedené podmínky se na vás "
+"nevztahují, pokud jste k tomu získali souhlas nositele autorských práv."
+
+#: ext/blog/html/license.html:32 html/license.html:32
+msgid ""
+"<strong>Public Domain</strong> — Where the work or any of its elements is in "
+"the public domain under applicable law, that status is in no way affected by "
+"the license."
+msgstr ""
+"<strong>Volná díla</strong> &mdash; Je-li dílo nebo jeho část volným dílem "
+"dle příslušného právního řádu, má status volného díla před licencí přednost."
+
+#: ext/blog/html/license.html:33 html/license.html:33
+msgid ""
+"<strong>Other Rights</strong> — In no way are any of the following rights "
+"affected by the license:"
+msgstr ""
+" <strong>Další práva</strong> &mdash; Touto licencí nejsou dotčena "
+"následující práva:"
+
+#: ext/blog/html/license.html:35 html/license.html:35
+msgid ""
+"Your fair dealing or <strong>fair use</strong> rights, or other applicable "
+"copyright exceptions and limitations;"
+msgstr ""
+"Volná užití díla, zákonné licence nebo jiná zákonná omezení autorského práva."
+
+#: ext/blog/html/license.html:36 html/license.html:36
+msgid "The author's <strong>moral</strong> rights;"
+msgstr "Autorova osobnostní práva;"
+
+#: ext/blog/html/license.html:37 html/license.html:37
+msgid ""
+"Rights other persons may have either in the work itself or in how the work "
+"is used, such as <strong>publicity</strong> or privacy rights."
+msgstr ""
+"Případná práva třetích osob k dílu samotnému nebo způsobům jeho užití, jako "
+"například práva na ochranu osobnosti a soukromí."
+
+#: ext/blog/html/license.html:40 html/license.html:40
+msgid ""
+"<strong>Notice</strong> — For any reuse or distribution, you must make clear "
+"to others the license terms of this work. The best way to do this is with a "
+"link to this web page."
+msgstr ""
+"<strong>Poznámka</strong> &mdash; Pokud budete toto dílo šířit, máte "
+"povinnost ostatní seznámit s podmínkami této licence. Nejjednodušším "
+"způsobem je uvedení odkazu na tuto webovou stránku."
+
+#: ext/blog/html/license.html:43 html/license.html:43
+msgid "Engine License"
+msgstr "Licence systému těchto stránek"
+
+#: ext/blog/html/license.html:50 html/license.html:50
+msgid ""
+"Redistribution and use in source and binary forms, with or without "
+"modification, are permitted provided that the following conditions are met:"
+msgstr ""
+"Redistribuce a použití zdrojových i binárních forem díla, v původním i "
+"upravovaném tvaru, jsou povoleny za následujících podmínek:"
+
+#: ext/blog/html/license.html:55 html/license.html:55
+msgid ""
+"Redistributions of source code must retain the above copyright notice, this "
+"list of conditions and the following disclaimer."
+msgstr ""
+"Šířený zdrojový kód musí obsahovat výše uvedenou informaci o copyrightu, "
+"tento seznam podmínek a níže uvedené zřeknutí se odpovědnosti."
+
+#: ext/blog/html/license.html:58 html/license.html:58
+msgid ""
+"Redistributions in binary form must reproduce the above copyright notice, "
+"this list of conditions and the following disclaimer in the documentation "
+"and/or other materials provided with the distribution."
+msgstr ""
+"Šířený binární tvar musí nést výše uvedenou informaci o copyrightu, tento "
+"seznam podmínek a níže uvedené zřeknutí se odpovědnosti ve své dokumentaci a/"
+"nebo dalších poskytovaných materiálech."
+
+#: ext/blog/html/license.html:61 html/license.html:61
+msgid ""
+"Neither the name of the Michal Čihař nor the names of its contributors may "
+"be used to endorse or promote products derived from this software without "
+"specific prior written permission."
+msgstr ""
+"Ani jméno vlastníka práv, ani jména přispěvatelů nemohou být použita při "
+"podpoře nebo právních aktech souvisejících s produkty odvozenými z tohoto "
+"software bez výslovného písemného povolení."
+
+#: ext/blog/html/license.html:66 html/license.html:66
+msgid ""
+"THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
+"\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "
+"IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE "
+"ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE "
+"LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR "
+"CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF "
+"SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS "
+"INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN "
+"CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) "
+"ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE "
+"POSSIBILITY OF SUCH DAMAGE."
+msgstr ""
+"TENTO SOFTWARE JE POSKYTOVÁN DRŽITELEM LICENCE A JEHO PŘISPĚVATELI „JAK "
+"STOJÍ A LEŽÍ“ A JAKÉKOLIV VÝSLOVNÉ NEBO PŘEDPOKLÁDANÉ ZÁRUKY VČETNĚ, ALE "
+"NEJEN, PŘEDPOKLÁDANÝCH OBCHODNÍCH ZÁRUK A ZÁRUKY VHODNOSTI PRO JAKÝKOLIV "
+"ÚČEL JSOU POPŘENY. DRŽITEL, ANI PŘISPĚVATELÉ NEBUDOU V ŽÁDNÉM PŘÍPADĚ "
+"ODPOVĚDNI ZA JAKÉKOLIV PŘÍMÉ, NEPŘÍMÉ, NÁHODNÉ, ZVLÁŠTNÍ, PŘÍKLADNÉ NEBO "
+"VYPLÝVAJÍCÍ ŠKODY (VČETNĚ, ALE NEJEN, ŠKOD VZNIKLÝCH NARUŠENÍM DODÁVEK ZBOŽÍ "
+"NEBO SLUŽEB; ZTRÁTOU POUŽITELNOSTI, DAT NEBO ZISKŮ; NEBO PŘERUŠENÍM OBCHODNÍ "
+"ČINNOSTI) JAKKOLIV ZPŮSOBENÉ NA ZÁKLADĚ JAKÉKOLIV TEORIE O ZODPOVĚDNOSTI, AŤ "
+"UŽ PLYNOUCÍ Z JINÉHO SMLUVNÍHO VZTAHU, URČITÉ ZODPOVĚDNOSTI NEBO PŘEČINU "
+"(VČETNĚ NEDBALOSTI) NA JAKÉMKOLIV ZPŮSOBU POUŽITÍ TOHOTO SOFTWARE, I V "
+"PŘÍPADĚ, ŽE DRŽITEL PRÁV BYL UPOZORNĚN NA MOŽNOST TAKOVÝCH ŠKOD."
+
+#: ext/blog/html/title.html:19 html/title.html:19
+msgid "Page Not Found"
+msgstr "Stránka nebyla nalezena"
+
+#: ext/blog/html/title.html:21 html/title.html:21
+msgid "Server Error"
+msgstr "Chyba serveru"
+
+#: ext/blog/html/comments/form.html:26 ext/blog/html/comments/preview.html:39
+msgid "Post"
+msgstr ""
+
+#: ext/blog/html/comments/form.html:27 ext/blog/html/comments/preview.html:40
+msgid "Preview"
+msgstr ""
+
+#: ext/blog/html/comments/preview.html:10
+msgid "Please correct the error below"
+msgid_plural "Please correct the errors below"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: ext/blog/html/comments/preview.html:12
+msgid "Preview your comment"
+msgstr ""
+
+#: ext/blog/html/comments/preview.html:15
+#, fuzzy
+msgid "and"
+msgstr "pohotovostní režim"
+
+#: ext/blog/html/comments/preview.html:15
+msgid "Post your comment"
+msgstr ""
+
+#: ext/blog/html/comments/preview.html:15
+#, fuzzy
+msgid "or make changes"
+msgstr "Změna jazyka"
 
 #: html/base.html:21
 msgid "Screenshots"
@@ -122,82 +439,6 @@ msgid ""
 msgstr ""
 "\n"
 "Poslední možnost která (občas) funguje je klasická pošta:\n"
-
-#: html/core.html:4 html/search.html:9
-msgid "en"
-msgstr "cs"
-
-#: html/core.html:25
-msgid "http://cihar.com/"
-msgstr "/"
-
-#: html/core.html:25
-msgid "Home"
-msgstr "Domů"
-
-#: html/core.html:26
-msgid "Blog"
-msgstr "Blog"
-
-#: html/core.html:27
-msgid "http://cihar.com/software/"
-msgstr "/software/"
-
-#: html/core.html:27 html/index.html:29 software/views.py:13
-msgid "Software"
-msgstr "Programy"
-
-#: html/core.html:28
-msgid "http://cihar.com/publications/"
-msgstr "/publications/"
-
-#: html/core.html:42
-msgid "Translations"
-msgstr "Překlad"
-
-#: html/core.html:56 html/donate_page.html:70
-msgid "Advertisement"
-msgstr "Reklama"
-
-#: html/core.html:62
-msgid "Follow me"
-msgstr "Sledujte mě"
-
-#: html/core.html:65
-msgid "Blog RSS feed"
-msgstr "RSS kanál blogu"
-
-#: html/core.html:66
-msgid "Blog Atom feed"
-msgstr "Atom kanál blogu"
-
-#: html/core.html:67
-msgid "Blog comments feed"
-msgstr "Kanál s komentáři blogu"
-
-#: html/core.html:68
-msgid "Identi.ca"
-msgstr "Identi.ca"
-
-#: html/core.html:69
-msgid "Twitter"
-msgstr "Twitter"
-
-#: html/core.html:76
-msgid "Support me"
-msgstr "Podpořte mě"
-
-#: html/core.html:88
-msgid "Support me by donating money"
-msgstr "Support me by donating money"
-
-#: html/core.html:89
-msgid "Search this site"
-msgstr "Hledat na těchto stránkách"
-
-#: html/core.html:91
-msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
-msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
 #: html/donate.html:2
 msgid ""
@@ -459,197 +700,9 @@ msgstr ""
 "href=\"http://www.webhostingsearch.com/cheap-web-hosting.php\">dostupném\n"
 "hostingu</a>.\n"
 
-#: html/license.html:6
-msgid "Content License"
-msgstr "Licence obsahu"
-
-#: html/license.html:9 html/license.html.py:46
-msgid "Copyright &copy; 2001 - 2010, Michal Čihař. All rights reserved."
-msgstr "Copyright &copy; 2001 - 2010, Michal Čihař. Všechna práva vyhrazena."
-
-#: html/license.html:12
-msgid ""
-"Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
-"sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
-msgstr ""
-"Obsah těchto stránek je vydán pod licencí <a href=\"http://creativecommons."
-"org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte autora-Zachovejte "
-"licenci 3.0 Unported</a> pokud není uvedeno jinak."
-
-#: html/license.html:14
-msgid "You are free"
-msgstr "Dílo smíte"
-
-#: html/license.html:17
-msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
-msgstr ""
-"<strong>Šířit</strong> — kopírovat, distribuovat a  sdělovat dílo veřejnosti"
-
-#: html/license.html:18
-msgid "<strong>to Remix</strong> — to adapt the work"
-msgstr ""
-"<strong>Upravovat</strong> — pozměňovat, doplňovat, využívat celé nebo "
-"částečně v jiných dílech"
-
-#: html/license.html:21
-msgid "Under the following conditions:"
-msgstr "Za těchto podmínek:"
-
-#: html/license.html:24
-msgid ""
-"<strong>Attribution</strong> — You must attribute the work in the manner "
-"specified by the author or licensor (but not in any way that suggests that "
-"they endorse you or your use of the work)."
-msgstr ""
-"<strong>Uveďte autora</strong> — Máte povinnost uvést údaje o autorovi a "
-"tomto díle způsobem, který stanovil autor nebo poskytovatel licence (ne však "
-"tak, aby vznikl dojem, že podporují vás nebo způsob, jakým dílo užíváte)."
-
-#: html/license.html:25
-msgid ""
-"<strong>Share Alike</strong> — If you alter, transform, or build upon this "
-"work, you may distribute the resulting work only under the same or similar "
-"license to this one."
-msgstr ""
-"<strong>Zachovejte licenci</strong> — Pokud toto dílo jakkoliv  upravíte "
-"nebo použijete ve svém díle, máte povinnost výsledek své práce šířit pod "
-"stejnou nebo slučitelnou licencí."
-
-#: html/license.html:28
-msgid "With the understanding that:"
-msgstr "Dále berete na vědomí:"
-
-#: html/license.html:31
-msgid ""
-"<strong>Waiver</strong> — Any of the above conditions can be waived if you "
-"get permission from the copyright holder."
-msgstr ""
-"<strong>Jiné podmínky</strong> &mdash; Výše uvedené podmínky se na vás "
-"nevztahují, pokud jste k tomu získali souhlas nositele autorských práv."
-
-#: html/license.html:32
-msgid ""
-"<strong>Public Domain</strong> — Where the work or any of its elements is in "
-"the public domain under applicable law, that status is in no way affected by "
-"the license."
-msgstr ""
-"<strong>Volná díla</strong> &mdash; Je-li dílo nebo jeho část volným dílem "
-"dle příslušného právního řádu, má status volného díla před licencí přednost."
-
-#: html/license.html:33
-msgid ""
-"<strong>Other Rights</strong> — In no way are any of the following rights "
-"affected by the license:"
-msgstr ""
-" <strong>Další práva</strong> &mdash; Touto licencí nejsou dotčena "
-"následující práva:"
-
-#: html/license.html:35
-msgid ""
-"Your fair dealing or <strong>fair use</strong> rights, or other applicable "
-"copyright exceptions and limitations;"
-msgstr ""
-"Volná užití díla, zákonné licence nebo jiná zákonná omezení autorského práva."
-
-#: html/license.html:36
-msgid "The author's <strong>moral</strong> rights;"
-msgstr "Autorova osobnostní práva;"
-
-#: html/license.html:37
-msgid ""
-"Rights other persons may have either in the work itself or in how the work "
-"is used, such as <strong>publicity</strong> or privacy rights."
-msgstr ""
-"Případná práva třetích osob k dílu samotnému nebo způsobům jeho užití, jako "
-"například práva na ochranu osobnosti a soukromí."
-
-#: html/license.html:40
-msgid ""
-"<strong>Notice</strong> — For any reuse or distribution, you must make clear "
-"to others the license terms of this work. The best way to do this is with a "
-"link to this web page."
-msgstr ""
-"<strong>Poznámka</strong> &mdash; Pokud budete toto dílo šířit, máte "
-"povinnost ostatní seznámit s podmínkami této licence. Nejjednodušším "
-"způsobem je uvedení odkazu na tuto webovou stránku."
-
-#: html/license.html:43
-msgid "Engine License"
-msgstr "Licence systému těchto stránek"
-
-#: html/license.html:50
-msgid ""
-"Redistribution and use in source and binary forms, with or without "
-"modification, are permitted provided that the following conditions are met:"
-msgstr ""
-"Redistribuce a použití zdrojových i binárních forem díla, v původním i "
-"upravovaném tvaru, jsou povoleny za následujících podmínek:"
-
-#: html/license.html:55
-msgid ""
-"Redistributions of source code must retain the above copyright notice, this "
-"list of conditions and the following disclaimer."
-msgstr ""
-"Šířený zdrojový kód musí obsahovat výše uvedenou informaci o copyrightu, "
-"tento seznam podmínek a níže uvedené zřeknutí se odpovědnosti."
-
-#: html/license.html:58
-msgid ""
-"Redistributions in binary form must reproduce the above copyright notice, "
-"this list of conditions and the following disclaimer in the documentation "
-"and/or other materials provided with the distribution."
-msgstr ""
-"Šířený binární tvar musí nést výše uvedenou informaci o copyrightu, tento "
-"seznam podmínek a níže uvedené zřeknutí se odpovědnosti ve své dokumentaci a/"
-"nebo dalších poskytovaných materiálech."
-
-#: html/license.html:61
-msgid ""
-"Neither the name of the Michal Čihař nor the names of its contributors may "
-"be used to endorse or promote products derived from this software without "
-"specific prior written permission."
-msgstr ""
-"Ani jméno vlastníka práv, ani jména přispěvatelů nemohou být použita při "
-"podpoře nebo právních aktech souvisejících s produkty odvozenými z tohoto "
-"software bez výslovného písemného povolení."
-
-#: html/license.html:66
-msgid ""
-"THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
-"\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "
-"IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE "
-"ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE "
-"LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR "
-"CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF "
-"SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS "
-"INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN "
-"CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) "
-"ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE "
-"POSSIBILITY OF SUCH DAMAGE."
-msgstr ""
-"TENTO SOFTWARE JE POSKYTOVÁN DRŽITELEM LICENCE A JEHO PŘISPĚVATELI „JAK "
-"STOJÍ A LEŽÍ“ A JAKÉKOLIV VÝSLOVNÉ NEBO PŘEDPOKLÁDANÉ ZÁRUKY VČETNĚ, ALE "
-"NEJEN, PŘEDPOKLÁDANÝCH OBCHODNÍCH ZÁRUK A ZÁRUKY VHODNOSTI PRO JAKÝKOLIV "
-"ÚČEL JSOU POPŘENY. DRŽITEL, ANI PŘISPĚVATELÉ NEBUDOU V ŽÁDNÉM PŘÍPADĚ "
-"ODPOVĚDNI ZA JAKÉKOLIV PŘÍMÉ, NEPŘÍMÉ, NÁHODNÉ, ZVLÁŠTNÍ, PŘÍKLADNÉ NEBO "
-"VYPLÝVAJÍCÍ ŠKODY (VČETNĚ, ALE NEJEN, ŠKOD VZNIKLÝCH NARUŠENÍM DODÁVEK ZBOŽÍ "
-"NEBO SLUŽEB; ZTRÁTOU POUŽITELNOSTI, DAT NEBO ZISKŮ; NEBO PŘERUŠENÍM OBCHODNÍ "
-"ČINNOSTI) JAKKOLIV ZPŮSOBENÉ NA ZÁKLADĚ JAKÉKOLIV TEORIE O ZODPOVĚDNOSTI, AŤ "
-"UŽ PLYNOUCÍ Z JINÉHO SMLUVNÍHO VZTAHU, URČITÉ ZODPOVĚDNOSTI NEBO PŘEČINU "
-"(VČETNĚ NEDBALOSTI) NA JAKÉMKOLIV ZPŮSOBU POUŽITÍ TOHOTO SOFTWARE, I V "
-"PŘÍPADĚ, ŽE DRŽITEL PRÁV BYL UPOZORNĚN NA MOŽNOST TAKOVÝCH ŠKOD."
-
 #: html/search.html:6
 msgid "Loading"
 msgstr "Nahrávám"
-
-#: html/title.html:19
-msgid "Page Not Found"
-msgstr "Stránka nebyla nalezena"
-
-#: html/title.html:21
-msgid "Server Error"
-msgstr "Chyba serveru"
 
 #: html/publications/index.html:9
 msgid ""
@@ -1024,6 +1077,7 @@ msgid "Battery state."
 msgstr "Stav baterie."
 
 #: html/publications/misc/alcatel-501-service-menu.html:243
+#: html/software/debian.html:55
 msgid "Description"
 msgstr "Popis"
 
@@ -1380,6 +1434,7 @@ msgstr ""
 "ukázkový program alcatest, který ukazuje jednoduché použití."
 
 #: html/software/alcasync.html:18 html/software/codeconv.html:48
+#: html/software/debian.html:53 html/software/debian.html.py:87
 #: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
@@ -1504,6 +1559,81 @@ msgstr ""
 "Vaše příspěvky můžete posílat přímo autorovi - <a href=\"mailto:michal@cihar."
 "com?subject=%(subject)s\">michal@cihar.com</a>.\n"
 
+#: html/software/debian.html:7
+#, fuzzy
+msgid "Debian Packages"
+msgstr "Balíčky pro Debian"
+
+#: html/software/debian.html:9
+msgid ""
+"This repository contain various packages for <a href=\"http://www.debian.org/"
+"\">Debian</a>, which are for some reason unsuitable for Debian itself. "
+"Usually this includes local modifications, packages with unclear licenses or "
+"daily snapshots. All binary packages are available for i386 and amd64."
+msgstr ""
+
+#: html/software/debian.html:12
+#, fuzzy
+msgid "Recent blog posts about Debian"
+msgstr "Poslední zápisky v blogu o Ence"
+
+#: html/software/debian.html:15
+msgid "Packages Repository"
+msgstr ""
+
+#: html/software/debian.html:17
+#, fuzzy
+msgid "How to use?"
+msgstr "Jak přispět"
+
+#: html/software/debian.html:20
+msgid "Just add following lines to your sources:"
+msgstr ""
+
+#: html/software/debian.html:29
+msgid "Alternatively, you can use ftp:"
+msgstr ""
+
+#: html/software/debian.html:37
+msgid "Security"
+msgstr ""
+
+#: html/software/debian.html:40
+msgid ""
+"All packages are signed by gpg key ID <code>E64A2AA53714DD6A</code> "
+"(fingerprint: <code>51D4 73F3 8F6D C708 53D4 2E5D E64A 2AA5 3714 DD6A</"
+"code>).  This key is used only for signing of packages, do not accept it for "
+"anything else.  You should be able to fetch it from keyserver (eg.  subkeys."
+"pgp.net). This key is signed by my regullar key, which you might have in "
+"near your trust path :-)."
+msgstr ""
+
+#: html/software/debian.html:43
+msgid "Binary Packages Listing"
+msgstr ""
+
+#: html/software/debian.html:47 html/software/debian.html.py:81
+#, python-format
+msgid "Section %(section)s"
+msgstr ""
+
+#: html/software/debian.html:52 html/software/debian.html.py:86
+msgid "Name"
+msgstr "Název"
+
+#: html/software/debian.html:54 html/software/debian.html.py:88
+msgid "Version"
+msgstr "Verze"
+
+#: html/software/debian.html:77
+msgid "Source Packages Listing"
+msgstr ""
+
+#: html/software/debian.html:89
+#, fuzzy
+msgid "Other"
+msgstr "Další"
+
 #: html/software/diva.html:10
 msgid ""
 "\n"
@@ -1540,7 +1670,7 @@ msgstr ""
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
 "vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
-#: html/software/enca.html:10 software/data.py:136
+#: html/software/enca.html:10 software/data.py:140
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1878,7 +2008,7 @@ msgstr ""
 "\n"
 "Můžete si stáhnout aktuální verzi 0.9:\n"
 
-#: html/software/phpmyadmin.html:11 software/data.py:57
+#: html/software/phpmyadmin.html:11 software/data.py:58
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2270,7 +2400,7 @@ msgstr ""
 "Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
 "dokončen, ale už ho používaly některé stránky.\n"
 
-#: html/software/winexit.html:9 software/data.py:181
+#: html/software/winexit.html:9 software/data.py:185
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2404,99 +2534,99 @@ msgstr ""
 "Všechny dokumenty na této stránce jsou vydány pod GNU FDL bez neměnných "
 "částí.\n"
 
-#: software/data.py:5
+#: software/data.py:6
 msgid "Ukolovnik 0.1"
 msgstr "Ukolovnik 0.1"
 
-#: software/data.py:6
+#: software/data.py:7
 msgid "Ukolovnik 0.3"
 msgstr "Ukolovnik 0.3"
 
-#: software/data.py:7
+#: software/data.py:8
 msgid "Ukolovnik 1.4 with Oxygen theme"
 msgstr "Ukolovnik 1.4 s tématem Oxygen"
 
-#: software/data.py:8
+#: software/data.py:9
 msgid "CodeConv running in Wine"
 msgstr "CodeConv běžící ve Wine"
 
-#: software/data.py:9
+#: software/data.py:10
 msgid "CodeConv in Czech language"
 msgstr "CodeConv v češtině"
 
-#: software/data.py:10
+#: software/data.py:11
 msgid "Calendar display"
 msgstr "Zobrazení kalendáře"
 
-#: software/data.py:11
+#: software/data.py:12
 msgid "Call listing"
 msgstr "Výpis hovorů"
 
-#: software/data.py:12
+#: software/data.py:13
 msgid "Conflict resolution"
 msgstr "Řešení konfliktu"
 
-#: software/data.py:13
+#: software/data.py:14
 msgid "Contact display"
 msgstr "Zobrazení kontaktů"
 
-#: software/data.py:14
+#: software/data.py:15
 msgid "Phone information"
 msgstr "Informace o telefonu"
 
-#: software/data.py:15
+#: software/data.py:16
 msgid "Main screen"
 msgstr "Hlavní obrazovka"
 
-#: software/data.py:16
+#: software/data.py:17
 msgid "Message display"
 msgstr "Zobrazení zpráv"
 
-#: software/data.py:17
+#: software/data.py:18
 msgid "Todo display"
 msgstr "Zobrazení úkolů"
 
-#: software/data.py:18
+#: software/data.py:19
 msgid "StarDict showing Czech-English dictionary"
 msgstr "StarDict zobrazující Česko-Anglický slovník"
 
-#: software/data.py:19
+#: software/data.py:20
 msgid "Gammu screenshot"
 msgstr "Obrázek Gammu"
 
-#: software/data.py:20
+#: software/data.py:21
 msgid "Wammu screenshot"
 msgstr "Obrázek Wammu"
 
-#: software/data.py:21
+#: software/data.py:22
 msgid "phpMyAdmin screenshot"
 msgstr "Obrázek phpMyAdmina"
 
-#: software/data.py:22
+#: software/data.py:23
 msgid "Alcatel theme"
 msgstr "Téma Alcatel"
 
-#: software/data.py:23
+#: software/data.py:24
 msgid "Default theme"
 msgstr "Výchozí téma"
 
-#: software/data.py:24
+#: software/data.py:25
 msgid "Languages administration"
 msgstr "Správa jazyků"
 
-#: software/data.py:25
+#: software/data.py:26
 msgid "Plugin management"
 msgstr "Správa rozšíření"
 
-#: software/data.py:26
+#: software/data.py:27
 msgid "Supermarket theme"
 msgstr "Téma Supermarket"
 
-#: software/data.py:27
+#: software/data.py:28
 msgid "Help window"
 msgstr "Okno s nápovědou"
 
-#: software/data.py:35
+#: software/data.py:36
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
@@ -2506,7 +2636,7 @@ msgstr ""
 "projektu a také utilita pro příkazovou řádku, kterou můžete ovládat váš "
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
-#: software/data.py:48
+#: software/data.py:49
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2520,23 +2650,23 @@ msgstr ""
 "poskytuje abstrakci pro práci s různými telefony od mnoha výrobců (například "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/data.py:62
+#: software/data.py:63
 msgid "Daily snapshots"
 msgstr "Denní snapshoty"
 
-#: software/data.py:114
+#: software/data.py:118
 msgid "phpMyAdmin daily snapshots"
 msgstr "Denní snapshoty phpMyAdmina"
 
-#: software/data.py:119
+#: software/data.py:123
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/data.py:122
+#: software/data.py:126
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
 
-#: software/data.py:124
+#: software/data.py:128
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2548,11 +2678,11 @@ msgstr ""
 "kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
 "detekovány odkazy."
 
-#: software/data.py:128
+#: software/data.py:132
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/data.py:130
+#: software/data.py:134
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
@@ -2561,39 +2691,39 @@ msgstr ""
 "převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
 "formátu."
 
-#: software/data.py:141
+#: software/data.py:145
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/data.py:146
+#: software/data.py:150
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/data.py:150
+#: software/data.py:154
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/data.py:155
+#: software/data.py:159
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/data.py:159
+#: software/data.py:163
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/data.py:164
+#: software/data.py:168
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/data.py:167
+#: software/data.py:171
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/data.py:168
+#: software/data.py:172
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/data.py:172
+#: software/data.py:176
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -2603,11 +2733,16 @@ msgstr ""
 "(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
 "kdekoliv kde funguje KDE 3.x."
 
-#: software/data.py:177
+#: software/data.py:181
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
-#: software/views.py:81
+#: software/data.py:190
+msgid ""
+"I am a Debian Developer and you can find here various packages for Debian."
+msgstr ""
+
+#: software/views.py:86
 #, python-format
 msgid "%s screenshots"
 msgstr "%s - obrázky"
@@ -2639,27 +2774,27 @@ msgstr "%.1f MiB"
 msgid "%.1f GiB"
 msgstr "%.1f GiB"
 
-#: software/templatetags/filelinks.py:39
+#: software/templatetags/filelinks.py:41
 msgid "Sources tarball, bzip2 compressed"
 msgstr "Zdrojový tarball, komprimovaný bzipem2"
 
-#: software/templatetags/filelinks.py:41
+#: software/templatetags/filelinks.py:43
 msgid "Sources tarball, gzip compressed"
 msgstr "Zdrojový tarball, komprimový gzipem"
 
-#: software/templatetags/filelinks.py:43
+#: software/templatetags/filelinks.py:45
 msgid "Sources tarball, lzma compressed"
 msgstr "Zdrojový tarball, komprimový lzma"
 
-#: software/templatetags/filelinks.py:45
+#: software/templatetags/filelinks.py:47
 msgid "Sources tarball, xz compressed"
 msgstr "Zdrojový tarball, komprimový xz"
 
-#: software/templatetags/filelinks.py:47
+#: software/templatetags/filelinks.py:49
 msgid "Sources, zip compressed"
 msgstr "Zdrojáky, komprimované zipem"
 
-#: software/templatetags/filelinks.py:49
+#: software/templatetags/filelinks.py:51
 msgid "Sources, 7zip compressed"
 msgstr "Zdrojáky, komprimované 7zipem"
 
@@ -4022,9 +4157,6 @@ msgstr "Větev pro údržbu verze %s."
 #~ msgid "Change"
 #~ msgstr "Změnit"
 
-#~ msgid "Debian packages"
-#~ msgstr "Balíčky pro Debian"
-
 #~ msgid "Ubuntu packages"
 #~ msgstr "Balíčky pro Ubuntu"
 
@@ -4217,9 +4349,6 @@ msgstr "Větev pro údržbu verze %s."
 #~ "času. Příkrý schod na začátku je způsoben\n"
 #~ "chybějícími daty.\n"
 
-#~ msgid "Name"
-#~ msgstr "Název"
-
 #~ msgid "Connection"
 #~ msgstr "Připojení"
 
@@ -4362,9 +4491,6 @@ msgstr "Větev pro údržbu verze %s."
 
 #~ msgid "Wammu and Gammu Screenshots"
 #~ msgstr "Obrázky Gammu a Wammu"
-
-#~ msgid "How to contribute"
-#~ msgstr "Jak přispět"
 
 #~ msgid "Reporting Bugs in Wammu and Gammu"
 #~ msgstr "Hlášení chyb ve Wammu a Gammu"
