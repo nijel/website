@@ -36,11 +36,14 @@ def debrepo_context(request):
                     'name': pkg['package'],
                     'dsc': os.path.join(pkg['directory'], pkg['files'].split('\n')[1].split()[2]),
                     'tar': os.path.join(pkg['directory'], pkg['files'].split('\n')[2].split()[2]),
-                    'deb': os.path.join(pkg['directory'], pkg['files'].split('\n')[3].split()[2]),
                     'version': pkg['version'],
                 })
                 if 'vcs-browser' in pkg:
                     srcsection[-1]['vcs'] = pkg['vcs-browser']
+                try:
+                    srcsection[-1]['deb'] = os.path.join(pkg['directory'], pkg['files'].split('\n')[3].split()[2])
+                except IndexError:
+                    pass
             if len(srcsection) > 0:
                 srclist.append({'name': section, 'list': srcsection})
     except IOError:
