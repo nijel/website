@@ -24,7 +24,6 @@ def debrepo_context(request):
                     if not pkg['package'] in sectionlist:
                         sectionlist[pkg['package']] = {}
                     sectionlist[pkg['package']].update(data)
-                    print pkg['package']
             if len(sectionlist) > 0:
                 packagelist = sectionlist.values()
                 packagelist.sort(cmp = pkg_sort)
