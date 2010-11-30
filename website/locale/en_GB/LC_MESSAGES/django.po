@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-30 15:08+0100\n"
+"POT-Creation-Date: 2010-11-30 15:14+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -857,7 +857,7 @@ msgid "Battery state."
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:243
-#: html/software/debian.html:55
+#: html/software/debian.html:57
 msgid "Description"
 msgstr ""
 
@@ -1163,7 +1163,7 @@ msgid ""
 msgstr ""
 
 #: html/software/alcasync.html:18 html/software/codeconv.html:48
-#: html/software/debian.html:53 html/software/debian.html.py:87
+#: html/software/debian.html:55 html/software/debian.html.py:89
 #: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
@@ -1283,30 +1283,36 @@ msgid ""
 msgstr ""
 
 #: html/software/debian.html:12
+msgid ""
+"You can find list of my packages in Debian on my <a href=\"http://qa.debian."
+"org/developer.php?login=nijel\">package overview page</a>."
+msgstr ""
+
+#: html/software/debian.html:14
 msgid "Recent blog posts about Debian"
 msgstr ""
 
-#: html/software/debian.html:15
+#: html/software/debian.html:17
 msgid "Packages Repository"
 msgstr ""
 
-#: html/software/debian.html:17
+#: html/software/debian.html:19
 msgid "How to use?"
 msgstr ""
 
-#: html/software/debian.html:20
+#: html/software/debian.html:22
 msgid "Just add following lines to your sources:"
 msgstr ""
 
-#: html/software/debian.html:29
+#: html/software/debian.html:31
 msgid "Alternatively, you can use ftp:"
 msgstr ""
 
-#: html/software/debian.html:37
+#: html/software/debian.html:39
 msgid "Security"
 msgstr ""
 
-#: html/software/debian.html:40
+#: html/software/debian.html:42
 msgid ""
 "All packages are signed by gpg key ID <code>E64A2AA53714DD6A</code> "
 "(fingerprint: <code>51D4 73F3 8F6D C708 53D4 2E5D E64A 2AA5 3714 DD6A</"
@@ -1316,28 +1322,28 @@ msgid ""
 "near your trust path :-)."
 msgstr ""
 
-#: html/software/debian.html:43
+#: html/software/debian.html:45
 msgid "Binary Packages Listing"
 msgstr ""
 
-#: html/software/debian.html:47 html/software/debian.html.py:81
+#: html/software/debian.html:49 html/software/debian.html.py:83
 #, python-format
 msgid "Section %(section)s"
 msgstr ""
 
-#: html/software/debian.html:52 html/software/debian.html.py:86
+#: html/software/debian.html:54 html/software/debian.html.py:88
 msgid "Name"
 msgstr ""
 
-#: html/software/debian.html:54 html/software/debian.html.py:88
+#: html/software/debian.html:56 html/software/debian.html.py:90
 msgid "Version"
 msgstr ""
 
-#: html/software/debian.html:77
+#: html/software/debian.html:79
 msgid "Source Packages Listing"
 msgstr ""
 
-#: html/software/debian.html:89
+#: html/software/debian.html:91
 msgid "Other"
 msgstr ""
 

@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-30 15:08+0100\n"
-"PO-Revision-Date: 2010-11-30 15:13+0100\n"
+"POT-Creation-Date: 2010-11-30 15:14+0100\n"
+"PO-Revision-Date: 2010-11-30 15:15+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1024,7 +1024,7 @@ msgid "Battery state."
 msgstr "Stav baterie."
 
 #: html/publications/misc/alcatel-501-service-menu.html:243
-#: html/software/debian.html:55
+#: html/software/debian.html:57
 msgid "Description"
 msgstr "Popis"
 
@@ -1381,7 +1381,7 @@ msgstr ""
 "ukázkový program alcatest, který ukazuje jednoduché použití."
 
 #: html/software/alcasync.html:18 html/software/codeconv.html:48
-#: html/software/debian.html:53 html/software/debian.html.py:87
+#: html/software/debian.html:55 html/software/debian.html.py:89
 #: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
@@ -1523,30 +1523,38 @@ msgstr ""
 "denní snapshoty. Všechny binární balíčky jsou dostupné pro i386 a amd64."
 
 #: html/software/debian.html:12
+msgid ""
+"You can find list of my packages in Debian on my <a href=\"http://qa.debian."
+"org/developer.php?login=nijel\">package overview page</a>."
+msgstr ""
+"Seznam mých balíčků v Debianu naleznete na <a href=\"http://qa.debian.org/"
+"developer.php?login=nijel\">mé stránce s přehledem balíčkůq</a>."
+
+#: html/software/debian.html:14
 msgid "Recent blog posts about Debian"
 msgstr "Poslední zápisky v blogu o Debianu"
 
-#: html/software/debian.html:15
+#: html/software/debian.html:17
 msgid "Packages Repository"
 msgstr "Repozitář s balíčky"
 
-#: html/software/debian.html:17
+#: html/software/debian.html:19
 msgid "How to use?"
 msgstr "Jak ho použít?"
 
-#: html/software/debian.html:20
+#: html/software/debian.html:22
 msgid "Just add following lines to your sources:"
 msgstr "Stačí přidat následující řádky do zdrojů:"
 
-#: html/software/debian.html:29
+#: html/software/debian.html:31
 msgid "Alternatively, you can use ftp:"
 msgstr "Alternativně můžete použít ftp:"
 
-#: html/software/debian.html:37
+#: html/software/debian.html:39
 msgid "Security"
 msgstr "Bezpečnost"
 
-#: html/software/debian.html:40
+#: html/software/debian.html:42
 msgid ""
 "All packages are signed by gpg key ID <code>E64A2AA53714DD6A</code> "
 "(fingerprint: <code>51D4 73F3 8F6D C708 53D4 2E5D E64A 2AA5 3714 DD6A</"
@@ -1562,28 +1570,28 @@ msgstr ""
 "subkeys.pgp.net). Tento klíč je podepsaný mým klíčem, který snad máte v "
 "důvěryhodných klíčích :-)."
 
-#: html/software/debian.html:43
+#: html/software/debian.html:45
 msgid "Binary Packages Listing"
 msgstr "Seznam binárních balíčků"
 
-#: html/software/debian.html:47 html/software/debian.html.py:81
+#: html/software/debian.html:49 html/software/debian.html.py:83
 #, python-format
 msgid "Section %(section)s"
 msgstr "Sekce %(section)s"
 
-#: html/software/debian.html:52 html/software/debian.html.py:86
+#: html/software/debian.html:54 html/software/debian.html.py:88
 msgid "Name"
 msgstr "Název"
 
-#: html/software/debian.html:54 html/software/debian.html.py:88
+#: html/software/debian.html:56 html/software/debian.html.py:90
 msgid "Version"
 msgstr "Verze"
 
-#: html/software/debian.html:77
+#: html/software/debian.html:79
 msgid "Source Packages Listing"
 msgstr "Seznam zdrojových balíčků"
 
-#: html/software/debian.html:89
+#: html/software/debian.html:91
 msgid "Other"
 msgstr "Další"
 
