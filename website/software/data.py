@@ -1,5 +1,6 @@
 from django.utils.translation import ugettext as _, ugettext_lazy
 from django.utils.safestring import mark_safe
+from debrepo import debrepo_context
 
 SCREENSHOTS = {
     'ukolovnik/ukolovnik-0.1.png': ugettext_lazy('Ukolovnik 0.1'),
@@ -64,6 +65,9 @@ PROGRAMS = [
         'flattr': '56976/phpMyAdmin',
         'screenshot': 'main-page.png',
         'shotlink': 'http://www.phpmyadmin.net/home_page/try.php',
+    },
+    {
+        'link': 'debian',
     },
     {
         'link': 'ukolovnik',
@@ -181,6 +185,11 @@ PAGES = {
         'description': ugettext_lazy('Utility for shutting down, rebooting, hibernating and suspending computer and logging of user.'),
         'screenshot': 'winexit.png',
     },
+    'debian': {
+        'title': 'Debian',
+        'description': ugettext_lazy('I am a Debian Developer and you can find here various packages for Debian.'),
+        'context': debrepo_context,
+    }
 }
 
 for program in PROGRAMS:

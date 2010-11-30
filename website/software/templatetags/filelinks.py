@@ -25,8 +25,10 @@ def filesizeformat(bytes):
     return _("%.1f GiB") % (bytes / (1024 * 1024 * 1024))
 
 class FileLinkNode(Node):
-    def __init__(self, name, text):
+    def __init__(self, name, text, server = 'http://dl.cihar.com/', fileprefix = None):
         self.name = Variable(name)
+        self.server = server
+        self.fileprefix = fileprefix
         if text is None:
             self.text = None
         else:
@@ -51,12 +53,17 @@ class FileLinkNode(Node):
                 text = os.path.split(name)[1]
         else:
             text = self.text.resolve(context)
+        if self.fileprefix is None:
+            filepath = os.path.getsize(os.path.join(settings.FILES_PATH, name))
+        else:
+            filepath = os.path.getsize(os.path.join(settings.FILES_PATH, self.fileprefix, name))
         try:
-            size = filesizeformat(os.path.getsize(os.path.join(settings.FILES_PATH, name)))
+            size = filesizeformat(filepath)
         except os.error:
             size = filesizeformat(0)
 
-        return mark_safe('<a href="http://dl.cihar.com/%(name)s">%(text)s (%(size)s)</a>' % {
+        return mark_safe('<a href="%(server)s%(name)s">%(text)s (%(size)s)</a>' % {
+            'server': self.server,
             'name': name,
             'text': text,
             'size': size,
@@ -81,4 +88,24 @@ def filelink(parser, token):
         text = None
 
     return FileLinkNode(name, text)
+
+@register.tag
+def debfilelink(parser, token):
+    """
+    Usage:
+
+    {% filelink name [text] %}
+    """
+
+    bits = token.split_contents()
+    if len(bits) != 3 and len(bits) != 2:
+        raise TemplateSyntaxError, 'filelink needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits)
+
+    name = bits[1]
+    if len(bits) == 3:
+        text = bits[2]
+    else:
+        text = None
+
+    return FileLinkNode(name, text, server = 'http://debian.cihar.com/', fileprefix = 'debian')
 

@@ -43,11 +43,16 @@ def page(request, software):
     else:
         screenshot = None
 
-    return render_to_response(template, RequestContext(request, {
+    context = {
         'title': title,
         'flattr': flattr,
         'screenshot': screenshot,
-    }))
+    }
+
+    if 'context' in page:
+        context.update(page['context'](request))
+
+    return render_to_response(template, RequestContext(request, context))
 
 def screenshots(request, software):
     imgroot = os.path.join(settings.MEDIA_ROOT, 'screenshots', software)

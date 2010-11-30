@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "Debian Packages" %}</h2>
+<p>
+{% blocktrans %}This repository contain various packages for <a href="http://www.debian.org/">Debian</a>, which are for some reason unsuitable for Debian itself. Usually this includes local modifications, packages with unclear licenses or daily snapshots. All binary packages are available for i386 and amd64.{% endblocktrans %}
+</p>
+
+{% blogposts "debian" _("Recent blog posts about Debian") %}
+
+
+<h2>{% trans "Packages Repository" %}</h2>
+
+<h3>{% trans "How to use?" %}</h3>
+
+<p>
+    {% trans "Just add following lines to your sources:" %}
+</p>
+
+<pre>
+deb http://debian.cihar.com/ unstable main contrib non-free
+deb-src http://debian.cihar.com/ unstable main contrib non-free
+</pre>
+
+<p>
+    {% trans "Alternatively, you can use ftp:" %}
+</p>
+
+<pre>
+deb ftp://dl.cihar.com/debian unstable main contrib non-free
+deb-src ftp://dl.cihar.com/debian unstable main contrib non-free
+</pre>
+
+<h3>{% trans "Security" %}</h3>
+
+<p>
+{% blocktrans %}All packages are signed by gpg key ID <code>E64A2AA53714DD6A</code> (fingerprint: <code>51D4 73F3 8F6D C708 53D4 2E5D E64A 2AA5 3714 DD6A</code>).  This key is used only for signing of packages, do not accept it for anything else.  You should be able to fetch it from keyserver (eg.  subkeys.pgp.net). This key is signed by my regullar key, which you might have in near your trust path :-).{% endblocktrans %}
+</p>
+
+<h3>{% trans "Binary Packages Listing" %}</h3>
+{% for section in pkglist %}
+
+
+<h4>{% blocktrans with section.name as section %}Section {{ section }}{% endblocktrans %}</h4>
+
+<table>
+<thead>
+<tr>
+    <th>{% trans "Name" %}</th>
+    <th>{% trans "Download" %}</th>
+    <th>{% trans "Version" %}</th>
+    <th>{% trans "Description" %}</th>
+</tr>
+</tr>
+{% for package in section.list %}
+<tr>
+    <td>{{ package.name }}</td>
+    <td>
+{% if package.path_all %}
+    {% debfilelink package.path_all %}
+{% else %}
+    {% debfilelink package.path_i386 %}<br />
+    {% debfilelink package.path_amd64 %}
+{% endif %}
+    </td>
+    <td>{{ package.version }}</td>
+    <td>{{ package.description }}</td>
+</tr>
+{% endfor %}
+</table>
+
+{% endfor %}
+
+<h3>{% trans "Source Packages Listing" %}</h3>
+{% for section in srclist %}
+
+
+<h4>{% blocktrans with section.name as section %}Section {{ section }}{% endblocktrans %}</h4>
+
+<table>
+<thead>
+<tr>
+    <th>{% trans "Name" %}</th>
+    <th>{% trans "Download" %}</th>
+    <th>{% trans "Version" %}</th>
+    <th>{% trans "Other" %}</th>
+</tr>
+</tr>
+{% for package in section.list %}
+<tr>
+    <td>{{ package.name }}</td>
+    <td>
+    {% debfilelink package.dsc %}
+    </td>
+    <td>{{ package.version }}</td>
+    <td>{% if package.vcs %}<a href="{{ package.vcs }}">VCS</a>{% endif %}</td>
+</tr>
+{% endfor %}
+</table>
+
+{% endfor %}
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+
