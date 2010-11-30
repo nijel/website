@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-30 15:07+0100\n"
+"POT-Creation-Date: 2010-11-30 15:08+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,15 +21,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr ""
 
-#: urls.py:13 ext/blog/html/core.html:87 html/core.html:87
+#: urls.py:13 html/core.html:87
 msgid "License"
 msgstr ""
 
-#: urls.py:14 ext/blog/html/core.html:89 html/core.html:89
+#: urls.py:14 html/core.html:89
 msgid "Search"
 msgstr ""
 
-#: urls.py:15 ext/blog/html/core.html:88 html/core.html:88 html/index.html:66
+#: urls.py:15 html/core.html:88 html/index.html:66
 msgid "Donate"
 msgstr ""
 
@@ -41,7 +41,7 @@ msgstr ""
 msgid "Contact"
 msgstr ""
 
-#: urls.py:24 ext/blog/html/core.html:28 html/core.html:28
+#: urls.py:24 html/core.html:28
 msgid "Publications"
 msgstr ""
 
@@ -75,275 +75,6 @@ msgstr ""
 
 #: urls.py:61
 msgid "Mobile phones in Linux - LinuxAlt 2006"
-msgstr ""
-
-#: ext/blog/fccv/models.py:20
-msgid ""
-"Any score from this blacklist will be multiplied by this value; the default "
-"of 1 means the score will be used as is."
-msgstr ""
-
-#: ext/blog/html/base.html:19
-msgid "Planets"
-msgstr ""
-
-#: ext/blog/html/base.html:22
-msgid "Planet Debian"
-msgstr ""
-
-#: ext/blog/html/base.html:23
-msgid "Planet phpMyAdmin"
-msgstr ""
-
-#: ext/blog/html/core.html:4 html/core.html:4 html/search.html:9
-msgid "en"
-msgstr ""
-
-#: ext/blog/html/core.html:25 html/core.html:25
-msgid "http://cihar.com/"
-msgstr ""
-
-#: ext/blog/html/core.html:25 html/core.html:25
-msgid "Home"
-msgstr ""
-
-#: ext/blog/html/core.html:26 html/core.html:26
-msgid "Blog"
-msgstr ""
-
-#: ext/blog/html/core.html:27 html/core.html:27
-msgid "http://cihar.com/software/"
-msgstr ""
-
-#: ext/blog/html/core.html:27 html/core.html:27 html/index.html:29
-#: software/views.py:13
-msgid "Software"
-msgstr ""
-
-#: ext/blog/html/core.html:28 html/core.html:28
-msgid "http://cihar.com/publications/"
-msgstr ""
-
-#: ext/blog/html/core.html:42 html/core.html:42
-msgid "Translations"
-msgstr ""
-
-#: ext/blog/html/core.html:56 html/core.html:56 html/donate_page.html:70
-msgid "Advertisement"
-msgstr ""
-
-#: ext/blog/html/core.html:62 html/core.html:62
-msgid "Follow me"
-msgstr ""
-
-#: ext/blog/html/core.html:65 html/core.html:65
-msgid "Blog RSS feed"
-msgstr ""
-
-#: ext/blog/html/core.html:66 html/core.html:66
-msgid "Blog Atom feed"
-msgstr ""
-
-#: ext/blog/html/core.html:67 html/core.html:67
-msgid "Blog comments feed"
-msgstr ""
-
-#: ext/blog/html/core.html:68 html/core.html:68
-msgid "Identi.ca"
-msgstr ""
-
-#: ext/blog/html/core.html:69 html/core.html:69
-msgid "Twitter"
-msgstr ""
-
-#: ext/blog/html/core.html:76 html/core.html:76
-msgid "Support me"
-msgstr ""
-
-#: ext/blog/html/core.html:88 html/core.html:88
-msgid "Support me by donating money"
-msgstr ""
-
-#: ext/blog/html/core.html:89 html/core.html:89
-msgid "Search this site"
-msgstr ""
-
-#: ext/blog/html/core.html:91 html/core.html:91
-msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
-msgstr ""
-
-#: ext/blog/html/license.html:6 html/license.html:6
-msgid "Content License"
-msgstr ""
-
-#: ext/blog/html/license.html:9 ext/blog/html/license.html.py:46
-#: html/license.html:9 html/license.html.py:46
-msgid "Copyright &copy; 2001 - 2010, Michal Čihař. All rights reserved."
-msgstr ""
-
-#: ext/blog/html/license.html:12 html/license.html:12
-msgid ""
-"Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
-"sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
-msgstr ""
-
-#: ext/blog/html/license.html:14 html/license.html:14
-msgid "You are free"
-msgstr ""
-
-#: ext/blog/html/license.html:17 html/license.html:17
-msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
-msgstr ""
-
-#: ext/blog/html/license.html:18 html/license.html:18
-msgid "<strong>to Remix</strong> — to adapt the work"
-msgstr ""
-
-#: ext/blog/html/license.html:21 html/license.html:21
-msgid "Under the following conditions:"
-msgstr ""
-
-#: ext/blog/html/license.html:24 html/license.html:24
-msgid ""
-"<strong>Attribution</strong> — You must attribute the work in the manner "
-"specified by the author or licensor (but not in any way that suggests that "
-"they endorse you or your use of the work)."
-msgstr ""
-
-#: ext/blog/html/license.html:25 html/license.html:25
-msgid ""
-"<strong>Share Alike</strong> — If you alter, transform, or build upon this "
-"work, you may distribute the resulting work only under the same or similar "
-"license to this one."
-msgstr ""
-
-#: ext/blog/html/license.html:28 html/license.html:28
-msgid "With the understanding that:"
-msgstr ""
-
-#: ext/blog/html/license.html:31 html/license.html:31
-msgid ""
-"<strong>Waiver</strong> — Any of the above conditions can be waived if you "
-"get permission from the copyright holder."
-msgstr ""
-
-#: ext/blog/html/license.html:32 html/license.html:32
-msgid ""
-"<strong>Public Domain</strong> — Where the work or any of its elements is in "
-"the public domain under applicable law, that status is in no way affected by "
-"the license."
-msgstr ""
-
-#: ext/blog/html/license.html:33 html/license.html:33
-msgid ""
-"<strong>Other Rights</strong> — In no way are any of the following rights "
-"affected by the license:"
-msgstr ""
-
-#: ext/blog/html/license.html:35 html/license.html:35
-msgid ""
-"Your fair dealing or <strong>fair use</strong> rights, or other applicable "
-"copyright exceptions and limitations;"
-msgstr ""
-
-#: ext/blog/html/license.html:36 html/license.html:36
-msgid "The author's <strong>moral</strong> rights;"
-msgstr ""
-
-#: ext/blog/html/license.html:37 html/license.html:37
-msgid ""
-"Rights other persons may have either in the work itself or in how the work "
-"is used, such as <strong>publicity</strong> or privacy rights."
-msgstr ""
-
-#: ext/blog/html/license.html:40 html/license.html:40
-msgid ""
-"<strong>Notice</strong> — For any reuse or distribution, you must make clear "
-"to others the license terms of this work. The best way to do this is with a "
-"link to this web page."
-msgstr ""
-
-#: ext/blog/html/license.html:43 html/license.html:43
-msgid "Engine License"
-msgstr ""
-
-#: ext/blog/html/license.html:50 html/license.html:50
-msgid ""
-"Redistribution and use in source and binary forms, with or without "
-"modification, are permitted provided that the following conditions are met:"
-msgstr ""
-
-#: ext/blog/html/license.html:55 html/license.html:55
-msgid ""
-"Redistributions of source code must retain the above copyright notice, this "
-"list of conditions and the following disclaimer."
-msgstr ""
-
-#: ext/blog/html/license.html:58 html/license.html:58
-msgid ""
-"Redistributions in binary form must reproduce the above copyright notice, "
-"this list of conditions and the following disclaimer in the documentation "
-"and/or other materials provided with the distribution."
-msgstr ""
-
-#: ext/blog/html/license.html:61 html/license.html:61
-msgid ""
-"Neither the name of the Michal Čihař nor the names of its contributors may "
-"be used to endorse or promote products derived from this software without "
-"specific prior written permission."
-msgstr ""
-
-#: ext/blog/html/license.html:66 html/license.html:66
-msgid ""
-"THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
-"\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "
-"IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE "
-"ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE "
-"LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR "
-"CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF "
-"SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS "
-"INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN "
-"CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) "
-"ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE "
-"POSSIBILITY OF SUCH DAMAGE."
-msgstr ""
-
-#: ext/blog/html/title.html:19 html/title.html:19
-msgid "Page Not Found"
-msgstr ""
-
-#: ext/blog/html/title.html:21 html/title.html:21
-msgid "Server Error"
-msgstr ""
-
-#: ext/blog/html/comments/form.html:26 ext/blog/html/comments/preview.html:39
-msgid "Post"
-msgstr ""
-
-#: ext/blog/html/comments/form.html:27 ext/blog/html/comments/preview.html:40
-msgid "Preview"
-msgstr ""
-
-#: ext/blog/html/comments/preview.html:10
-msgid "Please correct the error below"
-msgid_plural "Please correct the errors below"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ext/blog/html/comments/preview.html:12
-msgid "Preview your comment"
-msgstr ""
-
-#: ext/blog/html/comments/preview.html:15
-msgid "and"
-msgstr ""
-
-#: ext/blog/html/comments/preview.html:15
-msgid "Post your comment"
-msgstr ""
-
-#: ext/blog/html/comments/preview.html:15
-msgid "or make changes"
 msgstr ""
 
 #: html/base.html:21
@@ -380,6 +111,82 @@ msgstr ""
 msgid ""
 "\n"
 "Last possibility that (sometimes) works is snail mail:\n"
+msgstr ""
+
+#: html/core.html:4 html/search.html:9
+msgid "en"
+msgstr ""
+
+#: html/core.html:25
+msgid "http://cihar.com/"
+msgstr ""
+
+#: html/core.html:25
+msgid "Home"
+msgstr ""
+
+#: html/core.html:26
+msgid "Blog"
+msgstr ""
+
+#: html/core.html:27
+msgid "http://cihar.com/software/"
+msgstr ""
+
+#: html/core.html:27 html/index.html:29 software/views.py:13
+msgid "Software"
+msgstr ""
+
+#: html/core.html:28
+msgid "http://cihar.com/publications/"
+msgstr ""
+
+#: html/core.html:42
+msgid "Translations"
+msgstr ""
+
+#: html/core.html:56 html/donate_page.html:70
+msgid "Advertisement"
+msgstr ""
+
+#: html/core.html:62
+msgid "Follow me"
+msgstr ""
+
+#: html/core.html:65
+msgid "Blog RSS feed"
+msgstr ""
+
+#: html/core.html:66
+msgid "Blog Atom feed"
+msgstr ""
+
+#: html/core.html:67
+msgid "Blog comments feed"
+msgstr ""
+
+#: html/core.html:68
+msgid "Identi.ca"
+msgstr ""
+
+#: html/core.html:69
+msgid "Twitter"
+msgstr ""
+
+#: html/core.html:76
+msgid "Support me"
+msgstr ""
+
+#: html/core.html:88
+msgid "Support me by donating money"
+msgstr ""
+
+#: html/core.html:89
+msgid "Search this site"
+msgstr ""
+
+#: html/core.html:91
+msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr ""
 
 #: html/donate.html:2
@@ -572,8 +379,151 @@ msgid ""
 "hosting</a> providers did.\n"
 msgstr ""
 
+#: html/license.html:6
+msgid "Content License"
+msgstr ""
+
+#: html/license.html:9 html/license.html.py:46
+msgid "Copyright &copy; 2001 - 2010, Michal Čihař. All rights reserved."
+msgstr ""
+
+#: html/license.html:12
+msgid ""
+"Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
+"sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
+msgstr ""
+
+#: html/license.html:14
+msgid "You are free"
+msgstr ""
+
+#: html/license.html:17
+msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
+msgstr ""
+
+#: html/license.html:18
+msgid "<strong>to Remix</strong> — to adapt the work"
+msgstr ""
+
+#: html/license.html:21
+msgid "Under the following conditions:"
+msgstr ""
+
+#: html/license.html:24
+msgid ""
+"<strong>Attribution</strong> — You must attribute the work in the manner "
+"specified by the author or licensor (but not in any way that suggests that "
+"they endorse you or your use of the work)."
+msgstr ""
+
+#: html/license.html:25
+msgid ""
+"<strong>Share Alike</strong> — If you alter, transform, or build upon this "
+"work, you may distribute the resulting work only under the same or similar "
+"license to this one."
+msgstr ""
+
+#: html/license.html:28
+msgid "With the understanding that:"
+msgstr ""
+
+#: html/license.html:31
+msgid ""
+"<strong>Waiver</strong> — Any of the above conditions can be waived if you "
+"get permission from the copyright holder."
+msgstr ""
+
+#: html/license.html:32
+msgid ""
+"<strong>Public Domain</strong> — Where the work or any of its elements is in "
+"the public domain under applicable law, that status is in no way affected by "
+"the license."
+msgstr ""
+
+#: html/license.html:33
+msgid ""
+"<strong>Other Rights</strong> — In no way are any of the following rights "
+"affected by the license:"
+msgstr ""
+
+#: html/license.html:35
+msgid ""
+"Your fair dealing or <strong>fair use</strong> rights, or other applicable "
+"copyright exceptions and limitations;"
+msgstr ""
+
+#: html/license.html:36
+msgid "The author's <strong>moral</strong> rights;"
+msgstr ""
+
+#: html/license.html:37
+msgid ""
+"Rights other persons may have either in the work itself or in how the work "
+"is used, such as <strong>publicity</strong> or privacy rights."
+msgstr ""
+
+#: html/license.html:40
+msgid ""
+"<strong>Notice</strong> — For any reuse or distribution, you must make clear "
+"to others the license terms of this work. The best way to do this is with a "
+"link to this web page."
+msgstr ""
+
+#: html/license.html:43
+msgid "Engine License"
+msgstr ""
+
+#: html/license.html:50
+msgid ""
+"Redistribution and use in source and binary forms, with or without "
+"modification, are permitted provided that the following conditions are met:"
+msgstr ""
+
+#: html/license.html:55
+msgid ""
+"Redistributions of source code must retain the above copyright notice, this "
+"list of conditions and the following disclaimer."
+msgstr ""
+
+#: html/license.html:58
+msgid ""
+"Redistributions in binary form must reproduce the above copyright notice, "
+"this list of conditions and the following disclaimer in the documentation "
+"and/or other materials provided with the distribution."
+msgstr ""
+
+#: html/license.html:61
+msgid ""
+"Neither the name of the Michal Čihař nor the names of its contributors may "
+"be used to endorse or promote products derived from this software without "
+"specific prior written permission."
+msgstr ""
+
+#: html/license.html:66
+msgid ""
+"THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
+"\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "
+"IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE "
+"ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE "
+"LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR "
+"CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF "
+"SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS "
+"INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN "
+"CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) "
+"ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE "
+"POSSIBILITY OF SUCH DAMAGE."
+msgstr ""
+
 #: html/search.html:6
 msgid "Loading"
+msgstr ""
+
+#: html/title.html:19
+msgid "Page Not Found"
+msgstr ""
+
+#: html/title.html:21
+msgid "Server Error"
 msgstr ""
 
 #: html/publications/index.html:9
