@@ -53,6 +53,8 @@ class FileLinkNode(Node):
                 text = os.path.split(name)[1]
         else:
             text = self.text.resolve(context)
+            if text == 'FILENAME':
+                text = os.path.split(name)[1]
         if self.fileprefix is None:
             filepath = os.path.getsize(os.path.join(settings.FILES_PATH, name))
         else:
