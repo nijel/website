@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2010-11-30 15:08+0100\n"
-"PO-Revision-Date: 2010-11-13 18:24+0100\n"
+"PO-Revision-Date: 2010-11-30 15:13+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1507,7 +1507,6 @@ msgstr ""
 "com?subject=%(subject)s\">michal@cihar.com</a>.\n"
 
 #: html/software/debian.html:7
-#, fuzzy
 msgid "Debian Packages"
 msgstr "Balíčky pro Debian"
 
@@ -1518,32 +1517,34 @@ msgid ""
 "Usually this includes local modifications, packages with unclear licenses or "
 "daily snapshots. All binary packages are available for i386 and amd64."
 msgstr ""
+"Tento repozitář obsahuje různé balíčky pro <a href=\"http://ww.debian.org/"
+"\">Debian</a>, které jsou z nějakých důvodů nevhodné pro Debian samotný. "
+"Většinou se jedná o moje drobné úpravy, balíčky s nejasnými licencemi nebo "
+"denní snapshoty. Všechny binární balíčky jsou dostupné pro i386 a amd64."
 
 #: html/software/debian.html:12
-#, fuzzy
 msgid "Recent blog posts about Debian"
-msgstr "Poslední zápisky v blogu o Ence"
+msgstr "Poslední zápisky v blogu o Debianu"
 
 #: html/software/debian.html:15
 msgid "Packages Repository"
-msgstr ""
+msgstr "Repozitář s balíčky"
 
 #: html/software/debian.html:17
-#, fuzzy
 msgid "How to use?"
-msgstr "Jak přispět"
+msgstr "Jak ho použít?"
 
 #: html/software/debian.html:20
 msgid "Just add following lines to your sources:"
-msgstr ""
+msgstr "Stačí přidat následující řádky do zdrojů:"
 
 #: html/software/debian.html:29
 msgid "Alternatively, you can use ftp:"
-msgstr ""
+msgstr "Alternativně můžete použít ftp:"
 
 #: html/software/debian.html:37
 msgid "Security"
-msgstr ""
+msgstr "Bezpečnost"
 
 #: html/software/debian.html:40
 msgid ""
@@ -1554,15 +1555,21 @@ msgid ""
 "pgp.net). This key is signed by my regullar key, which you might have in "
 "near your trust path :-)."
 msgstr ""
+"Všech balíčky jsou podepsány gpg klíčem ID <code>E64A2AA53714DD6A</\"\n"
+"\"code> (fingerprint: <code>51D4 73F3 8F6D C708 53D4 2E5D E64A 2AA5 3714 "
+"DD6A</code>).  Tento klíč je používán jen pro podepisování balíčků, "
+"nepoužívejte ho na nic jiného. Klíč by měl být dostupný na keyserveru(např.  "
+"subkeys.pgp.net). Tento klíč je podepsaný mým klíčem, který snad máte v "
+"důvěryhodných klíčích :-)."
 
 #: html/software/debian.html:43
 msgid "Binary Packages Listing"
-msgstr ""
+msgstr "Seznam binárních balíčků"
 
 #: html/software/debian.html:47 html/software/debian.html.py:81
 #, python-format
 msgid "Section %(section)s"
-msgstr ""
+msgstr "Sekce %(section)s"
 
 #: html/software/debian.html:52 html/software/debian.html.py:86
 msgid "Name"
@@ -1574,10 +1581,9 @@ msgstr "Verze"
 
 #: html/software/debian.html:77
 msgid "Source Packages Listing"
-msgstr ""
+msgstr "Seznam zdrojových balíčků"
 
 #: html/software/debian.html:89
-#, fuzzy
 msgid "Other"
 msgstr "Další"
 
@@ -2687,7 +2693,7 @@ msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcate
 #: software/data.py:190
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
-msgstr ""
+msgstr "Jsem vývojář Debianu a zde můžete nalézt některé balíčky."
 
 #: software/views.py:86
 #, python-format
