@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-30 15:14+0100\n"
+"POT-Creation-Date: 2010-11-30 15:27+0100\n"
 "PO-Revision-Date: 2010-11-30 15:19+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -1318,12 +1318,6 @@ msgstr ""
 "Záverečným krokem je podepsat tento soubor, aby si uživatelé <a href="
 "\"http://www.enyo.de/fw/software/apt-secure/\">APT 0.6</a> a novějšího mohli "
 "ověřit původ balíčků:"
-
-#: html/publications/misc/debian-repository-howto.html:72
-msgid "The repository itself is <a href=\"http://debian.cihar.com\">here</a>."
-msgstr ""
-"Toť vše :-). Výsledek naleznete na <a href=\"http://debian.cihar.com"
-"\">debian.cihar.com</a>"
 
 #: html/software/alcasync.html:8 html/software/codeconv.html:7
 #: html/software/diva.html:7 html/software/enca.html:8
@@ -2777,6 +2771,12 @@ msgstr "Větev pro verze %s."
 #, python-format
 msgid "Maintenance branch for %s releases."
 msgstr "Větev pro údržbu verze %s."
+
+#~ msgid ""
+#~ "The repository itself is <a href=\"http://debian.cihar.com\">here</a>."
+#~ msgstr ""
+#~ "Toť vše :-). Výsledek naleznete na <a href=\"http://debian.cihar.com"
+#~ "\">debian.cihar.com</a>"
 
 #, fuzzy
 #~ msgid "and"
