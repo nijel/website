@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-11-30 15:28+0100\n"
+"POT-Creation-Date: 2010-12-01 10:36+0100\n"
 "PO-Revision-Date: 2010-11-30 15:28+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -2018,17 +2018,7 @@ msgstr ""
 "10 sekund\n"
 "a udev poté vytvoří zařízení.\n"
 
-#: html/software/polld.html:19
-msgid ""
-"\n"
-"Debian users might want to check <a href=\"/software/debian/\">APT "
-"repository</a>.\n"
-msgstr ""
-"\n"
-"Uživatelé Debianu naleznou balíčky v mém <a href=\"/software/debian/\">APT "
-"repozitáři</a>.\n"
-
-#: html/software/polld.html:25
+#: html/software/polld.html:20
 msgid ""
 "\n"
 "You can download current version 0.2:\n"
@@ -2771,6 +2761,15 @@ msgstr "Větev pro verze %s."
 #, python-format
 msgid "Maintenance branch for %s releases."
 msgstr "Větev pro údržbu verze %s."
+
+#~ msgid ""
+#~ "\n"
+#~ "Debian users might want to check <a href=\"/software/debian/\">APT "
+#~ "repository</a>.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Uživatelé Debianu naleznou balíčky v mém <a href=\"/software/debian/"
+#~ "\">APT repozitáři</a>.\n"
 
 #~ msgid ""
 #~ "The repository itself is <a href=\"http://debian.cihar.com\">here</a>."
