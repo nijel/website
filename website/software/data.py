@@ -26,6 +26,7 @@ SCREENSHOTS = {
     'wessie/plugins.png': ugettext_lazy('Plugin management'),
     'wessie/supermarket.png': ugettext_lazy('Supermarket theme'),
     'winexit/winexit.png': ugettext_lazy('Help window'),
+    'debian/swirl.png': ugettext_lazy('Debian swirl'),
 }
 
 PROGRAMS = [
@@ -189,6 +190,8 @@ PAGES = {
         'title': 'Debian',
         'description': ugettext_lazy('I am a Debian Developer and you can find here various packages for Debian.'),
         'context': debrepo_context,
+        'screenshot': 'swirl.png',
+        'shotlink': 'http://www.debian.org/',
     }
 }
 
