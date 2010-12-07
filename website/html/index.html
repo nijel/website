@@ -3,6 +3,14 @@
 {% load blogposts %}
 {% load swinfo %}
 
+{% block extrahead %}
+<link rel="openid.server" href="https://openid.cihar.com/" />
+<link rel="openid.delegate" href="https://openid.cihar.com/" />
+<link rel="openid2.provider" href="https://openid.cihar.com/" />
+<link rel="openid2.local_id" href="https://openid.cihar.com/" />
+<meta http-equiv="X-XRDS-Location" content="https://openid.cihar.com/index.php?q=xrds/nijel" />
+{% endblock %}
+
 {% block content %}
 
 <h2>{% trans "About me" %}</h2>
