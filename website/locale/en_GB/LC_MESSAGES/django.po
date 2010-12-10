@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-01 10:36+0100\n"
+"POT-Creation-Date: 2010-12-10 11:16+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: urls.py:15 html/core.html:88 html/index.html:66
+#: urls.py:15 html/core.html:88 html/index.html:74
 msgid "Donate"
 msgstr ""
 
@@ -133,7 +133,7 @@ msgstr ""
 msgid "http://cihar.com/software/"
 msgstr ""
 
-#: html/core.html:27 html/index.html:29 software/views.py:13
+#: html/core.html:27 html/index.html:37 software/views.py:13
 msgid "Software"
 msgstr ""
 
@@ -145,7 +145,7 @@ msgstr ""
 msgid "Translations"
 msgstr ""
 
-#: html/core.html:56 html/donate_page.html:70
+#: html/core.html:56 html/donate_page.html:76
 msgid "Advertisement"
 msgstr ""
 
@@ -234,10 +234,21 @@ msgid ""
 msgstr ""
 
 #: html/donate_page.html:33
-msgid "PayPal"
+msgid "Bitcoin"
 msgstr ""
 
 #: html/donate_page.html:36
+msgid ""
+"You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
+"peer network</a> and send me Bitcoins to "
+"<code>1EhF6UrtZcE4jYwUdYwZTcEAUmz5w9KTBj</code>."
+msgstr ""
+
+#: html/donate_page.html:39
+msgid "PayPal"
+msgstr ""
+
+#: html/donate_page.html:42
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
@@ -246,11 +257,11 @@ msgid ""
 "account for that, credit card is also accepted.\n"
 msgstr ""
 
-#: html/donate_page.html:53
+#: html/donate_page.html:59
 msgid "Wire transfer"
 msgstr ""
 
-#: html/donate_page.html:56
+#: html/donate_page.html:62
 msgid ""
 "\n"
 "If you want, you can use wire transfer as well to send me money. Use "
@@ -258,7 +269,7 @@ msgid ""
 "information to make the payment:\n"
 msgstr ""
 
-#: html/donate_page.html:64
+#: html/donate_page.html:70
 msgid ""
 "\n"
 "If you have an account in Czech Republic, you can use local (and cheaper) "
@@ -266,7 +277,7 @@ msgid ""
 "transfer to account 2300081892 / 2010.\n"
 msgstr ""
 
-#: html/donate_page.html:73
+#: html/donate_page.html:79
 msgid ""
 "\n"
 "This website currently participates in <a href=\"http://adbard.net\">The Ad "
@@ -281,11 +292,11 @@ msgid ""
 "support various free software websites including this one.\n"
 msgstr ""
 
-#: html/donate_page.html:83
+#: html/donate_page.html:89
 msgid "Other possibilities"
 msgstr ""
 
-#: html/donate_page.html:86
+#: html/donate_page.html:92
 msgid ""
 "\n"
 "As most of my development is related to Gammu project, I will welcome any\n"
@@ -305,11 +316,11 @@ msgid ""
 "improvement of my software!\n"
 msgstr ""
 
-#: html/index.html:8
+#: html/index.html:16
 msgid "About me"
 msgstr ""
 
-#: html/index.html:11
+#: html/index.html:19
 msgid ""
 "\n"
 "Welcome, my name Michal Čihař and I live in \n"
@@ -326,36 +337,36 @@ msgid ""
 "my <a href=\"http://blog.cihar.com/\">weblog</a>.\n"
 msgstr ""
 
-#: html/index.html:27
+#: html/index.html:35
 msgid "Recent blog posts"
 msgstr ""
 
-#: html/index.html:32
+#: html/index.html:40
 msgid ""
 "\n"
 "I've created various software during past years, some of these are still\n"
 "alive, while others are not really developed or used anymore:\n"
 msgstr ""
 
-#: html/index.html:38
+#: html/index.html:46
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr ""
 
-#: html/index.html:48
+#: html/index.html:56
 msgid "See more&hellip;"
 msgstr ""
 
-#: html/index.html:50
+#: html/index.html:58
 msgid ""
 "\n"
 "Check out other <a href=\"/software/\">my software</a>!\n"
 msgstr ""
 
-#: html/index.html:55
+#: html/index.html:63
 msgid "Other Contents"
 msgstr ""
 
-#: html/index.html:58
+#: html/index.html:66
 msgid ""
 "\n"
 "Besides above mentioned software, you can find here some \n"
@@ -363,14 +374,14 @@ msgid ""
 "for my <a href=\"/talks/\">presentations</a>.\n"
 msgstr ""
 
-#: html/index.html:69
+#: html/index.html:77
 msgid ""
 "\n"
 "Did I help you? Want to appreciate my work on free software? <a\n"
 "href=\"/donate\">Donate to me</a>.\n"
 msgstr ""
 
-#: html/index.html:73
+#: html/index.html:81
 msgid ""
 "\n"
 "Just like Web Hosting Search, the guide to <a\n"
@@ -1371,7 +1382,7 @@ msgid ""
 "a>.\n"
 msgstr ""
 
-#: html/software/enca.html:10 software/data.py:140
+#: html/software/enca.html:10 software/data.py:141
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1653,7 +1664,7 @@ msgid ""
 "You can download current version 0.9:\n"
 msgstr ""
 
-#: html/software/phpmyadmin.html:11 software/data.py:58
+#: html/software/phpmyadmin.html:11 software/data.py:59
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -1960,7 +1971,7 @@ msgid ""
 "however it was used on some sites.\n"
 msgstr ""
 
-#: html/software/winexit.html:9 software/data.py:185
+#: html/software/winexit.html:9 software/data.py:186
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2165,14 +2176,18 @@ msgstr ""
 msgid "Help window"
 msgstr ""
 
-#: software/data.py:36
+#: software/data.py:29
+msgid "Debian swirl"
+msgstr ""
+
+#: software/data.py:37
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
 "use to control your phone. It is written in C and built on top of libGammu."
 msgstr ""
 
-#: software/data.py:49
+#: software/data.py:50
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2181,23 +2196,23 @@ msgid ""
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others)."
 msgstr ""
 
-#: software/data.py:63
+#: software/data.py:64
 msgid "Daily snapshots"
 msgstr ""
 
-#: software/data.py:118
+#: software/data.py:119
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: software/data.py:123
+#: software/data.py:124
 msgid "Simple polling daemon."
 msgstr ""
 
-#: software/data.py:126
+#: software/data.py:127
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: software/data.py:128
+#: software/data.py:129
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2205,60 +2220,60 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: software/data.py:132
+#: software/data.py:133
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: software/data.py:134
+#: software/data.py:135
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: software/data.py:145
+#: software/data.py:146
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: software/data.py:150
+#: software/data.py:151
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: software/data.py:154
+#: software/data.py:155
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: software/data.py:159
+#: software/data.py:160
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: software/data.py:163
+#: software/data.py:164
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: software/data.py:168
+#: software/data.py:169
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: software/data.py:171
+#: software/data.py:172
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: software/data.py:172
+#: software/data.py:173
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: software/data.py:176
+#: software/data.py:177
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: software/data.py:181
+#: software/data.py:182
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: software/data.py:190
+#: software/data.py:191
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr ""
