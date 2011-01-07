@@ -1,5 +1,6 @@
 
 {% load comments i18n %}
+<p>{% trans "You need cookies enabled to post comment on this blog." %}</p>
 <form action="{% comment_form_target %}" method="post">{% csrf_token %}
   {% if object %}<div style='display:none'><input type="hidden" name="next" value="{{ object.get_absolute_url }}" /></div>{% endif %}
   <table>
