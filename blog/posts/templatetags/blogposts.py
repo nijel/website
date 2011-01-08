@@ -2,6 +2,7 @@ from django.template import Library, Node, Variable, TemplateSyntaxError
 from posts.models import BlogEntry
 from tagging.models import Tag, TaggedItem
 from django.template.loader import render_to_string
+import datetime
 
 register = Library()
 
@@ -28,9 +29,9 @@ class BlogPostsNode(Node):
             except Tag.DoesNotExist:
                 tag = None
         if tag is None:
-            posts = BlogEntry.objects.all().order_by('-date')[:self.count]
+            posts = BlogEntry.objects.all().filter(date__lte = datetime.datetime.now()).order_by('-date')[:self.count]
         else:
-            posts = TaggedItem.objects.get_by_model(BlogEntry, tag).order_by('-date')[:self.count]
+            posts = TaggedItem.objects.get_by_model(BlogEntry, tag).filter(date__lte = datetime.datetime.now()).order_by('-date')[:self.count]
 
         return render_to_string('blog_embed.html', {
             'posts': posts,
