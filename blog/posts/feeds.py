@@ -74,4 +74,4 @@ class CategoryFeedAtom(CategoryFeedRSS2):
 
 class CommentFeed(LatestCommentFeed):
     def item_link(self, obj):
-        return 'http://blog.cihar.com/%s#c%d' % (obj.content_object.get_absolute_url(), obj.id)
+        return 'http://blog.cihar.com%s#c%d' % (obj.content_object.get_absolute_url(), obj.id)
