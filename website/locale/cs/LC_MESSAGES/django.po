@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # FULL NAME <EMAIL@ADDRESS>, 2010.
-# Michal Čihař <michal@cihar.com>, 2010.
+# Michal Čihař <michal@cihar.com>, 2010, 2011.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-01-17 13:16+0100\n"
-"PO-Revision-Date: 2010-12-10 11:17+0100\n"
+"PO-Revision-Date: 2011-01-17 13:19+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -264,7 +264,6 @@ msgid "Bitcoin"
 msgstr "Bitcoin"
 
 #: html/donate_page.html:36
-#, fuzzy
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
 "peer network</a> and send me Bitcoins to "
@@ -272,14 +271,13 @@ msgid ""
 msgstr ""
 "Můžete také použít <a href=\"http://www.bitcoin.org/cs\">peer-to-peer síť "
 "Bitcoin</a> a poslat mi Bitcoiny na "
-"<code>1EhF6UrtZcE4jYwUdYwZTcEAUmz5w9KTBj</code>."
+"<code>12H6G5aAT15G87bguhjb176P3AX35rtxPU</code>."
 
 #: html/donate_page.html:44
 msgid "PayPal"
 msgstr "PayPal"
 
 #: html/donate_page.html:47
-#, fuzzy
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
@@ -291,8 +289,8 @@ msgstr ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> "
 "konečně umožňuje přijímat platby do České republiky. Můžete mi poslat peníze "
-"na michal@cihar.com nebo použít tlačítko níže. Nepotřebujete na to účet u "
-"PayPalu, stačí kreditní karta.\n"
+"na <code>michal@cihar.com</code> nebo použít tlačítko níže. Nepotřebujete na "
+"to účet u PayPalu, stačí kreditní karta.\n"
 
 #: html/donate_page.html:64
 msgid "Wire transfer"
