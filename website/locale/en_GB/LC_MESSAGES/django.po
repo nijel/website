@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-10 11:16+0100\n"
+"POT-Creation-Date: 2011-01-17 13:16+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -145,7 +145,7 @@ msgstr ""
 msgid "Translations"
 msgstr ""
 
-#: html/core.html:56 html/donate_page.html:76
+#: html/core.html:56 html/donate_page.html:81
 msgid "Advertisement"
 msgstr ""
 
@@ -241,27 +241,28 @@ msgstr ""
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
 "peer network</a> and send me Bitcoins to "
-"<code>1EhF6UrtZcE4jYwUdYwZTcEAUmz5w9KTBj</code>."
+"<code>12H6G5aAT15G87bguhjb176P3AX35rtxPU</code>."
 msgstr ""
 
-#: html/donate_page.html:39
+#: html/donate_page.html:44
 msgid "PayPal"
 msgstr ""
 
-#: html/donate_page.html:42
+#: html/donate_page.html:47
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
 "finally allows me to accept payments. You can send me money to\n"
-"michal@cihar.com or use button bellow to donate me. You don't need PayPal\n"
+"<code>michal@cihar.com</code> or use button bellow to donate me. You don't "
+"need PayPal\n"
 "account for that, credit card is also accepted.\n"
 msgstr ""
 
-#: html/donate_page.html:59
+#: html/donate_page.html:64
 msgid "Wire transfer"
 msgstr ""
 
-#: html/donate_page.html:62
+#: html/donate_page.html:67
 msgid ""
 "\n"
 "If you want, you can use wire transfer as well to send me money. Use "
@@ -269,7 +270,7 @@ msgid ""
 "information to make the payment:\n"
 msgstr ""
 
-#: html/donate_page.html:70
+#: html/donate_page.html:75
 msgid ""
 "\n"
 "If you have an account in Czech Republic, you can use local (and cheaper) "
@@ -277,7 +278,7 @@ msgid ""
 "transfer to account 2300081892 / 2010.\n"
 msgstr ""
 
-#: html/donate_page.html:79
+#: html/donate_page.html:84
 msgid ""
 "\n"
 "This website currently participates in <a href=\"http://adbard.net\">The Ad "
@@ -292,11 +293,11 @@ msgid ""
 "support various free software websites including this one.\n"
 msgstr ""
 
-#: html/donate_page.html:89
+#: html/donate_page.html:94
 msgid "Other possibilities"
 msgstr ""
 
-#: html/donate_page.html:92
+#: html/donate_page.html:97
 msgid ""
 "\n"
 "As most of my development is related to Gammu project, I will welcome any\n"
@@ -581,10 +582,6 @@ msgid "My weblog"
 msgstr ""
 
 #: html/publications/index.html:84
-msgid "Czech weblog (no longer updated)"
-msgstr ""
-
-#: html/publications/index.html:85
 msgid "Czech phpMyAdmin website"
 msgstr ""
 

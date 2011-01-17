@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2010-12-10 11:16+0100\n"
+"POT-Creation-Date: 2011-01-17 13:16+0100\n"
 "PO-Revision-Date: 2010-12-10 11:17+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -155,7 +155,7 @@ msgstr "/publications/"
 msgid "Translations"
 msgstr "Překlad"
 
-#: html/core.html:56 html/donate_page.html:76
+#: html/core.html:56 html/donate_page.html:81
 msgid "Advertisement"
 msgstr "Reklama"
 
@@ -264,25 +264,28 @@ msgid "Bitcoin"
 msgstr "Bitcoin"
 
 #: html/donate_page.html:36
+#, fuzzy
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
 "peer network</a> and send me Bitcoins to "
-"<code>1EhF6UrtZcE4jYwUdYwZTcEAUmz5w9KTBj</code>."
+"<code>12H6G5aAT15G87bguhjb176P3AX35rtxPU</code>."
 msgstr ""
 "Můžete také použít <a href=\"http://www.bitcoin.org/cs\">peer-to-peer síť "
 "Bitcoin</a> a poslat mi Bitcoiny na "
 "<code>1EhF6UrtZcE4jYwUdYwZTcEAUmz5w9KTBj</code>."
 
-#: html/donate_page.html:39
+#: html/donate_page.html:44
 msgid "PayPal"
 msgstr "PayPal"
 
-#: html/donate_page.html:42
+#: html/donate_page.html:47
+#, fuzzy
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
 "finally allows me to accept payments. You can send me money to\n"
-"michal@cihar.com or use button bellow to donate me. You don't need PayPal\n"
+"<code>michal@cihar.com</code> or use button bellow to donate me. You don't "
+"need PayPal\n"
 "account for that, credit card is also accepted.\n"
 msgstr ""
 "\n"
@@ -291,11 +294,11 @@ msgstr ""
 "na michal@cihar.com nebo použít tlačítko níže. Nepotřebujete na to účet u "
 "PayPalu, stačí kreditní karta.\n"
 
-#: html/donate_page.html:59
+#: html/donate_page.html:64
 msgid "Wire transfer"
 msgstr "Převod peněz"
 
-#: html/donate_page.html:62
+#: html/donate_page.html:67
 msgid ""
 "\n"
 "If you want, you can use wire transfer as well to send me money. Use "
@@ -306,7 +309,7 @@ msgstr ""
 "Pokud chcete, můžete také použít přímý převod peněz. Pro platbu\n"
 "budete potřebovat následující informace:\n"
 
-#: html/donate_page.html:70
+#: html/donate_page.html:75
 msgid ""
 "\n"
 "If you have an account in Czech Republic, you can use local (and cheaper) "
@@ -317,7 +320,7 @@ msgstr ""
 "Pokud máte účet v České republice, můžete také použít\n"
 "převod na účet 2300081892 / 2010.\n"
 
-#: html/donate_page.html:79
+#: html/donate_page.html:84
 msgid ""
 "\n"
 "This website currently participates in <a href=\"http://adbard.net\">The Ad "
@@ -337,11 +340,11 @@ msgstr ""
 "programy.\n"
 "Koupí reklamy v této síti podpoříte různé svobodné programy včetně tohoto.\n"
 
-#: html/donate_page.html:89
+#: html/donate_page.html:94
 msgid "Other possibilities"
 msgstr "Další možnosti"
 
-#: html/donate_page.html:92
+#: html/donate_page.html:97
 msgid ""
 "\n"
 "As most of my development is related to Gammu project, I will welcome any\n"
@@ -720,10 +723,6 @@ msgid "My weblog"
 msgstr "Můj blog"
 
 #: html/publications/index.html:84
-msgid "Czech weblog (no longer updated)"
-msgstr "Český blog (už nepoužívaný)"
-
-#: html/publications/index.html:85
 msgid "Czech phpMyAdmin website"
 msgstr "České stránky phpMyAdminovi"
 
@@ -2779,6 +2778,9 @@ msgstr "Větev pro verze %s."
 #, python-format
 msgid "Maintenance branch for %s releases."
 msgstr "Větev pro údržbu verze %s."
+
+#~ msgid "Czech weblog (no longer updated)"
+#~ msgstr "Český blog (už nepoužívaný)"
 
 #~ msgid ""
 #~ "\n"
