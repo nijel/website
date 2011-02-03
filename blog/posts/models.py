@@ -23,3 +23,8 @@ class BlogEntry(models.Model):
 
     def __unicode__(self):
         return '<BlogEntry:%s>' % self.title
+
+    @property
+    def comments_expired(self):
+        delta = datetime.datetime.now() - self.date
+        return delta.days > 60

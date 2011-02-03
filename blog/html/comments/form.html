@@ -1,5 +1,8 @@
 
 {% load comments i18n %}
+{% if object.comments_expired %}
+<p>{% trans "You can not add new comments to old blog posts." %}</p>
+{% else %}
 <p>{% trans "You need cookies enabled to post comment on this blog." %}</p>
 <form action="{% comment_form_target %}" method="post">{% csrf_token %}
   {% if object %}<div style='display:none'><input type="hidden" name="next" value="{{ object.get_absolute_url }}" /></div>{% endif %}
@@ -30,3 +33,4 @@
   </tr>
   </table>
 </form>
+{% endif %}
