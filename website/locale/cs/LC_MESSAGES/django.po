@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-01-17 13:16+0100\n"
-"PO-Revision-Date: 2011-01-17 13:19+0100\n"
+"POT-Creation-Date: 2011-06-22 08:51+0200\n"
+"PO-Revision-Date: 2011-06-22 08:52+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -23,15 +23,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr "cihar.com"
 
-#: urls.py:13 html/core.html:87
+#: urls.py:13 html/core.html:89
 msgid "License"
 msgstr "Licence"
 
-#: urls.py:14 html/core.html:89
+#: urls.py:14 html/core.html:91
 msgid "Search"
 msgstr "Vyhledávání"
 
-#: urls.py:15 html/core.html:88 html/index.html:74
+#: urls.py:15 html/core.html:90 html/index.html:74
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -155,7 +155,7 @@ msgstr "/publications/"
 msgid "Translations"
 msgstr "Překlad"
 
-#: html/core.html:56 html/donate_page.html:81
+#: html/core.html:56 html/donate_page.html:76
 msgid "Advertisement"
 msgstr "Reklama"
 
@@ -187,15 +187,15 @@ msgstr "Twitter"
 msgid "Support me"
 msgstr "Podpořte mě"
 
-#: html/core.html:88
+#: html/core.html:90
 msgid "Support me by donating money"
 msgstr "Support me by donating money"
 
-#: html/core.html:89
+#: html/core.html:91
 msgid "Search this site"
 msgstr "Hledat na těchto stránkách"
 
-#: html/core.html:91
+#: html/core.html:93
 msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
@@ -273,11 +273,11 @@ msgstr ""
 "Bitcoin</a> a poslat mi Bitcoiny na "
 "<code>12H6G5aAT15G87bguhjb176P3AX35rtxPU</code>."
 
-#: html/donate_page.html:44
+#: html/donate_page.html:39
 msgid "PayPal"
 msgstr "PayPal"
 
-#: html/donate_page.html:47
+#: html/donate_page.html:42
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
@@ -292,11 +292,11 @@ msgstr ""
 "na <code>michal@cihar.com</code> nebo použít tlačítko níže. Nepotřebujete na "
 "to účet u PayPalu, stačí kreditní karta.\n"
 
-#: html/donate_page.html:64
+#: html/donate_page.html:59
 msgid "Wire transfer"
 msgstr "Převod peněz"
 
-#: html/donate_page.html:67
+#: html/donate_page.html:62
 msgid ""
 "\n"
 "If you want, you can use wire transfer as well to send me money. Use "
@@ -307,7 +307,7 @@ msgstr ""
 "Pokud chcete, můžete také použít přímý převod peněz. Pro platbu\n"
 "budete potřebovat následující informace:\n"
 
-#: html/donate_page.html:75
+#: html/donate_page.html:70
 msgid ""
 "\n"
 "If you have an account in Czech Republic, you can use local (and cheaper) "
@@ -318,7 +318,7 @@ msgstr ""
 "Pokud máte účet v České republice, můžete také použít\n"
 "převod na účet 2300081892 / 2010.\n"
 
-#: html/donate_page.html:84
+#: html/donate_page.html:79
 msgid ""
 "\n"
 "This website currently participates in <a href=\"http://adbard.net\">The Ad "
@@ -338,11 +338,11 @@ msgstr ""
 "programy.\n"
 "Koupí reklamy v této síti podpoříte různé svobodné programy včetně tohoto.\n"
 
-#: html/donate_page.html:94
+#: html/donate_page.html:89
 msgid "Other possibilities"
 msgstr "Další možnosti"
 
-#: html/donate_page.html:97
+#: html/donate_page.html:92
 msgid ""
 "\n"
 "As most of my development is related to Gammu project, I will welcome any\n"
@@ -460,19 +460,6 @@ msgstr ""
 "\n"
 "Pomohl jsem vám? Chcete ocenit mojí práci na free software? <a href=\"/"
 "donate/\">Přispějte mi</a>.\n"
-
-#: html/index.html:81
-msgid ""
-"\n"
-"Just like Web Hosting Search, the guide to <a\n"
-"href=\"http://www.webhostingsearch.com/cheap-web-hosting.php\">affordable "
-"web\n"
-"hosting</a> providers did.\n"
-msgstr ""
-"\n"
-"Podobně jako to udělali Web Hosting Search, průvodci po <a\n"
-"href=\"http://www.webhostingsearch.com/cheap-web-hosting.php\">dostupném\n"
-"hostingu</a>.\n"
 
 #: html/license.html:6
 msgid "Content License"
@@ -2222,7 +2209,22 @@ msgstr ""
 "code> sekci na libovolném mirroru Debianu a nebo každodenní verze v mém <a "
 "href=\"/software/debian/\">APT repozitáři</a>.\n"
 
-#: html/software/slovnik.html:92
+#: html/software/slovnik.html:93
+#, python-format
+msgid ""
+"\n"
+"RPM based distributions can find packages in \n"
+"<a href=\"https://build.opensuse.org/project/show?project=home%%3ANijel"
+"%%3Astardict\">\n"
+"openSUSE Build Service</a>.\n"
+msgstr ""
+"\n"
+"RPM balíčky naleznete v \n"
+"<a href=\"https://build.opensuse.org/project/show?project=home%%3ANijel"
+"%%3Astardict\">\n"
+"openSUSE Build Service</a>.\n"
+
+#: html/software/slovnik.html:101
 msgid ""
 "\n"
 "If you want to create package for your favorite distribution, you might be\n"
@@ -2776,6 +2778,18 @@ msgstr "Větev pro verze %s."
 #, python-format
 msgid "Maintenance branch for %s releases."
 msgstr "Větev pro údržbu verze %s."
+
+#~ msgid ""
+#~ "\n"
+#~ "Just like Web Hosting Search, the guide to <a\n"
+#~ "href=\"http://www.webhostingsearch.com/cheap-web-hosting.php\">affordable "
+#~ "web\n"
+#~ "hosting</a> providers did.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Podobně jako to udělali Web Hosting Search, průvodci po <a\n"
+#~ "href=\"http://www.webhostingsearch.com/cheap-web-hosting.php\">dostupném\n"
+#~ "hostingu</a>.\n"
 
 #~ msgid "Czech weblog (no longer updated)"
 #~ msgstr "Český blog (už nepoužívaný)"
