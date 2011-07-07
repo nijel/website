@@ -66,3 +66,8 @@ div.blogdate{font-size:smaller;}
 pre{border:1px solid black;margin:1em;background:#ccc;width: auto;padding:0.5em;}
 blockquote{border-left:0.5em solid #ccc; padding-left:0.5em;background:#eee;}
 .sponsors{font-size:smaller;}
+p.notice,p.success,p.warning,p.error{margin: 0.3em 0 0 0;border: 2px solid;width: 90%;padding: 0.3em;}
+p.success{color: #000000;background-color: #f0fff0;border-color: #00FF00;}
+p.notice{color: #000000;background-color: #FFFFDD;border-color: #FFD700;}
+p.warning{color: #CC0000;background-color: #FFFFCC;border-color: #CC0000;}
+p.error{background-color: #FFFFCC;color: #ff0000;border-color: #ff0000;}
