@@ -71,10 +71,10 @@ PROGRAMS = [
         'link': 'debian',
     },
     {
-        'link': 'ukolovnik',
+        'link': 'slovnik',
     },
     {
-        'link': 'slovnik',
+        'link': 'ukolovnik',
     },
     {
         'link': 'enca',
