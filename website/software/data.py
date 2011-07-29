@@ -74,6 +74,12 @@ PROGRAMS = [
         'link': 'slovnik',
     },
     {
+        'id': 'dofcalc',
+        'name': 'DOF Calc',
+        'url': 'https://gitorious.org/dofcalc',
+        'description': mark_safe(ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers.')),
+    },
+    {
         'link': 'ukolovnik',
     },
     {
