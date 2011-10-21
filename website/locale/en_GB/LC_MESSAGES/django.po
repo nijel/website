@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-06-22 08:51+0200\n"
+"POT-Creation-Date: 2011-10-21 11:21+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,15 +21,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr ""
 
-#: urls.py:13 html/core.html:89
+#: urls.py:13 html/core.html:84
 msgid "License"
 msgstr ""
 
-#: urls.py:14 html/core.html:91
+#: urls.py:14 html/core.html:86
 msgid "Search"
 msgstr ""
 
-#: urls.py:15 html/core.html:90 html/index.html:74
+#: urls.py:15 html/core.html:85 html/index.html:74
 msgid "Donate"
 msgstr ""
 
@@ -141,51 +141,55 @@ msgstr ""
 msgid "http://cihar.com/publications/"
 msgstr ""
 
-#: html/core.html:42
+#: html/core.html:29
+msgid "http://photos.cihar.com/gallery/"
+msgstr ""
+
+#: html/core.html:29
+msgid "Photography"
+msgstr ""
+
+#: html/core.html:43
 msgid "Translations"
 msgstr ""
 
-#: html/core.html:56 html/donate_page.html:76
-msgid "Advertisement"
-msgstr ""
-
-#: html/core.html:62
+#: html/core.html:57
 msgid "Follow me"
 msgstr ""
 
-#: html/core.html:65
+#: html/core.html:60
 msgid "Blog RSS feed"
 msgstr ""
 
-#: html/core.html:66
+#: html/core.html:61
 msgid "Blog Atom feed"
 msgstr ""
 
-#: html/core.html:67
+#: html/core.html:62
 msgid "Blog comments feed"
 msgstr ""
 
-#: html/core.html:68
+#: html/core.html:63
 msgid "Identi.ca"
 msgstr ""
 
-#: html/core.html:69
+#: html/core.html:64
 msgid "Twitter"
 msgstr ""
 
-#: html/core.html:76
+#: html/core.html:71
 msgid "Support me"
 msgstr ""
 
-#: html/core.html:90
+#: html/core.html:85
 msgid "Support me by donating money"
 msgstr ""
 
-#: html/core.html:91
+#: html/core.html:86
 msgid "Search this site"
 msgstr ""
 
-#: html/core.html:93
+#: html/core.html:88
 msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr ""
 
@@ -241,7 +245,7 @@ msgstr ""
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
 "peer network</a> and send me Bitcoins to "
-"<code>12H6G5aAT15G87bguhjb176P3AX35rtxPU</code>."
+"<code>14e4wDDEUuzycjqnnZhzQJMKZLq9aa8Y9h</code>."
 msgstr ""
 
 #: html/donate_page.html:39
@@ -276,6 +280,10 @@ msgid ""
 "If you have an account in Czech Republic, you can use local (and cheaper) "
 "wire\n"
 "transfer to account 2300081892 / 2010.\n"
+msgstr ""
+
+#: html/donate_page.html:76
+msgid "Advertisement"
 msgstr ""
 
 #: html/donate_page.html:79
@@ -387,7 +395,7 @@ msgid "Content License"
 msgstr ""
 
 #: html/license.html:9 html/license.html.py:46
-msgid "Copyright &copy; 2001 - 2010, Michal Čihař. All rights reserved."
+msgid "Copyright &copy; 2001 - 2011, Michal Čihař. All rights reserved."
 msgstr ""
 
 #: html/license.html:12
@@ -1162,7 +1170,7 @@ msgstr ""
 #: html/software/diva.html:17 html/software/enca.html:21
 #: html/software/filebrowser.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
-#: html/software/photo-uploader.html:59 html/software/polld.html:17
+#: html/software/photo-uploader.html:64 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
 #: html/software/winexit.html:37
 msgid "Download"
@@ -1370,7 +1378,7 @@ msgid ""
 "a>.\n"
 msgstr ""
 
-#: html/software/enca.html:10 software/data.py:141
+#: html/software/enca.html:10 software/data.py:147
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1602,34 +1610,41 @@ msgstr ""
 #: html/software/photo-uploader.html:11
 msgid ""
 "\n"
-"Simple Python script to upload photos to minilab.\n"
+"This tool is no longer developed nor maintained. Should you be interested in "
+"maintaining it, please <a href=\"/contact/\">contact me</a>.\n"
 msgstr ""
 
 #: html/software/photo-uploader.html:16
 msgid ""
 "\n"
+"Simple Python script to upload photos to minilab.\n"
+msgstr ""
+
+#: html/software/photo-uploader.html:21
+msgid ""
+"\n"
 "Currently supported digilabs or other sites:\n"
 msgstr ""
 
-#: html/software/photo-uploader.html:34
+#: html/software/photo-uploader.html:39
 msgid "Recent blog posts about Photo uploader"
 msgstr ""
 
-#: html/software/photo-uploader.html:36 html/software/ukolovnik.html:37
+#: html/software/photo-uploader.html:41 html/software/ukolovnik.html:37
 msgid "Requirements"
 msgstr ""
 
-#: html/software/photo-uploader.html:38
+#: html/software/photo-uploader.html:43
 msgid ""
 "\n"
 "For running this tool, you need Python with PycURL installed.\n"
 msgstr ""
 
-#: html/software/photo-uploader.html:43
+#: html/software/photo-uploader.html:48
 msgid "Usage"
 msgstr ""
 
-#: html/software/photo-uploader.html:45
+#: html/software/photo-uploader.html:50
 msgid ""
 "\n"
 "For basic uploading, just run <code>photo-upload -s service *.jpg</code>, "
@@ -1638,7 +1653,7 @@ msgid ""
 "\">manual</a>.\n"
 msgstr ""
 
-#: html/software/photo-uploader.html:52
+#: html/software/photo-uploader.html:57
 msgid ""
 "\n"
 "This tool does not currently attempt to make any complicated thinks like\n"
@@ -1646,7 +1661,7 @@ msgid ""
 "allows you to open web browser to finish and customise your order.\n"
 msgstr ""
 
-#: html/software/photo-uploader.html:62
+#: html/software/photo-uploader.html:67
 msgid ""
 "\n"
 "You can download current version 0.9:\n"
@@ -1969,7 +1984,7 @@ msgid ""
 "however it was used on some sites.\n"
 msgstr ""
 
-#: html/software/winexit.html:9 software/data.py:186
+#: html/software/winexit.html:9 software/data.py:192
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2198,19 +2213,23 @@ msgstr ""
 msgid "Daily snapshots"
 msgstr ""
 
-#: software/data.py:119
+#: software/data.py:80
+msgid "Simple tool in Qt Quick to calculate depth of field for photographers."
+msgstr ""
+
+#: software/data.py:125
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: software/data.py:124
+#: software/data.py:130
 msgid "Simple polling daemon."
 msgstr ""
 
-#: software/data.py:127
+#: software/data.py:133
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: software/data.py:129
+#: software/data.py:135
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2218,60 +2237,60 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: software/data.py:133
+#: software/data.py:139
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: software/data.py:135
+#: software/data.py:141
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: software/data.py:146
+#: software/data.py:152
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: software/data.py:151
+#: software/data.py:157
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: software/data.py:155
+#: software/data.py:161
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: software/data.py:160
+#: software/data.py:166
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: software/data.py:164
+#: software/data.py:170
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: software/data.py:169
+#: software/data.py:175
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: software/data.py:172
+#: software/data.py:178
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: software/data.py:173
+#: software/data.py:179
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: software/data.py:177
+#: software/data.py:183
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: software/data.py:182
+#: software/data.py:188
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: software/data.py:191
+#: software/data.py:197
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr ""
