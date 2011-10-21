@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-10-21 11:21+0200\n"
-"PO-Revision-Date: 2011-10-21 11:23+0200\n"
+"POT-Creation-Date: 2011-10-21 11:25+0200\n"
+"PO-Revision-Date: 2011-10-21 11:25+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1631,7 +1631,7 @@ msgstr ""
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
 "vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
-#: html/software/enca.html:10 software/data.py:147
+#: html/software/enca.html:10 software/data.py:153
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -2376,7 +2376,7 @@ msgstr ""
 "Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
 "dokončen, ale už ho používaly některé stránky.\n"
 
-#: html/software/winexit.html:9 software/data.py:192
+#: html/software/winexit.html:9 software/data.py:198
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2635,24 +2635,28 @@ msgid "Daily snapshots"
 msgstr "Denní snapshoty"
 
 #: software/data.py:80
+msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
+msgstr "Různé nástroje používající GPS a kompas v Nokii N9 (Harmattan)."
+
+#: software/data.py:86
 msgid "Simple tool in Qt Quick to calculate depth of field for photographers."
 msgstr ""
 "Jednoduchý nástroj napsaný v Qt Quick pro spočítání hloubky ostrosti pro "
 "fotografy."
 
-#: software/data.py:125
+#: software/data.py:131
 msgid "phpMyAdmin daily snapshots"
 msgstr "Denní snapshoty phpMyAdmina"
 
-#: software/data.py:130
+#: software/data.py:136
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/data.py:133
+#: software/data.py:139
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
 
-#: software/data.py:135
+#: software/data.py:141
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2664,11 +2668,11 @@ msgstr ""
 "kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
 "detekovány odkazy."
 
-#: software/data.py:139
+#: software/data.py:145
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/data.py:141
+#: software/data.py:147
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
@@ -2677,39 +2681,39 @@ msgstr ""
 "převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
 "formátu."
 
-#: software/data.py:152
+#: software/data.py:158
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/data.py:157
+#: software/data.py:163
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/data.py:161
+#: software/data.py:167
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/data.py:166
+#: software/data.py:172
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/data.py:170
+#: software/data.py:176
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/data.py:175
+#: software/data.py:181
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/data.py:178
+#: software/data.py:184
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/data.py:179
+#: software/data.py:185
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/data.py:183
+#: software/data.py:189
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -2719,11 +2723,11 @@ msgstr ""
 "(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
 "kdekoliv kde funguje KDE 3.x."
 
-#: software/data.py:188
+#: software/data.py:194
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
-#: software/data.py:197
+#: software/data.py:203
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr "Jsem vývojář Debianu a zde můžete nalézt některé balíčky."

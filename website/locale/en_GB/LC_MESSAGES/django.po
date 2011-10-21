@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-10-21 11:21+0200\n"
+"POT-Creation-Date: 2011-10-21 11:25+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1378,7 +1378,7 @@ msgid ""
 "a>.\n"
 msgstr ""
 
-#: html/software/enca.html:10 software/data.py:147
+#: html/software/enca.html:10 software/data.py:153
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1984,7 +1984,7 @@ msgid ""
 "however it was used on some sites.\n"
 msgstr ""
 
-#: html/software/winexit.html:9 software/data.py:192
+#: html/software/winexit.html:9 software/data.py:198
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2214,22 +2214,26 @@ msgid "Daily snapshots"
 msgstr ""
 
 #: software/data.py:80
+msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
+msgstr ""
+
+#: software/data.py:86
 msgid "Simple tool in Qt Quick to calculate depth of field for photographers."
 msgstr ""
 
-#: software/data.py:125
+#: software/data.py:131
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: software/data.py:130
+#: software/data.py:136
 msgid "Simple polling daemon."
 msgstr ""
 
-#: software/data.py:133
+#: software/data.py:139
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: software/data.py:135
+#: software/data.py:141
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2237,60 +2241,60 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: software/data.py:139
+#: software/data.py:145
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: software/data.py:141
+#: software/data.py:147
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: software/data.py:152
+#: software/data.py:158
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: software/data.py:157
+#: software/data.py:163
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: software/data.py:161
+#: software/data.py:167
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: software/data.py:166
+#: software/data.py:172
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: software/data.py:170
+#: software/data.py:176
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: software/data.py:175
+#: software/data.py:181
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: software/data.py:178
+#: software/data.py:184
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: software/data.py:179
+#: software/data.py:185
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: software/data.py:183
+#: software/data.py:189
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: software/data.py:188
+#: software/data.py:194
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: software/data.py:197
+#: software/data.py:203
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr ""
