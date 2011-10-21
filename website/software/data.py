@@ -74,6 +74,12 @@ PROGRAMS = [
         'link': 'slovnik',
     },
     {
+        'id': 'gepes',
+        'name': 'GePeS',
+        'url': 'https://gitorious.org/gepes',
+        'description': mark_safe(ugettext_lazy('Various GPS and compass based tools for Nokia N9 (Harmattan).')),
+    },
+    {
         'id': 'dofcalc',
         'name': 'DOF Calc',
         'url': 'https://gitorious.org/dofcalc',
