@@ -151,7 +151,6 @@ PAGES = {
     'dofcalc': {
         'title': 'DOF Calc',
         'screenshot': '2011-08-16_11-06-47.png',
-        'url': 'https://gitorious.org/dofcalc',
         'description': mark_safe(ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers.')),
     },
     'enca': {
