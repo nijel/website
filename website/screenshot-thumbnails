@@ -13,6 +13,6 @@ find media/screenshots/ -not -path '*/tiny/*' -not -path '*/small/*' -name '*.pn
         if [ ! -d `dirname "$tiny"` ] ; then
             mkdir `dirname "$tiny"`
         fi
-        convert "$f" -scale 150x -quality 100 "$tiny"
+        convert "$f" -scale '150x150>' -quality 100 "$tiny"
     fi
 done
