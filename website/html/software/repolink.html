@@ -9,12 +9,11 @@ Development uses <a href="http://git-scm.com/">Git</a> as a version control syst
 <li><strong>{% trans "Repository checkout:" %}</strong> <code>git clone git://repo.or.cz/{{ project }}.git</code></li>
 <li><strong>{% trans "Web browser:" %}</strong> <a href="http://repo.or.cz/w/{{ project }}.git">repo.or.cz</a></li>
 <li><strong>{% trans "Daily snapshots:" %}</strong> <a href="http://dl.cihar.com/{{ snapshots }}/snapshot/">{% trans "download here" %}</a></li>
-<li><strong>{% trans "Statistics:" %}</strong>
-<a href="http://cia.vc/stats/project/{{ project }}/">CIA.vc</a>
 {% if ohlohid %}
+<li><strong>{% trans "Statistics:" %}</strong>
 <a href="http://www.ohloh.net/projects/{{ ohlohid }}/analyses/latest">Ohloh.net</a>
-{% endif %}
 </li>
+{% endif %}
 </ul>
 
 
