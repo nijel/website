@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-10-21 11:25+0200\n"
+"POT-Creation-Date: 2011-10-26 09:55+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -29,7 +29,7 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: urls.py:15 html/core.html:85 html/index.html:74
+#: urls.py:15 html/core.html:85 html/index.html:76
 msgid "Donate"
 msgstr ""
 
@@ -361,21 +361,21 @@ msgstr ""
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr ""
 
-#: html/index.html:56
+#: html/index.html:58
 msgid "See more&hellip;"
 msgstr ""
 
-#: html/index.html:58
+#: html/index.html:60
 msgid ""
 "\n"
 "Check out other <a href=\"/software/\">my software</a>!\n"
 msgstr ""
 
-#: html/index.html:63
+#: html/index.html:65
 msgid "Other Contents"
 msgstr ""
 
-#: html/index.html:66
+#: html/index.html:68
 msgid ""
 "\n"
 "Besides above mentioned software, you can find here some \n"
@@ -383,7 +383,7 @@ msgid ""
 "for my <a href=\"/talks/\">presentations</a>.\n"
 msgstr ""
 
-#: html/index.html:77
+#: html/index.html:79
 msgid ""
 "\n"
 "Did I help you? Want to appreciate my work on free software? <a\n"
@@ -1126,8 +1126,9 @@ msgid ""
 msgstr ""
 
 #: html/software/alcasync.html:8 html/software/codeconv.html:7
-#: html/software/diva.html:7 html/software/enca.html:8
-#: html/software/filebrowser.html:7 html/software/hotsanic.html:7
+#: html/software/diva.html:7 html/software/dofcalc.html:8
+#: html/software/enca.html:8 html/software/filebrowser.html:7
+#: html/software/gepes.html:8 html/software/hotsanic.html:7
 #: html/software/imap-utils.html:9 html/software/kalcatel.html:8
 #: html/software/photo-uploader.html:9 html/software/phpmyadmin.html:9
 #: html/software/polld.html:7 html/software/slovnik.html:8
@@ -1167,8 +1168,9 @@ msgstr ""
 
 #: html/software/alcasync.html:18 html/software/codeconv.html:48
 #: html/software/debian.html:55 html/software/debian.html.py:89
-#: html/software/diva.html:17 html/software/enca.html:21
-#: html/software/filebrowser.html:15 html/software/hotsanic.html:18
+#: html/software/diva.html:17 html/software/dofcalc.html:15
+#: html/software/enca.html:21 html/software/filebrowser.html:15
+#: html/software/gepes.html:19 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:64 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
@@ -1366,6 +1368,24 @@ msgstr ""
 msgid "MP3 uploader and recompressor"
 msgstr ""
 
+#: html/software/dofcalc.html:10
+msgid ""
+"Various GPS and compass based tools for Nokia N9 (Harmattan). It supports "
+"displaying of GPS coordinates, speed, sun rise and sun set for current "
+"location, moon phase, compass and so on."
+msgstr ""
+
+#: html/software/dofcalc.html:13 html/software/gepes.html:17
+msgid "Recent blog posts about Meego"
+msgstr ""
+
+#: html/software/dofcalc.html:18
+msgid ""
+"\n"
+"You can install current binary from <a href=\"http://store.ovi.com/"
+"content/179591\">Ovi Store</a>.\n"
+msgstr ""
+
 #: html/software/donate.html:2
 msgid "Support this project"
 msgstr ""
@@ -1378,7 +1398,7 @@ msgid ""
 "a>.\n"
 msgstr ""
 
-#: html/software/enca.html:10 software/data.py:153
+#: html/software/enca.html:10 software/data.py:161
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1412,6 +1432,24 @@ msgid ""
 "This is just simple PHP script to display nicely listing of folder, "
 "optionally\n"
 "showing descriptions and MD5 sums of files.\n"
+msgstr ""
+
+#: html/software/gepes.html:10
+msgid ""
+"DOF Calc helps you calculate the depth of field in your photographs for "
+"Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth "
+"of field you want. It also calculates hyperfocal distance."
+msgstr ""
+
+#: html/software/gepes.html:14
+msgid "Compatible with all cameras and lenses as it is fully customizable."
+msgstr ""
+
+#: html/software/gepes.html:22
+msgid ""
+"\n"
+"You can install current binary from <a href=\"http://store.ovi.com/"
+"content/206727\">Ovi Store</a>.\n"
 msgstr ""
 
 #: html/software/gitlink.html:4 html/software/repolink.html:4
@@ -1667,7 +1705,7 @@ msgid ""
 "You can download current version 0.9:\n"
 msgstr ""
 
-#: html/software/phpmyadmin.html:11 software/data.py:59
+#: html/software/phpmyadmin.html:11 software/data.py:61
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -1984,7 +2022,7 @@ msgid ""
 "however it was used on some sites.\n"
 msgstr ""
 
-#: html/software/winexit.html:9 software/data.py:198
+#: html/software/winexit.html:9 software/data.py:206
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2137,7 +2175,7 @@ msgstr ""
 msgid "Phone information"
 msgstr ""
 
-#: software/data.py:16
+#: software/data.py:16 software/data.py:31
 msgid "Main screen"
 msgstr ""
 
@@ -2193,14 +2231,18 @@ msgstr ""
 msgid "Debian swirl"
 msgstr ""
 
-#: software/data.py:37
+#: software/data.py:30
+msgid "Sun and moon information"
+msgstr ""
+
+#: software/data.py:39
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
 "use to control your phone. It is written in C and built on top of libGammu."
 msgstr ""
 
-#: software/data.py:50
+#: software/data.py:52
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2209,31 +2251,23 @@ msgid ""
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others)."
 msgstr ""
 
-#: software/data.py:64
+#: software/data.py:66
 msgid "Daily snapshots"
 msgstr ""
 
-#: software/data.py:80
-msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
-msgstr ""
-
-#: software/data.py:86
-msgid "Simple tool in Qt Quick to calculate depth of field for photographers."
-msgstr ""
-
-#: software/data.py:131
+#: software/data.py:127
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: software/data.py:136
+#: software/data.py:132
 msgid "Simple polling daemon."
 msgstr ""
 
-#: software/data.py:139
+#: software/data.py:135
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: software/data.py:141
+#: software/data.py:137
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2241,60 +2275,70 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: software/data.py:145
+#: software/data.py:141
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: software/data.py:147
+#: software/data.py:143
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: software/data.py:158
+#: software/data.py:149
+msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
+msgstr ""
+
+#: software/data.py:155
+msgid ""
+"Simple tool in Qt Quick to calculate depth of field for photographers for "
+"Nokia N9 (Harmattan).."
+msgstr ""
+
+#: software/data.py:166
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: software/data.py:163
+#: software/data.py:171
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: software/data.py:167
+#: software/data.py:175
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: software/data.py:172
+#: software/data.py:180
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: software/data.py:176
+#: software/data.py:184
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: software/data.py:181
+#: software/data.py:189
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: software/data.py:184
+#: software/data.py:192
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: software/data.py:185
+#: software/data.py:193
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: software/data.py:189
+#: software/data.py:197
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: software/data.py:194
+#: software/data.py:202
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: software/data.py:203
+#: software/data.py:211
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr ""
