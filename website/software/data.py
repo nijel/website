@@ -147,11 +147,13 @@ PAGES = {
         'title': 'GePeS',
         'screenshot': '2011-09-27_14-27-36.png',
         'description': mark_safe(ugettext_lazy('Various GPS and compass based tools for Nokia N9 (Harmattan).')),
+        'flatr': '422721/GePeS',
     },
     'dofcalc': {
         'title': 'DOF Calc',
         'screenshot': '2011-08-16_11-06-47.png',
         'description': mark_safe(ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers for Nokia N9 (Harmattan)..')),
+        'flattr': '422718/DOF-Calc',
     },
     'enca': {
         'title': 'Enca',
