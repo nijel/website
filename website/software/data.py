@@ -28,7 +28,9 @@ SCREENSHOTS = {
     'winexit/winexit.png': ugettext_lazy('Help window'),
     'debian/swirl.png': ugettext_lazy('Debian swirl'),
     'gepes/2011-09-27_14-27-36.png': ugettext_lazy('Sun and moon information'),
-    'dofcalc/2011-08-16_11-06-47.png': ugettext_lazy('Main screen'),
+    'dofcalc/2011-10-26_10-46-40.png': ugettext_lazy('Main screen'),
+    'dofcalc/2011-10-26_10-47-22.png': ugettext_lazy('Camera configuration'),
+    'dofcalc/2011-10-26_10-47-46.png': ugettext_lazy('Lenses configuration'),
 }
 
 PROGRAMS = [
@@ -151,7 +153,7 @@ PAGES = {
     },
     'dofcalc': {
         'title': 'DOF Calc',
-        'screenshot': '2011-08-16_11-06-47.png',
+        'screenshot': '2011-10-26_10-46-40.png',
         'description': mark_safe(ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers for Nokia N9 (Harmattan)..')),
         'flattr': '422718/DOF-Calc',
     },
