@@ -27,6 +27,8 @@ SCREENSHOTS = {
     'wessie/supermarket.png': ugettext_lazy('Supermarket theme'),
     'winexit/winexit.png': ugettext_lazy('Help window'),
     'debian/swirl.png': ugettext_lazy('Debian swirl'),
+    'gepes/2011-09-27_14-27-36.png': ugettext_lazy('Sun and moon information'),
+    'dofcalc/2011-08-16_11-06-47.png': ugettext_lazy('Main screen'),
 }
 
 PROGRAMS = [
@@ -74,16 +76,10 @@ PROGRAMS = [
         'link': 'slovnik',
     },
     {
-        'id': 'gepes',
-        'name': 'GePeS',
-        'url': 'https://gitorious.org/gepes',
-        'description': mark_safe(ugettext_lazy('Various GPS and compass based tools for Nokia N9 (Harmattan).')),
+        'link': 'gepes',
     },
     {
-        'id': 'dofcalc',
-        'name': 'DOF Calc',
-        'url': 'https://gitorious.org/dofcalc',
-        'description': mark_safe(ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers.')),
+        'link': 'dofcalc',
     },
     {
         'link': 'ukolovnik',
@@ -146,6 +142,17 @@ PAGES = {
         'flattr': '75685/Dictionaries-for-StarDict',
         'description': mark_safe(ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some <a href="/software/slovnik/">useful dictionaries</a> to it\'s format.')),
         'screenshot': 'stardict-1.png',
+    },
+    'gepes': {
+        'title': 'GePeS',
+        'screenshot': '2011-09-27_14-27-36.png',
+        'description': mark_safe(ugettext_lazy('Various GPS and compass based tools for Nokia N9 (Harmattan).')),
+    },
+    'dofcalc': {
+        'title': 'DOF Calc',
+        'screenshot': '2011-08-16_11-06-47.png',
+        'url': 'https://gitorious.org/dofcalc',
+        'description': mark_safe(ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers.')),
     },
     'enca': {
         'title': 'Enca',

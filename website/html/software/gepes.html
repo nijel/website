@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "About" %}</h2>
+<p>
+{% blocktrans %}DOF Calc helps you calculate the depth of field in your photographs. It will help you choose right f/stop to produce depth of field you want. It also calculates hyperfocal distance.{% endblocktrans %}
+</p>
+
+<p>
+{% blocktrans %}Compatible with all cameras and lenses as it is fully customizable.{% endblocktrans %}
+</p>
+
+{% blogposts "meego" _("Recent blog posts about Meego") %}
+
+<h2>{% trans "Download" %}</h2>
+
+<p>
+{% blocktrans %}
+You can install current binary from <a href="http://store.ovi.com/content/206727">Ovi Store</a>.
+{% endblocktrans %}
+</p>
+
+{% gitlink "gepes" "gepes" %}
+
+{% include "software/bugs.html" %}
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+
