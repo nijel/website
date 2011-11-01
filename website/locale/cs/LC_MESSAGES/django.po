@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-11-01 14:51+0100\n"
-"PO-Revision-Date: 2011-10-21 11:25+0200\n"
+"PO-Revision-Date: 2011-11-01 14:58+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1498,7 +1498,7 @@ msgid "Contribute"
 msgstr "Přispějte"
 
 #: html/software/contribute.html:5
-#, fuzzy, python-format
+#, python-format
 msgid ""
 "\n"
 "Please send your ideas for improvements or contributions directly to the "
@@ -1506,8 +1506,9 @@ msgid ""
 "<a href=\"mailto:michal@cihar.com?subject=%(subject)s\">Michal Čihař</a>.\n"
 msgstr ""
 "\n"
-"Vaše příspěvky můžete posílat přímo autorovi - <a href=\"mailto:michal@cihar."
-"com?subject=%(subject)s\">michal@cihar.com</a>.\n"
+"Vaše nápady na vylepšení nebo patche můžete posílat přímo autorovi -\n"
+"<a href=\"mailto:michal@cihar.com?subject=%(subject)s\">michal@cihar.com</"
+"a>.\n"
 
 #: html/software/debian.html:7
 msgid "Debian Packages"
@@ -1625,35 +1626,36 @@ msgid ""
 "Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth "
 "of field you want. It also calculates hyperfocal distance."
 msgstr ""
+"DOF Calc vám pomůže spočítat hloubku ostrosti ve vašich fotografiích na "
+"Nokii N9 (Harmattan). Pomůže vám vybrat vhodnou clonu pro hloubku ostrosti "
+"jakou si přejete. Zároveň umí spočítat hyperfokální vzdálenost."
 
 #: html/software/dofcalc.html:14
 msgid "Compatible with all cameras and lenses as it is fully customizable."
 msgstr ""
+"Kompatibilní se všemi fotoaparáty a objektivy, protože je plně nastavitelné."
 
 #: html/software/dofcalc.html:17 html/software/gepes.html:13
-#, fuzzy
 msgid "Recent blog posts about Meego"
-msgstr "Poslední zápisky v blogu o Debianu"
+msgstr "Poslední zápisky v blogu o Meego"
 
 #: html/software/dofcalc.html:22
-#, fuzzy
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
 "content/179591\">Nokia Store</a>.\n"
 msgstr ""
 "\n"
-"Denní buildy si můžete stáhnout <a href=\"http://dl.cihar.com/slovnik/"
-"\">zde</a>.\n"
+"Nejnovější verzi si můžete nainstalovat z <a href=\"http://store.ovi.com/"
+"content/179591\">Nokia Store</a>.\n"
 
 #: html/software/dofcalc.html:28 html/software/gepes.html:24
-#, fuzzy
 msgid ""
 "\n"
 "You can download sources for current version 0.1.0:\n"
 msgstr ""
 "\n"
-"Můžete si stáhnout aktuální verzi 0.9:\n"
+"Můžete si stáhnout aktuální verzi 0.1.0:\n"
 
 #: html/software/donate.html:2
 msgid "Support this project"
@@ -1723,17 +1725,19 @@ msgid ""
 "displaying of GPS coordinates, speed, sun rise and sun set for current "
 "location, moon phase, compass and so on."
 msgstr ""
+"Různé nástroje používající GPS a kompas pro Nokii N9 (Harmattan). Zobrazí "
+"GPS souřadnice, rychlost, informace o východu a západu slunce a měsíce pro "
+"aktuální polohu, fázi měsíce, kompas a další."
 
 #: html/software/gepes.html:18
-#, fuzzy
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
 "content/206727\">Nokia Store</a>.\n"
 msgstr ""
 "\n"
-"Denní buildy si můžete stáhnout <a href=\"http://dl.cihar.com/slovnik/"
-"\">zde</a>.\n"
+"Nejnovější verzi si můžete nainstalovat z <a href=\"http://store.ovi.com/"
+"content/206727\">Nokia Store</a>.\n"
 
 #: html/software/gitlink.html:4 html/software/repolink.html:4
 msgid ""
@@ -2665,35 +2669,31 @@ msgstr "Spirála Debianu"
 
 #: software/data.py:31
 msgid "Compass showing sun azimuth"
-msgstr ""
+msgstr "Kompas ukazující azimut slunce"
 
 #: software/data.py:32
-#, fuzzy
 msgid "Moon information screen"
-msgstr "Více informací"
+msgstr "Informace o měsíci"
 
 #: software/data.py:33
-#, fuzzy
 msgid "Sun information screen"
-msgstr "Informace o telefonu"
+msgstr "Informace o slunci"
 
 #: software/data.py:34
 msgid "Compass"
-msgstr ""
+msgstr "Kompas"
 
 #: software/data.py:35
-#, fuzzy
 msgid "GPS details screen"
-msgstr "Hlavní obrazovka"
+msgstr "Zobrazení detailů GPS"
 
 #: software/data.py:37
 msgid "Camera configuration"
-msgstr ""
+msgstr "Nastavení fotoaparátů"
 
 #: software/data.py:38
-#, fuzzy
 msgid "Lenses configuration"
-msgstr "Připojení použité v nastaveních Gammu."
+msgstr "Nastavení objektivů"
 
 #: software/data.py:46
 msgid ""
@@ -2765,13 +2765,12 @@ msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
 msgstr "Různé nástroje používající GPS a kompas v Nokii N9 (Harmattan)."
 
 #: software/data.py:162
-#, fuzzy
 msgid ""
 "Simple tool in Qt Quick to calculate depth of field for photographers for "
 "Nokia N9 (Harmattan).."
 msgstr ""
 "Jednoduchý nástroj napsaný v Qt Quick pro spočítání hloubky ostrosti pro "
-"fotografy."
+"fotografy pro Nokii N9 (Harmattan)."
 
 #: software/data.py:173
 msgid "Simple IMAP utilities written in Python."
