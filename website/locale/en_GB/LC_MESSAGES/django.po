@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-10-26 09:55+0200\n"
+"POT-Creation-Date: 2011-11-01 14:51+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1168,9 +1168,9 @@ msgstr ""
 
 #: html/software/alcasync.html:18 html/software/codeconv.html:48
 #: html/software/debian.html:55 html/software/debian.html.py:89
-#: html/software/diva.html:17 html/software/dofcalc.html:15
+#: html/software/diva.html:17 html/software/dofcalc.html:19
 #: html/software/enca.html:21 html/software/filebrowser.html:15
-#: html/software/gepes.html:19 html/software/hotsanic.html:18
+#: html/software/gepes.html:15 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:64 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
@@ -1271,7 +1271,8 @@ msgstr ""
 #, python-format
 msgid ""
 "\n"
-"Please send your contributions directly to the author - \n"
+"Please send your ideas for improvements or contributions directly to the "
+"author - \n"
 "<a href=\"mailto:michal@cihar.com?subject=%(subject)s\">Michal Čihař</a>.\n"
 msgstr ""
 
@@ -1370,20 +1371,30 @@ msgstr ""
 
 #: html/software/dofcalc.html:10
 msgid ""
-"Various GPS and compass based tools for Nokia N9 (Harmattan). It supports "
-"displaying of GPS coordinates, speed, sun rise and sun set for current "
-"location, moon phase, compass and so on."
+"DOF Calc helps you calculate the depth of field in your photographs for "
+"Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth "
+"of field you want. It also calculates hyperfocal distance."
 msgstr ""
 
-#: html/software/dofcalc.html:13 html/software/gepes.html:17
+#: html/software/dofcalc.html:14
+msgid "Compatible with all cameras and lenses as it is fully customizable."
+msgstr ""
+
+#: html/software/dofcalc.html:17 html/software/gepes.html:13
 msgid "Recent blog posts about Meego"
 msgstr ""
 
-#: html/software/dofcalc.html:18
+#: html/software/dofcalc.html:22
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
-"content/179591\">Ovi Store</a>.\n"
+"content/179591\">Nokia Store</a>.\n"
+msgstr ""
+
+#: html/software/dofcalc.html:28 html/software/gepes.html:24
+msgid ""
+"\n"
+"You can download sources for current version 0.1.0:\n"
 msgstr ""
 
 #: html/software/donate.html:2
@@ -1398,7 +1409,7 @@ msgid ""
 "a>.\n"
 msgstr ""
 
-#: html/software/enca.html:10 software/data.py:161
+#: html/software/enca.html:10 software/data.py:168
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1436,20 +1447,16 @@ msgstr ""
 
 #: html/software/gepes.html:10
 msgid ""
-"DOF Calc helps you calculate the depth of field in your photographs for "
-"Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth "
-"of field you want. It also calculates hyperfocal distance."
+"Various GPS and compass based tools for Nokia N9 (Harmattan). It supports "
+"displaying of GPS coordinates, speed, sun rise and sun set for current "
+"location, moon phase, compass and so on."
 msgstr ""
 
-#: html/software/gepes.html:14
-msgid "Compatible with all cameras and lenses as it is fully customizable."
-msgstr ""
-
-#: html/software/gepes.html:22
+#: html/software/gepes.html:18
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
-"content/206727\">Ovi Store</a>.\n"
+"content/206727\">Nokia Store</a>.\n"
 msgstr ""
 
 #: html/software/gitlink.html:4 html/software/repolink.html:4
@@ -1479,7 +1486,7 @@ msgstr ""
 msgid "download here"
 msgstr ""
 
-#: html/software/gitlink.html:12 html/software/repolink.html:12
+#: html/software/gitlink.html:13 html/software/repolink.html:13
 #: html/software/svnlink.html:12
 msgid "Statistics:"
 msgstr ""
@@ -1705,7 +1712,7 @@ msgid ""
 "You can download current version 0.9:\n"
 msgstr ""
 
-#: html/software/phpmyadmin.html:11 software/data.py:61
+#: html/software/phpmyadmin.html:11 software/data.py:68
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2022,7 +2029,7 @@ msgid ""
 "however it was used on some sites.\n"
 msgstr ""
 
-#: html/software/winexit.html:9 software/data.py:206
+#: html/software/winexit.html:9 software/data.py:213
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2175,7 +2182,7 @@ msgstr ""
 msgid "Phone information"
 msgstr ""
 
-#: software/data.py:16 software/data.py:31
+#: software/data.py:16 software/data.py:30 software/data.py:36
 msgid "Main screen"
 msgstr ""
 
@@ -2231,18 +2238,42 @@ msgstr ""
 msgid "Debian swirl"
 msgstr ""
 
-#: software/data.py:30
-msgid "Sun and moon information"
+#: software/data.py:31
+msgid "Compass showing sun azimuth"
 msgstr ""
 
-#: software/data.py:39
+#: software/data.py:32
+msgid "Moon information screen"
+msgstr ""
+
+#: software/data.py:33
+msgid "Sun information screen"
+msgstr ""
+
+#: software/data.py:34
+msgid "Compass"
+msgstr ""
+
+#: software/data.py:35
+msgid "GPS details screen"
+msgstr ""
+
+#: software/data.py:37
+msgid "Camera configuration"
+msgstr ""
+
+#: software/data.py:38
+msgid "Lenses configuration"
+msgstr ""
+
+#: software/data.py:46
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
 "use to control your phone. It is written in C and built on top of libGammu."
 msgstr ""
 
-#: software/data.py:52
+#: software/data.py:59
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2251,23 +2282,23 @@ msgid ""
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others)."
 msgstr ""
 
-#: software/data.py:66
+#: software/data.py:73
 msgid "Daily snapshots"
 msgstr ""
 
-#: software/data.py:127
+#: software/data.py:134
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: software/data.py:132
+#: software/data.py:139
 msgid "Simple polling daemon."
 msgstr ""
 
-#: software/data.py:135
+#: software/data.py:142
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: software/data.py:137
+#: software/data.py:144
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2275,70 +2306,70 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: software/data.py:141
+#: software/data.py:148
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: software/data.py:143
+#: software/data.py:150
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: software/data.py:149
+#: software/data.py:156
 msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
 msgstr ""
 
-#: software/data.py:155
+#: software/data.py:162
 msgid ""
 "Simple tool in Qt Quick to calculate depth of field for photographers for "
 "Nokia N9 (Harmattan).."
 msgstr ""
 
-#: software/data.py:166
+#: software/data.py:173
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: software/data.py:171
+#: software/data.py:178
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: software/data.py:175
+#: software/data.py:182
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: software/data.py:180
+#: software/data.py:187
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: software/data.py:184
+#: software/data.py:191
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: software/data.py:189
+#: software/data.py:196
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: software/data.py:192
+#: software/data.py:199
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: software/data.py:193
+#: software/data.py:200
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: software/data.py:197
+#: software/data.py:204
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: software/data.py:202
+#: software/data.py:209
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: software/data.py:211
+#: software/data.py:218
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr ""
