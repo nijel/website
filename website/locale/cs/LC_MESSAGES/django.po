@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-11-01 14:51+0100\n"
+"POT-Creation-Date: 2011-11-24 11:19+0100\n"
 "PO-Revision-Date: 2011-11-01 14:58+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -1385,7 +1385,7 @@ msgstr ""
 #: html/software/debian.html:55 html/software/debian.html.py:89
 #: html/software/diva.html:17 html/software/dofcalc.html:19
 #: html/software/enca.html:21 html/software/filebrowser.html:15
-#: html/software/gepes.html:15 html/software/hotsanic.html:18
+#: html/software/gepes.html:29 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:64 html/software/polld.html:17
 #: html/software/slovnik.html:61 html/software/ukolovnik.html:52
@@ -1635,7 +1635,7 @@ msgid "Compatible with all cameras and lenses as it is fully customizable."
 msgstr ""
 "Kompatibilní se všemi fotoaparáty a objektivy, protože je plně nastavitelné."
 
-#: html/software/dofcalc.html:17 html/software/gepes.html:13
+#: html/software/dofcalc.html:17 html/software/gepes.html:27
 msgid "Recent blog posts about Meego"
 msgstr "Poslední zápisky v blogu o Meego"
 
@@ -1649,10 +1649,11 @@ msgstr ""
 "Nejnovější verzi si můžete nainstalovat z <a href=\"http://store.ovi.com/"
 "content/179591\">Nokia Store</a>.\n"
 
-#: html/software/dofcalc.html:28 html/software/gepes.html:24
+#: html/software/dofcalc.html:28
+#, fuzzy
 msgid ""
 "\n"
-"You can download sources for current version 0.1.0:\n"
+"You can download sources for current version 0.1.1:\n"
 msgstr ""
 "\n"
 "Můžete si stáhnout aktuální verzi 0.1.0:\n"
@@ -1729,7 +1730,37 @@ msgstr ""
 "GPS souřadnice, rychlost, informace o východu a západu slunce a měsíce pro "
 "aktuální polohu, fázi měsíce, kompas a další."
 
+#: html/software/gepes.html:14
+#, fuzzy
+msgid "Currently supported features:"
+msgstr "Podporované funkce"
+
 #: html/software/gepes.html:18
+msgid "Displaying GPS data"
+msgstr ""
+
+#: html/software/gepes.html:19
+#, fuzzy
+msgid "Showing compass with current azimuth"
+msgstr "Kompas ukazující azimut slunce"
+
+#: html/software/gepes.html:20
+msgid "Calculating moon phase"
+msgstr ""
+
+#: html/software/gepes.html:21
+msgid "Calculating sun rise and set times for current location"
+msgstr ""
+
+#: html/software/gepes.html:22
+msgid "Calculaling sun rise, set and current azimuth for current location"
+msgstr ""
+
+#: html/software/gepes.html:23
+msgid "Showing the sun azimuth on compass"
+msgstr ""
+
+#: html/software/gepes.html:32
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
@@ -1738,6 +1769,15 @@ msgstr ""
 "\n"
 "Nejnovější verzi si můžete nainstalovat z <a href=\"http://store.ovi.com/"
 "content/206727\">Nokia Store</a>.\n"
+
+#: html/software/gepes.html:38
+#, fuzzy
+msgid ""
+"\n"
+"You can download sources for current version 0.1.2:\n"
+msgstr ""
+"\n"
+"Můžete si stáhnout aktuální verzi 0.1.0:\n"
 
 #: html/software/gitlink.html:4 html/software/repolink.html:4
 msgid ""
@@ -4471,9 +4511,6 @@ msgstr "Větev pro údržbu verze %s."
 
 #~ msgid "Connection"
 #~ msgstr "Připojení"
-
-#~ msgid "Supported features"
-#~ msgstr "Podporované funkce"
 
 #~ msgid "Not supported"
 #~ msgstr "Není podporován"
