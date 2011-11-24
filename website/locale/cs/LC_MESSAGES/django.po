@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-11-24 11:19+0100\n"
+"POT-Creation-Date: 2011-11-24 11:25+0100\n"
 "PO-Revision-Date: 2011-11-01 14:58+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -1649,15 +1649,6 @@ msgstr ""
 "Nejnovější verzi si můžete nainstalovat z <a href=\"http://store.ovi.com/"
 "content/179591\">Nokia Store</a>.\n"
 
-#: html/software/dofcalc.html:28
-#, fuzzy
-msgid ""
-"\n"
-"You can download sources for current version 0.1.1:\n"
-msgstr ""
-"\n"
-"Můžete si stáhnout aktuální verzi 0.1.0:\n"
-
 #: html/software/donate.html:2
 msgid "Support this project"
 msgstr "Podpořte tento projekt"
@@ -1700,14 +1691,6 @@ msgid ""
 msgstr ""
 "API dokumentace je dostupná ve zdrojových kódech nebo <a href=\"/software/"
 "enca/doc/\">zde</a>."
-
-#: html/software/enca.html:24
-msgid ""
-"\n"
-"You can download current version 1.13:\n"
-msgstr ""
-"\n"
-"Můžete si stáhnout aktuální verzi 1.13:\n"
 
 #: html/software/filebrowser.html:9
 msgid ""
@@ -1769,15 +1752,6 @@ msgstr ""
 "\n"
 "Nejnovější verzi si můžete nainstalovat z <a href=\"http://store.ovi.com/"
 "content/206727\">Nokia Store</a>.\n"
-
-#: html/software/gepes.html:38
-#, fuzzy
-msgid ""
-"\n"
-"You can download sources for current version 0.1.2:\n"
-msgstr ""
-"\n"
-"Můžete si stáhnout aktuální verzi 0.1.0:\n"
 
 #: html/software/gitlink.html:4 html/software/repolink.html:4
 msgid ""
@@ -2072,14 +2046,6 @@ msgstr ""
 "fotografií. Vše co umí je nahrát fotky a otevřít internetový prohlížeč, ve "
 "kterém můžete upravit a dokončit objednávku.\n"
 
-#: html/software/photo-uploader.html:67
-msgid ""
-"\n"
-"You can download current version 0.9:\n"
-msgstr ""
-"\n"
-"Můžete si stáhnout aktuální verzi 0.9:\n"
-
 #: html/software/phpmyadmin.html:11 software/data.py:68
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
@@ -2134,14 +2100,6 @@ msgstr ""
 "nehlásila vložení a vyjmutí karty. Při použití polld se zařízení objeví do "
 "10 sekund\n"
 "a udev poté vytvoří zařízení.\n"
-
-#: html/software/polld.html:20
-msgid ""
-"\n"
-"You can download current version 0.2:\n"
-msgstr ""
-"\n"
-"Můžete si stáhnout aktuální verzi 0.2:\n"
 
 #: html/software/screenshots.html:13
 msgid "Image"
@@ -2457,14 +2415,6 @@ msgstr ""
 "Můžete si zkusit <a href=\"http://ukolovnik.cihar.com/\">ukázkovou "
 "instalaci</a> (přihlaste se jako demo:demo) nebo si prohlédnout pár <a href="
 "\"screenshots\">obrázků</a> ukazujících tuto aplikaci.\n"
-
-#: html/software/ukolovnik.html:55
-msgid ""
-"\n"
-"You can download current version 1.3:\n"
-msgstr ""
-"\n"
-"Můžete si stáhnout aktuální verzi 1.3:\n"
 
 #: html/software/wessie.html:10
 msgid ""
@@ -2919,6 +2869,13 @@ msgstr "Zdrojáky, komprimované zipem"
 msgid "Sources, 7zip compressed"
 msgstr "Zdrojáky, komprimované 7zipem"
 
+#: software/templatetags/filelinks.py:121
+#, fuzzy, python-format
+msgid "You can download sources for current version %s:"
+msgstr ""
+"\n"
+"Můžete si stáhnout aktuální verzi 0.1.0:\n"
+
 #: software/templatetags/phpmyadmin.py:12
 #, python-format
 msgid "Development version, it will later become %s."
@@ -2937,6 +2894,42 @@ msgstr "Větev pro verze %s."
 #, python-format
 msgid "Maintenance branch for %s releases."
 msgstr "Větev pro údržbu verze %s."
+
+#~ msgid ""
+#~ "\n"
+#~ "You can download current version 1.13:\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Můžete si stáhnout aktuální verzi 1.13:\n"
+
+#, fuzzy
+#~ msgid ""
+#~ "\n"
+#~ "You can download sources for current version 0.1.2:\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Můžete si stáhnout aktuální verzi 0.1.0:\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "You can download current version 0.9:\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Můžete si stáhnout aktuální verzi 0.9:\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "You can download current version 0.2:\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Můžete si stáhnout aktuální verzi 0.2:\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "You can download current version 1.3:\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Můžete si stáhnout aktuální verzi 1.3:\n"
 
 #, fuzzy
 #~ msgid "Sun and moon information"

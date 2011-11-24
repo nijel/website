@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-11-24 11:19+0100\n"
+"POT-Creation-Date: 2011-11-24 11:25+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1391,12 +1391,6 @@ msgid ""
 "content/179591\">Nokia Store</a>.\n"
 msgstr ""
 
-#: html/software/dofcalc.html:28
-msgid ""
-"\n"
-"You can download sources for current version 0.1.1:\n"
-msgstr ""
-
 #: html/software/donate.html:2
 msgid "Support this project"
 msgstr ""
@@ -1429,12 +1423,6 @@ msgstr ""
 msgid ""
 "The API documentation is available in the sources or <a href=\"/software/"
 "enca/doc/\">here</a>."
-msgstr ""
-
-#: html/software/enca.html:24
-msgid ""
-"\n"
-"You can download current version 1.13:\n"
 msgstr ""
 
 #: html/software/filebrowser.html:9
@@ -1485,12 +1473,6 @@ msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
 "content/206727\">Nokia Store</a>.\n"
-msgstr ""
-
-#: html/software/gepes.html:38
-msgid ""
-"\n"
-"You can download sources for current version 0.1.2:\n"
 msgstr ""
 
 #: html/software/gitlink.html:4 html/software/repolink.html:4
@@ -1740,12 +1722,6 @@ msgid ""
 "allows you to open web browser to finish and customise your order.\n"
 msgstr ""
 
-#: html/software/photo-uploader.html:67
-msgid ""
-"\n"
-"You can download current version 0.9:\n"
-msgstr ""
-
 #: html/software/phpmyadmin.html:11 software/data.py:68
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
@@ -1782,12 +1758,6 @@ msgid ""
 "insertion/removal. With polld, they appear in 10 seconds after insertion "
 "and\n"
 "udev will then create appropriate device nodes.\n"
-msgstr ""
-
-#: html/software/polld.html:20
-msgid ""
-"\n"
-"You can download current version 0.2:\n"
 msgstr ""
 
 #: html/software/screenshots.html:13
@@ -2047,12 +2017,6 @@ msgid ""
 "a>\n"
 "(login with demo:demo) or view some <a href=\"screenshots\">screenshots</a>\n"
 "showing this application.\n"
-msgstr ""
-
-#: html/software/ukolovnik.html:55
-msgid ""
-"\n"
-"You can download current version 1.3:\n"
 msgstr ""
 
 #: html/software/wessie.html:10
@@ -2461,6 +2425,11 @@ msgstr ""
 
 #: software/templatetags/filelinks.py:51
 msgid "Sources, 7zip compressed"
+msgstr ""
+
+#: software/templatetags/filelinks.py:121
+#, python-format
+msgid "You can download sources for current version %s:"
 msgstr ""
 
 #: software/templatetags/phpmyadmin.py:12
