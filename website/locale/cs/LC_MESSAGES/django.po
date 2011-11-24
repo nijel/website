@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2011-11-24 11:25+0100\n"
-"PO-Revision-Date: 2011-11-01 14:58+0100\n"
+"PO-Revision-Date: 2011-11-24 11:26+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1714,34 +1714,32 @@ msgstr ""
 "aktuální polohu, fázi měsíce, kompas a další."
 
 #: html/software/gepes.html:14
-#, fuzzy
 msgid "Currently supported features:"
-msgstr "Podporované funkce"
+msgstr "Podporované funkce:"
 
 #: html/software/gepes.html:18
 msgid "Displaying GPS data"
-msgstr ""
+msgstr "Zobrazení dat GPS"
 
 #: html/software/gepes.html:19
-#, fuzzy
 msgid "Showing compass with current azimuth"
-msgstr "Kompas ukazující azimut slunce"
+msgstr "Kompas ukazující aktuální azimut"
 
 #: html/software/gepes.html:20
 msgid "Calculating moon phase"
-msgstr ""
+msgstr "Výpočet fáze měsíce"
 
 #: html/software/gepes.html:21
 msgid "Calculating sun rise and set times for current location"
-msgstr ""
+msgstr "Výpočet času východu a západu slunce pro aktuální umístění"
 
 #: html/software/gepes.html:22
 msgid "Calculaling sun rise, set and current azimuth for current location"
-msgstr ""
+msgstr "Výpočet azimutu východu a západu slunce pro aktuální umístění"
 
 #: html/software/gepes.html:23
 msgid "Showing the sun azimuth on compass"
-msgstr ""
+msgstr "Zobrazení azimutu slunce na kompasu"
 
 #: html/software/gepes.html:32
 msgid ""
@@ -2870,11 +2868,9 @@ msgid "Sources, 7zip compressed"
 msgstr "Zdrojáky, komprimované 7zipem"
 
 #: software/templatetags/filelinks.py:121
-#, fuzzy, python-format
+#, python-format
 msgid "You can download sources for current version %s:"
-msgstr ""
-"\n"
-"Můžete si stáhnout aktuální verzi 0.1.0:\n"
+msgstr "Můžete si stáhnout zdrojové kódy pro aktuální verzi %s:"
 
 #: software/templatetags/phpmyadmin.py:12
 #, python-format
