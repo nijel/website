@@ -111,3 +111,29 @@ def debfilelink(parser, token):
 
     return FileLinkNode(name, text, server = 'http://debian.cihar.com/', fileprefix = 'debian')
 
+class DownloadNode(Node):
+    def __init__(self, version):
+        self.version = Variable(version)
+
+    def render(self, context):
+        version = self.version.resolve(context)
+
+        return _('You can download sources for current version %s:') % version
+
+@register.tag
+def dlnote(parser, token):
+    """
+    Usage:
+
+    {% dlnote version %}
+    """
+
+    bits = token.split_contents()
+    if len(bits) != 2:
+        raise TemplateSyntaxError, 'software needs 1 argument (got %d = %s)' % (len(bits), bits)
+
+    version = bits[1]
+
+    return DownloadNode(version)
+
+
