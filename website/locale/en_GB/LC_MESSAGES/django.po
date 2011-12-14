@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-11-24 11:25+0100\n"
+"POT-Creation-Date: 2011-12-14 09:12+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1473,6 +1473,18 @@ msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
 "content/206727\">Nokia Store</a>.\n"
+msgstr ""
+
+#: html/software/gepes.html:50
+msgid "Translate"
+msgstr ""
+
+#: html/software/gepes.html:53
+msgid ""
+"You can translate GePeS to your language on <a href=\"https://l10n.cihar.com/"
+"projects/gepes/\">translation server</a>. Should your language be missing, "
+"please <a href=\"mailto:michal@cihar.com?subject=GePeS translation\">let me "
+"know</a>."
 msgstr ""
 
 #: html/software/gitlink.html:4 html/software/repolink.html:4
