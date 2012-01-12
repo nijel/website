@@ -3,6 +3,7 @@ from tagging.fields import TagField
 from markupfield.fields import MarkupField
 from django.contrib.auth.models import User
 import datetime
+import html2text
 
 LANGUAGES = (
     ('en_US', 'English'),
@@ -41,10 +42,19 @@ class BlogEntry(models.Model):
         if not verbose_lang in self.tags.lower():
             self.tags = '%s,%s' % (verbose_lang, self.tags)
 
+    def get_auto_summary(self):
+        h2t = html2text.HTML2Text()
+        h2t.body_width = 0
+        h2t.ignore_images = True
+        h2t.ignore_links = True
+        h2t.ignore_emphasis = True
+        text = h2t.handle(self.body.rendered)
+        return text.splitlines()[0]
+
     def auto_summary(self):
-        if self.summary.raw == '':
-            self.summary = self.body.raw.split('\r\n\r\n')[0]
-            self.summary_markup_type = self.body.markup_type
+        if self.summary == '':
+            self.summary = self.get_auto_summary()
+            print self.summary
 
     def save(self, *args, **kwargs):
         self.auto_language_tags()
