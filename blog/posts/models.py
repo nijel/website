@@ -54,7 +54,6 @@ class BlogEntry(models.Model):
     def auto_summary(self):
         if self.summary == '':
             self.summary = self.get_auto_summary()
-            print self.summary
 
     def save(self, *args, **kwargs):
         self.auto_language_tags()
