@@ -16,7 +16,7 @@ class BlogEntry(models.Model):
     date = models.DateTimeField(default=datetime.datetime.now, db_index = True)
     tags = TagField()
     body = MarkupField(default_markup_type='markdown')
-    summary = MarkupField(default_markup_type='markdown')
+    summary = MarkupField(default_markup_type='markdown', blank = True)
     language = models.CharField(choices = LANGUAGES, default = 'en_US', max_length = 10)
     author = models.ForeignKey(User)
 
