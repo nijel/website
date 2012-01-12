@@ -6,7 +6,7 @@ import datetime
 import html2text
 
 LANGUAGES = (
-    ('en_US', 'English'),
+    ('en_GB', 'English'),
     ('cs_CZ', 'Czech'),
     )
 
