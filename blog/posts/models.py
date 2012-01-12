@@ -41,7 +41,12 @@ class BlogEntry(models.Model):
         if not verbose_lang in self.tags.lower():
             self.tags = '%s,%s' % (verbose_lang, self.tags)
 
+    def auto_summary(self):
+        if self.summary.raw == '':
+            self.summary = self.body.raw.split('\r\n\r\n')[0]
+            self.summary_markup_type = self.body.markup_type
 
     def save(self, *args, **kwargs):
         self.auto_language_tags()
+        self.auto_summary()
         super(BlogEntry, self).save(*args, **kwargs)
