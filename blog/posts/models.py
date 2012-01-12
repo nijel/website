@@ -4,6 +4,11 @@ from markupfield.fields import MarkupField
 from django.contrib.auth.models import User
 import datetime
 
+LANGUAGES = (
+    ('en_US', 'English'),
+    ('cs_CZ', 'Czech'),
+    )
+
 # Create your models here.
 class BlogEntry(models.Model):
     title = models.CharField(max_length=100)
@@ -11,6 +16,8 @@ class BlogEntry(models.Model):
     date = models.DateTimeField(default=datetime.datetime.now, db_index = True)
     tags = TagField()
     body = MarkupField(default_markup_type='markdown')
+    summary = MarkupField(default_markup_type='markdown')
+    language = models.CharField(choices = LANGUAGES, default = 'en_US', max_length = 10)
     author = models.ForeignKey(User)
 
     def get_absolute_url(self):
