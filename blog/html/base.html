@@ -3,7 +3,7 @@
 
 {% block core_head %}
   <meta name="google-site-verification" content="MMEu4KD3D2jLqHm-EkEizkdmw85brebSQnS-QhaxVjM" />
-  <meta name="description" content="Michal Čihař's Weblog, random thoughts about everything..." />
+  <meta name="description" content="{% block description %}Michal Čihař's Weblog, random thoughts about everything...{% endblock %}" />
   <meta name="keywords" content="gammu,phpmyadmin,wammu,smsd,pentax,django,python" />
   <link rel="copyright" href="/license/" />
   <title>{% include "title.html" %} - Michal Čihař</title>

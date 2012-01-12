@@ -4,6 +4,8 @@
 {% load tagslugify %}
 {% load comments %}
 
+{% block description %}{{ object.summary }}{% endblock %}
+
 {% block content %}
 
 {% include "entry.html" %}
