@@ -35,3 +35,13 @@ class BlogEntry(models.Model):
     def comments_expired(self):
         delta = datetime.datetime.now() - self.date
         return delta.days > 60
+
+    def auto_language_tags(self):
+        verbose_lang = self.get_language_display().lower()
+        if not verbose_lang in self.tags.lower():
+            self.tags = '%s,%s' % (verbose_lang, self.tags)
+
+
+    def save(self, *args, **kwargs):
+        self.auto_language_tags()
+        super(BlogEntry, self).save(*args, **kwargs)
