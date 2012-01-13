@@ -147,4 +147,5 @@ urlpatterns = patterns(
     (r'^(?P<link>.*)/\)$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
     (r'^(?P<link>.*)/\>$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
     (r'^(?P<link>.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
+    (r'^mailto:michal@cihar.com$', 'django.views.generic.simple.redirect_to', {'url': 'http://cihar.com/contact/'}),
 )
