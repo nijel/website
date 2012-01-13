@@ -52,7 +52,7 @@ class BlogEntry(models.Model):
         return text.splitlines()[0]
 
     def auto_summary(self):
-        if self.summary == '':
+        if self.summary == '' or self.summary is None:
             self.summary = self.get_auto_summary()
 
     def save(self, *args, **kwargs):
