@@ -31,10 +31,14 @@ def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
     tag = get_object_or_404(Tag, name=unslug)
     qs = TaggedItem.objects.get_by_model(BlogEntry, tag).filter(date__lte = datetime.datetime.today()).order_by('-date')
+    if 'page' in request.GET:
+        append = ', page %s' % request.GET['page']
+    else:
+        append = ''
     return object_list(request, queryset=qs, extra_context={
             'tag': slug,
             'tags': Tag.objects.usage_for_model(BlogEntry),
-            'title': 'Posts tagged by %s' % unslug,
+            'title': 'Posts tagged by %s%s' % (unslug, append),
             }, template_name='list/tags.html', paginate_by=15)
 
 
