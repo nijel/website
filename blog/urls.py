@@ -150,5 +150,4 @@ urlpatterns = patterns(
     (r'^(?P<link>.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
     (r'^mailto:.*$', 'django.views.generic.simple.redirect_to', {'url': 'http://cihar.com/contact/'}),
     (r'^(/archives/(?P<tag>.*_releases/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s'}),
-
 )
