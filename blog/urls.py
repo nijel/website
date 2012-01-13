@@ -108,6 +108,7 @@ urlpatterns = patterns(
         'django.views.generic.date_based.archive_index',
         dict(info_dict, template_name='index.html', num_latest=10,extra_context = {'title': 'Weblog', 'tags': Tag.objects.usage_for_model(BlogEntry)})),
 
+    (r'^archives/(?P<tag>.*)_releases/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/'}),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         'posts.views.tag_detail'),
 
@@ -149,5 +150,4 @@ urlpatterns = patterns(
     (r'^(?P<link>.*)/,$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
     (r'^(?P<link>.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
     (r'^mailto:.*$', 'django.views.generic.simple.redirect_to', {'url': 'http://cihar.com/contact/'}),
-    (r'^/archives/(?P<tag>.*)_releases/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s'}),
 )
