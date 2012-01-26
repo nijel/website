@@ -3,14 +3,14 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # FULL NAME <EMAIL@ADDRESS>, 2010.
-# Michal Čihař <michal@cihar.com>, 2010, 2011.
+# Michal Čihař <michal@cihar.com>, 2010, 2011, 2012.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-12-14 09:12+0100\n"
-"PO-Revision-Date: 2011-12-14 09:14+0100\n"
+"POT-Creation-Date: 2012-01-26 16:33+0100\n"
+"PO-Revision-Date: 2012-01-26 16:33+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -79,7 +79,7 @@ msgstr "Přednášky 2006"
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
 
-#: html/base.html:21
+#: html/base.html:22
 msgid "Screenshots"
 msgstr "Obrázky"
 
@@ -1388,7 +1388,7 @@ msgstr ""
 #: html/software/gepes.html:29 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:64 html/software/polld.html:17
-#: html/software/slovnik.html:61 html/software/ukolovnik.html:52
+#: html/software/slovnik.html:63 html/software/ukolovnik.html:52
 #: html/software/winexit.html:37
 msgid "Download"
 msgstr "Stáhnout"
@@ -2165,10 +2165,14 @@ msgid "Recent blog posts about StarDict"
 msgstr "Poslední zápisky v blogu o StarDictu"
 
 #: html/software/slovnik.html:20
+msgid "Available dictionaries"
+msgstr "Dostupné slovníky"
+
+#: html/software/slovnik.html:22
 msgid "English-Czech dictionary for StarDict"
 msgstr "Anglicko-Český slovník pro StarDict"
 
-#: html/software/slovnik.html:22
+#: html/software/slovnik.html:24
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
@@ -2179,11 +2183,11 @@ msgstr ""
 "Každodenní snapshoty <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
 "Českého slovníku</a>.\n"
 
-#: html/software/slovnik.html:28
+#: html/software/slovnik.html:30
 msgid "German-Czech dictionary for StarDict"
 msgstr "Německo-Český slovník pro StarDict"
 
-#: html/software/slovnik.html:30
+#: html/software/slovnik.html:32
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"http://slovnik.hrach.eu/\">Česko-německý\n"
@@ -2193,11 +2197,11 @@ msgstr ""
 "Každodenní snapshoty <a href=\"http://slovnik.hrach.eu/\">Česko-německý GNU/"
 "FDL slovníku</a>.\n"
 
-#: html/software/slovnik.html:36
+#: html/software/slovnik.html:38
 msgid "Czech foreign words dictionary for StarDict"
 msgstr "Český slovník cizích slov pro StarDict"
 
-#: html/software/slovnik.html:38
+#: html/software/slovnik.html:40
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"http://slovnik-cizich-slov.abz.cz/\">ABZ.cz:\n"
@@ -2207,11 +2211,11 @@ msgstr ""
 "Každodenní snapshoty <a href=\"http://slovnik-cizich-slov.abz.cz/\">ABZ.cz:\n"
 "slovníku cizích slov</a>.\n"
 
-#: html/software/slovnik.html:44
+#: html/software/slovnik.html:46
 msgid "Dicts.info dictionaries"
 msgstr "Slovníky z Dicts.info"
 
-#: html/software/slovnik.html:46
+#: html/software/slovnik.html:48
 msgid ""
 "\n"
 "<a href=\"http://dicts.info/\">Dicts.info</a> website provide variety of\n"
@@ -2226,11 +2230,11 @@ msgstr ""
 "takže zde nemůžu nabídnout převedené slovníky. Vy si je ale můžete převést "
 "sami pomocí konverzních skriptů, které můžete stáhnout níže.\n"
 
-#: html/software/slovnik.html:54
+#: html/software/slovnik.html:56
 msgid "Installation"
 msgstr "Instalace"
 
-#: html/software/slovnik.html:56
+#: html/software/slovnik.html:58
 msgid ""
 "\n"
 "Unpack downloaded file content to a directory where StarDict looks for "
@@ -2242,7 +2246,7 @@ msgstr ""
 "(výchozí je <code>/usr/share/stardict/dic</code> nebo <code>~/.stardict/dic</"
 "code>).\n"
 
-#: html/software/slovnik.html:64
+#: html/software/slovnik.html:66
 msgid ""
 "\n"
 "You can download builds from <a href=\"http://dl.cihar.com/slovnik/"
@@ -2252,43 +2256,43 @@ msgstr ""
 "Denní buildy si můžete stáhnout <a href=\"http://dl.cihar.com/slovnik/"
 "\">zde</a>.\n"
 
-#: html/software/slovnik.html:70
+#: html/software/slovnik.html:72
 msgid "English-Czech dictionary"
 msgstr "Anglicko-Český slovník"
 
-#: html/software/slovnik.html:72
+#: html/software/slovnik.html:74
 msgid "English-Czech dictionary without accents"
 msgstr "Anglicko-Český slovník bez diakritiky"
 
-#: html/software/slovnik.html:73
+#: html/software/slovnik.html:75
 msgid "English-Czech dictionary without accents and tags"
 msgstr "Anglicko-Český slovník bez diakritiky a tagů"
 
-#: html/software/slovnik.html:74
+#: html/software/slovnik.html:76
 msgid "English-Czech dictionary without tags"
 msgstr "Anglicko-Český slovník bez tagů"
 
-#: html/software/slovnik.html:76
+#: html/software/slovnik.html:78
 msgid "German-Czech dictionary"
 msgstr "Německo-Český slovník"
 
-#: html/software/slovnik.html:77
+#: html/software/slovnik.html:79
 msgid "German-Czech dictionary without accents"
 msgstr "Německo-Český slovník bez diakritiky"
 
-#: html/software/slovnik.html:78
+#: html/software/slovnik.html:80
 msgid "German-Czech dictionary without accents and tags"
 msgstr "Německo-Český slovník bez diakritiky a tagů"
 
-#: html/software/slovnik.html:79
+#: html/software/slovnik.html:81
 msgid "German-Czech dictionary without tags"
 msgstr "Německo-Český slovník bez tagů"
 
-#: html/software/slovnik.html:81
+#: html/software/slovnik.html:83
 msgid "Czech foreign words dictionary"
 msgstr "Český slovník cizích slov"
 
-#: html/software/slovnik.html:85
+#: html/software/slovnik.html:87
 msgid ""
 "\n"
 "Debian GNU/Linux users can use <code>non-free</code> section on any Debian\n"
@@ -2300,22 +2304,19 @@ msgstr ""
 "code> sekci na libovolném mirroru Debianu a nebo každodenní verze v mém <a "
 "href=\"/software/debian/\">APT repozitáři</a>.\n"
 
-#: html/software/slovnik.html:93
-#, python-format
+#: html/software/slovnik.html:95
 msgid ""
 "\n"
 "RPM based distributions can find packages in \n"
-"<a href=\"https://build.opensuse.org/project/show?project=home%%3ANijel"
-"%%3Astardict\">\n"
-"openSUSE Build Service</a>.\n"
+"<a href=\"https://build.opensuse.org/project/show?project=Education\">\n"
+"Education project in the openSUSE Build Service</a>.\n"
 msgstr ""
 "\n"
 "RPM balíčky naleznete v \n"
-"<a href=\"https://build.opensuse.org/project/show?project=home%%3ANijel"
-"%%3Astardict\">\n"
+"<a href=\"https://build.opensuse.org/project/show?project=Education\">\n"
 "openSUSE Build Service</a>.\n"
 
-#: html/software/slovnik.html:101
+#: html/software/slovnik.html:103
 msgid ""
 "\n"
 "If you want to create package for your favorite distribution, you might be\n"
@@ -2994,9 +2995,6 @@ msgstr "Větev pro údržbu verze %s."
 
 #~ msgid "Ukolovnik"
 #~ msgstr "Ukolovnik"
-
-#~ msgid "Stardict dictionaries"
-#~ msgstr "Slovníky pro StarDict"
 
 #~ msgid "Enca"
 #~ msgstr "Enca"
