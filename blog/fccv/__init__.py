@@ -294,7 +294,7 @@ def validate_comment(sender, comment, request, **kwargs):
         return False
     if score > getattr(settings, 'FCCV_PUBLIC_THRESHOLD', 0.1):
         logger.info("""Comment spam score is %s; marking it non-public.""" % score)
-        messages.add_message(request, messages.INFO, 'Your comment was moderated.')
+        messages.add_message(request, messages.WARNING, 'Your comment was moderated.')
         comment.is_public = False
     return True
 
