@@ -54,8 +54,11 @@ class BlogEntry(models.Model):
     def auto_summary(self):
         if self.summary == '' or self.summary is None:
             self.summary = self.get_auto_summary()
+            return True
+        return False
 
     def save(self, *args, **kwargs):
         self.auto_language_tags()
-        self.auto_summary()
         super(BlogEntry, self).save(*args, **kwargs)
+        if self.auto_summary():
+            super(BlogEntry, self).save(*args, **kwargs)
