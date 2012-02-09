@@ -32,6 +32,7 @@ from django.contrib.sites.models import Site
 from django.core.exceptions import ImproperlyConfigured
 from django.utils.html import strip_tags
 from django.contrib import messages
+from django.core.mail import mail_admins
 
 from fccv.models import BannedIP, Blacklist
 
@@ -295,6 +296,7 @@ def validate_comment(sender, comment, request, **kwargs):
     if score > getattr(settings, 'FCCV_PUBLIC_THRESHOLD', 0.1):
         logger.info("""Comment spam score is %s; marking it non-public.""" % score)
         messages.add_message(request, messages.WARNING, 'Your comment was moderated.')
+        mail_admins('New comment to moderate', comment.comment)
         comment.is_public = False
     return True
 
