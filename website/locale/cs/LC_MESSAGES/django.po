@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-01-26 16:33+0100\n"
+"POT-Creation-Date: 2012-02-13 11:30+0100\n"
 "PO-Revision-Date: 2012-01-26 16:33+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -23,15 +23,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr "cihar.com"
 
-#: urls.py:13 html/core.html:84
+#: urls.py:13 html/core.html:89
 msgid "License"
 msgstr "Licence"
 
-#: urls.py:14 html/core.html:86
+#: urls.py:14 html/core.html:91
 msgid "Search"
 msgstr "Vyhledávání"
 
-#: urls.py:15 html/core.html:85 html/index.html:76
+#: urls.py:15 html/core.html:90 html/index.html:76
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -159,47 +159,47 @@ msgstr "http://photos.cihar.com/gallery/"
 msgid "Photography"
 msgstr "Fotografie"
 
-#: html/core.html:43
+#: html/core.html:48
 msgid "Translations"
 msgstr "Překlad"
 
-#: html/core.html:57
+#: html/core.html:62
 msgid "Follow me"
 msgstr "Sledujte mě"
 
-#: html/core.html:60
+#: html/core.html:65
 msgid "Blog RSS feed"
 msgstr "RSS kanál blogu"
 
-#: html/core.html:61
+#: html/core.html:66
 msgid "Blog Atom feed"
 msgstr "Atom kanál blogu"
 
-#: html/core.html:62
+#: html/core.html:67
 msgid "Blog comments feed"
 msgstr "Kanál s komentáři blogu"
 
-#: html/core.html:63
+#: html/core.html:68
 msgid "Identi.ca"
 msgstr "Identi.ca"
 
-#: html/core.html:64
+#: html/core.html:69
 msgid "Twitter"
 msgstr "Twitter"
 
-#: html/core.html:71
+#: html/core.html:76
 msgid "Support me"
 msgstr "Podpořte mě"
 
-#: html/core.html:85
+#: html/core.html:90
 msgid "Support me by donating money"
 msgstr "Support me by donating money"
 
-#: html/core.html:86
+#: html/core.html:91
 msgid "Search this site"
 msgstr "Hledat na těchto stránkách"
 
-#: html/core.html:88
+#: html/core.html:93
 msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
@@ -474,7 +474,8 @@ msgid "Content License"
 msgstr "Licence obsahu"
 
 #: html/license.html:9 html/license.html.py:46
-msgid "Copyright &copy; 2001 - 2011, Michal Čihař. All rights reserved."
+#, fuzzy
+msgid "Copyright &copy; 2001 - 2012, Michal Čihař. All rights reserved."
 msgstr "Copyright &copy; 2001 - 2011, Michal Čihař. Všechna práva vyhrazena."
 
 #: html/license.html:12
