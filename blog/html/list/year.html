@@ -25,8 +25,12 @@
 <div class="boxtitle">Yearly archives</div>
 <div class="boxcontent">
 <ul>
+{% if year < current_year %}
 <li><a href="/archives/{{ year|add:1 }}/">{{ year|add:1 }}</a></li>
+{% endif %}
+{% if year > "2005" %}
 <li><a href="/archives/{{ year|add:-1 }}/">{{ year|add:-1 }}</a></li>
+{% endif %}
 </ul>
 </div>
 </div>
