@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-02-13 11:30+0100\n"
-"PO-Revision-Date: 2012-02-13 11:31+0100\n"
+"POT-Creation-Date: 2012-02-16 15:04+0100\n"
+"PO-Revision-Date: 2012-02-16 15:05+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -474,8 +474,12 @@ msgid "Content License"
 msgstr "Licence obsahu"
 
 #: html/license.html:9 html/license.html.py:46
-msgid "Copyright &copy; 2001 - 2012, Michal Čihař. All rights reserved."
-msgstr "Copyright &copy; 2001 - 2012, Michal Čihař. Všechna práva vyhrazena."
+#, python-format
+msgid ""
+"Copyright &copy; 2001 - %(current_year)s, Michal Čihař. All rights reserved."
+msgstr ""
+"Copyright &copy; 2001 - %(current_year)s, Michal Čihař. Všechna práva "
+"vyhrazena."
 
 #: html/license.html:12
 msgid ""
