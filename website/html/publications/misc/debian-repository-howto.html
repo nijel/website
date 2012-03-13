@@ -57,7 +57,8 @@ APT::FTPArchive::Release::Suite "unstable";
 <p>{% blocktrans %}Now we can generate Release, content of this file is printed by issuing:{% endblocktrans %}</p>
 
 <pre>
-apt-ftparchive -c configuration_for_release release /home/debbuild/packages/dists/unstable 
+apt-ftparchive -c configuration_for_release release /home/debbuild/packages/dists/unstable &amp; \
+     /home/debbuild/packages/dists/unstable/Release
 </pre>
 
 <p>
