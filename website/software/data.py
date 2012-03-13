@@ -20,6 +20,7 @@ SCREENSHOTS = {
     'gammu/gammu-screen.png': ugettext_lazy('Gammu screenshot'),
     'wammu/wammu-displaysms.png': ugettext_lazy('Wammu screenshot'),
     'phpmyadmin/main-page.png': ugettext_lazy('phpMyAdmin screenshot'),
+    'weblate/main.png': ugettext_lazy('Weblate screenshot'),
     'wessie/alcatel.png': ugettext_lazy('Alcatel theme'),
     'wessie/default.png': ugettext_lazy('Default theme'),
     'wessie/languages.png': ugettext_lazy('Languages administration'),
@@ -75,6 +76,19 @@ PROGRAMS = [
         'flattr': '56976/phpMyAdmin',
         'screenshot': 'main-page.png',
         'shotlink': 'http://www.phpmyadmin.net/home_page/try.php',
+    },
+    {
+        'id': 'weblate',
+        'name': 'Weblate',
+        'url': 'http://weblate.org/',
+        'description': mark_safe(ugettext_lazy('Weblate is web based translation tool with tight Git integration. It features simple and clean user interface, propagation of translations across subprojects or automatic linking to source files.')),
+        'links': [
+            {'name': 'Demo server', 'url': 'http://demo.weblate.org/'},
+            {'name': 'Github', 'url': 'http://github.com/nijel/weblate/'},
+            ],
+        'flattr': '571085/Weblate',
+        'screenshot': 'main.png',
+        'shotlink': 'http://weblate.org/',
     },
     {
         'link': 'debian',
