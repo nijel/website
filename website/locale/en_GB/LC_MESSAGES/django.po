@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-02-16 15:04+0100\n"
+"POT-Creation-Date: 2012-03-13 10:58+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -125,7 +125,7 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
-#: html/core.html:26
+#: html/core.html:26 html/core.html.py:65
 msgid "Blog"
 msgstr ""
 
@@ -157,24 +157,20 @@ msgstr ""
 msgid "Follow me"
 msgstr ""
 
-#: html/core.html:65
+#: html/core.html:66
 msgid "Blog RSS feed"
 msgstr ""
 
-#: html/core.html:66
+#: html/core.html:67
 msgid "Blog Atom feed"
 msgstr ""
 
-#: html/core.html:67
+#: html/core.html:68
 msgid "Blog comments feed"
 msgstr ""
 
-#: html/core.html:68
-msgid "Identi.ca"
-msgstr ""
-
 #: html/core.html:69
-msgid "Twitter"
+msgid "Google+"
 msgstr ""
 
 #: html/core.html:76
@@ -1405,7 +1401,7 @@ msgid ""
 "a>.\n"
 msgstr ""
 
-#: html/software/enca.html:10 software/data.py:168
+#: html/software/enca.html:10 software/data.py:182
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1736,7 +1732,7 @@ msgid ""
 "allows you to open web browser to finish and customise your order.\n"
 msgstr ""
 
-#: html/software/phpmyadmin.html:11 software/data.py:68
+#: html/software/phpmyadmin.html:11 software/data.py:69
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2043,7 +2039,7 @@ msgid ""
 "however it was used on some sites.\n"
 msgstr ""
 
-#: html/software/winexit.html:9 software/data.py:213
+#: html/software/winexit.html:9 software/data.py:227
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2196,7 +2192,7 @@ msgstr ""
 msgid "Phone information"
 msgstr ""
 
-#: software/data.py:16 software/data.py:30 software/data.py:36
+#: software/data.py:16 software/data.py:31 software/data.py:37
 msgid "Main screen"
 msgstr ""
 
@@ -2225,69 +2221,73 @@ msgid "phpMyAdmin screenshot"
 msgstr ""
 
 #: software/data.py:23
-msgid "Alcatel theme"
+msgid "Weblate screenshot"
 msgstr ""
 
 #: software/data.py:24
-msgid "Default theme"
+msgid "Alcatel theme"
 msgstr ""
 
 #: software/data.py:25
-msgid "Languages administration"
+msgid "Default theme"
 msgstr ""
 
 #: software/data.py:26
-msgid "Plugin management"
+msgid "Languages administration"
 msgstr ""
 
 #: software/data.py:27
-msgid "Supermarket theme"
+msgid "Plugin management"
 msgstr ""
 
 #: software/data.py:28
-msgid "Help window"
+msgid "Supermarket theme"
 msgstr ""
 
 #: software/data.py:29
+msgid "Help window"
+msgstr ""
+
+#: software/data.py:30
 msgid "Debian swirl"
 msgstr ""
 
-#: software/data.py:31
+#: software/data.py:32
 msgid "Compass showing sun azimuth"
 msgstr ""
 
-#: software/data.py:32
+#: software/data.py:33
 msgid "Moon information screen"
 msgstr ""
 
-#: software/data.py:33
+#: software/data.py:34
 msgid "Sun information screen"
 msgstr ""
 
-#: software/data.py:34
+#: software/data.py:35
 msgid "Compass"
 msgstr ""
 
-#: software/data.py:35
+#: software/data.py:36
 msgid "GPS details screen"
 msgstr ""
 
-#: software/data.py:37
+#: software/data.py:38
 msgid "Camera configuration"
 msgstr ""
 
-#: software/data.py:38
+#: software/data.py:39
 msgid "Lenses configuration"
 msgstr ""
 
-#: software/data.py:46
+#: software/data.py:47
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
 "use to control your phone. It is written in C and built on top of libGammu."
 msgstr ""
 
-#: software/data.py:59
+#: software/data.py:60
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2296,23 +2296,34 @@ msgid ""
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others)."
 msgstr ""
 
-#: software/data.py:73
+#: software/data.py:71 software/data.py:86
+msgid "Demo server"
+msgstr ""
+
+#: software/data.py:74
 msgid "Daily snapshots"
 msgstr ""
 
-#: software/data.py:134
+#: software/data.py:84
+msgid ""
+"Weblate is web based translation tool with tight Git integration. It "
+"features simple and clean user interface, propagation of translations across "
+"subprojects or automatic linking to source files."
+msgstr ""
+
+#: software/data.py:148
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: software/data.py:139
+#: software/data.py:153
 msgid "Simple polling daemon."
 msgstr ""
 
-#: software/data.py:142
+#: software/data.py:156
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: software/data.py:144
+#: software/data.py:158
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2320,70 +2331,70 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: software/data.py:148
+#: software/data.py:162
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: software/data.py:150
+#: software/data.py:164
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: software/data.py:156
+#: software/data.py:170
 msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
 msgstr ""
 
-#: software/data.py:162
+#: software/data.py:176
 msgid ""
 "Simple tool in Qt Quick to calculate depth of field for photographers for "
 "Nokia N9 (Harmattan).."
 msgstr ""
 
-#: software/data.py:173
+#: software/data.py:187
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: software/data.py:178
+#: software/data.py:192
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: software/data.py:182
+#: software/data.py:196
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: software/data.py:187
+#: software/data.py:201
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: software/data.py:191
+#: software/data.py:205
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: software/data.py:196
+#: software/data.py:210
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: software/data.py:199
+#: software/data.py:213
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: software/data.py:200
+#: software/data.py:214
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: software/data.py:204
+#: software/data.py:218
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: software/data.py:209
+#: software/data.py:223
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: software/data.py:218
+#: software/data.py:232
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr ""
