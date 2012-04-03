@@ -992,9 +992,9 @@ msgid ""
 "Battery status in percent. Automatical switch off is made at about 7-8 . "
 "Indicator on standby display show state as described in following table."
 msgstr ""
-"Stav nabití baterie v procentech. Můj telefon se asi nabíjí na víc než 100 % "
+"Stav nabití baterie v procentech. Můj telefon se asi nabíjí na víc než 100 procent "
 "(zobrazuje 100, ale tato hodnota vydrží až 3 dny), k automatickému vypnutí "
-"dojde při cca 7-8 %. Indikátor na pohotovostním displeji zobrazuje stav "
+"dojde při cca 7-8 procentech. Indikátor na pohotovostním displeji zobrazuje stav "
 "nabití takto:"
 
 #: html/publications/misc/alcatel-501-service-menu.html:212
