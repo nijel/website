@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-03-13 10:58+0100\n"
+"POT-Creation-Date: 2012-04-03 10:59+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1116,7 +1116,7 @@ msgid ""
 "Now we can generate Release, content of this file is printed by issuing:"
 msgstr ""
 
-#: html/publications/misc/debian-repository-howto.html:64
+#: html/publications/misc/debian-repository-howto.html:65
 msgid ""
 "Final step is to sign this file using GnuPG, so that users of <a href="
 "\"http://www.enyo.de/fw/software/apt-secure/\">APT 0.6</a> and newer can "
