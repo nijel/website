@@ -111,6 +111,8 @@ urlpatterns = patterns(
     (r'^archives/(?P<tag>.*)_releases/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/'}),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         'posts.views.tag_detail'),
+    (r'^export/(?P<slug>[a-zA-Z0-9_.-]+)/$',
+        'posts.views.tag_export'),
 
     (r'^atom.xml$', LatestEntriesFeedAtom()),
     (r'^index.xml$', LatestEntriesFeedRSS1()),

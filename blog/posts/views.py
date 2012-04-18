@@ -41,4 +41,10 @@ def tag_detail(request, slug):
             'title': 'Posts tagged by %s%s' % (unslug, append),
             }, template_name='list/tags.html', paginate_by=15)
 
-
+def tag_export(request, slug):
+    unslug = slug.replace('_', ' ')
+    tag = get_object_or_404(Tag, name=unslug)
+    qs = TaggedItem.objects.get_by_model(BlogEntry, tag).filter(date__lte = datetime.datetime.today()).order_by('-date')
+    return render_to_response('list/export.html', RequestContext(request, {
+        'object_list': qs[:5],
+    }))
