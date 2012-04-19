@@ -77,3 +77,18 @@ class BlogEntry(models.Model):
 
     def get_flattr_url(self):
         return self.generate_share_url('https://flattr.com/submit/auto?user_id=nijel&url=%(url)s&title=%(title)s&description=%(summary)s&language=%(language)s&tags=blog,%(tags)s&category=text')
+
+    def get_twitter_url(self):
+        return self.generate_share_url('http://twitter.com/share?url=%(url)s&text=%(title)s&via=mcihar')
+
+    def get_delicious_url(self):
+        return self.generate_share_url('http://www.delicious.com/save?url=%(url)s&title=%(title)s')
+
+    def get_digg_url(self):
+        return self.generate_share_url('http://digg.com/submit?phase=2&url=%(url)s&title=%(title)s')
+
+    def get_facebook_url(self):
+        return self.generate_share_url('http://www.facebook.com/sharer.php?u=%(url)s&t=%(title)s')
+
+    def get_google_url(self):
+        return self.generate_share_url('http://www.google.com/bookmarks/mark?op=add&bkmk=%(url)s&title=%(title)s')

@@ -18,11 +18,11 @@
 </li>
 <li>Published on {{ object.date|date:"DATETIME_FORMAT" }}</li>
 <li class="last">Share:
-<a href="http://twitter.com/share?url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;text={{ object.title|urlencode }}&amp;via=mcihar"><img width="16" height="16" src="/media/share/twitter.png" alt="Twitter" title="Tweet this post on twitter.com" /></a>
-<a href="http://www.delicious.com/save?url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img width="16" height="16" src="/media/share/delicious.png" alt="Delicious" title="Bookmark this post on delicious.com" /></a>
-<a href="http://digg.com/submit?phase=2&amp;url=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img width="16" height="16" src="/media/share/digg.png" alt="Digg" title="Digg this post on digg.com" /></a>
-<a href="http://www.facebook.com/sharer.php?u=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;t={{ object.title|urlencode }}"><img width="16" height="16" src="/media/share/facebook.png" alt="Facebook" title="Share this post on facebook.com" /></a>
-<a href="http://www.google.com/bookmarks/mark?op=add&amp;bkmk=http://blog.cihar.com/{{ object.get_absolute_url }}&amp;title={{ object.title|urlencode }}"><img width="16" height="16" src="/media/share/google.png" alt="Google" title="Bookmarks this post on google.com" /></a>
+<a href="{{ object.get_twitter_url }}"><img width="16" height="16" src="/media/share/twitter.png" alt="Twitter" title="Tweet this post on twitter.com" /></a>
+<a href="{{ object.get_delicious_url }}"><img width="16" height="16" src="/media/share/delicious.png" alt="Delicious" title="Bookmark this post on delicious.com" /></a>
+<a href="{{ object.get_digg_url }}"><img width="16" height="16" src="/media/share/digg.png" alt="Digg" title="Digg this post on digg.com" /></a>
+<a href="{{ object.get_facebook_url }}"><img width="16" height="16" src="/media/share/facebook.png" alt="Facebook" title="Share this post on facebook.com" /></a>
+<a href="{{ object.get_google_url }}"><img width="16" height="16" src="/media/share/google.png" alt="Google" title="Bookmarks this post on google.com" /></a>
 <a href="{{ object.get_flattr_url }}"><img  width="100" height="17" src="/media/share/flattr.png" alt="Flattr this" title="Flattr this" /></a>
 </li>
 <li class="last">
