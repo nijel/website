@@ -64,13 +64,16 @@ class BlogEntry(models.Model):
         if self.auto_summary():
             super(BlogEntry, self).save(*args, **kwargs)
 
-    def get_flattr_url(self):
+    def generate_share_url(self, template):
         url = 'http://blog.cihar.com%s' % self.get_absolute_url()
         title = u'Michal Čihař: %s' % self.title
-        return 'https://flattr.com/submit/auto?user_id=nijel&url=%(url)s&title=%(title)s&description=%(summary)s&language=%(language)s&tags=blog,%(tags)s&category=text' % {
+        return template % {
             'url': url,
             'title': title,
             'summary': self.summary,
             'language': self.language,
             'tags': self.tags,
         }
+
+    def get_flattr_url(self):
+        return self.generate_share_url('https://flattr.com/submit/auto?user_id=nijel&url=%(url)s&title=%(title)s&description=%(summary)s&language=%(language)s&tags=blog,%(tags)s&category=text')
