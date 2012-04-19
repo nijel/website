@@ -1,3 +1,4 @@
+# -*- coding: UTF-8 -*-
 from django.db import models
 from tagging.fields import TagField
 from markupfield.fields import MarkupField
@@ -62,3 +63,14 @@ class BlogEntry(models.Model):
         super(BlogEntry, self).save(*args, **kwargs)
         if self.auto_summary():
             super(BlogEntry, self).save(*args, **kwargs)
+
+    def get_flattr_url(self):
+        url = 'http://blog.cihar.com%s' % self.get_absolute_url()
+        title = u'Michal Čihař: %s' % self.title
+        return 'https://flattr.com/submit/auto?user_id=nijel&url=%(url)s&title=%(title)s&description=%(summary)s&language=%(language)s&tags=blog,%(tags)s&category=text' % {
+            'url': url,
+            'title': title,
+            'summary': self.summary,
+            'language': self.language,
+            'tags': self.tags,
+        }
