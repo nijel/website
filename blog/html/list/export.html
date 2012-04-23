@@ -3,6 +3,6 @@
 
 {% for object in object_list %}
 
-<h2><a href="{{ object.get_absolute_url }}">{{ object.title }}</a></h2>
+<h3><a href="{{ object.get_absolute_url }}">{{ object.title }}</a></h3>
 {% include "entry_rss.html" %}
 {% endfor %}
