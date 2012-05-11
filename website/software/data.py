@@ -233,6 +233,10 @@ PAGES = {
         'context': debrepo_context,
         'screenshot': 'swirl.png',
         'shotlink': 'http://www.debian.org/',
+    },
+    'ntp': {
+        'title': 'NTP server',
+        'decription': ugettext_lazy('Publicly available NTP server.'),
     }
 }
 
