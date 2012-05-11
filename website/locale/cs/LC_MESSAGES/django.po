@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-04-03 10:59+0200\n"
-"PO-Revision-Date: 2012-03-13 11:00+0100\n"
+"POT-Creation-Date: 2012-05-11 10:25+0200\n"
+"PO-Revision-Date: 2012-05-11 10:27+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -1330,10 +1330,10 @@ msgstr ""
 #: html/software/enca.html:8 html/software/filebrowser.html:7
 #: html/software/gepes.html:8 html/software/hotsanic.html:7
 #: html/software/imap-utils.html:9 html/software/kalcatel.html:8
-#: html/software/photo-uploader.html:9 html/software/phpmyadmin.html:9
-#: html/software/polld.html:7 html/software/slovnik.html:8
-#: html/software/ukolovnik.html:8 html/software/wessie.html:7
-#: html/software/winexit.html:7
+#: html/software/ntp.html:6 html/software/photo-uploader.html:9
+#: html/software/phpmyadmin.html:9 html/software/polld.html:7
+#: html/software/slovnik.html:8 html/software/ukolovnik.html:8
+#: html/software/wessie.html:7 html/software/winexit.html:7
 msgid "About"
 msgstr "O programu"
 
@@ -1989,6 +1989,34 @@ msgstr "trvalé připojení"
 msgid "simplified contacts tree"
 msgstr "zjednodušený strom kontaktů"
 
+#: html/software/ntp.html:8
+msgid ""
+"You can use publicly available NTP server on <code>ntp.cihar.com</code>. It "
+"is also part of <a href=\"http://www.pool.ntp.org/\">pool.ntp.org</a>."
+msgstr ""
+"Veřejně dostupný NTP můžete používat na adrese <code>ntp.cihar.com</code>. "
+"Je také součástí <a href=\"http://www.pool.ntp.org/\">pool.ntp.org</a>."
+
+#: html/software/ntp.html:10
+msgid ""
+"Server statistics are available at <a href=\"http://www.pool.ntp.org/"
+"scores/77.78.110.71\">pool.ntp.org</a>."
+msgstr ""
+"Statistiky serveru jsou dostupné na <a href=\"http://www.pool.ntp.org/"
+"scores/77.78.110.71\">pool.ntp.org</a>."
+
+#: html/software/ntp.html:12 html/software/photo-uploader.html:48
+msgid "Usage"
+msgstr "Použití"
+
+#: html/software/ntp.html:14
+msgid ""
+"Preffered way of using this server is through pool.ntp.org, this will "
+"prevent you from possible outages of this server:"
+msgstr ""
+"Pokud chcete používat tento server, doporučuji nastavit ntp k používání pool."
+"ntp.org, jen tak se vyhnete problémům s případným výpadkem:"
+
 #: html/software/photo-uploader.html:11
 msgid ""
 "\n"
@@ -2030,10 +2058,6 @@ msgid ""
 msgstr ""
 "\n"
 "Pro běh tohoto skriptu potřebujete Python s nainstalovaným PycURL.\n"
-
-#: html/software/photo-uploader.html:48
-msgid "Usage"
-msgstr "Použití"
 
 #: html/software/photo-uploader.html:50
 msgid ""
@@ -2845,6 +2869,10 @@ msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcate
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr "Jsem vývojář Debianu a zde můžete nalézt některé balíčky."
+
+#: software/data.py:239
+msgid "Publicly available NTP server."
+msgstr "Veřejně dostupný NTP server."
 
 #: software/views.py:86
 #, python-format

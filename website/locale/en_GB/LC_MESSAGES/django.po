@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-04-03 10:59+0200\n"
+"POT-Creation-Date: 2012-05-11 10:25+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1128,10 +1128,10 @@ msgstr ""
 #: html/software/enca.html:8 html/software/filebrowser.html:7
 #: html/software/gepes.html:8 html/software/hotsanic.html:7
 #: html/software/imap-utils.html:9 html/software/kalcatel.html:8
-#: html/software/photo-uploader.html:9 html/software/phpmyadmin.html:9
-#: html/software/polld.html:7 html/software/slovnik.html:8
-#: html/software/ukolovnik.html:8 html/software/wessie.html:7
-#: html/software/winexit.html:7
+#: html/software/ntp.html:6 html/software/photo-uploader.html:9
+#: html/software/phpmyadmin.html:9 html/software/polld.html:7
+#: html/software/slovnik.html:8 html/software/ukolovnik.html:8
+#: html/software/wessie.html:7 html/software/winexit.html:7
 msgid "About"
 msgstr ""
 
@@ -1678,6 +1678,28 @@ msgstr ""
 msgid "simplified contacts tree"
 msgstr ""
 
+#: html/software/ntp.html:8
+msgid ""
+"You can use publicly available NTP server on <code>ntp.cihar.com</code>. It "
+"is also part of <a href=\"http://www.pool.ntp.org/\">pool.ntp.org</a>."
+msgstr ""
+
+#: html/software/ntp.html:10
+msgid ""
+"Server statistics are available at <a href=\"http://www.pool.ntp.org/"
+"scores/77.78.110.71\">pool.ntp.org</a>."
+msgstr ""
+
+#: html/software/ntp.html:12 html/software/photo-uploader.html:48
+msgid "Usage"
+msgstr ""
+
+#: html/software/ntp.html:14
+msgid ""
+"Preffered way of using this server is through pool.ntp.org, this will "
+"prevent you from possible outages of this server:"
+msgstr ""
+
 #: html/software/photo-uploader.html:11
 msgid ""
 "\n"
@@ -1709,10 +1731,6 @@ msgstr ""
 msgid ""
 "\n"
 "For running this tool, you need Python with PycURL installed.\n"
-msgstr ""
-
-#: html/software/photo-uploader.html:48
-msgid "Usage"
 msgstr ""
 
 #: html/software/photo-uploader.html:50
@@ -2397,6 +2415,10 @@ msgstr ""
 #: software/data.py:232
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
+msgstr ""
+
+#: software/data.py:239
+msgid "Publicly available NTP server."
 msgstr ""
 
 #: software/views.py:86
