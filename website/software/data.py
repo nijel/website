@@ -238,6 +238,10 @@ PAGES = {
         'title': 'NTP server',
         'decription': ugettext_lazy('Publicly available NTP server.'),
     }
+    'jabber': {
+        'title': 'Jabber server',
+        'decription': ugettext_lazy('Publicly available Jabber server.'),
+    }
 }
 
 for program in PROGRAMS:

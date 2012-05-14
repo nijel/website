@@ -1,0 +1,20 @@
+
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block content %}
+
+<h2>{% trans "About" %}</h2>
+
+<p>{% trans "This is a Jabber server set up for my personal usage and is used by some my friends.  If I don't know you, you have basically no chance to get an account here." %}</p>
+
+<h3>{% trans "Public services" %}</h3>
+
+<p>{% trans "Despite the fact mentioned above, this server runs some public services.  There is conference server, which hosts conference room for some projects." %}</p>
+
+<h4>{% trans "Gammu conference" %}</h4>
+
+<p>{% blocktrans %}Conference about Gammu, Wammu and other related tools -  <a href="xmpp:gammu@conference.cihar.com?join">gammu@conference.cihar.com</a>. Logs of this conference room are available at <a href="http://logs.cihar.com/jabber/gammu@conference.cihar.com/">logs.cihar.com</a>. You can also use web based access to this room using <a href="http://jabber.cihar.com/muckl/">MUCkl</a>.{% endblocktrans %}</p>
+
+{% endblock %}
+
