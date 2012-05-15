@@ -68,4 +68,5 @@ urlpatterns = patterns('',
         {'document_root': './media'}),
 
     (r'^software/ukolovnik/demo/$', 'django.views.generic.simple.redirect_to', {'url': 'http://ukolovnik.cihar.com/'}),
+    (r'^thing/.*$', 'django.views.generic.simple.redirect_to', {'url': '/donate/'}),
 )
