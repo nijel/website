@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-05-11 10:25+0200\n"
+"POT-Creation-Date: 2012-05-23 11:58+0200\n"
 "PO-Revision-Date: 2012-05-11 10:27+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -1329,11 +1329,12 @@ msgstr ""
 #: html/software/diva.html:7 html/software/dofcalc.html:8
 #: html/software/enca.html:8 html/software/filebrowser.html:7
 #: html/software/gepes.html:8 html/software/hotsanic.html:7
-#: html/software/imap-utils.html:9 html/software/kalcatel.html:8
-#: html/software/ntp.html:6 html/software/photo-uploader.html:9
-#: html/software/phpmyadmin.html:9 html/software/polld.html:7
-#: html/software/slovnik.html:8 html/software/ukolovnik.html:8
-#: html/software/wessie.html:7 html/software/winexit.html:7
+#: html/software/imap-utils.html:9 html/software/jabber.html:7
+#: html/software/kalcatel.html:8 html/software/ntp.html:6
+#: html/software/photo-uploader.html:9 html/software/phpmyadmin.html:9
+#: html/software/polld.html:7 html/software/slovnik.html:8
+#: html/software/ukolovnik.html:8 html/software/wessie.html:7
+#: html/software/winexit.html:7
 msgid "About"
 msgstr "O programu"
 
@@ -1875,6 +1876,49 @@ msgstr "Stránky:"
 #: html/software/index.html:36
 msgid "Flattr:"
 msgstr "Flattr:"
+
+#: html/software/jabber.html:9
+msgid ""
+"This is a Jabber server set up for my personal usage and is used by some my "
+"friends.  If I don't know you, you have basically no chance to get an "
+"account here."
+msgstr ""
+
+#: html/software/jabber.html:11
+msgid "Public services"
+msgstr ""
+
+#: html/software/jabber.html:13
+msgid ""
+"Despite the fact mentioned above, this server runs some public services.  "
+"There is conference server, which hosts conference room for some projects."
+msgstr ""
+
+#: html/software/jabber.html:15
+#, fuzzy
+msgid "Gammu conference"
+msgstr "Vnitřnosti Gammu"
+
+#: html/software/jabber.html:17
+#, fuzzy
+msgid ""
+"Conference about Gammu, Wammu and other related tools -  <a href=\"xmpp:"
+"gammu@conference.cihar.com?join\">gammu@conference.cihar.com</a>. Logs of "
+"this conference room are available at <a href=\"http://logs.cihar.com/jabber/"
+"gammu@conference.cihar.com/\">logs.cihar.com</a>. You can also use web based "
+"access to this room using <a href=\"http://jabber.cihar.com/muckl/\">MUCkl</"
+"a>."
+msgstr ""
+"\n"
+"Pokud chcete problémy řešit interaktivně, můžete použít konferenční "
+"místnost\n"
+"na Jabberu <a href=\"xmpp:gammu@conference.cihar.com?join\">gammu@conference."
+"cihar.com</a>,\n"
+"záznamy komunikace jsou dostupné na\n"
+"<a href=\"http://logs.cihar.com/jabber/gammu@conference.cihar.com/\">logs."
+"cihar.com</a>.\n"
+"Pro přístup můžete použít také webové rozhraní <a\n"
+"href=\"http://jabber.cihar.com/muckl/\">MUCkl</a>.\n"
 
 #: html/software/kalcatel.html:10
 msgid ""
@@ -2447,13 +2491,14 @@ msgid ""
 "\n"
 "You can try <a href=\"http://ukolovnik.cihar.com/\">testing installation</"
 "a>\n"
-"(login with demo:demo) or view some <a href=\"screenshots\">screenshots</a>\n"
+"(login with demo:demo) or view some <a href=\"/software/ukolovnik/"
+"screenshots/\">screenshots</a>\n"
 "showing this application.\n"
 msgstr ""
 "\n"
 "Můžete si zkusit <a href=\"http://ukolovnik.cihar.com/\">ukázkovou "
 "instalaci</a> (přihlaste se jako demo:demo) nebo si prohlédnout pár <a href="
-"\"screenshots\">obrázků</a> ukazujících tuto aplikaci.\n"
+"\"/software/ukolovnik/screenshots/\">obrázků</a> ukazujících tuto aplikaci.\n"
 
 #: html/software/wessie.html:10
 msgid ""
@@ -2872,6 +2917,11 @@ msgstr "Jsem vývojář Debianu a zde můžete nalézt některé balíčky."
 
 #: software/data.py:239
 msgid "Publicly available NTP server."
+msgstr "Veřejně dostupný NTP server."
+
+#: software/data.py:243
+#, fuzzy
+msgid "Publicly available Jabber server."
 msgstr "Veřejně dostupný NTP server."
 
 #: software/views.py:86
@@ -4164,9 +4214,6 @@ msgstr "Větev pro údržbu verze %s."
 #~ msgid "libGammu API"
 #~ msgstr "libGammu API"
 
-#~ msgid "Gammu Internals"
-#~ msgstr "Vnitřnosti Gammu"
-
 #~ msgid "FAQ for Wammu and Gammu"
 #~ msgstr "ČKD pro Wammu a Gammu"
 
@@ -4836,28 +4883,6 @@ msgstr "Větev pro údržbu verze %s."
 
 #~ msgid "Jabber conference room"
 #~ msgstr "Konference přes Jabber"
-
-#~ msgid ""
-#~ "\n"
-#~ "You can solve issues interactively using Jabber conference room <a\n"
-#~ "href=\"xmpp:gammu@conference.cihar.com?join\">gammu@conference.cihar.com</"
-#~ "a>,\n"
-#~ "logs are available at <a\n"
-#~ "href=\"http://logs.cihar.com/jabber/gammu@conference.cihar.com/\">logs."
-#~ "cihar.com</a>.\n"
-#~ "You can also use web based access to this room using <a\n"
-#~ "href=\"http://jabber.cihar.com/muckl/\">MUCkl</a>.\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Pokud chcete problémy řešit interaktivně, můžete použít konferenční "
-#~ "místnost\n"
-#~ "na Jabberu <a href=\"xmpp:gammu@conference.cihar.com?join"
-#~ "\">gammu@conference.cihar.com</a>,\n"
-#~ "záznamy komunikace jsou dostupné na\n"
-#~ "<a href=\"http://logs.cihar.com/jabber/gammu@conference.cihar.com/\">logs."
-#~ "cihar.com</a>.\n"
-#~ "Pro přístup můžete použít také webové rozhraní <a\n"
-#~ "href=\"http://jabber.cihar.com/muckl/\">MUCkl</a>.\n"
 
 #~ msgid ""
 #~ "\n"

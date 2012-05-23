@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-05-11 10:25+0200\n"
+"POT-Creation-Date: 2012-05-23 11:58+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -1127,11 +1127,12 @@ msgstr ""
 #: html/software/diva.html:7 html/software/dofcalc.html:8
 #: html/software/enca.html:8 html/software/filebrowser.html:7
 #: html/software/gepes.html:8 html/software/hotsanic.html:7
-#: html/software/imap-utils.html:9 html/software/kalcatel.html:8
-#: html/software/ntp.html:6 html/software/photo-uploader.html:9
-#: html/software/phpmyadmin.html:9 html/software/polld.html:7
-#: html/software/slovnik.html:8 html/software/ukolovnik.html:8
-#: html/software/wessie.html:7 html/software/winexit.html:7
+#: html/software/imap-utils.html:9 html/software/jabber.html:7
+#: html/software/kalcatel.html:8 html/software/ntp.html:6
+#: html/software/photo-uploader.html:9 html/software/phpmyadmin.html:9
+#: html/software/polld.html:7 html/software/slovnik.html:8
+#: html/software/ukolovnik.html:8 html/software/wessie.html:7
+#: html/software/winexit.html:7
 msgid "About"
 msgstr ""
 
@@ -1579,6 +1580,37 @@ msgstr ""
 
 #: html/software/index.html:36
 msgid "Flattr:"
+msgstr ""
+
+#: html/software/jabber.html:9
+msgid ""
+"This is a Jabber server set up for my personal usage and is used by some my "
+"friends.  If I don't know you, you have basically no chance to get an "
+"account here."
+msgstr ""
+
+#: html/software/jabber.html:11
+msgid "Public services"
+msgstr ""
+
+#: html/software/jabber.html:13
+msgid ""
+"Despite the fact mentioned above, this server runs some public services.  "
+"There is conference server, which hosts conference room for some projects."
+msgstr ""
+
+#: html/software/jabber.html:15
+msgid "Gammu conference"
+msgstr ""
+
+#: html/software/jabber.html:17
+msgid ""
+"Conference about Gammu, Wammu and other related tools -  <a href=\"xmpp:"
+"gammu@conference.cihar.com?join\">gammu@conference.cihar.com</a>. Logs of "
+"this conference room are available at <a href=\"http://logs.cihar.com/jabber/"
+"gammu@conference.cihar.com/\">logs.cihar.com</a>. You can also use web based "
+"access to this room using <a href=\"http://jabber.cihar.com/muckl/\">MUCkl</"
+"a>."
 msgstr ""
 
 #: html/software/kalcatel.html:10
@@ -2045,7 +2077,8 @@ msgid ""
 "\n"
 "You can try <a href=\"http://ukolovnik.cihar.com/\">testing installation</"
 "a>\n"
-"(login with demo:demo) or view some <a href=\"screenshots\">screenshots</a>\n"
+"(login with demo:demo) or view some <a href=\"/software/ukolovnik/"
+"screenshots/\">screenshots</a>\n"
 "showing this application.\n"
 msgstr ""
 
@@ -2419,6 +2452,10 @@ msgstr ""
 
 #: software/data.py:239
 msgid "Publicly available NTP server."
+msgstr ""
+
+#: software/data.py:243
+msgid "Publicly available Jabber server."
 msgstr ""
 
 #: software/views.py:86
