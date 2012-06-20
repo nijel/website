@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2012-06-20 16:21+0200\n"
-"PO-Revision-Date: 2012-05-11 10:27+0200\n"
+"PO-Revision-Date: 2012-06-20 16:22+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -69,11 +69,11 @@ msgstr "Servisní menu Alcatel 501"
 
 #: urls.py:57
 msgid "State and future of phpMyAdmin"
-msgstr ""
+msgstr "Stav a budoucnost phpMyAdmina"
 
 #: urls.py:58
 msgid "Expert Python Programming review"
-msgstr ""
+msgstr "Recenze knihy Expert Python Programming"
 
 #: urls.py:61
 msgid "Talks"
