@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>State and future of phpMyAdmin</h1>
+
+<blockquote>
+  <p>phpMyAdmin is one of the most popular tools written in PHP. It is widely
+deployed by hosting providers for it's capabilities in MySQL management,
+often providing it as the only option. Even though this project is more than
+10 years old, it is still alive and bringing new features to it's users.
+phpMyAdmin offers wide range of features, but most users use just very
+limited subset of them. In this article, I will introduce some existing
+features and provide you preview of features coming in 3.4 release.</p>
+</blockquote>
+
+<h2>Basic functionality</h2>
+
+<p>Basic phpMyAdmin functionality is available just after installation. You
+usually don't need to modify configuration file at all, because defaults
+should work well on most system. In case you want to modify the configuration,
+you can use convenient <a href="http://demo.phpmyadmin.net/master-config/setup/">setup script</a> (this links points to
+installation on demo server, which allows you to generate configuration file
+as well, but you can as well use the one bundled with phpMyAdmin in <code>setup</code>
+directory). The recommended and default authentication method will allow you
+to enter MySQL credentials and login as any user who has defined access to
+MySQL.</p>
+
+<p><img src="/media/publications/misc/phpmyadmin/state-future-setup.png" alt="phpMyAdmin setup script" title="phpMyAdmin setup script" /></p>
+
+<p>Once you're inside phpMyAdmin, you can perform any operations with your MySQL
+database. Of course everything is limited by your privileges, so you can
+manage privileges of other users, if you are superuser, but this page is not
+shown if you are not.</p>
+
+<p><img src="/media/publications/misc/phpmyadmin/state-future-main.png" alt="phpMyAdmin main screen" title="phpMyAdmin main screen" /></p>
+
+<p>As phpMyAdmin is quite complex tool, it can give you also hints about the
+configuration. As you can see on above screenshot, the bottom of the main page
+shows some such hints. In our case there are two warnings - first is about
+phpMyAdmin configuration storage (which will be described later) and the
+second tells us that our MySQL server has no root password configured, what is
+somewhat insecure (and unfortunately the MySQL default).</p>
+
+<p>The standard database operations should be quite straightforward - you choose
+database and table in navigation (left for LTR languages) frame and you can
+operate on it in main frame. The various operations are identified by tabs,
+where some special tasks (like table maintenance, dropping or renaming) are
+grouped on Operations tab.</p>
+
+<h2>phpMyAdmin configuration storage</h2>
+
+<p>Many of advanced functionality in phpMyAdmin requires you to set up phpMyAdmin
+configuration storage (previously called Linked tables infrastructure). There
+is no magic hidden behind this, these are just few tables, which phpMyAdmin
+uses to store additional parameters to allow persistence of the data.</p>
+
+<p>The phpMyAdmin configuration storage is currently used for following features:</p>
+
+<ul>
+<li>Bookmarking queries</li>
+<li>Applying transformations on table columns</li>
+<li>Adding relations to all tables (not only InnoDB where it is supported
+natively by MySQL).</li>
+<li>Interactively create database using database designer.</li>
+<li>Export table schema into PDF format.</li>
+<li>Tracking of changes you make in the table (available since 3.3).</li>
+<li>Permanent user preferences (available since 3.4).</li>
+</ul>
+
+<p>You can find information how to set up the storage in 
+<a href="http://www.phpmyadmin.net/documentation/#linked-tables">phpMyAdmin documentation</a>.</p>
+
+<h2>Upcoming features</h2>
+
+<p>The upcoming 3.4 release will bring lot of new functionality. Some of that has
+been developed by core members, but many contributions were made thanks to
+Google Summer of Code program, where five students were working on improving
+phpMyAdmin. If you want to try new features, you can do that on the
+<a href="http://demo.phpmyadmin.net/">phpMyAdmin demo server</a>.</p>
+
+<p>The ChangeLog for 3.4 is already quite huge (probably biggest for single
+phpMyAdmin version ever released), so lot of work has been done. However as
+the changes are quite bit, it will still need time to stabilize, so you can
+not expect release to happen this year.</p>
+
+<h3>AJAX and Javascript</h3>
+
+<p>phpMyAdmin is now much faster in modern browsers, thanks to using AJAX in lot
+of places instead of loading whole new page. This is probably the most
+intrusive change made in 3.4 and at time of writing this post, there are still
+some rough edges, but the developers are polishing them right now.</p>
+
+<p>Also there is not only AJAX, but lot of user input can be validated on client
+side now allowing faster reactions on invalid input.</p>
+
+<h3>User interface cleanup</h3>
+
+<p>The user interface cleanup is partly connected with previous changes, because
+some functionality simply required more Javascript (for example editor for
+ENUM/SET fields). Besides these there were major changes in export and import
+pages, which now should be easier to understand, hiding advanced options from
+unexperienced users, while still providing ability to change them.</p>
+
+<p><img src="/media/publications/misc/phpmyadmin/state-future-export.png" alt="New phpMyAdmin export page" title="New phpMyAdmin export page" /></p>
+
+<h3>User preferences</h3>
+
+<p>One of long requested features was ability to change configuration for each
+user. And phpMyAdmin now has it. If you have configured the phpMyAdmin
+configuration storage, settings are permanently stored in the database,
+otherwise in session and optionally in 
+<a href="http://en.wikipedia.org/wiki/Web_Storage">web storage in your browser</a>.</p>
+
+<p>You can configure any aspect of phpMyAdmin not affecting security or server
+performance, like confirming DROP queries, default export settings, user
+interface tweaks and so on.</p>
+
+<p><img src="/media/publications/misc/phpmyadmin/state-future-preferences.png" alt="New phpMyAdmin preferences page" title="New phpMyAdmin preferences page" /></p>
+
+<h3>Improved schema export</h3>
+
+<p>In previous versions, it was possible to export database relational schema
+into PDF format. The 3.4 release comes with modular system for exporting
+schema adding <a href="http://en.wikipedia.org/wiki/Scalable_Vector_Graphics">SVG</a>, <a href="http://projects.gnome.org/dia/">Dia</a>, <a href="http://en.wikipedia.org/wiki/Encapsulated_PostScript">EPS</a> or <a href="http://en.wikipedia.org/wiki/Microsoft_Visio">Microsoft Visio</a>.
+Especially SVG and EPS are useful for embedding schema into other documents.</p>
+
+<h2>Contributions welcome</h2>
+
+<p>As a free software project, phpMyAdmin welcomes any contributions. Even
+<a href="http://www.phpmyadmin.net/home_page/support.php">reporting bugs or feature requests</a> will help improving the program, but
+most valued is <a href="http://www.phpmyadmin.net/home_page/improve.php">helping the developers</a>. There are always a non
+developer tasks like documentation or translations.</p>
+{% endblock %}
