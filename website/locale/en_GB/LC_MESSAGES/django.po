@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-05-23 11:58+0200\n"
+"POT-Creation-Date: 2012-06-20 16:21+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -49,31 +49,39 @@ msgstr ""
 msgid "Various articles"
 msgstr ""
 
-#: urls.py:53 html/publications/index.html:67
+#: urls.py:53 html/publications/index.html:79
 #: html/publications/misc/debian-repository-howto.html:6
 #: html/publications/misc/index.html:9
 msgid "Debian repository howto"
 msgstr ""
 
-#: urls.py:55 html/publications/index.html:69
+#: urls.py:55 html/publications/index.html:81
 #: html/publications/misc/index.html:11
 msgid "Tricks for Alcatel 501"
 msgstr ""
 
-#: urls.py:56 html/publications/index.html:70
+#: urls.py:56 html/publications/index.html:82
 #: html/publications/misc/index.html:12
 msgid "Service menu in Alcatel 501"
 msgstr ""
 
-#: urls.py:59
-msgid "Talks"
+#: urls.py:57
+msgid "State and future of phpMyAdmin"
 msgstr ""
 
-#: urls.py:60
-msgid "Talks 2006"
+#: urls.py:58
+msgid "Expert Python Programming review"
 msgstr ""
 
 #: urls.py:61
+msgid "Talks"
+msgstr ""
+
+#: urls.py:62
+msgid "Talks 2006"
+msgstr ""
+
+#: urls.py:63
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr ""
 
@@ -549,36 +557,44 @@ msgid ""
 "article_list.php?id_kategory=215\">Linuxsoft.cz</a>.\n"
 msgstr ""
 
-#: html/publications/index.html:53
+#: html/publications/index.html:50
+msgid "Other articles:"
+msgstr ""
+
+#: html/publications/index.html:59
 msgid ""
 "\n"
 "Various guides in Czech, published on <a href=\"http://www.linuxsoft.cz/"
 "user_page.php?user_id=477&amp;part=article\">Linuxsoft.cz</a>.\n"
 msgstr ""
 
-#: html/publications/index.html:64 html/publications/misc/index.html:6
+#: html/publications/index.html:70
+msgid "Reviews"
+msgstr ""
+
+#: html/publications/index.html:76 html/publications/misc/index.html:6
 msgid "Various publications"
 msgstr ""
 
-#: html/publications/index.html:73
+#: html/publications/index.html:85
 msgid "Others"
 msgstr ""
 
-#: html/publications/index.html:76
+#: html/publications/index.html:88
 msgid ""
 "\n"
 "You can find other things I have published on follwing places:\n"
 msgstr ""
 
-#: html/publications/index.html:82
+#: html/publications/index.html:94
 msgid "Talks and presentations I took"
 msgstr ""
 
-#: html/publications/index.html:83
+#: html/publications/index.html:95
 msgid "My weblog"
 msgstr ""
 
-#: html/publications/index.html:84
+#: html/publications/index.html:96
 msgid "Czech phpMyAdmin website"
 msgstr ""
 

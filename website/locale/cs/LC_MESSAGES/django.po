@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-05-23 11:58+0200\n"
+"POT-Creation-Date: 2012-06-20 16:21+0200\n"
 "PO-Revision-Date: 2012-05-11 10:27+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -51,31 +51,39 @@ msgstr "Publikace"
 msgid "Various articles"
 msgstr "Různé články"
 
-#: urls.py:53 html/publications/index.html:67
+#: urls.py:53 html/publications/index.html:79
 #: html/publications/misc/debian-repository-howto.html:6
 #: html/publications/misc/index.html:9
 msgid "Debian repository howto"
 msgstr "Návod na repository pro Debian"
 
-#: urls.py:55 html/publications/index.html:69
+#: urls.py:55 html/publications/index.html:81
 #: html/publications/misc/index.html:11
 msgid "Tricks for Alcatel 501"
 msgstr "Triky pro Alcatel 501"
 
-#: urls.py:56 html/publications/index.html:70
+#: urls.py:56 html/publications/index.html:82
 #: html/publications/misc/index.html:12
 msgid "Service menu in Alcatel 501"
 msgstr "Servisní menu Alcatel 501"
 
-#: urls.py:59
+#: urls.py:57
+msgid "State and future of phpMyAdmin"
+msgstr ""
+
+#: urls.py:58
+msgid "Expert Python Programming review"
+msgstr ""
+
+#: urls.py:61
 msgid "Talks"
 msgstr "Přednášky"
 
-#: urls.py:60
+#: urls.py:62
 msgid "Talks 2006"
 msgstr "Přednášky 2006"
 
-#: urls.py:61
+#: urls.py:63
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
 
@@ -681,7 +689,12 @@ msgstr ""
 "Návod na používání phpMyAdmina, vydaný na <a href=\"http://www.linuxsoft.cz/"
 "article_list.php?id_kategory=215\">Linuxsoft.cz</a>.\n"
 
-#: html/publications/index.html:53
+#: html/publications/index.html:50
+#, fuzzy
+msgid "Other articles:"
+msgstr "Různé články"
+
+#: html/publications/index.html:59
 msgid ""
 "\n"
 "Various guides in Czech, published on <a href=\"http://www.linuxsoft.cz/"
@@ -691,15 +704,19 @@ msgstr ""
 "Různé další návody, vydané na <a href=\"http://www.linuxsoft.cz/user_page."
 "php?user_id=477&amp;part=article\">Linuxsoft.cz</a>.\n"
 
-#: html/publications/index.html:64 html/publications/misc/index.html:6
+#: html/publications/index.html:70
+msgid "Reviews"
+msgstr ""
+
+#: html/publications/index.html:76 html/publications/misc/index.html:6
 msgid "Various publications"
 msgstr "Různé publikace"
 
-#: html/publications/index.html:73
+#: html/publications/index.html:85
 msgid "Others"
 msgstr "Další"
 
-#: html/publications/index.html:76
+#: html/publications/index.html:88
 msgid ""
 "\n"
 "You can find other things I have published on follwing places:\n"
@@ -707,15 +724,15 @@ msgstr ""
 "\n"
 "Další mnou napsané texty můžete nalézt na následujících místech:\n"
 
-#: html/publications/index.html:82
+#: html/publications/index.html:94
 msgid "Talks and presentations I took"
 msgstr "Přednášky které jsem vedl"
 
-#: html/publications/index.html:83
+#: html/publications/index.html:95
 msgid "My weblog"
 msgstr "Můj blog"
 
-#: html/publications/index.html:84
+#: html/publications/index.html:96
 msgid "Czech phpMyAdmin website"
 msgstr "České stránky phpMyAdminovi"
 
