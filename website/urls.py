@@ -55,6 +55,7 @@ urlpatterns = patterns('',
     (r'^publications/misc/alcatel-501-tricks/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/alcatel-501-tricks.html', 'extra_context': {'title': ugettext_lazy('Tricks for Alcatel 501')}}),
     (r'^publications/misc/alcatel-501-service-menu/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/alcatel-501-service-menu.html', 'extra_context': {'title': ugettext_lazy('Service menu in Alcatel 501')}}),
     (r'^publications/misc/phpmyadmin-state-future/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/misc/phpmyadmin-state-future.html', 'extra_context': {'title': ugettext_lazy('State and future of phpMyAdmin')}}),
+    (r'^publications/reviews/expert-python-programming/$', 'django.views.generic.simple.direct_to_template', {'template': 'publications/reviews/expert-python-programming.html', 'extra_context': {'title': ugettext_lazy('Expert Python Programming review')}}),
 
 
     (r'^talks/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index.html', 'extra_context': {'title': ugettext_lazy('Talks')}}),
