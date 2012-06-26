@@ -62,7 +62,7 @@ class BlogEntry(models.Model):
         self.auto_language_tags()
         super(BlogEntry, self).save(*args, **kwargs)
         if self.auto_summary():
-            super(BlogEntry, self).save(*args, **kwargs)
+            super(BlogEntry, self).save()
 
     def generate_share_url(self, template):
         url = 'http://blog.cihar.com%s' % self.get_absolute_url()
