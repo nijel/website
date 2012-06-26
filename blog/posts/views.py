@@ -31,6 +31,8 @@ def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
     tag = get_object_or_404(Tag, name=unslug)
     qs = TaggedItem.objects.get_by_model(BlogEntry, tag).filter(date__lte = datetime.datetime.today()).order_by('-date')
+    if 'lang' in request.GET:
+        qs = qs.filter(language = request.GET['lang'])
     if 'page' in request.GET:
         append = ', page %s' % request.GET['page']
     else:
