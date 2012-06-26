@@ -2,18 +2,18 @@
 
 <ul class="pages">
 {% if page_obj.has_previous %}
-<li><a href="?page=1">◀◀</a></li>
-<li><a href="?page={{ page_obj.previous_page_number }}">◀</a></li>
+<li><a href="?page=1{% if request.GET.lang %}&amp;lang={{ request.GET.lang }}{% endif %}">◀◀</a></li>
+<li><a href="?page={{ page_obj.previous_page_number }}{% if request.GET.lang %}&amp;lang={{ request.GET.lang }}{% endif %}">◀</a></li>
 {% else %}
 <li class="disabled"><span>◀◀</span></li>
 <li class="disabled"><span>◀</span></li>
 {% endif %}
 {% for page in page_obj.paginator.page_range %}
-<li {% ifequal page page_obj.number %} class="active" {% endifequal %}><a href="?page={{ page }}">{{ page }}</a></li>
+<li {% ifequal page page_obj.number %} class="active" {% endifequal %}><a href="?page={{ page }}{% if request.GET.lang %}&amp;lang={{ request.GET.lang }}{% endif %}">{{ page }}</a></li>
 {% endfor %}
 {% if page_obj.has_next %}
-<li><a href="?page={{ page_obj.next_page_number }}">▶</a></li>
-<li><a href="?page={{ page_obj.paginator.num_pages }}">▶▶</a></li>
+<li><a href="?page={{ page_obj.next_page_number }}{% if request.GET.lang %}&amp;lang={{ request.GET.lang }}{% endif %}">▶</a></li>
+<li><a href="?page={{ page_obj.paginator.num_pages }}{% if request.GET.lang %}&amp;lang={{ request.GET.lang }}{% endif %}">▶▶</a></li>
 {% else %}
 <li class="disabled"><span>▶</span></li>
 <li class="disabled"><span>▶▶</span></li>
