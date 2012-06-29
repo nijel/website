@@ -144,6 +144,7 @@ urlpatterns = patterns(
         {'document_root': './media'}),
 
     # Broken links
+    (r'^pmaredir/(?P<path>[^/]*)/$', 'posts.views.pmaredir'),
     (r'^(?P<link>\d{4}/.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(link)s'}),
     (r'^(?P<link>.*)/(_hide|_show|index\.php|comments/post/)$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
     (r'^(?P<link>.*)/\)\.$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),

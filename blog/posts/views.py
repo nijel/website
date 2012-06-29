@@ -2,6 +2,7 @@ from django.core.paginator import Paginator
 from django.template import RequestContext
 from django.shortcuts import render_to_response, get_object_or_404
 from django.views.generic.list_detail import object_list
+from django.http import HttpResponsePermanentRedirect
 
 from tagging.models import Tag,TaggedItem
 
@@ -26,6 +27,13 @@ def index(request):
         'paginator': paginator.page(page),
         'title': 'Weblog',
     }))
+
+def pmaredir(request, path):
+    try:
+        blog = BlogEntry.objects.get(slug = path)
+        return HttpResponsePermanentRedirect('%s?utm_source=phpmyadmin.cz' % blog.get_absolute_url())
+    except:
+        return HttpResponsePermanentRedirect('/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz')
 
 def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
