@@ -1,8 +1,8 @@
 from django.core.paginator import Paginator
-from django.template import RequestContext
+from django.template import RequestContext, loader
 from django.shortcuts import render_to_response, get_object_or_404
 from django.views.generic.list_detail import object_list
-from django.http import HttpResponsePermanentRedirect
+from django.http import HttpResponsePermanentRedirect, HttpResponseForbidden
 
 from tagging.models import Tag,TaggedItem
 
@@ -58,3 +58,9 @@ def tag_export(request, slug):
     return render_to_response('list/export.html', RequestContext(request, {
         'object_list': qs[:5],
     }))
+
+def csrf_failure(request, reason=''):
+    template = loader.get_template('csrf.html')
+    return http.HttpResponseForbidden(template.render(RequestContext(request, {
+        'reason': reason,
+    })))

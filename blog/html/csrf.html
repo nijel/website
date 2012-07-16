@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+<h2>Permission Denied</h2>
+
+<p>
+CSRF protection denied this access. This might be caused by disabled cookies, please 
+enable them and retry.
+</p>
+
+<p>{{ reason }}</p>
+
+{% endblock %}
+
+
