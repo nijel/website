@@ -61,6 +61,6 @@ def tag_export(request, slug):
 
 def csrf_failure(request, reason=''):
     template = loader.get_template('csrf.html')
-    return http.HttpResponseForbidden(template.render(RequestContext(request, {
+    return HttpResponseForbidden(template.render(RequestContext(request, {
         'reason': reason,
     })))
