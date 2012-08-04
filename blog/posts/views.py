@@ -31,7 +31,7 @@ def index(request):
 def pmaredir(request, path):
     try:
         blog = BlogEntry.objects.get(slug = path)
-        return HttpResponsePermanentRedirect('%s?utm_source=phpmyadmin.cz&utm_keyword=%s' % (blog.get_absolute_url(), path))
+        return HttpResponsePermanentRedirect('%s?utm_source=phpmyadmin.cz&utm_term=%s' % (blog.get_absolute_url(), path))
     except:
         return HttpResponsePermanentRedirect('/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz')
 
