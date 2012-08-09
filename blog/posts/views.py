@@ -29,11 +29,12 @@ def index(request):
     }))
 
 def pmaredir(request, path):
+    params = '?utm_source=phpmyadmin.cz&utm_term=%s' % path
     try:
         blog = BlogEntry.objects.get(slug = path)
-        return HttpResponsePermanentRedirect('%s?utm_source=phpmyadmin.cz&utm_term=%s' % (blog.get_absolute_url(), path))
+        return HttpResponsePermanentRedirect(blog.get_absolute_url() + params)
     except:
-        return HttpResponsePermanentRedirect('/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz')
+        return HttpResponsePermanentRedirect('/archives/phpmyadmin/' + params)
 
 def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
