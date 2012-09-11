@@ -19,6 +19,9 @@ class GitLinkNode(Node):
         snapshots = self.snapshots.resolve(context)
 
         return render_to_string('software/gitlink.html', {
+            'checkout': 'git://gitorious.org/%s/%s.git' % (project, repository),
+            'browser': 'http://gitorious.org/%s/%s' % (project, repository),
+            'host': 'Gitorious',
             'project': project,
             'repository': repository,
             'snapshots': snapshots,
@@ -67,6 +70,9 @@ class RepoLinkNode(Node):
         snapshots = self.snapshots.resolve(context)
 
         return render_to_string('software/repolink.html', {
+            'checkout': 'git://repo.or.cz/%s.git' % project,
+            'browser': 'http://repo.or.cz/w/%s.git' % project,
+            'host': 'repo.or.cz',
             'project': project,
             'snapshots': snapshots,
             'ohlohid': self.ohlohid,

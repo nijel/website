@@ -6,12 +6,12 @@ Development uses <a href="http://git-scm.com/">Git</a> as a version control syst
 {% endblocktrans %}
 </p>
 <ul>
-<li><strong>{% trans "Repository checkout:" %}</strong> <code>git clone git://gitorious.org/{{ project }}/{{ repository }}.git</code></li>
-<li><strong>{% trans "Web browser:" %}</strong> <a href="http://gitorious.org/{{ project }}/{{ repository }}">Gitorious</a></li>
+<li><strong>{% trans "Repository checkout:" %}</strong> <code>git clone {{ checkout }}</code></li>
+<li><strong>{% trans "Web browser:" %}</strong> <a href="{{ browser }}">{{ host }}</a></li>
 <li><strong>{% trans "Daily snapshots:" %}</strong> <a href="http://dl.cihar.com/{{ snapshots }}/snapshot/">{% trans "download here" %}</a></li>
 {% if ohlohid %}
 <li><strong>{% trans "Statistics:" %}</strong>
-<a href="https://www.ohloh.net/p/{{ ohlohid }}/analyses/latest">Ohloh.net</a>
+<a href="https://www.ohloh.net/p/{{ ohlohid }}">Ohloh.net</a>
 </li>
 {% endif %}
 </ul>
