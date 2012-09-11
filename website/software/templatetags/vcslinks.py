@@ -69,7 +69,7 @@ class RepoLinkNode(Node):
         project = self.project.resolve(context)
         snapshots = self.snapshots.resolve(context)
 
-        return render_to_string('software/repolink.html', {
+        return render_to_string('software/gitlink.html', {
             'checkout': 'git://repo.or.cz/%s.git' % project,
             'browser': 'http://repo.or.cz/w/%s.git' % project,
             'host': 'repo.or.cz',
