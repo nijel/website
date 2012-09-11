@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-06-20 16:21+0200\n"
+"POT-Creation-Date: 2012-09-11 11:38+0200\n"
 "PO-Revision-Date: 2012-06-20 16:22+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -431,7 +431,7 @@ msgstr ""
 "stále\n"
 "ještě udržované, ale mnoho už není vyvíjeno ani používáno:\n"
 
-#: html/index.html:46
+#: html/index.html:56
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr "Gammu, Gammu SMSD, Wammu a python-gammu"
 
@@ -1465,7 +1465,6 @@ msgid "Support for removing accents"
 msgstr "Podpora pro odstranění háčků a čárek"
 
 #: html/software/codeconv.html:29 html/software/gitlink.html:2
-#: html/software/repolink.html:2 html/software/svnlink.html:2
 #: html/software/winexit.html:20
 msgid "Sources"
 msgstr "Zdrojové kódy"
@@ -1785,7 +1784,7 @@ msgstr ""
 "uveden, prosím <a href=\"mailto:michal@cihar.com?subject=GePeS translation"
 "\">napište mi</a>."
 
-#: html/software/gitlink.html:4 html/software/repolink.html:4
+#: html/software/gitlink.html:4
 msgid ""
 "\n"
 "Development uses <a href=\"http://git-scm.com/\">Git</a> as a version "
@@ -1794,28 +1793,23 @@ msgstr ""
 "\n"
 "Vývoj probíhá v <a href=\"http://git-scm.com/\">Gitu</a>.\n"
 
-#: html/software/gitlink.html:9 html/software/repolink.html:9
-#: html/software/svnlink.html:9
+#: html/software/gitlink.html:9
 msgid "Repository checkout:"
 msgstr "Checkout:"
 
-#: html/software/gitlink.html:10 html/software/repolink.html:10
-#: html/software/svnlink.html:10
+#: html/software/gitlink.html:10
 msgid "Web browser:"
 msgstr "Webový prohlížeč:"
 
-#: html/software/gitlink.html:11 html/software/repolink.html:11
-#: html/software/svnlink.html:11
+#: html/software/gitlink.html:11
 msgid "Daily snapshots:"
 msgstr "Denní snapshoty:"
 
-#: html/software/gitlink.html:11 html/software/repolink.html:11
-#: html/software/svnlink.html:11
+#: html/software/gitlink.html:11
 msgid "download here"
 msgstr "stáhnout zde"
 
-#: html/software/gitlink.html:13 html/software/repolink.html:13
-#: html/software/svnlink.html:12
+#: html/software/gitlink.html:13
 msgid "Statistics:"
 msgstr "Statistiky:"
 
@@ -2413,19 +2407,6 @@ msgstr ""
 "hodit <a href=\"http://dl.cihar.com/slovnik/stable\">\"stabilní verze\"</a>, "
 "která se mění jednou za měsíc.\n"
 
-#: html/software/svnlink.html:4
-msgid ""
-"\n"
-"Development uses <a href=\"http://subversion.tigris.org/\">subversion</a> as "
-"a version control system.\n"
-msgstr ""
-"\n"
-"Vývoj probíhá v <a href=\"http://subversion.tigris.org/\">subversion</a>.\n"
-
-#: html/software/svnlink.html:18
-msgid "Commit notifications:"
-msgstr "Notifikace o změnách:"
-
 #: html/software/ukolovnik.html:10
 msgid ""
 "\n"
@@ -3020,6 +3001,18 @@ msgstr "Větev pro verze %s."
 #, python-format
 msgid "Maintenance branch for %s releases."
 msgstr "Větev pro údržbu verze %s."
+
+#~ msgid ""
+#~ "\n"
+#~ "Development uses <a href=\"http://subversion.tigris.org/\">subversion</a> "
+#~ "as a version control system.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Vývoj probíhá v <a href=\"http://subversion.tigris.org/\">subversion</"
+#~ "a>.\n"
+
+#~ msgid "Commit notifications:"
+#~ msgstr "Notifikace o změnách:"
 
 #~ msgid "Identi.ca"
 #~ msgstr "Identi.ca"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-06-20 16:21+0200\n"
+"POT-Creation-Date: 2012-09-11 11:38+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -361,7 +361,7 @@ msgid ""
 "alive, while others are not really developed or used anymore:\n"
 msgstr ""
 
-#: html/index.html:46
+#: html/index.html:56
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr ""
 
@@ -1241,7 +1241,6 @@ msgid "Support for removing accents"
 msgstr ""
 
 #: html/software/codeconv.html:29 html/software/gitlink.html:2
-#: html/software/repolink.html:2 html/software/svnlink.html:2
 #: html/software/winexit.html:20
 msgid "Sources"
 msgstr ""
@@ -1502,35 +1501,30 @@ msgid ""
 "know</a>."
 msgstr ""
 
-#: html/software/gitlink.html:4 html/software/repolink.html:4
+#: html/software/gitlink.html:4
 msgid ""
 "\n"
 "Development uses <a href=\"http://git-scm.com/\">Git</a> as a version "
 "control system.\n"
 msgstr ""
 
-#: html/software/gitlink.html:9 html/software/repolink.html:9
-#: html/software/svnlink.html:9
+#: html/software/gitlink.html:9
 msgid "Repository checkout:"
 msgstr ""
 
-#: html/software/gitlink.html:10 html/software/repolink.html:10
-#: html/software/svnlink.html:10
+#: html/software/gitlink.html:10
 msgid "Web browser:"
 msgstr ""
 
-#: html/software/gitlink.html:11 html/software/repolink.html:11
-#: html/software/svnlink.html:11
+#: html/software/gitlink.html:11
 msgid "Daily snapshots:"
 msgstr ""
 
-#: html/software/gitlink.html:11 html/software/repolink.html:11
-#: html/software/svnlink.html:11
+#: html/software/gitlink.html:11
 msgid "download here"
 msgstr ""
 
-#: html/software/gitlink.html:13 html/software/repolink.html:13
-#: html/software/svnlink.html:12
+#: html/software/gitlink.html:13
 msgid "Statistics:"
 msgstr ""
 
@@ -2010,17 +2004,6 @@ msgid ""
 "If you want to create package for your favorite distribution, you might be\n"
 "interested in <a href=\"http://dl.cihar.com/slovnik/stable\">\"stable\"</a>\n"
 "builds which are added each month.\n"
-msgstr ""
-
-#: html/software/svnlink.html:4
-msgid ""
-"\n"
-"Development uses <a href=\"http://subversion.tigris.org/\">subversion</a> as "
-"a version control system.\n"
-msgstr ""
-
-#: html/software/svnlink.html:18
-msgid "Commit notifications:"
 msgstr ""
 
 #: html/software/ukolovnik.html:10
