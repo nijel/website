@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2012-10-16 11:43+0200\n"
-"PO-Revision-Date: 2012-06-20 16:22+0200\n"
+"PO-Revision-Date: 2012-10-16 11:48+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -18,6 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Gtranslator 2.91.5\n"
 
 #: urls.py:12
 msgid "cihar.com"
@@ -120,13 +121,12 @@ msgstr ""
 "\">michal@cihar.com</a>.\n"
 
 #: html/contact.html:21
-#, fuzzy
 msgid "IRC"
-msgstr "ICH"
+msgstr "IRC"
 
 #: html/contact.html:24
 msgid "You can find me on FreeNode network as nijel."
-msgstr ""
+msgstr "Na síti FreeNode mě můžete nalézt s přezdívkou nijel."
 
 #: html/contact.html:27
 msgid "Snail mail"
@@ -153,9 +153,8 @@ msgid "Home"
 msgstr "Domů"
 
 #: html/core.html:26
-#, fuzzy
 msgid "http://cihar.com/contact/"
-msgstr "/software/"
+msgstr "/contact/"
 
 #: html/core.html:27 html/core.html.py:66
 msgid "Blog"
@@ -704,9 +703,8 @@ msgstr ""
 "article_list.php?id_kategory=215\">Linuxsoft.cz</a>.\n"
 
 #: html/publications/index.html:50
-#, fuzzy
 msgid "Other articles:"
-msgstr "Různé články"
+msgstr "Další články:"
 
 #: html/publications/index.html:59
 msgid ""
@@ -720,7 +718,7 @@ msgstr ""
 
 #: html/publications/index.html:70
 msgid "Reviews"
-msgstr ""
+msgstr "Recenze"
 
 #: html/publications/index.html:76 html/publications/misc/index.html:6
 msgid "Various publications"
@@ -1908,24 +1906,26 @@ msgid ""
 "friends.  If I don't know you, you have basically no chance to get an "
 "account here."
 msgstr ""
+"Tento server je určen pro osobní použití mnou a mými přáteli. Pokud vás "
+"neznám, nemáte šanci zde získat účet."
 
 #: html/software/jabber.html:11
 msgid "Public services"
-msgstr ""
+msgstr "Veřejné služby"
 
 #: html/software/jabber.html:13
 msgid ""
 "Despite the fact mentioned above, this server runs some public services.  "
 "There is conference server, which hosts conference room for some projects."
 msgstr ""
+"Navzdory výše uvedenému poskytuje server některé veřejné služby. Je zde "
+"konferenční server, kde můžete diskutovat o některých projektech."
 
 #: html/software/jabber.html:15
-#, fuzzy
 msgid "Gammu conference"
-msgstr "Vnitřnosti Gammu"
+msgstr "Konference Gammu"
 
 #: html/software/jabber.html:17
-#, fuzzy
 msgid ""
 "Conference about Gammu, Wammu and other related tools -  <a href=\"xmpp:"
 "gammu@conference.cihar.com?join\">gammu@conference.cihar.com</a>. Logs of "
@@ -1934,16 +1934,12 @@ msgid ""
 "access to this room using <a href=\"http://jabber.cihar.com/muckl/\">MUCkl</"
 "a>."
 msgstr ""
-"\n"
-"Pokud chcete problémy řešit interaktivně, můžete použít konferenční "
-"místnost\n"
-"na Jabberu <a href=\"xmpp:gammu@conference.cihar.com?join\">gammu@conference."
-"cihar.com</a>,\n"
-"záznamy komunikace jsou dostupné na\n"
-"<a href=\"http://logs.cihar.com/jabber/gammu@conference.cihar.com/\">logs."
-"cihar.com</a>.\n"
-"Pro přístup můžete použít také webové rozhraní <a\n"
-"href=\"http://jabber.cihar.com/muckl/\">MUCkl</a>.\n"
+"Konferenční místnost o Gammu, Wammu a souvisejících nástrojích - <a href="
+"\"xmpp:gammu@conference.cihar.com?join\">gammu@conference.cihar.com</a>. "
+"Záznamy této konference jsou dostupné na <a href=\"http://logs.cihar.com/"
+"jabber/gammu@conference.cihar.com/\">logs.cihar.com</a>. Pro přístup můžete "
+"použít také webové rozhraní <a href=\"http://jabber.cihar.com/muckl/"
+"\">MUCkl</a>."
 
 #: html/software/kalcatel.html:10
 msgid ""
@@ -2932,9 +2928,8 @@ msgid "Publicly available NTP server."
 msgstr "Veřejně dostupný NTP server."
 
 #: software/data.py:243
-#, fuzzy
 msgid "Publicly available Jabber server."
-msgstr "Veřejně dostupný NTP server."
+msgstr "Veřejně dostupný Jabber server."
 
 #: software/views.py:86
 #, python-format
