@@ -62,7 +62,7 @@ urlpatterns = patterns('',
     (r'^talks/2006/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index-2006.html', 'extra_context': {'title': ugettext_lazy('Talks 2006')}}),
     (r'^talks/2006/linuxalt/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/linuxalt-2006.html', 'extra_context': {'title': ugettext_lazy('Mobile phones in Linux - LinuxAlt 2006')}}),
     (r'^talks/2012/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index-2012.html', 'extra_context': {'title': ugettext_lazy('Talks 2012')}}),
-    (r'^talks/2012/osc-weblate/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/osc-weblate-2012.html', 'extra_context': {'title': ugettext_lazy('Online translating using Weblat - openSUSE Conference 2012')}}),
+    (r'^talks/2012/osc-weblate/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/osc-weblate-2012.html', 'extra_context': {'title': ugettext_lazy('Online translating using Weblate - openSUSE Conference 2012')}}),
 
     (r'^TCDJTCJVDANCF.html$', 'django.views.generic.simple.direct_to_template', {'template': 'TCDJTCJVDANCF.html', 'extra_context': {'title': 'TCDJTCJVDANCF'}}),
 
