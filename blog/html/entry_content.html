@@ -2,7 +2,9 @@
 {% load tagslugify %}
 {% load comments %}
 
+<div itemprop="articleBody">
 {{ object.body.rendered|safe }}
+</div>
 
 <ul class="metainfo">
 <li>Written by <a href="mailto:{{ object.author.email }}">{{ object.author.get_full_name }}</a></li>
