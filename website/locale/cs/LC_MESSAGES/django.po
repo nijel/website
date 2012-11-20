@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2012-11-20 10:27+0100\n"
-"PO-Revision-Date: 2012-10-16 11:48+0200\n"
+"PO-Revision-Date: 2012-11-20 10:31+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "Language: \n"
@@ -89,9 +89,8 @@ msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
 
 #: urls.py:64
-#, fuzzy
 msgid "Talks 2012"
-msgstr "Přednášky 2006"
+msgstr "Přednášky 2012"
 
 #: urls.py:65
 msgid "Online translating using Weblate - openSUSE Conference 2012"
@@ -2568,7 +2567,7 @@ msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006 (Česky)"
 
 #: html/talks/index-2012.html:7 html/talks/index.html:8
 msgid "Online translating using Weblate - openSUSE Conference 2012 (English)"
-msgstr ""
+msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012 (anglicky)"
 
 #: html/talks/linuxalt-2006.html:8
 msgid ""
@@ -2630,7 +2629,7 @@ msgstr "2006-11-linuxalt.pdf (PDF)"
 
 #: html/talks/linuxalt-2006.html:32 html/talks/osc-weblate-2012.html:21
 msgid "Online at Speaker Deck"
-msgstr ""
+msgstr "Online na Speaker Decku"
 
 #: html/talks/linuxalt-2006.html:35 html/talks/osc-weblate-2012.html:24
 msgid "Videos"
@@ -2671,15 +2670,14 @@ msgstr ""
 "částí.\n"
 
 #: html/talks/osc-weblate-2012.html:8
-#, fuzzy
 msgid ""
 "\n"
 "This has been presented 20. 10. 2012 on <a href=\"http://conference.opensuse."
 "org/\">openSUSE Conference</a> in English language.\n"
 msgstr ""
 "\n"
-"Tato prezentace proběhla 4. 11. 2006 na konferenci <a href=\"http://www."
-"linuxalt.cz/\">LinuxAlt</a> v češtině.\n"
+"Tato prezentace proběhla 20. 10. 2012 na <a href=\"http://conference."
+"opensuse.org/\">openSUSE konferenci</a> v angličtině.\n"
 
 #: html/talks/osc-weblate-2012.html:14
 msgid ""
@@ -2689,20 +2687,23 @@ msgid ""
 "write yet another tool for this and some key features, which you will not "
 "find in competitors."
 msgstr ""
+"Poskytování nástroje pro online překlad přináší jak výhody tak nějaké "
+"problémy. Weblate je nástroj, který vám pomůže vyřešit některé problémy a "
+"získat nejvíce z výhod, které tato cesta přináší. V této přednášce popisuji "
+"motivaci k napsání dalšího nástroje pro online překlad a některé důležité "
+"vlastnosti, které u konkurence nenajdete."
 
 #: html/talks/osc-weblate-2012.html:19
-#, fuzzy
 msgid "weblate-linuxdays.odp (OpenDocument presentation)"
-msgstr "2006-11-linuxalt.odp (OpenDocument presentation)"
+msgstr "weblate-linuxdays.odp (OpenDocument presentation)"
 
 #: html/talks/osc-weblate-2012.html:20
-#, fuzzy
 msgid "weblate-linuxdays.pdf (PDF)"
-msgstr "2006-11-linuxalt.pdf (PDF)"
+msgstr "weblate-linuxdays.pdf (PDF)"
 
 #: html/talks/osc-weblate-2012.html:27
 msgid "Online at blip.tv"
-msgstr ""
+msgstr "Online na blip.tv"
 
 #: software/data.py:6
 msgid "Ukolovnik 0.1"
