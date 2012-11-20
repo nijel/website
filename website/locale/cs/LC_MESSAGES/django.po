@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-10-16 11:43+0200\n"
+"POT-Creation-Date: 2012-11-20 10:27+0100\n"
 "PO-Revision-Date: 2012-10-16 11:48+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -87,6 +87,15 @@ msgstr "Přednášky 2006"
 #: urls.py:63
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
+
+#: urls.py:64
+#, fuzzy
+msgid "Talks 2012"
+msgstr "Přednášky 2006"
+
+#: urls.py:65
+msgid "Online translating using Weblate - openSUSE Conference 2012"
+msgstr ""
 
 #: html/base.html:22
 msgid "Screenshots"
@@ -1709,7 +1718,7 @@ msgstr ""
 msgid "Recent blog posts about Enca"
 msgstr "Poslední zápisky v blogu o Ence"
 
-#: html/software/enca.html:15 html/talks/linuxalt-2006.html:63
+#: html/software/enca.html:15 html/talks/linuxalt-2006.html:64
 msgid "Documentation"
 msgstr "Dokumentace"
 
@@ -1791,8 +1800,8 @@ msgid ""
 "please <a href=\"mailto:michal@cihar.com?subject=GePeS translation\">let me "
 "know</a>."
 msgstr ""
-"Na <a href=\"https://l10n.cihar.com/engage/gepes/\">překladovém serveru</"
-"a> můžete pomoci s překladem GePeS do vašeho jazyka. Pokud váš jazyk není "
+"Na <a href=\"https://l10n.cihar.com/engage/gepes/\">překladovém serveru</a> "
+"můžete pomoci s překladem GePeS do vašeho jazyka. Pokud váš jazyk není "
 "uveden, prosím <a href=\"mailto:michal@cihar.com?subject=GePeS translation"
 "\">napište mi</a>."
 
@@ -2557,6 +2566,10 @@ msgstr "Program se zdrojovými kódy"
 msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006 (Česky)"
 
+#: html/talks/index-2012.html:7 html/talks/index.html:8
+msgid "Online translating using Weblate - openSUSE Conference 2012 (English)"
+msgstr ""
+
 #: html/talks/linuxalt-2006.html:8
 msgid ""
 "\n"
@@ -2567,7 +2580,7 @@ msgstr ""
 "Tato prezentace proběhla 4. 11. 2006 na konferenci <a href=\"http://www."
 "linuxalt.cz/\">LinuxAlt</a> v češtině.\n"
 
-#: html/talks/linuxalt-2006.html:12
+#: html/talks/linuxalt-2006.html:12 html/talks/osc-weblate-2012.html:12
 msgid "Summary"
 msgstr "Shrnutí"
 
@@ -2603,7 +2616,7 @@ msgstr "2006-11-linuxalt-text.odt (OpenDocument text)"
 msgid "2006-11-linuxalt-text.pdf (PDF)"
 msgstr "2006-11-linuxalt-text.pdf (PDF)"
 
-#: html/talks/linuxalt-2006.html:28
+#: html/talks/linuxalt-2006.html:28 html/talks/osc-weblate-2012.html:17
 msgid "Presentations"
 msgstr "Prezentace"
 
@@ -2615,35 +2628,39 @@ msgstr "2006-11-linuxalt.odp (OpenDocument presentation)"
 msgid "2006-11-linuxalt.pdf (PDF)"
 msgstr "2006-11-linuxalt.pdf (PDF)"
 
-#: html/talks/linuxalt-2006.html:34
+#: html/talks/linuxalt-2006.html:32 html/talks/osc-weblate-2012.html:21
+msgid "Online at Speaker Deck"
+msgstr ""
+
+#: html/talks/linuxalt-2006.html:35 html/talks/osc-weblate-2012.html:24
 msgid "Videos"
 msgstr "Videa"
 
-#: html/talks/linuxalt-2006.html:36
+#: html/talks/linuxalt-2006.html:37
 msgid "Low quality"
 msgstr "Nízká kvalita"
 
-#: html/talks/linuxalt-2006.html:38
+#: html/talks/linuxalt-2006.html:39
 msgid "Medium quality"
 msgstr "Střední kvalita"
 
-#: html/talks/linuxalt-2006.html:39
+#: html/talks/linuxalt-2006.html:40
 msgid "High quality"
 msgstr "Vysoká kvalita"
 
-#: html/talks/linuxalt-2006.html:42
+#: html/talks/linuxalt-2006.html:43 html/talks/osc-weblate-2012.html:30
 msgid "Related links"
 msgstr "Související odkazy"
 
-#: html/talks/linuxalt-2006.html:44
+#: html/talks/linuxalt-2006.html:45
 msgid "Programs"
 msgstr "Programy"
 
-#: html/talks/linuxalt-2006.html:58
+#: html/talks/linuxalt-2006.html:59
 msgid "Phones and Linux"
 msgstr "Telefony a Linux"
 
-#: html/talks/linuxalt-2006.html:70
+#: html/talks/linuxalt-2006.html:71 html/talks/osc-weblate-2012.html:39
 msgid ""
 "\n"
 "All documents on this page are released under GNU FDL without invariant "
@@ -2652,6 +2669,40 @@ msgstr ""
 "\n"
 "Všechny dokumenty na této stránce jsou vydány pod GNU FDL bez neměnných "
 "částí.\n"
+
+#: html/talks/osc-weblate-2012.html:8
+#, fuzzy
+msgid ""
+"\n"
+"This has been presented 20. 10. 2012 on <a href=\"http://conference.opensuse."
+"org/\">openSUSE Conference</a> in English language.\n"
+msgstr ""
+"\n"
+"Tato prezentace proběhla 4. 11. 2006 na konferenci <a href=\"http://www."
+"linuxalt.cz/\">LinuxAlt</a> v češtině.\n"
+
+#: html/talks/osc-weblate-2012.html:14
+msgid ""
+"Providing tool for online translation brings both benefits and some "
+"challenges. Weblate is tool to help you deal with some of the challenges and "
+"get most out of the benefits you can get. I will describe motivation to "
+"write yet another tool for this and some key features, which you will not "
+"find in competitors."
+msgstr ""
+
+#: html/talks/osc-weblate-2012.html:19
+#, fuzzy
+msgid "weblate-linuxdays.odp (OpenDocument presentation)"
+msgstr "2006-11-linuxalt.odp (OpenDocument presentation)"
+
+#: html/talks/osc-weblate-2012.html:20
+#, fuzzy
+msgid "weblate-linuxdays.pdf (PDF)"
+msgstr "2006-11-linuxalt.pdf (PDF)"
+
+#: html/talks/osc-weblate-2012.html:27
+msgid "Online at blip.tv"
+msgstr ""
 
 #: software/data.py:6
 msgid "Ukolovnik 0.1"
