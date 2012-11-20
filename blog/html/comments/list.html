@@ -14,7 +14,7 @@
     {% endif %}
 </span>
     wrote on
-<span itemprop="commentTime" datetime="{{ comment.submit_date }}">
+<span itemprop="commentTime" datetime="{{ comment.submit_date|date:"c" }}">
     {{ comment.submit_date|date:"DATETIME_FORMAT" }}
 </span>
 </div>
