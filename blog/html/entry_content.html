@@ -14,7 +14,7 @@
 </li>
 <li>
 {% get_comment_count for object as comment_count %}
-<a href="{{ object.get_absolute_url }}#comments">{{ comment_count }} comments</a>
+<span itemprop="http://schema.org/interactionCount"><a href="{{ object.get_absolute_url }}#comments">{{ comment_count }} comments</a></span>
 </li>
 <li>Published on {{ object.date|date:"DATETIME_FORMAT" }}</li>
 <li class="last">Share:
