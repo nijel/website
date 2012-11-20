@@ -7,7 +7,7 @@
 <div class="header">
 <meta itemprop="discusses" content="{{ comment.content_object.title }}" />
 <meta itemprop="replyToUrl" href="{{ comment.content_object.get_absolute_url }}" />
-<meta itemprop="startDate" datetime="{{ comment.content_object.date|date:"c" }}" />
+<meta itemprop="dtstart" datetime="{{ comment.content_object.date|date:"c" }}" />
 <span itemprop="creator">
     {% if comment.url %}
     <a itemprop="url" href="{{ comment.url }}">
