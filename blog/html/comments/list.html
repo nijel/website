@@ -5,6 +5,7 @@
 <img src="{% gravatar_for_email comment.email 64 %}">
 
 <div class="header">
+<meta itemprop="discusses" content="{{ comment.content_object.title }}" />
 <span itemprop="creator">
     {% if comment.url %}
     <a href="{{ comment.url }}">{{ comment.name }}</a>
