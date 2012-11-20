@@ -71,3 +71,5 @@ p.success{color: #000000;background-color: #f0fff0;border-color: #00FF00;}
 p.notice{color: #000000;background-color: #FFFFDD;border-color: #FFD700;}
 p.warning{color: #CC0000;background-color: #FFFFCC;border-color: #CC0000;}
 p.error{background-color: #FFFFCC;color: #ff0000;border-color: #ff0000;}
+div.comment img {display: block; float: right; }
+div.clearer {clear: both; }

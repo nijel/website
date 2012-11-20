@@ -1,17 +1,25 @@
+{% load gravatar %}
+{% for comment in comment_list %}
+<div itemprop="comment" itemscope itemtype="http://schema.org/UserComments" class="comment" id="c{{ comment.id }}">
 
-<dl>
-  {% for comment in comment_list %}
-    <dt id="c{{ comment.id }}">
-        {% if comment.url %}
-        <a href="{{ comment.url }}">{{ comment.name }}</a>
-        {% else %}
-        {{ comment.name }}
-        {% endif %}
-        on
-        {{ comment.submit_date|date:"DATETIME_FORMAT" }}
-    </dt>
-    <dd>
-        {{ comment.comment|linebreaks }}
-    </dd>
-  {% endfor %}
-</dl>
+<img src="{% gravatar_for_email comment.email 64 %}">
+
+<div class="header">
+<span itemprop="creator">
+    {% if comment.url %}
+    <a href="{{ comment.url }}">{{ comment.name }}</a>
+    {% else %}
+    {{ comment.name }}
+    {% endif %}
+</span>
+    wrote on
+<span itemprop="commentTime" datetime="{{ comment.submit_date }}">
+    {{ comment.submit_date|date:"DATETIME_FORMAT" }}
+</span>
+</div>
+<div itemprop="commentText" class="content">
+    {{ comment.comment|linebreaks }}
+</div>
+<div class="clearer"></div>
+</div>
+{% endfor %}
