@@ -7,6 +7,7 @@
 <div class="header">
 <meta itemprop="discusses" content="{{ comment.content_object.title }}" />
 <meta itemprop="replyToUrl" href="{{ comment.content_object.get_absolute_url }}" />
+<meta itemprop="startDate" datetime="{{ comment.content_object.date|date:"c" }}" />
 <span itemprop="creator">
     {% if comment.url %}
     <a itemprop="url" href="{{ comment.url }}">
@@ -19,10 +20,8 @@
     {% endif %}
 </span>
     wrote on
-<span itemprop="commentTime">
-<span itemprop="dtstart" datetime="{{ comment.submit_date|date:"c" }}">
+<span itemprop="commentTime" datetime="{{ comment.submit_date|date:"c" }}">
     {{ comment.submit_date|date:"DATETIME_FORMAT" }}
-</span>
 </span>
 </div>
 <div itemprop="commentText" class="content">
