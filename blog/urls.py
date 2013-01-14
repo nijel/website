@@ -149,6 +149,7 @@ urlpatterns = patterns(
     (r'^pmaredir/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz'}),
     (r'^(?P<link>\d{4}/.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(link)s'}),
     (r'^(?P<link>.*)/(_hide|_show|index\.php|comments/post/)$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
+    (r'^/archives/photo_uploader/index-rss.xml$', 'django.views.generic.simple.redirect_to', {'url': '/archives/photo-uploader/index-rss.xml'}),
     (r'^(?P<link>.*)/\)\.$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
     (r'^(?P<link>.*)/&amp[^/]*$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
     (r'^(?P<link>.*)/\)$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
