@@ -20,7 +20,9 @@
  </head>
 
  <body>
+    <header>
     <h1>Michal Čihař - {% include "title.html" %}</h1>
+    <nav>
     <ul class="menu">
         <li><a href="{% trans "http://cihar.com/" %}">{% trans "Home" %}</a></li>
         <li><a href="{% trans "http://cihar.com/contact/" %}">{% trans "Contact" %}</a></li>
@@ -29,6 +31,8 @@
         <li><a href="{% trans "http://cihar.com/publications/" %}">{% trans "Publications" %}</a></li>
         <li><a href="{% trans "http://photos.cihar.com/gallery/" %}">{% trans "Photography" %}</a></li>
     </ul>
+    </nav>
+    </header>
 
 <div class="contentwrapper">
 <div class="content">
@@ -42,6 +46,7 @@
 </div>
 </div>
 
+<aside>
 <div class="sidebar">
 
 {% if translations %}
@@ -84,7 +89,9 @@
 {% endblock %}
 
 </div>
+</aside>
 
+<footer>
   <ul id="footer">
     <li>Copyright &copy; 2001 - {{ current_year }} <span class="vcard"><a class="url fn" href="http://cihar.com/">Michal Čihař</a><a href="mailto:michal@cihar.com" class="email"></a></span></li>
     <li><a href="/license/" rel="license">{% trans "License" %}</a></li>
@@ -93,6 +100,7 @@
 
     <li class="last">{% blocktrans %}Powered by <a href="http://www.djangoproject.com/">Django</a>{% endblocktrans %}</li>
   </ul>
+</footer>
 
 {% include "footer.html" %}
 
