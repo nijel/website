@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-01-16 12:03+0100\n"
-"PO-Revision-Date: 2013-01-16 13:24+0200\n"
+"PO-Revision-Date: 2013-01-16 13:30+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
 "Language: cs\n"
@@ -218,7 +218,7 @@ msgstr "Podpořte mě"
 
 #: html/core.html:103
 msgid "Support me by donating money"
-msgstr "Support me by donating money"
+msgstr "Podpořte mě finančním příspěvkem"
 
 #: html/core.html:104
 msgid "Search this site"
@@ -580,7 +580,7 @@ msgid ""
 "<strong>Other Rights</strong> — In no way are any of the following rights "
 "affected by the license:"
 msgstr ""
-" <strong>Další práva</strong> &mdash; Touto licencí nejsou dotčena "
+"<strong>Další práva</strong> &mdash; Touto licencí nejsou dotčena "
 "následující práva:"
 
 #: html/license.html:35
@@ -588,11 +588,12 @@ msgid ""
 "Your fair dealing or <strong>fair use</strong> rights, or other applicable "
 "copyright exceptions and limitations;"
 msgstr ""
-"Volná užití díla, zákonné licence nebo jiná zákonná omezení autorského práva."
+"<strong>Volná užití</strong> díla, zákonné licence nebo jiná zákonná omezení "
+"autorského práva;"
 
 #: html/license.html:36
 msgid "The author's <strong>moral</strong> rights;"
-msgstr "Autorova osobnostní práva;"
+msgstr "Autorova <strong>osobnostní</strong> práva;"
 
 #: html/license.html:37
 msgid ""
@@ -600,7 +601,7 @@ msgid ""
 "is used, such as <strong>publicity</strong> or privacy rights."
 msgstr ""
 "Případná práva třetích osob k dílu samotnému nebo způsobům jeho užití, jako "
-"například práva na ochranu osobnosti a soukromí."
+"například práva na <strong>ochranu osobnosti</strong> a soukromí."
 
 #: html/license.html:40
 msgid ""
@@ -989,7 +990,7 @@ msgstr "Cleanup stops"
 msgid "Clear list of last switch offs and shows \"Operation OK!\". "
 msgstr ""
 "Vymaže položky v seznamu posledních deseti vypnutí telefonu a vypíše hlášku "
-"\"Operation OK!\"."
+"\"Operation OK!\". "
 
 #: html/publications/misc/alcatel-501-service-menu.html:193
 msgid "Load Control"
@@ -2609,7 +2610,7 @@ msgstr "Dokumenty"
 
 #: html/talks/linuxalt-2006.html:25
 msgid "2006-11-linuxalt-text.odt (OpenDocument text)"
-msgstr "2006-11-linuxalt-text.odt (OpenDocument text)"
+msgstr "2006-11-linuxalt-text.odt (text OpenDocument)"
 
 #: html/talks/linuxalt-2006.html:26
 msgid "2006-11-linuxalt-text.pdf (PDF)"
@@ -2621,7 +2622,7 @@ msgstr "Prezentace"
 
 #: html/talks/linuxalt-2006.html:30
 msgid "2006-11-linuxalt.odp (OpenDocument presentation)"
-msgstr "2006-11-linuxalt.odp (OpenDocument presentation)"
+msgstr "2006-11-linuxalt.odp (prezentace OpenDocument)"
 
 #: html/talks/linuxalt-2006.html:31
 msgid "2006-11-linuxalt.pdf (PDF)"
@@ -2695,7 +2696,7 @@ msgstr ""
 
 #: html/talks/osc-weblate-2012.html:19
 msgid "weblate-linuxdays.odp (OpenDocument presentation)"
-msgstr "weblate-linuxdays.odp (OpenDocument presentation)"
+msgstr "weblate-linuxdays.odp (prezentace OpenDocument)"
 
 #: html/talks/osc-weblate-2012.html:20
 msgid "weblate-linuxdays.pdf (PDF)"
