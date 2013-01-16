@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-11-20 10:27+0100\n"
+"POT-Creation-Date: 2013-01-16 12:03+0100\n"
 "PO-Revision-Date: 2012-11-20 10:31+0100\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <cs@li.org>\n"
@@ -24,15 +24,15 @@ msgstr ""
 msgid "cihar.com"
 msgstr "cihar.com"
 
-#: urls.py:13 html/core.html:90
+#: urls.py:13 html/core.html:102
 msgid "License"
 msgstr "Licence"
 
-#: urls.py:14 html/core.html:92
+#: urls.py:14 html/core.html:104
 msgid "Search"
 msgstr "Vyhledávání"
 
-#: urls.py:15 html/core.html:91 html/index.html:76
+#: urls.py:15 html/core.html:103 html/index.html:76
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -40,11 +40,11 @@ msgstr "Přispějte"
 msgid "Thanks for donation"
 msgstr "Děkuji za příspěvěk"
 
-#: urls.py:17 html/core.html:26
+#: urls.py:17 html/core.html:33
 msgid "Contact"
 msgstr "Kontakt"
 
-#: urls.py:24 html/core.html:29
+#: urls.py:24 html/core.html:36
 msgid "Publications"
 msgstr "Publikace"
 
@@ -152,79 +152,79 @@ msgstr ""
 msgid "en"
 msgstr "cs"
 
-#: html/core.html:25
+#: html/core.html:32
 msgid "http://cihar.com/"
 msgstr "/"
 
-#: html/core.html:25
+#: html/core.html:32
 msgid "Home"
 msgstr "Domů"
 
-#: html/core.html:26
+#: html/core.html:33
 msgid "http://cihar.com/contact/"
 msgstr "/contact/"
 
-#: html/core.html:27 html/core.html.py:66
+#: html/core.html:34 html/core.html.py:76
 msgid "Blog"
 msgstr "Blog"
 
-#: html/core.html:28
+#: html/core.html:35
 msgid "http://cihar.com/software/"
 msgstr "/software/"
 
-#: html/core.html:28 html/index.html:37 software/views.py:13
+#: html/core.html:35 html/index.html:37 software/views.py:13
 msgid "Software"
 msgstr "Programy"
 
-#: html/core.html:29
+#: html/core.html:36
 msgid "http://cihar.com/publications/"
 msgstr "/publications/"
 
-#: html/core.html:30
+#: html/core.html:37
 msgid "http://photos.cihar.com/gallery/"
 msgstr "http://photos.cihar.com/gallery/"
 
-#: html/core.html:30
+#: html/core.html:37
 msgid "Photography"
 msgstr "Fotografie"
 
-#: html/core.html:49
+#: html/core.html:59
 msgid "Translations"
 msgstr "Překlad"
 
-#: html/core.html:63
+#: html/core.html:73
 msgid "Follow me"
 msgstr "Sledujte mě"
 
-#: html/core.html:67
+#: html/core.html:77
 msgid "Blog RSS feed"
 msgstr "RSS kanál blogu"
 
-#: html/core.html:68
+#: html/core.html:78
 msgid "Blog Atom feed"
 msgstr "Atom kanál blogu"
 
-#: html/core.html:69
+#: html/core.html:79
 msgid "Blog comments feed"
 msgstr "Kanál s komentáři blogu"
 
-#: html/core.html:70
+#: html/core.html:80
 msgid "Google+"
 msgstr "Google+"
 
-#: html/core.html:77
+#: html/core.html:87
 msgid "Support me"
 msgstr "Podpořte mě"
 
-#: html/core.html:91
+#: html/core.html:103
 msgid "Support me by donating money"
 msgstr "Support me by donating money"
 
-#: html/core.html:92
+#: html/core.html:104
 msgid "Search this site"
 msgstr "Hledat na těchto stránkách"
 
-#: html/core.html:94
+#: html/core.html:106
 msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
