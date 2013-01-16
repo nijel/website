@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-16 12:03+0100\n"
+"POT-Creation-Date: 2013-01-16 13:36+0100\n"
 "PO-Revision-Date: 2013-01-16 13:30+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
@@ -769,10 +769,6 @@ msgstr ""
 "\"#stops\">Stops</a>, <a href=\"#clean\">Cleanup stops</a>, <a href=\"#load"
 "\">Load Control</a> a <a href=\"#menu\">Menu 2 access</a>."
 
-#: html/publications/misc/alcatel-501-service-menu.html:8
-msgid "Tracks"
-msgstr "Tracks"
-
 #: html/publications/misc/alcatel-501-service-menu.html:9
 msgid ""
 "Information about network, for aech cell are available several calues. For "
@@ -783,10 +779,6 @@ msgstr ""
 "jsou k dispozici všechny, pro 6 dalších s nejsilnějším signálem pouze ARF, "
 "BSI, RXL, C1 a C2 a pro ostatní jen BSI a RXL."
 
-#: html/publications/misc/alcatel-501-service-menu.html:11
-msgid "ARF"
-msgstr "ARF"
-
 #: html/publications/misc/alcatel-501-service-menu.html:12
 msgid ""
 "Active channel number (GSM 900MHz between 0001-0124, GSM 1800MHz between "
@@ -794,10 +786,6 @@ msgid ""
 msgstr ""
 "Číslo aktivního kanálu buňky (GSM 900MHz v rozmezí 0001-0124, GSM 1800MHz v "
 "rozmezí 0512-0885)."
-
-#: html/publications/misc/alcatel-501-service-menu.html:14
-msgid "BSI"
-msgstr "BSI"
 
 #: html/publications/misc/alcatel-501-service-menu.html:15
 msgid ""
@@ -810,10 +798,6 @@ msgstr ""
 "National Color Code (NCC). BCC rozlišuje buňky stejného operátora se strjným "
 "ARF a NCC rozděluje buňky do regionů."
 
-#: html/publications/misc/alcatel-501-service-menu.html:17
-msgid "RSS"
-msgstr "RSS"
-
 #: html/publications/misc/alcatel-501-service-menu.html:18
 msgid ""
 "Recieved Signal Strength Indicator. After conversion into decimal system, "
@@ -821,10 +805,6 @@ msgid ""
 msgstr ""
 "Recieved Signal Strength Indicator - síla přijímaného signálu. Po převodu do "
 "desítkové soustavy, vydělení 2 a vynásobení -1 získáme údaj v dBm."
-
-#: html/publications/misc/alcatel-501-service-menu.html:20
-msgid "RXL"
-msgstr "RXL"
 
 #: html/publications/misc/alcatel-501-service-menu.html:21
 msgid ""
@@ -841,10 +821,6 @@ msgstr "méně než -110 dBm"
 #: html/publications/misc/alcatel-501-service-menu.html:51
 msgid "-48 dBm and more"
 msgstr "-48 dBm a více"
-
-#: html/publications/misc/alcatel-501-service-menu.html:55
-msgid "L1S"
-msgstr "L1S"
 
 #: html/publications/misc/alcatel-501-service-menu.html:56
 msgid "Layer 1 Status. Can have following values:"
@@ -870,10 +846,6 @@ msgstr "26-Multiframe (používá se pro hovory)"
 msgid "51-Multiframe (used for SMS)"
 msgstr "51-Multiframe (používá se pro SMS)"
 
-#: html/publications/misc/alcatel-501-service-menu.html:87
-msgid "L1P"
-msgstr "L1P"
-
 #: html/publications/misc/alcatel-501-service-menu.html:88
 msgid "Layer 1 Phase."
 msgstr "Layer 1 Phase - fáze vrstvy 1."
@@ -882,26 +854,14 @@ msgstr "Layer 1 Phase - fáze vrstvy 1."
 msgid "current phase"
 msgstr "aktuální fáze"
 
-#: html/publications/misc/alcatel-501-service-menu.html:120
-msgid "DSC"
-msgstr "DSC"
-
 #: html/publications/misc/alcatel-501-service-menu.html:121
 msgid "Downlink Signalling Failure Counter."
 msgstr ""
 "Downlink Signalling Failure Counter - Čítač chyb v Downlink signalizaci."
 
-#: html/publications/misc/alcatel-501-service-menu.html:123
-msgid "LAC"
-msgstr "LAC"
-
 #: html/publications/misc/alcatel-501-service-menu.html:124
 msgid "Local Area Code."
 msgstr "Local Area Code - kód oblasti."
-
-#: html/publications/misc/alcatel-501-service-menu.html:127
-msgid "C1"
-msgstr "C1"
 
 #: html/publications/misc/alcatel-501-service-menu.html:128
 msgid ""
@@ -910,10 +870,6 @@ msgid ""
 msgstr ""
 "Path Lost Criterion - kritérium změny buňky. Pokud je hodnota záporná "
 "telefon se přihlásí do jiné buňky, která má nejvyšší C2."
-
-#: html/publications/misc/alcatel-501-service-menu.html:130
-msgid "C2"
-msgstr "C2"
 
 #: html/publications/misc/alcatel-501-service-menu.html:131
 msgid ""
@@ -924,25 +880,13 @@ msgstr ""
 "telefon vybírá do které buňky se přihlásí. Většinou jsou zde stejné hodnoty "
 "jako v C1, záleží na nastavení sítě."
 
-#: html/publications/misc/alcatel-501-service-menu.html:133
-msgid "X"
-msgstr "X"
-
 #: html/publications/misc/alcatel-501-service-menu.html:134
 msgid "Transmitter status."
 msgstr "Stav vysílače."
 
-#: html/publications/misc/alcatel-501-service-menu.html:136
-msgid "H"
-msgstr "H"
-
 #: html/publications/misc/alcatel-501-service-menu.html:137
 msgid "Frequency Hopping."
 msgstr "Frequency Hopping."
-
-#: html/publications/misc/alcatel-501-service-menu.html:140
-msgid "Stops"
-msgstr "Stops"
 
 #: html/publications/misc/alcatel-501-service-menu.html:142
 msgid "List of last 10 switch offs or resets with reason:"
@@ -982,48 +926,24 @@ msgstr "reset"
 msgid "internal error"
 msgstr "interní chyba"
 
-#: html/publications/misc/alcatel-501-service-menu.html:190
-msgid "Cleanup stops"
-msgstr "Cleanup stops"
-
 #: html/publications/misc/alcatel-501-service-menu.html:191
 msgid "Clear list of last switch offs and shows \"Operation OK!\". "
 msgstr ""
 "Vymaže položky v seznamu posledních deseti vypnutí telefonu a vypíše hlášku "
 "\"Operation OK!\". "
 
-#: html/publications/misc/alcatel-501-service-menu.html:193
-msgid "Load Control"
-msgstr "Load Control"
-
 #: html/publications/misc/alcatel-501-service-menu.html:194
 msgid "Information about battery and charging."
 msgstr "Informace o stavu baterie a nabíjení."
-
-#: html/publications/misc/alcatel-501-service-menu.html:197
-msgid "BTY"
-msgstr "BTY"
 
 #: html/publications/misc/alcatel-501-service-menu.html:198
 msgid "Battery type: LiP2 - Li-Polymer (780 mAh), NIX1 - Ni-MH (650 mAh)."
 msgstr "Typ baterie: LiP2 - Li-Polymerová (780 mAh), NIX1 - Ni-MH (650 mAh)."
 
-#: html/publications/misc/alcatel-501-service-menu.html:200
-msgid "DT"
-msgstr "DT"
-
 #: html/publications/misc/alcatel-501-service-menu.html:201
 #: html/publications/misc/alcatel-501-service-menu.html:204
 msgid "Unknown - 000."
 msgstr "Neznámo - 000."
-
-#: html/publications/misc/alcatel-501-service-menu.html:203
-msgid "DV"
-msgstr "DV"
-
-#: html/publications/misc/alcatel-501-service-menu.html:206
-msgid "ICH"
-msgstr "ICH"
 
 #: html/publications/misc/alcatel-501-service-menu.html:207
 msgid ""
@@ -1051,17 +971,9 @@ msgstr "1 dílek"
 msgid "none tile"
 msgstr "žádný dílek"
 
-#: html/publications/misc/alcatel-501-service-menu.html:232
-msgid "NTP"
-msgstr "NTP"
-
 #: html/publications/misc/alcatel-501-service-menu.html:233
 msgid "Cycle counter in each state. Values are listed in next section."
 msgstr "Počítadlo cyklů v jednotlivých stavech. Hodnoty jsou uvedeny u STA."
-
-#: html/publications/misc/alcatel-501-service-menu.html:235
-msgid "STA"
-msgstr "STA"
 
 #: html/publications/misc/alcatel-501-service-menu.html:236
 msgid "Battery state."
@@ -1100,25 +1012,13 @@ msgstr "ending - nabíjení dokončeno"
 msgid "regular"
 msgstr "regular - provoz na baterii"
 
-#: html/publications/misc/alcatel-501-service-menu.html:292
-msgid "STD"
-msgstr "STD"
-
 #: html/publications/misc/alcatel-501-service-menu.html:293
 msgid "I havent seen any value yet."
 msgstr "Zarím jsem neviděl žádnou hodnotu."
 
-#: html/publications/misc/alcatel-501-service-menu.html:295
-msgid "TC"
-msgstr "TC"
-
 #: html/publications/misc/alcatel-501-service-menu.html:296
 msgid "Battery temperature during charging (CH), from C9 to DC."
 msgstr "Teplota baterie při nabíjení (od C9 do DC)."
-
-#: html/publications/misc/alcatel-501-service-menu.html:298
-msgid "TM"
-msgstr "TM"
 
 #: html/publications/misc/alcatel-501-service-menu.html:299
 msgid ""
@@ -1128,33 +1028,17 @@ msgstr ""
 "Teplota okolí při nabíjení. Po vydělení 5 vychází číslo které by mohlo "
 "odpovídat teplotě baterie."
 
-#: html/publications/misc/alcatel-501-service-menu.html:302
-msgid "VMX"
-msgstr "VMX"
-
 #: html/publications/misc/alcatel-501-service-menu.html:303
 msgid "Battery voltage when charging."
 msgstr "Napětí baterie při nabíjení."
-
-#: html/publications/misc/alcatel-501-service-menu.html:305
-msgid "VM"
-msgstr "VM"
 
 #: html/publications/misc/alcatel-501-service-menu.html:306
 msgid "Battery voltage."
 msgstr "Napětí baterie."
 
-#: html/publications/misc/alcatel-501-service-menu.html:308
-msgid "Vm"
-msgstr "Vm"
-
 #: html/publications/misc/alcatel-501-service-menu.html:309
 msgid "Charging vooltage."
 msgstr "Nabíjecí napětí."
-
-#: html/publications/misc/alcatel-501-service-menu.html:311
-msgid "MEA"
-msgstr "MEA"
 
 #: html/publications/misc/alcatel-501-service-menu.html:312
 msgid ""
@@ -1163,10 +1047,6 @@ msgid ""
 msgstr ""
 "Dvě hodnoty s tímto označením. Jedna určuje napětí a druhá pravděpodobně "
 "nějaký odhad délky nabíjení."
-
-#: html/publications/misc/alcatel-501-service-menu.html:314
-msgid "Menu 2 access"
-msgstr "Menu 2 access"
 
 #: html/publications/misc/alcatel-501-service-menu.html:315
 msgid ""
@@ -3063,6 +2943,96 @@ msgstr "Větev pro verze %s."
 #, python-format
 msgid "Maintenance branch for %s releases."
 msgstr "Větev pro údržbu verze %s."
+
+#~ msgid "Tracks"
+#~ msgstr "Tracks"
+
+#~ msgid "ARF"
+#~ msgstr "ARF"
+
+#~ msgid "BSI"
+#~ msgstr "BSI"
+
+#~ msgid "RSS"
+#~ msgstr "RSS"
+
+#~ msgid "RXL"
+#~ msgstr "RXL"
+
+#~ msgid "L1S"
+#~ msgstr "L1S"
+
+#~ msgid "L1P"
+#~ msgstr "L1P"
+
+#~ msgid "DSC"
+#~ msgstr "DSC"
+
+#~ msgid "LAC"
+#~ msgstr "LAC"
+
+#~ msgid "C1"
+#~ msgstr "C1"
+
+#~ msgid "C2"
+#~ msgstr "C2"
+
+#~ msgid "X"
+#~ msgstr "X"
+
+#~ msgid "H"
+#~ msgstr "H"
+
+#~ msgid "Stops"
+#~ msgstr "Stops"
+
+#~ msgid "Cleanup stops"
+#~ msgstr "Cleanup stops"
+
+#~ msgid "Load Control"
+#~ msgstr "Load Control"
+
+#~ msgid "BTY"
+#~ msgstr "BTY"
+
+#~ msgid "DT"
+#~ msgstr "DT"
+
+#~ msgid "DV"
+#~ msgstr "DV"
+
+#~ msgid "ICH"
+#~ msgstr "ICH"
+
+#~ msgid "NTP"
+#~ msgstr "NTP"
+
+#~ msgid "STA"
+#~ msgstr "STA"
+
+#~ msgid "STD"
+#~ msgstr "STD"
+
+#~ msgid "TC"
+#~ msgstr "TC"
+
+#~ msgid "TM"
+#~ msgstr "TM"
+
+#~ msgid "VMX"
+#~ msgstr "VMX"
+
+#~ msgid "VM"
+#~ msgstr "VM"
+
+#~ msgid "Vm"
+#~ msgstr "Vm"
+
+#~ msgid "MEA"
+#~ msgstr "MEA"
+
+#~ msgid "Menu 2 access"
+#~ msgstr "Menu 2 access"
 
 #~ msgid ""
 #~ "\n"

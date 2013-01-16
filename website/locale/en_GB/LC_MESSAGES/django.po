@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-16 12:03+0100\n"
+"POT-Creation-Date: 2013-01-16 13:36+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -626,10 +626,6 @@ msgid ""
 "<a href=\"#menu\">Menu 2 access</a>."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:8
-msgid "Tracks"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:9
 msgid ""
 "Information about network, for aech cell are available several calues. For "
@@ -637,18 +633,10 @@ msgid ""
 "RXL, C1 and C2 and for remaining only BSI and RXL."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:11
-msgid "ARF"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:12
 msgid ""
 "Active channel number (GSM 900MHz between 0001-0124, GSM 1800MHz between "
 "0512-0885)."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:14
-msgid "BSI"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:15
@@ -658,18 +646,10 @@ msgid ""
 "cells of one operator with same ARF and NCC separates cells into regions."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:17
-msgid "RSS"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:18
 msgid ""
 "Recieved Signal Strength Indicator. After conversion into decimal system, "
 "dividing by 2 and multiply by -1 this shows value in dBm."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:20
-msgid "RXL"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:21
@@ -684,10 +664,6 @@ msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:51
 msgid "-48 dBm and more"
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:55
-msgid "L1S"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:56
@@ -714,10 +690,6 @@ msgstr ""
 msgid "51-Multiframe (used for SMS)"
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:87
-msgid "L1P"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:88
 msgid "Layer 1 Phase."
 msgstr ""
@@ -726,24 +698,12 @@ msgstr ""
 msgid "current phase"
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:120
-msgid "DSC"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:121
 msgid "Downlink Signalling Failure Counter."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:123
-msgid "LAC"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:124
 msgid "Local Area Code."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:127
-msgid "C1"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:128
@@ -752,34 +712,18 @@ msgid ""
 "cell, which has highest C2."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:130
-msgid "C2"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:131
 msgid ""
 "Cell Reselection Criterion. According to this value is selected cell that "
 "will be used. ostly same values as in C1, depends of network settings."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:133
-msgid "X"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:134
 msgid "Transmitter status."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:136
-msgid "H"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:137
 msgid "Frequency Hopping."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:140
-msgid "Stops"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:142
@@ -818,45 +762,21 @@ msgstr ""
 msgid "internal error"
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:190
-msgid "Cleanup stops"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:191
 msgid "Clear list of last switch offs and shows \"Operation OK!\". "
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:193
-msgid "Load Control"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:194
 msgid "Information about battery and charging."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:197
-msgid "BTY"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:198
 msgid "Battery type: LiP2 - Li-Polymer (780 mAh), NIX1 - Ni-MH (650 mAh)."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:200
-msgid "DT"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:201
 #: html/publications/misc/alcatel-501-service-menu.html:204
 msgid "Unknown - 000."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:203
-msgid "DV"
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:206
-msgid "ICH"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:207
@@ -881,16 +801,8 @@ msgstr ""
 msgid "none tile"
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:232
-msgid "NTP"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:233
 msgid "Cycle counter in each state. Values are listed in next section."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:235
-msgid "STA"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:236
@@ -930,24 +842,12 @@ msgstr ""
 msgid "regular"
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:292
-msgid "STD"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:293
 msgid "I havent seen any value yet."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:295
-msgid "TC"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:296
 msgid "Battery temperature during charging (CH), from C9 to DC."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:298
-msgid "TM"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:299
@@ -956,42 +856,22 @@ msgid ""
 "value which could be battery temperature."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:302
-msgid "VMX"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:303
 msgid "Battery voltage when charging."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:305
-msgid "VM"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:306
 msgid "Battery voltage."
 msgstr ""
 
-#: html/publications/misc/alcatel-501-service-menu.html:308
-msgid "Vm"
-msgstr ""
-
 #: html/publications/misc/alcatel-501-service-menu.html:309
 msgid "Charging vooltage."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:311
-msgid "MEA"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:312
 msgid ""
 "There are two values with this name. One shows voltage and second probably "
 "some guess of length of charging."
-msgstr ""
-
-#: html/publications/misc/alcatel-501-service-menu.html:314
-msgid "Menu 2 access"
 msgstr ""
 
 #: html/publications/misc/alcatel-501-service-menu.html:315
