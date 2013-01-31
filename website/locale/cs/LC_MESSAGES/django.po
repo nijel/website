@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-01-31 09:11+0100\n"
-"PO-Revision-Date: 2013-01-16 13:39+0200\n"
+"PO-Revision-Date: 2013-01-31 09:13+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 1.4-dev\n"
+"X-Generator: Weblate 1.4\n"
 
 #: urls.py:12
 msgid "cihar.com"
@@ -735,20 +735,21 @@ msgstr "Různé publikace"
 
 #: html/publications/index.html:85
 msgid "Diploma thesis"
-msgstr ""
+msgstr "Diplomová práce"
 
 #: html/publications/index.html:87
 msgid ""
 "My diploma thesiss was devoted to software for managing data in cell phones "
 "and evolved into free software Gammu."
 msgstr ""
+"Moje diplomová práce se věnovala správě dat v mobilních telefonech a později "
+"na jejím základě vznikl program Gammu."
 
 #: html/publications/index.html:90
 msgid "Diploma thesis (in Czech)"
-msgstr ""
+msgstr "Diplomová práce"
 
 #: html/publications/index.html:91
-#, fuzzy
 msgid "Presentation (in Czech)"
 msgstr "Prezentace"
 
