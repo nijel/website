@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-01-31 09:17+0100\n"
-"PO-Revision-Date: 2013-01-31 09:13+0200\n"
+"PO-Revision-Date: 2013-01-31 09:17+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
 "Language: cs\n"
@@ -738,13 +738,12 @@ msgid "Diploma thesis"
 msgstr "Diplomová práce"
 
 #: html/publications/index.html:87
-#, fuzzy
 msgid ""
 "My diploma thesis was devoted to software for managing data in cell phones "
 "and evolved into free software <a href="
 msgstr ""
 "Moje diplomová práce se věnovala správě dat v mobilních telefonech a později "
-"na jejím základě vznikl program Gammu."
+"na jejím základě vznikl program <a href=\"http://cs.wammu.eu\">Gammu</a>."
 
 #: html/publications/index.html:90
 msgid "Diploma thesis (in Czech)"
