@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-16 13:36+0100\n"
+"POT-Creation-Date: 2013-01-31 09:11+0100\n"
 "PO-Revision-Date: 2013-01-16 13:39+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
@@ -734,10 +734,29 @@ msgid "Various publications"
 msgstr "Různé publikace"
 
 #: html/publications/index.html:85
+msgid "Diploma thesis"
+msgstr ""
+
+#: html/publications/index.html:87
+msgid ""
+"My diploma thesiss was devoted to software for managing data in cell phones "
+"and evolved into free software Gammu."
+msgstr ""
+
+#: html/publications/index.html:90
+msgid "Diploma thesis (in Czech)"
+msgstr ""
+
+#: html/publications/index.html:91
+#, fuzzy
+msgid "Presentation (in Czech)"
+msgstr "Prezentace"
+
+#: html/publications/index.html:94
 msgid "Others"
 msgstr "Další"
 
-#: html/publications/index.html:88
+#: html/publications/index.html:97
 msgid ""
 "\n"
 "You can find other things I have published on follwing places:\n"
@@ -745,15 +764,15 @@ msgstr ""
 "\n"
 "Další mnou napsané texty můžete nalézt na následujících místech:\n"
 
-#: html/publications/index.html:94
+#: html/publications/index.html:103
 msgid "Talks and presentations I took"
 msgstr "Přednášky které jsem vedl"
 
-#: html/publications/index.html:95
+#: html/publications/index.html:104
 msgid "My weblog"
 msgstr "Můj blog"
 
-#: html/publications/index.html:96
+#: html/publications/index.html:105
 msgid "Czech phpMyAdmin website"
 msgstr "České stránky phpMyAdminovi"
 
