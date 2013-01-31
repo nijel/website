@@ -743,7 +743,7 @@ msgid ""
 "and evolved into free software <a href=\"http://wammu.eu/\">Gammu</a>"
 msgstr ""
 "Moje diplomová práce se věnovala správě dat v mobilních telefonech a později "
-"na jejím základě vznikl program <a href=\"http://cs.wammu.eu\">Gammu</a>."
+"na jejím základě vznikl program <a href=\"http://cs.wammu.eu\">Gammu</a>"
 
 #: html/publications/index.html:90
 msgid "Diploma thesis (in Czech)"
