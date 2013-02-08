@@ -120,6 +120,7 @@ urlpatterns = patterns(
     (r'^rss.xml$', LatestEntriesFeedRSS2()),
     (r'^comments.xml$', CommentFeed()),
 
+    (r'^archives/photo_uploader/index-rss.xml$', 'django.views.generic.simple.redirect_to', {'url': '/archives/photo-uploader/index-rss.xml'}),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-rss.xml$', CategoryFeedRSS2()),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index.xml$', CategoryFeedRSS1()),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-atom.xml$', CategoryFeedAtom()),
@@ -149,7 +150,6 @@ urlpatterns = patterns(
     (r'^pmaredir/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz'}),
     (r'^(?P<link>\d{4}/.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(link)s'}),
     (r'^(?P<link>.*)/(_hide|_show|index\.php|comments/post/)$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^archives/photo_uploader/index-rss.xml$', 'django.views.generic.simple.redirect_to', {'url': '/archives/photo-uploader/index-rss.xml'}),
     (r'^contact.php$', 'django.views.generic.simple.redirect_to', {'url': 'http://cihar.com/contact/'}),
     (r'^index.php$', 'django.views.generic.simple.redirect_to', {'url': '/'}),
     (r'^sitemap.xml.gz$', 'django.views.generic.simple.redirect_to', {'url': '/sitemap.xml'}),
