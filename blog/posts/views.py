@@ -84,12 +84,15 @@ class BlogEntryView(DateDetailView):
             return super(BlogEntryView, self).get(request, *args, **kwargs)
         except Http404:
             try:
-                fixed_entry = super(BaseDetailView, self).get_object()
-            except Http404:
                 try:
-                    self.kwargs['slug'] = self.kwargs['slug'].replace('-', '_')
                     fixed_entry = super(BaseDetailView, self).get_object()
                 except Http404:
-                    self.kwargs['slug'] = self.kwargs['slug'].replace('___', '_')
-                    fixed_entry = super(BaseDetailView, self).get_object()
-            return HttpResponsePermanentRedirect(fixed_entry.get_absolute_url())
+                    try:
+                        self.kwargs['slug'] = self.kwargs['slug'].replace('-', '_')
+                        fixed_entry = super(BaseDetailView, self).get_object()
+                    except Http404:
+                        self.kwargs['slug'] = self.kwargs['slug'].replace('___', '_')
+                        fixed_entry = super(BaseDetailView, self).get_object()
+                return HttpResponsePermanentRedirect(fixed_entry.get_absolute_url())
+            except BlogEntry.MultipleObjectsReturned:
+                raise Http404('Too many matching entries')
