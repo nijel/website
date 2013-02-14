@@ -86,6 +86,10 @@ class BlogEntryView(DateDetailView):
             try:
                 fixed_entry = super(BaseDetailView, self).get_object()
             except Http404:
-                self.kwargs['slug'] = self.kwargs['slug'].replace('-', '_')
-                fixed_entry = super(BaseDetailView, self).get_object()
+                try:
+                    self.kwargs['slug'] = self.kwargs['slug'].replace('-', '_')
+                    fixed_entry = super(BaseDetailView, self).get_object()
+                except Http404:
+                    self.kwargs['slug'] = self.kwargs['slug'].replace('___', '_')
+                    fixed_entry = super(BaseDetailView, self).get_object()
             return HttpResponsePermanentRedirect(fixed_entry.get_absolute_url())
