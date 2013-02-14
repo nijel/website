@@ -2,6 +2,7 @@ from django.core.paginator import Paginator
 from django.template import RequestContext, loader
 from django.shortcuts import render_to_response, get_object_or_404
 from django.views.generic.list_detail import object_list
+from django.views.generic.dates import DateDetailView
 from django.http import HttpResponsePermanentRedirect, HttpResponseForbidden
 
 from tagging.models import Tag,TaggedItem
@@ -65,3 +66,10 @@ def csrf_failure(request, reason=''):
     return HttpResponseForbidden(template.render(RequestContext(request, {
         'reason': reason,
     })))
+
+
+class BlogEntryView(DateDetailView):
+    template_name = 'entry_detail.html'
+    month_format = '%m'
+    queryset = BlogEntry.objects.all()
+    date_field = 'date'

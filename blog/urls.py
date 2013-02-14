@@ -5,6 +5,7 @@ from django.contrib import admin
 admin.autodiscover()
 
 from posts.models import BlogEntry
+from posts.views import BlogEntryView
 from posts.feeds import LatestEntriesFeedRSS2, LatestEntriesFeedRSS1, LatestEntriesFeedAtom
 from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom, CommentFeed
 
@@ -73,10 +74,10 @@ urlpatterns = patterns(
 
     '',
 
-	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/$',
-        'django.views.generic.date_based.object_detail',
-        dict(info_dict, template_name='entry_detail.html', month_format='%m')),
-
+	url(
+        r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/$',
+        BlogEntryView.as_view(),
+    ),
 	(r'^preview/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/$',
         'django.views.generic.date_based.object_detail',
         dict(info_dict, template_name='entry_detail.html', month_format='%m', allow_future = True)),
