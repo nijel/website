@@ -26,9 +26,11 @@ info_dict = {
 
 class IndexSitemap(Sitemap):
     changefreq = 'daily'
+    priority = 0.9
+
     def items(self):
         return [
-            ('/', '%s/index.html' % settings.HTML_ROOT, 1),
+            ('/', '%s/index.html' % settings.HTML_ROOT),
             ]
 
     def location(self, item):
@@ -41,15 +43,14 @@ class IndexSitemap(Sitemap):
         last_post = BlogEntry.objects.order_by('-date')[0]
         return max(datetime.datetime.fromtimestamp(mtime), last_post.date)
 
-    def priority(self, item):
-        return item[2]
-
 class PagesSitemap(Sitemap):
     changefreq = 'monthly'
+    priority = 0.2
+
     def items(self):
         return [
-            ('/license/', '%s/license.html' % settings.HTML_ROOT, 0.2),
-            ('/search/', '%s/search.html' % settings.HTML_ROOT, 0.2),
+            ('/license/', '%s/license.html' % settings.HTML_ROOT),
+            ('/search/', '%s/search.html' % settings.HTML_ROOT),
             ]
 
     def location(self, item):
@@ -60,9 +61,6 @@ class PagesSitemap(Sitemap):
             return None
         (mode, ino, dev, nlink, uid, gid, size, atime, mtime, ctime) = os.stat(item[1])
         return datetime.datetime.fromtimestamp(mtime)
-
-    def priority(self, item):
-        return item[2]
 
 sitemaps = {
     'posts': GenericSitemap(info_dict, priority=1.0, changefreq='monthly'),
