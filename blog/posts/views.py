@@ -3,7 +3,9 @@ from django.template import RequestContext, loader
 from django.shortcuts import render_to_response, get_object_or_404
 from django.views.generic.list_detail import object_list
 from django.views.generic.dates import DateDetailView
+from django.views.generic.detail import BaseDetailView
 from django.http import HttpResponsePermanentRedirect, HttpResponseForbidden
+from django.http import Http404
 
 from tagging.models import Tag,TaggedItem
 
@@ -76,3 +78,10 @@ class BlogEntryView(DateDetailView):
 
     def get_allow_future(self):
         return self.request.user.is_superuser
+
+    def get(self, request, *args, **kwargs):
+        try:
+            return super(BlogEntryView, self).get(request, *args, **kwargs)
+        except Http404:
+            fixed_entry = super(BaseDetailView, self).get_object()
+            return HttpResponsePermanentRedirect(fixed_entry.get_absolute_url())
