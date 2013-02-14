@@ -20,7 +20,7 @@ import os
 import datetime
 
 info_dict = {
-	'queryset': BlogEntry.objects.all(),
+	'queryset': BlogEntry.objects.filter(date__lt = datetime.datetime.now()),
 	'date_field': 'date',
 }
 
