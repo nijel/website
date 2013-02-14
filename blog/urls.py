@@ -80,6 +80,11 @@ urlpatterns = patterns(
         r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/$',
         BlogEntryView.as_view(),
     ),
+	url(
+        r'^(?P<url>archives/\d{4}/\d+/\d+/[^/]+/).*$',
+        'django.views.generic.simple.redirect_to',
+        {'url': '%(url)s'}
+    ),
 
 	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$',
         'django.views.generic.date_based.archive_day',
