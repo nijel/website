@@ -73,3 +73,6 @@ class BlogEntryView(DateDetailView):
     month_format = '%m'
     queryset = BlogEntry.objects.all()
     date_field = 'date'
+
+    def get_allow_future(self):
+        return self.request.user.is_superuser
