@@ -63,7 +63,11 @@ class PagesSitemap(Sitemap):
         return datetime.datetime.fromtimestamp(mtime)
 
 sitemaps = {
-    'posts': GenericSitemap(info_dict, priority=1.0, changefreq='monthly'),
+    'posts': GenericSitemap(
+        info_dict,
+        priority=1.0,
+        changefreq='monthly'
+    ),
     'pages': PagesSitemap(),
     'index': IndexSitemap(),
 }
