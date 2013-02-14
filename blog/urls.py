@@ -108,6 +108,7 @@ urlpatterns = patterns(
         'django.views.generic.date_based.archive_index',
         dict(info_dict, template_name='index.html', num_latest=10,extra_context = {'title': 'Weblog', 'tags': Tag.objects.usage_for_model(BlogEntry)})),
 
+    (r'^archives/english(?P<tag>.+)/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/'}),
     (r'^archives/(?P<tag>.*)_releases/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/'}),
     (r'^archives/(?P<tag>.*)_releases/index-rss.xml$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/index-rss.xml'}),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
