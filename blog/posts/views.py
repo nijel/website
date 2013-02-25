@@ -79,20 +79,39 @@ class BlogEntryView(DateDetailView):
     def get_allow_future(self):
         return self.request.user.is_superuser
 
+    def fixup_underscore(self):
+        self.kwargs['slug'] = self.kwargs['slug'].replace('-', '_')
+        self.slug_field = 'slug'
+
+    def fixup_multi_underscore(self):
+        self.kwargs['slug'] = self.kwargs['slug'].replace('___', '_')
+        self.slug_field = 'slug'
+
+    def fix_broken_url(self):
+        fixups = (
+            self.fixup_underscore,
+            self.fixup_multi_underscore,
+        )
+
+        for fixup in fixups:
+            try:
+                fixup()
+                return super(BaseDetailView, self).get_object()
+            except Http404:
+                continue
+            except BlogEntry.MultipleObjectsReturned:
+                continue
+
+        return None
+
+
     def get(self, request, *args, **kwargs):
         try:
             return super(BlogEntryView, self).get(request, *args, **kwargs)
         except Http404:
-            try:
-                try:
-                    fixed_entry = super(BaseDetailView, self).get_object()
-                except Http404:
-                    try:
-                        self.kwargs['slug'] = self.kwargs['slug'].replace('-', '_')
-                        fixed_entry = super(BaseDetailView, self).get_object()
-                    except Http404:
-                        self.kwargs['slug'] = self.kwargs['slug'].replace('___', '_')
-                        fixed_entry = super(BaseDetailView, self).get_object()
-                return HttpResponsePermanentRedirect(fixed_entry.get_absolute_url())
-            except BlogEntry.MultipleObjectsReturned:
-                raise Http404('Too many matching entries')
+            fixed_entry = self.fix_broken_url()
+
+            if fixed_entry is None:
+                raise Http404('Could not find matching entry')
+
+            return HttpResponsePermanentRedirect(fixed_entry.get_absolute_url())
