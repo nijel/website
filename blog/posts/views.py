@@ -79,6 +79,9 @@ class BlogEntryView(DateDetailView):
     def get_allow_future(self):
         return self.request.user.is_superuser
 
+    def fixup_alternate(self):
+        self.slug_field = 'alternate_slug'
+
     def fixup_underscore(self):
         self.kwargs['slug'] = self.kwargs['slug'].replace('-', '_')
         self.slug_field = 'slug'
@@ -89,6 +92,7 @@ class BlogEntryView(DateDetailView):
 
     def fix_broken_url(self):
         fixups = (
+            self.fixup_alternate,
             self.fixup_underscore,
             self.fixup_multi_underscore,
         )
