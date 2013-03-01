@@ -64,6 +64,9 @@ urlpatterns = patterns('',
     (r'^talks/2012/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index-2012.html', 'extra_context': {'title': ugettext_lazy('Talks 2012')}}),
     (r'^talks/2012/osc-weblate/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/osc-weblate-2012.html', 'extra_context': {'title': ugettext_lazy('Online translating using Weblate - openSUSE Conference 2012')}}),
 
+    (r'^talks/2013/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/index-2013.html', 'extra_context': {'title': ugettext_lazy('Talks 2013')}}),
+    (r'^talks/2013/python/$', 'django.views.generic.simple.direct_to_template', {'template': 'talks/python-2013.html', 'extra_context': {'title': ugettext_lazy('Python training at SUSE')}}),
+
     (r'^TCDJTCJVDANCF.html$', 'django.views.generic.simple.direct_to_template', {'template': 'TCDJTCJVDANCF.html', 'extra_context': {'title': 'TCDJTCJVDANCF'}}),
 
     (r'^admin/doc/', include('django.contrib.admindocs.urls')),

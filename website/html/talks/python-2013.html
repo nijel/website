@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% load filelinks %}
+
+{% block content %}
+
+<h2>{% trans "Summary" %}</h2>
+<p>
+{% blocktrans %}Python training held at Prague SUSE office.{% endblocktrans %}
+</p>
+
+<h2>{% trans "Presentations" %}</h2>
+<ul>
+<li>{% filelink "publications/osc-weblate-2012/weblate-linuxdays.odp" _("weblate-linuxdays.odp (OpenDocument presentation)") %}</li>
+<li>{% filelink "publications/osc-weblate-2012/weblate-linuxdays.pdf" _("weblate-linuxdays.pdf (PDF)") %}</li>
+<li><a href="https://speakerdeck.com/nijel/online-translating-using-weblate">{% trans "Online at Speaker Deck" %}</a></li>
+</ul>
+
+
+<h2>{% trans "Related links" %}</h2>
+
+<ul>
+<li><a href="http://docs.python.org/2/">{% trans "Python 2 documentation" %}</a></li>
+<li><a href="http://docs.python.org/3/">{% trans "Python 3 documentation" %}</a></li>
+<li><a href="http://pypi.python.org/pypi">{% trans "Python Package Index" %}</a></li>
+<li><a href="http://docs.python.org/3/library/">{% trans "Standard Python library documentation" %}</a></li>
+</ul>
+
+<p>
+{% blocktrans %}
+All documents on this page are released under GNU FDL without invariant sections.
+{% endblocktrans %}
+</p>
+
+{% endblock %}
