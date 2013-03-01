@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-03-01 11:25+0100\n"
-"PO-Revision-Date: 2013-01-31 09:18+0200\n"
+"PO-Revision-Date: 2013-03-01 11:31+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 1.4\n"
+"X-Generator: Weblate 1.5-dev\n"
 
 #: urls.py:12
 msgid "cihar.com"
@@ -97,16 +97,14 @@ msgid "Online translating using Weblate - openSUSE Conference 2012"
 msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012"
 
 #: urls.py:67
-#, fuzzy
 #| msgid "Talks 2012"
 msgid "Talks 2013"
-msgstr "Přednášky 2012"
+msgstr "Přednášky 2013"
 
 #: urls.py:68
-#, fuzzy
 #| msgid "Python Bindings"
 msgid "Python training at SUSE"
-msgstr "Modul pro Python"
+msgstr "Výuka Pythonu v SUSE"
 
 #: html/base.html:22
 msgid "Screenshots"
@@ -2484,7 +2482,7 @@ msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012 (anglicky)"
 
 #: html/talks/index-2013.html:8 html/talks/index.html:9
 msgid "Python courses at SUSE (Czech)"
-msgstr ""
+msgstr "Výuka Pythonu v SUSE (Česky)"
 
 #: html/talks/linuxalt-2006.html:8
 msgid ""
@@ -2620,7 +2618,7 @@ msgstr "Online na blip.tv"
 
 #: html/talks/python-2013.html:9
 msgid "Python training held at Prague SUSE office."
-msgstr ""
+msgstr "Výuka Pythonu v pražské kanceláři SUSE."
 
 #: html/talks/python-2013.html:14
 msgid "weblate-linuxdays.odp (OpenDocument presentation)"
@@ -2631,24 +2629,22 @@ msgid "weblate-linuxdays.pdf (PDF)"
 msgstr "weblate-linuxdays.pdf (PDF)"
 
 #: html/talks/python-2013.html:23
-#, fuzzy
 #| msgid "Documentation"
 msgid "Python 2 documentation"
-msgstr "Dokumentace"
+msgstr "Dokumentace Pythonu 2"
 
 #: html/talks/python-2013.html:24
-#, fuzzy
 #| msgid "Documentation"
 msgid "Python 3 documentation"
-msgstr "Dokumentace"
+msgstr "Dokumentace Pythonu 3"
 
 #: html/talks/python-2013.html:25
 msgid "Python Package Index"
-msgstr ""
+msgstr "Python Package Index"
 
 #: html/talks/python-2013.html:26
 msgid "Standard Python library documentation"
-msgstr ""
+msgstr "Dokumentace standardních knihoven Pythonu"
 
 #: software/data.py:6
 msgid "Ukolovnik 0.1"
