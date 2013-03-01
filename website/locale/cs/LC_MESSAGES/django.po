@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-01-31 09:18+0100\n"
+"POT-Creation-Date: 2013-03-01 11:25+0100\n"
 "PO-Revision-Date: 2013-01-31 09:18+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
@@ -32,7 +32,7 @@ msgstr "Licence"
 msgid "Search"
 msgstr "Vyhledávání"
 
-#: urls.py:15 html/core.html:103 html/index.html:76
+#: urls.py:15 html/core.html:103 html/index.html:81
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -95,6 +95,18 @@ msgstr "Přednášky 2012"
 #: urls.py:65
 msgid "Online translating using Weblate - openSUSE Conference 2012"
 msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012"
+
+#: urls.py:67
+#, fuzzy
+#| msgid "Talks 2012"
+msgid "Talks 2013"
+msgstr "Přednášky 2012"
+
+#: urls.py:68
+#, fuzzy
+#| msgid "Python Bindings"
+msgid "Python training at SUSE"
+msgstr "Modul pro Python"
 
 #: html/base.html:22
 msgid "Screenshots"
@@ -172,7 +184,7 @@ msgstr "Blog"
 msgid "http://cihar.com/software/"
 msgstr "/software/"
 
-#: html/core.html:35 html/index.html:37 software/views.py:13
+#: html/core.html:35 html/index.html:42 software/views.py:13
 msgid "Software"
 msgstr "Programy"
 
@@ -403,11 +415,11 @@ msgstr ""
 "Velice děkuji za poskytnutý příspěvek, pokud chcete, pošlete mi nápady na "
 "vylepšení mých programů!\n"
 
-#: html/index.html:16
+#: html/index.html:21
 msgid "About me"
 msgstr "O mě"
 
-#: html/index.html:19
+#: html/index.html:24
 msgid ""
 "\n"
 "Welcome, my name Michal Čihař and I live in \n"
@@ -437,11 +449,11 @@ msgstr ""
 "Pokud vás zajímá na čem pracuji právě teď, můžete se podívat \n"
 "můj anglicky psaný <a href=\"http://blog.cihar.com/\">weblog</a>.\n"
 
-#: html/index.html:35
+#: html/index.html:40
 msgid "Recent blog posts"
 msgstr "Poslední zápisky v blogu"
 
-#: html/index.html:40
+#: html/index.html:45
 msgid ""
 "\n"
 "I've created various software during past years, some of these are still\n"
@@ -452,15 +464,15 @@ msgstr ""
 "stále\n"
 "ještě udržované, ale mnoho už není vyvíjeno ani používáno:\n"
 
-#: html/index.html:56
+#: html/index.html:61
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr "Gammu, Gammu SMSD, Wammu a python-gammu"
 
-#: html/index.html:58
+#: html/index.html:63
 msgid "See more&hellip;"
 msgstr "A další&hellip;"
 
-#: html/index.html:60
+#: html/index.html:65
 msgid ""
 "\n"
 "Check out other <a href=\"/software/\">my software</a>!\n"
@@ -468,11 +480,11 @@ msgstr ""
 "\n"
 "Podívejte se na <a href=\"/software/\">moje další programy</a>!\n"
 
-#: html/index.html:65
+#: html/index.html:70
 msgid "Other Contents"
 msgstr "Další obsah"
 
-#: html/index.html:68
+#: html/index.html:73
 msgid ""
 "\n"
 "Besides above mentioned software, you can find here some \n"
@@ -484,7 +496,7 @@ msgstr ""
 "<a href=\"/publications/\">publikované texty</a> nebo materiály\n"
 "k <a href=\"/talks/\">přednáškám</a>.\n"
 
-#: html/index.html:79
+#: html/index.html:84
 msgid ""
 "\n"
 "Did I help you? Want to appreciate my work on free software? <a\n"
@@ -2470,6 +2482,10 @@ msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006 (Česky)"
 msgid "Online translating using Weblate - openSUSE Conference 2012 (English)"
 msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012 (anglicky)"
 
+#: html/talks/index-2013.html:8 html/talks/index.html:9
+msgid "Python courses at SUSE (Czech)"
+msgstr ""
+
 #: html/talks/linuxalt-2006.html:8
 msgid ""
 "\n"
@@ -2481,6 +2497,7 @@ msgstr ""
 "linuxalt.cz/\">LinuxAlt</a> v češtině.\n"
 
 #: html/talks/linuxalt-2006.html:12 html/talks/osc-weblate-2012.html:12
+#: html/talks/python-2013.html:7
 msgid "Summary"
 msgstr "Shrnutí"
 
@@ -2517,6 +2534,7 @@ msgid "2006-11-linuxalt-text.pdf (PDF)"
 msgstr "2006-11-linuxalt-text.pdf (PDF)"
 
 #: html/talks/linuxalt-2006.html:28 html/talks/osc-weblate-2012.html:17
+#: html/talks/python-2013.html:12
 msgid "Presentations"
 msgstr "Prezentace"
 
@@ -2528,11 +2546,11 @@ msgstr "2006-11-linuxalt.odp (prezentace OpenDocument)"
 msgid "2006-11-linuxalt.pdf (PDF)"
 msgstr "2006-11-linuxalt.pdf (PDF)"
 
-#: html/talks/linuxalt-2006.html:32 html/talks/osc-weblate-2012.html:21
+#: html/talks/linuxalt-2006.html:32 html/talks/python-2013.html:16
 msgid "Online at Speaker Deck"
 msgstr "Online na Speaker Decku"
 
-#: html/talks/linuxalt-2006.html:35 html/talks/osc-weblate-2012.html:24
+#: html/talks/linuxalt-2006.html:35 html/talks/osc-weblate-2012.html:23
 msgid "Videos"
 msgstr "Videa"
 
@@ -2548,7 +2566,8 @@ msgstr "Střední kvalita"
 msgid "High quality"
 msgstr "Vysoká kvalita"
 
-#: html/talks/linuxalt-2006.html:43 html/talks/osc-weblate-2012.html:30
+#: html/talks/linuxalt-2006.html:43 html/talks/osc-weblate-2012.html:29
+#: html/talks/python-2013.html:20
 msgid "Related links"
 msgstr "Související odkazy"
 
@@ -2560,7 +2579,8 @@ msgstr "Programy"
 msgid "Phones and Linux"
 msgstr "Telefony a Linux"
 
-#: html/talks/linuxalt-2006.html:71 html/talks/osc-weblate-2012.html:39
+#: html/talks/linuxalt-2006.html:71 html/talks/osc-weblate-2012.html:38
+#: html/talks/python-2013.html:30
 msgid ""
 "\n"
 "All documents on this page are released under GNU FDL without invariant "
@@ -2594,17 +2614,41 @@ msgstr ""
 "motivaci k napsání dalšího nástroje pro online překlad a některé důležité "
 "vlastnosti, které u konkurence nenajdete."
 
-#: html/talks/osc-weblate-2012.html:19
+#: html/talks/osc-weblate-2012.html:26
+msgid "Online at blip.tv"
+msgstr "Online na blip.tv"
+
+#: html/talks/python-2013.html:9
+msgid "Python training held at Prague SUSE office."
+msgstr ""
+
+#: html/talks/python-2013.html:14
 msgid "weblate-linuxdays.odp (OpenDocument presentation)"
 msgstr "weblate-linuxdays.odp (prezentace OpenDocument)"
 
-#: html/talks/osc-weblate-2012.html:20
+#: html/talks/python-2013.html:15
 msgid "weblate-linuxdays.pdf (PDF)"
 msgstr "weblate-linuxdays.pdf (PDF)"
 
-#: html/talks/osc-weblate-2012.html:27
-msgid "Online at blip.tv"
-msgstr "Online na blip.tv"
+#: html/talks/python-2013.html:23
+#, fuzzy
+#| msgid "Documentation"
+msgid "Python 2 documentation"
+msgstr "Dokumentace"
+
+#: html/talks/python-2013.html:24
+#, fuzzy
+#| msgid "Documentation"
+msgid "Python 3 documentation"
+msgstr "Dokumentace"
+
+#: html/talks/python-2013.html:25
+msgid "Python Package Index"
+msgstr ""
+
+#: html/talks/python-2013.html:26
+msgid "Standard Python library documentation"
+msgstr ""
 
 #: software/data.py:6
 msgid "Ukolovnik 0.1"
@@ -4269,9 +4313,6 @@ msgstr "Větev pro údržbu verze %s."
 
 #~ msgid "Unified Developer Documentation"
 #~ msgstr "Sjednocená dokumentace pro vývojáře"
-
-#~ msgid "Python Bindings"
-#~ msgstr "Modul pro Python"
 
 #~ msgid "libGammu API"
 #~ msgstr "libGammu API"
