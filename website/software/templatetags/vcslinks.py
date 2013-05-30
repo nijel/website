@@ -21,6 +21,7 @@ class GitHubLinkNode(Node):
         return render_to_string('software/gitlink.html', {
             'checkout': 'git://github.com/%s/%s.git' % (project, repository),
             'browser': 'http://github.com/%s/%s' % (project, repository),
+            'issues': 'http://github.com/%s/%s/issues' % (project, repository),
             'host': 'GitHub',
             'project': project,
             'repository': repository,
@@ -73,7 +74,6 @@ class GitLinkNode(Node):
         return render_to_string('software/gitlink.html', {
             'checkout': 'git://gitorious.org/%s/%s.git' % (project, repository),
             'browser': 'http://gitorious.org/%s/%s' % (project, repository),
-            'issues': 'http://gitorious.org/%s/%s/issues' % (project, repository),
             'host': 'Gitorious',
             'project': project,
             'repository': repository,
