@@ -9,7 +9,7 @@ class GitHubLinkNode(Node):
         self.repository = Variable(repository)
         self.ohlohid = ohlohid
         if snapshots is None:
-            self.snapshots = Variable(project)
+            self.snapshots = Variable(repository)
         else:
             self.snapshots = Variable(snapshots)
 
