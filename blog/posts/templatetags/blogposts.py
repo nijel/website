@@ -22,16 +22,10 @@ class BlogPostsNode(Node):
         tagname = self.tag.resolve(context)
         title = self.title.resolve(context)
         if tagname == '':
-            tag = None
+            posts = BlogEntry.objects.all()
         else:
-            try:
-                tag = Tag.objects.get(name = tagname)
-            except Tag.DoesNotExist:
-                tag = None
-        if tag is None:
-            posts = BlogEntry.objects.all().filter(date__lte = datetime.datetime.now()).order_by('-date')[:self.count]
-        else:
-            posts = TaggedItem.objects.get_by_model(BlogEntry, tag).filter(date__lte = datetime.datetime.now()).order_by('-date')[:self.count]
+            posts = BlogEntry.objects.filter(tags__name__in=tagname)
+        posts = posts.filter(date__lte = datetime.datetime.now()).order_by('-date')[:self.count]
 
         return render_to_string('blog_embed.html', {
             'posts': posts,
