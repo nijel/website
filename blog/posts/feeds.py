@@ -1,7 +1,7 @@
 # -*- coding: UTF-8 -*-
 from django.template.defaultfilters import title
 from django.contrib.syndication.views import Feed
-from tagging.models import Tag, TaggedItem
+from taggit.models import Tag
 from models import BlogEntry
 from templatetags.tagslugify import tagslugify
 from django.shortcuts import get_object_or_404
@@ -19,7 +19,7 @@ class LatestEntriesFeedRSS2(Feed):
     utm_source = 'rss2'
 
     def categories(self):
-        return [t.name for t in Tag.objects.usage_for_model(BlogEntry)]
+        return [t.name for t in Tag.objects.all()]
 
     def items(self):
         return BlogEntry.objects.filter(date__lte = datetime.datetime.now()).order_by('-date')[:10]
@@ -37,7 +37,7 @@ class LatestEntriesFeedRSS2(Feed):
         return obj.author.email
 
     def item_categories(self, obj):
-        return [t.name for t in Tag.objects.get_for_object(obj)]
+        return [t.name for t in obj.tags.all()]
 
     def item_pubdate(self, obj):
         return obj.date
@@ -60,7 +60,7 @@ class CategoryFeedRSS2(LatestEntriesFeedRSS2):
         return get_object_or_404(Tag, name=unslug)
 
     def items(self, obj):
-        return TaggedItem.objects.get_by_model(BlogEntry, obj).filter(date__lte = datetime.datetime.now()).order_by('-date')[:10]
+        return BlogEntry.objects.filter(tags=obj, date__lte = datetime.datetime.now()).order_by('-date')[:10]
 
     def title(self, obj):
         return u"Michal Čihař's Weblog, posts tagged by %s" % title(obj.name)
