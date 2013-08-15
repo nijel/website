@@ -1,4 +1,3 @@
-{% load tagging_tags %}
 {% load tagslugify %}
 {% load comments %}
 
@@ -6,8 +5,7 @@
 
 <p style="font-size: smaller;">
 Filed under: 
-{% tags_for_object object as tag_list %}
-{% for tag in tag_list %}
+{% for tag in object.tags.all %}
 <a href="http://blog.cihar.com/archives/{{ tag|tagslugify }}/">{{ tag|title }}</a>
 {% endfor %}
 |

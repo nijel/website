@@ -1,6 +1,5 @@
 {% extends "base.html" %}
 
-{% load tagging_tags %}
 {% load tagslugify %}
 {% load comments %}
 
@@ -29,8 +28,7 @@
 <div class="boxtitle">Related</div>
 <div class="boxcontent">
 <ul>
-{% tags_for_object object as tag_list %}
-{% for tag in tag_list %}
+{% for tag in object.tags.all %}
 <li><a href="/archives/{{ tag|tagslugify }}/">Filed under {{ tag|title }}</a></li>
 {% endfor %}
 {% with object.date as dt %}
