@@ -11,8 +11,6 @@ from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom, Co
 
 from tagging.models import Tag
 
-from tagging.views import tagged_object_list
-
 from django.contrib.sitemaps import GenericSitemap, Sitemap
 
 from django.conf import settings
@@ -105,13 +103,13 @@ urlpatterns = patterns(
             'template_name': 'list/archive.html',
             'extra_context': {
                 'title': 'Archives',
-                'tags': Tag.objects.usage_for_model(BlogEntry),
+                'tags': Tag.objects.all(),
             },
         }),
 
 	(r'^$',
         'django.views.generic.date_based.archive_index',
-        dict(info_dict, template_name='index.html', num_latest=10,extra_context = {'title': 'Weblog', 'tags': Tag.objects.usage_for_model(BlogEntry)})),
+        dict(info_dict, template_name='index.html', num_latest=10,extra_context = {'title': 'Weblog', 'tags': Tag.objects.all()})),
 
     (r'^archives/english(?P<tag>.+)/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/'}),
     (r'^archives/(?P<tag>.*)_releases/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/'}),
