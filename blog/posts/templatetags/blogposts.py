@@ -1,6 +1,5 @@
 from django.template import Library, Node, Variable, TemplateSyntaxError
 from posts.models import BlogEntry
-from tagging.models import Tag, TaggedItem
 from django.template.loader import render_to_string
 import datetime
 
