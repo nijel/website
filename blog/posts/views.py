@@ -7,7 +7,7 @@ from django.views.generic.detail import BaseDetailView
 from django.http import HttpResponsePermanentRedirect, HttpResponseForbidden
 from django.http import Http404
 
-from tagging.models import Tag,TaggedItem
+from taggit.models import Tag
 
 from models import BlogEntry
 
@@ -42,7 +42,7 @@ def pmaredir(request, path):
 def tag_detail(request, slug):
     unslug = slug.replace('_', ' ')
     tag = get_object_or_404(Tag, name=unslug)
-    qs = TaggedItem.objects.get_by_model(BlogEntry, tag).filter(date__lte = datetime.datetime.today()).order_by('-date')
+    qs = BlogEntry.objects.filter(tags=tag, date__lte = datetime.datetime.today()).order_by('-date')
     if 'lang' in request.GET:
         qs = qs.filter(language = request.GET['lang'])
     if 'page' in request.GET:
@@ -51,14 +51,14 @@ def tag_detail(request, slug):
         append = ''
     return object_list(request, queryset=qs, extra_context={
             'tag': slug,
-            'tags': Tag.objects.usage_for_model(BlogEntry),
+            'tags': Tag.objects.all(),
             'title': 'Posts tagged by %s%s' % (unslug, append),
             }, template_name='list/tags.html', paginate_by=15)
 
 def tag_export(request, slug):
     unslug = slug.replace('_', ' ')
     tag = get_object_or_404(Tag, name=unslug)
-    qs = TaggedItem.objects.get_by_model(BlogEntry, tag).filter(date__lte = datetime.datetime.today()).order_by('-date')
+    qs = BlogEntry.objects.filter(tags=tag, date__lte = datetime.datetime.today()).order_by('-date')
     return render_to_response('list/export.html', RequestContext(request, {
         'object_list': qs[:5],
     }))
