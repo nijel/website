@@ -1,6 +1,6 @@
 # -*- coding: UTF-8 -*-
 from django.db import models
-from tagging.fields import TagField
+from taggit.managers import TaggableManager
 from markupfield.fields import MarkupField
 from django.contrib.auth.models import User
 import datetime
@@ -17,7 +17,7 @@ class BlogEntry(models.Model):
     slug = models.SlugField(db_index = True, unique_for_date='date')
     alternate_slug = models.SlugField(db_index=True, default='', blank=True)
     date = models.DateTimeField(default=datetime.datetime.now, db_index = True)
-    tags = TagField()
+    tags = TaggableManager()
     body = MarkupField(default_markup_type='markdown')
     summary = models.TextField(blank = True)
     language = models.CharField(choices = LANGUAGES, default = 'en_GB', max_length = 10)
