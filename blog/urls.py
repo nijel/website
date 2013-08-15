@@ -9,7 +9,7 @@ from posts.views import BlogEntryView
 from posts.feeds import LatestEntriesFeedRSS2, LatestEntriesFeedRSS1, LatestEntriesFeedAtom
 from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom, CommentFeed
 
-from tagging.models import Tag
+from taggit.models import Tag
 
 from django.contrib.sitemaps import GenericSitemap, Sitemap
 
