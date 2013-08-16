@@ -135,14 +135,15 @@ class BlogMonthArchiveView(MonthArchiveView):
     template_name = 'list/month.html'
     month_format='%m'
     allow_empty = True
+    paginate_by = 10
 
 class BlogYearArchiveView(YearArchiveView):
     model = BlogEntry
     date_field = "date"
     allow_future = False
     template_name = 'list/year.html'
-    month_format='%m'
     allow_empty = True
+    paginate_by = 10
 
 class BlogListView(ListView):
     paginate_by = 10
