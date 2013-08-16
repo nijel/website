@@ -8,7 +8,7 @@ from posts.models import BlogEntry
 from posts.views import (
     BlogEntryView, BlogDayArchiveView, BlogMonthArchiveView,
     BlogYearArchiveView, BlogListView, BlogIndexView,
-    LicenseView, SearchView,
+    LicenseView, SearchView, TagListView,
 )
 from posts.feeds import LatestEntriesFeedRSS2, LatestEntriesFeedRSS1, LatestEntriesFeedAtom
 from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom, CommentFeed
@@ -121,9 +121,10 @@ urlpatterns = patterns(
         r'^archives/(?P<tag>.*)_releases/index-rss.xml$',
         RedirectView.as_view(url='/archives/%(tag)s/index-rss.xml'),
     ),
-    (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
-        'posts.views.tag_detail'),
-
+    url(
+        r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
+        TagListView.as_view(),
+    ),
     (r'^atom.xml$', LatestEntriesFeedAtom()),
     (r'^index.xml$', LatestEntriesFeedRSS1()),
     (r'^rss.xml$', LatestEntriesFeedRSS2()),

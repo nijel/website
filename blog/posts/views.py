@@ -1,7 +1,6 @@
 from django.core.paginator import Paginator
 from django.template import RequestContext, loader
 from django.shortcuts import render_to_response, get_object_or_404
-from django.views.generic.list_detail import object_list
 from django.views.generic.dates import DateDetailView
 from django.views.generic.base import TemplateView
 from django.views.generic.detail import BaseDetailView
@@ -45,21 +44,24 @@ def pmaredir(request, path):
     except:
         return HttpResponsePermanentRedirect('/archives/phpmyadmin/' + params)
 
-def tag_detail(request, slug):
-    unslug = slug.replace('_', ' ')
-    tag = get_object_or_404(Tag, name=unslug)
-    qs = BlogEntry.objects.filter(tags=tag, date__lte = datetime.datetime.today()).order_by('-date')
-    if 'lang' in request.GET:
-        qs = qs.filter(language = request.GET['lang'])
-    if 'page' in request.GET:
-        append = ', page %s' % request.GET['page']
-    else:
-        append = ''
-    return object_list(request, queryset=qs, extra_context={
-            'tag': slug,
-            'tags': Tag.objects.all(),
-            'title': 'Posts tagged by %s%s' % (unslug, append),
-            }, template_name='list/tags.html', paginate_by=15)
+class TagListView(ListView):
+    paginate_by = 10
+    template_name = 'list/tags.html'
+
+    def get_queryset(self):
+        self.tag = get_object_or_404(Tag, name=self.kwargs['slug'])
+        result = BlogEntry.objects.filter(tags=self.tag)
+        if 'lang' in self.request.GET:
+            result = result.filter(language=self.request.GET['lang'])
+        return result
+
+    def get_context_data(self, *args, **kwargs):
+        context = super(TagListView, self).get_context_data(*args, **kwargs)
+        context['title'] = 'Archives'
+        context['tag'] = self.tag
+        context['tags'] = Tag.objects.all()
+        return context
+
 
 def csrf_failure(request, reason=''):
     template = loader.get_template('csrf.html')
