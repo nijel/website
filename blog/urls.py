@@ -123,8 +123,6 @@ urlpatterns = patterns(
     ),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         'posts.views.tag_detail'),
-    (r'^export/(?P<slug>[a-zA-Z0-9_.-]+)/$',
-        'posts.views.tag_export'),
 
     (r'^atom.xml$', LatestEntriesFeedAtom()),
     (r'^index.xml$', LatestEntriesFeedRSS1()),
@@ -140,6 +138,10 @@ urlpatterns = patterns(
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-atom.xml$', CategoryFeedAtom()),
     url(
         r'^archives/(?P<tag>[^/]*)/.*$',
+        RedirectView.as_view(url='/archives/%(tag)s/'),
+    ),
+    url(
+        r'^export/(?P<tag>[^/]*)/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
 
