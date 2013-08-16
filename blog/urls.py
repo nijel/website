@@ -12,6 +12,7 @@ from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom, Co
 from taggit.models import Tag
 
 from django.contrib.sitemaps import GenericSitemap, Sitemap
+from django.views.generic import RedirectView
 
 from django.conf import settings
 import os
@@ -80,8 +81,7 @@ urlpatterns = patterns(
     ),
 	url(
         r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/.*$',
-        'django.views.generic.simple.redirect_to',
-        {'url': '/archives/%(year)s/%(month)s/%(day)s/%(slug)s/'}
+        RedirectView.as_view(url='/archives/%(year)s/%(month)s/%(day)s/%(slug)s/')
     ),
 
 	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$',
@@ -105,15 +105,25 @@ urlpatterns = patterns(
                 'title': 'Archives',
                 'tags': Tag.objects.all(),
             },
-        }),
+        }
+    ),
 
 	(r'^$',
         'django.views.generic.date_based.archive_index',
         dict(info_dict, template_name='index.html', num_latest=10,extra_context = {'title': 'Weblog', 'tags': Tag.objects.all()})),
 
-    (r'^archives/english(?P<tag>.+)/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/'}),
-    (r'^archives/(?P<tag>.*)_releases/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/'}),
-    (r'^archives/(?P<tag>.*)_releases/index-rss.xml$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(tag)s/index-rss.xml'}),
+    (
+        r'^archives/english(?P<tag>.+)/$',
+        RedirectView.as_view(url='/archives/%(tag)s/'),
+    ),
+    (
+        r'^archives/(?P<tag>.*)_releases/$',
+        RedirectView.as_view(url='/archives/%(tag)s/'),
+    ),
+    (
+        r'^archives/(?P<tag>.*)_releases/index-rss.xml$',
+        RedirectView.as_view(url='/archives/%(tag)s/index-rss.xml'),
+    ),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         'posts.views.tag_detail'),
     (r'^export/(?P<slug>[a-zA-Z0-9_.-]+)/$',
@@ -124,14 +134,16 @@ urlpatterns = patterns(
     (r'^rss.xml$', LatestEntriesFeedRSS2()),
     (r'^comments.xml$', CommentFeed()),
 
-    (r'^archives/photo_uploader/index-rss.xml$', 'django.views.generic.simple.redirect_to', {'url': '/archives/photo-uploader/index-rss.xml'}),
+    (
+        r'^archives/photo_uploader/index-rss.xml$',
+        RedirectView.as_view(url='/archives/photo-uploader/index-rss.xml'),
+    ),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-rss.xml$', CategoryFeedRSS2()),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index.xml$', CategoryFeedRSS1()),
     (r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-atom.xml$', CategoryFeedAtom()),
     url(
         r'^archives/(?P<tag>[^/]*)/.*$',
-        'django.views.generic.simple.redirect_to',
-        {'url': '/archives/%(tag)s/'}
+        RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
 
     (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': 'License'}}),
@@ -152,22 +164,65 @@ urlpatterns = patterns(
     (r'^admin/', include(admin.site.urls)),
 
     (r'^media/(?P<path>.*)$', 'django.views.static.serve',
-        {'document_root': './media'}),
+        {'document_root': './media'}
+    ),
 
     # Broken links
     (r'^pmaredir/(?P<path>[^/]*)/$', 'posts.views.pmaredir'),
-    (r'^pmaredir/$', 'django.views.generic.simple.redirect_to', {'url': '/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz'}),
-    (r'^(?P<link>\d{4}/.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/archives/%(link)s'}),
-    (r'^(?P<link>.*)/(_hide|_show|index\.php|comments/post/)$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^contact.php$', 'django.views.generic.simple.redirect_to', {'url': 'http://cihar.com/contact/'}),
-    (r'^index.php$', 'django.views.generic.simple.redirect_to', {'url': '/'}),
-    (r'^sitemap.xml.gz$', 'django.views.generic.simple.redirect_to', {'url': '/sitemap.xml'}),
-    (r'^(?P<link>.*)/\)\.$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^(?P<link>.*)/&amp[^/]*$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^(?P<link>.*)/\)$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^(?P<link>.*)/\>$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^(?P<link>.*)/,$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^(?P<link>.*)/index\.php$', 'django.views.generic.simple.redirect_to', {'url': '/%(link)s'}),
-    (r'^mailto:.*$', 'django.views.generic.simple.redirect_to', {'url': 'http://cihar.com/contact/'}),
-    (r'^thing/.*$', 'django.views.generic.simple.redirect_to', {'url': 'http://cihar.com/donate/'}),
+    (
+        r'^pmaredir/$',
+        RedirectView.as_view(url='/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz'),
+    ),
+    (
+        r'^(?P<link>\d{4}/.*)/index\.php$',
+        RedirectView.as_view(url='/archives/%(link)s/'),
+    ),
+    (
+        r'^(?P<link>.*)/(_hide|_show|index\.php|comments/post/)$',
+        RedirectView.as_view(url='/%(link)s'),
+    ),
+    (
+        r'^contact.php$',
+        RedirectView.as_view(url='http://cihar.com/contact/'),
+    ),
+    (
+        r'^index.php$',
+        RedirectView.as_view(url='/'),
+    ),
+    (
+        r'^sitemap.xml.gz$',
+        RedirectView.as_view(url='/sitemap.xml'),
+    ),
+    (
+        r'^(?P<link>.*)/\)\.$',
+        RedirectView.as_view(url='/%(link)s'),
+    ),
+    (
+        r'^(?P<link>.*)/&amp[^/]*$',
+        RedirectView.as_view(url='/%(link)s'),
+    ),
+    (
+        r'^(?P<link>.*)/\)$',
+        RedirectView.as_view(url='/%(link)s'),
+    ),
+    (
+        r'^(?P<link>.*)/\>$',
+        RedirectView.as_view(url='/%(link)s'),
+    ),
+    (
+        r'^(?P<link>.*)/,$',
+        RedirectView.as_view(url='/%(link)s'),
+    ),
+    (
+        r'^(?P<link>.*)/index\.php$',
+        RedirectView.as_view(url='/%(link)s'),
+    ),
+    (
+        r'^mailto:.*$',
+        RedirectView.as_view(url='http://cihar.com/contact/'),
+    ),
+    (
+        r'^thing/.*$',
+        RedirectView.as_view(url='http://cihar.com/donate/'),
+    ),
 )
