@@ -3,7 +3,13 @@ from django.template import RequestContext, loader
 from django.shortcuts import render_to_response, get_object_or_404
 from django.views.generic.list_detail import object_list
 from django.views.generic.dates import DateDetailView
+from django.views.generic.base import TemplateView
 from django.views.generic.detail import BaseDetailView
+from  django.views.generic.dates import (
+    DayArchiveView, MonthArchiveView, YearArchiveView,
+    ArchiveIndexView,
+)
+from django.views.generic.list import ListView
 from django.http import HttpResponsePermanentRedirect, HttpResponseForbidden
 from django.http import Http404
 
@@ -119,3 +125,72 @@ class BlogEntryView(DateDetailView):
                 raise Http404('Could not find matching entry')
 
             return HttpResponsePermanentRedirect(fixed_entry.get_absolute_url())
+
+class BlogDayArchiveView(DayArchiveView):
+    model = BlogEntry
+    date_field = "date"
+    allow_future = False
+    template_name = 'list/day.html'
+    month_format='%m'
+    allow_empty = True
+
+class BlogMonthArchiveView(MonthArchiveView):
+    model = BlogEntry
+    date_field = "date"
+    allow_future = False
+    template_name = 'list/month.html'
+    month_format='%m'
+    allow_empty = True
+
+class BlogYearArchiveView(YearArchiveView):
+    model = BlogEntry
+    date_field = "date"
+    allow_future = False
+    template_name = 'list/year.html'
+    month_format='%m'
+    allow_empty = True
+
+class BlogListView(ListView):
+    paginate_by = 10
+    template_name = 'list/archive.html'
+
+    def get_context_data(self, *args, **kwargs):
+        context = super(BlogListView, self).get_context_data(*args, **kwargs)
+        context['title'] = 'Archives'
+        context['tags'] = Tag.objects.all()
+        return context
+
+    def get_queryset(self):
+        return BlogEntry.objects.filter(date__lte = datetime.date.today()).order_by('-date')
+
+
+class BlogIndexView(ArchiveIndexView):
+    model = BlogEntry
+    template_name = 'index.html'
+    paginate_by = 10
+    date_field = "date"
+    allow_future = False
+
+    def get_context_data(self, *args, **kwargs):
+        context = super(BlogIndexView, self).get_context_data(*args, **kwargs)
+        context['title'] = 'Weblog'
+        context['tags'] = Tag.objects.all()
+        return context
+
+
+class LicenseView(TemplateView):
+    template_name = 'license.html'
+
+    def get_context_data(self, *args, **kwargs):
+        context = super(LicenseView, self).get_context_data(*args, **kwargs)
+        context['title'] = 'License'
+        return context
+
+
+class SearchView(TemplateView):
+    template_name = 'search.html'
+
+    def get_context_data(self, *args, **kwargs):
+        context = super(SearchView, self).get_context_data(*args, **kwargs)
+        context['title'] = 'Search'
+        return context

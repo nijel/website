@@ -5,7 +5,11 @@ from django.contrib import admin
 admin.autodiscover()
 
 from posts.models import BlogEntry
-from posts.views import BlogEntryView
+from posts.views import (
+    BlogEntryView, BlogDayArchiveView, BlogMonthArchiveView,
+    BlogYearArchiveView, BlogListView, BlogIndexView,
+    LicenseView, SearchView,
+)
 from posts.feeds import LatestEntriesFeedRSS2, LatestEntriesFeedRSS1, LatestEntriesFeedAtom
 from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom, CommentFeed
 
@@ -83,35 +87,28 @@ urlpatterns = patterns(
         r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/.*$',
         RedirectView.as_view(url='/archives/%(year)s/%(month)s/%(day)s/%(slug)s/')
     ),
-
-	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$',
-        'django.views.generic.date_based.archive_day',
-        dict(info_dict,template_name='list/day.html', month_format='%m', allow_empty=True)),
-
-	(r'^archives/(?P<year>\d{4})/(?P<month>\d+)/$',
-        'django.views.generic.date_based.archive_month',
-        dict(info_dict, template_name='list/month.html', month_format='%m', allow_empty=True)),
-
-	(r'^archives/(?P<year>\d{4})/$',
-        'django.views.generic.date_based.archive_year',
-        dict(info_dict, template_name='list/year.html', make_object_list=True)),
-
-	(r'^archives/$',
-        'django.views.generic.list_detail.object_list', {
-            'queryset': BlogEntry.objects.filter(date__lte = datetime.date.today()).order_by('-date'),
-            'paginate_by': 10,
-            'template_name': 'list/archive.html',
-            'extra_context': {
-                'title': 'Archives',
-                'tags': Tag.objects.all(),
-            },
-        }
+	url(
+        r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$',
+        BlogDayArchiveView.as_view(),
+    ),
+	url(
+        r'^archives/(?P<year>\d{4})/(?P<month>\d+)/$',
+        BlogMonthArchiveView.as_view(),
+    ),
+	url(
+        r'^archives/(?P<year>\d{4})/$',
+        BlogYearArchiveView.as_view(),
     ),
 
-	(r'^$',
-        'django.views.generic.date_based.archive_index',
-        dict(info_dict, template_name='index.html', num_latest=10,extra_context = {'title': 'Weblog', 'tags': Tag.objects.all()})),
+	url(
+        r'^archives/$',
+        BlogListView.as_view(),
+    ),
 
+	url(
+        r'^$',
+        BlogIndexView.as_view(),
+    ),
     (
         r'^archives/english(?P<tag>.+)/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
@@ -146,8 +143,14 @@ urlpatterns = patterns(
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
 
-    (r'^license/$', 'django.views.generic.simple.direct_to_template', {'template': 'license.html', 'extra_context': {'title': 'License'}}),
-    (r'^search/$', 'django.views.generic.simple.direct_to_template', {'template': 'search.html', 'extra_context': {'title': 'Search'}}),
+    url(
+        r'^license/$',
+        LicenseView.as_view(),
+    ),
+    url(
+        r'^search/$',
+        SearchView.as_view(),
+    ),
 
     # Comments
     (r'^comments/', include('django.contrib.comments.urls')),
