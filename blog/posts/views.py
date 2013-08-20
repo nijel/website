@@ -125,7 +125,7 @@ class BlogDayArchiveView(DayArchiveView):
     date_field = "date"
     allow_future = False
     template_name = 'list/day.html'
-    month_format='%m'
+    month_format = '%m'
     allow_empty = True
 
 class BlogMonthArchiveView(MonthArchiveView):
@@ -133,7 +133,7 @@ class BlogMonthArchiveView(MonthArchiveView):
     date_field = "date"
     allow_future = False
     template_name = 'list/month.html'
-    month_format='%m'
+    month_format = '%m'
     allow_empty = True
     paginate_by = 10
 
