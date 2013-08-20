@@ -141,6 +141,7 @@ class BlogYearArchiveView(YearArchiveView):
     model = BlogEntry
     date_field = "date"
     allow_future = False
+    year_format = '%Y'
     template_name = 'list/year.html'
     allow_empty = True
     paginate_by = 10
