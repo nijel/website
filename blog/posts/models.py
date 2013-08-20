@@ -46,8 +46,8 @@ class BlogEntry(models.Model):
 
     def auto_language_tags(self):
         verbose_lang = self.get_language_display().lower()
-        if not verbose_lang in self.tags.lower():
-            self.tags = '%s,%s' % (verbose_lang, self.tags)
+        if not self.tags.filter(name=verbose_lang).exists():
+            self.tags.add(verbose_lang)
 
     def get_auto_summary(self):
         h2t = html2text.HTML2Text()
