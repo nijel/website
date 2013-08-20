@@ -143,6 +143,7 @@ class BlogYearArchiveView(YearArchiveView):
     allow_future = False
     template_name = 'list/year.html'
     allow_empty = True
+    make_object_list = True
     paginate_by = 10
 
 class BlogListView(ListView):
