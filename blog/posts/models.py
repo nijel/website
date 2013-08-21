@@ -5,8 +5,6 @@ from markupfield.fields import MarkupField
 from django.contrib.auth.models import User
 import datetime
 import html2text
-from django.dispatch import receiver
-from django.db.models.signals import post_save
 
 LANGUAGES = (
     ('en_GB', 'English'),
@@ -65,6 +63,12 @@ class BlogEntry(models.Model):
             self.summary = self.get_auto_summary()
             self.save()
 
+    def save(self, *args, **kwargs):
+        super(BlogEntry, self).save(*args, **kwargs)
+        self.auto_language_tags()
+        self.auto_summary()
+
+
     def generate_share_url(self, template):
         url = 'http://blog.cihar.com%s' % self.get_absolute_url()
         title = u'Michal Čihař: %s' % self.title
@@ -93,9 +97,3 @@ class BlogEntry(models.Model):
 
     def get_google_url(self):
         return self.generate_share_url('http://www.google.com/bookmarks/mark?op=add&bkmk=%(url)s&title=%(title)s')
-
-
-@receiver(post_save, sender=BlogEntry)
-def blog_save_handler(sender, instance, created, *args, **kwargs):
-    instance.auto_language_tags()
-    instance.auto_summary()
