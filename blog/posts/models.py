@@ -61,14 +61,11 @@ class BlogEntry(models.Model):
     def auto_summary(self):
         if self.summary == '' or self.summary is None:
             self.summary = self.get_auto_summary()
-            return True
-        return False
 
     def save(self, *args, **kwargs):
+        self.auto_summary()
         super(BlogEntry, self).save(*args, **kwargs)
         self.auto_language_tags()
-        if self.auto_summary():
-            super(BlogEntry, self).save()
 
     def generate_share_url(self, template):
         url = 'http://blog.cihar.com%s' % self.get_absolute_url()
