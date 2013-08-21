@@ -49,7 +49,7 @@ class TagListView(ListView):
     template_name = 'list/tags.html'
 
     def get_queryset(self):
-        self.tag = get_object_or_404(Tag, name=self.kwargs['slug'])
+        self.tag = get_object_or_404(Tag, slug=self.kwargs['slug'])
         result = BlogEntry.objects.filter(tags=self.tag)
         if 'lang' in self.request.GET:
             result = result.filter(language=self.request.GET['lang'])

@@ -1,11 +1,9 @@
 {% extends "base.html" %}
 
-{% load tagslugify %}
-
 {% block extrahead %}
-  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag|tagslugify }}/index-atom.xml" title="Michal Čihař's Weblog, tagged {{ tag|title }} (Atom 1.0)"/>
-  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag|tagslugify }}/index-rss.xml" title="Michal Čihař's Weblog, tagged {{ tag|title }} (RSS 2.0)"/>
-  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag|tagslugify }}/index.xml" title="Michal Čihař's Weblog, tagged {{ tag|title }} (RSS 1.0)"/>
+  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag.slug }}/index-atom.xml" title="Michal Čihař's Weblog, tagged {{ tag.name }} (Atom 1.0)"/>
+  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag.slug }}/index-rss.xml" title="Michal Čihař's Weblog, tagged {{ tag.name }} (RSS 2.0)"/>
+  <link rel="alternate" type="application/rss+xml" href="http://blog.cihar.com/archives/{{ tag.slug }}/index.xml" title="Michal Čihař's Weblog, tagged {{ tag.name }} (RSS 1.0)"/>
 {% endblock %}
 
 {% block content %}
@@ -24,7 +22,7 @@
 <div class="boxcontent">
 <ul>
 {% for tag in tags %}
-<li><a href="/archives/{{ tag|tagslugify }}/">{{ tag|title }}</a></li>
+<li><a href="/archives/{{ tag.slug }}/">{{ tag.name }}</a></li>
 {% endfor %}
 </ul>
 </div>

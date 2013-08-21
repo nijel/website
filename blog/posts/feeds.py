@@ -3,7 +3,6 @@ from django.template.defaultfilters import title
 from django.contrib.syndication.views import Feed
 from taggit.models import Tag
 from models import BlogEntry
-from templatetags.tagslugify import tagslugify
 from django.shortcuts import get_object_or_404
 from django.utils.feedgenerator import Atom1Feed, Rss201rev2Feed, RssUserland091Feed
 from django.contrib.comments.feeds import LatestCommentFeed
@@ -56,8 +55,7 @@ class LatestEntriesFeedAtom(LatestEntriesFeedRSS2):
 
 class CategoryFeedRSS2(LatestEntriesFeedRSS2):
     def get_object(self, request, slug):
-        unslug = slug.replace('_', ' ')
-        return get_object_or_404(Tag, name=unslug)
+        return get_object_or_404(Tag, slug=slug)
 
     def items(self, obj):
         return BlogEntry.objects.filter(tags=obj, date__lte = datetime.datetime.now()).order_by('-date')[:10]
@@ -66,7 +64,7 @@ class CategoryFeedRSS2(LatestEntriesFeedRSS2):
         return u"Michal Čihař's Weblog, posts tagged by %s" % title(obj.name)
 
     def link(self, obj):
-        return '/archives/%s/' % tagslugify(obj.name)
+        return '/archives/%s/' % obj.slug
 
     def description(self, obj):
         return "Random thoughts about everything tagged by %s" % title(obj.name)
