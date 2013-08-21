@@ -65,8 +65,8 @@ class BlogEntry(models.Model):
         return False
 
     def save(self, *args, **kwargs):
-        self.auto_language_tags()
         super(BlogEntry, self).save(*args, **kwargs)
+        self.auto_language_tags()
         if self.auto_summary():
             super(BlogEntry, self).save()
 
