@@ -59,7 +59,7 @@ class TagListView(ListView):
         context = super(TagListView, self).get_context_data(*args, **kwargs)
         context['title'] = 'Archives'
         context['tag'] = self.tag
-        context['tags'] = Tag.objects.all()
+        context['tags'] = Tag.objects.order_by('slug')
         return context
 
 
@@ -153,7 +153,7 @@ class BlogListView(ListView):
     def get_context_data(self, *args, **kwargs):
         context = super(BlogListView, self).get_context_data(*args, **kwargs)
         context['title'] = 'Archives'
-        context['tags'] = Tag.objects.all()
+        context['tags'] = Tag.objects.order_by('slug')
         return context
 
     def get_queryset(self):
@@ -170,7 +170,7 @@ class BlogIndexView(ArchiveIndexView):
     def get_context_data(self, *args, **kwargs):
         context = super(BlogIndexView, self).get_context_data(*args, **kwargs)
         context['title'] = 'Weblog'
-        context['tags'] = Tag.objects.all()
+        context['tags'] = Tag.objects.order_by('slug')
         return context
 
 
