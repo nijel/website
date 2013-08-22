@@ -4,7 +4,7 @@
 
 <p style="font-size: smaller;">
 Filed under: 
-{% for tag in object.tags.all %}
+{% for tag in object.all_tags %}
 <a href="http://blog.cihar.com/archives/{{ tag.slug }}/">{{ tag.name }}</a>
 {% endfor %}
 |

@@ -35,6 +35,12 @@ class BlogEntry(models.Model):
     def __unicode__(self):
         return '<BlogEntry:%s>' % self.title
 
+    def all_tags(self):
+        '''
+        Returns sorted list of tags.
+        '''
+        return self.tags.order_by('slug')
+
     @property
     def comments_expired(self):
         if self.comments == 1:

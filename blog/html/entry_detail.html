@@ -27,7 +27,7 @@
 <div class="boxtitle">Related</div>
 <div class="boxcontent">
 <ul>
-{% for tag in object.tags.all %}
+{% for tag in object.all_tags %}
 <li><a href="/archives/{{ tag.slug }}/">Filed under {{ tag.name }}</a></li>
 {% endfor %}
 {% with object.date as dt %}

@@ -36,7 +36,7 @@ class LatestEntriesFeedRSS2(Feed):
         return obj.author.email
 
     def item_categories(self, obj):
-        return [t.name for t in obj.tags.order_by('slug')]
+        return [t.name for t in obj.all_tags()]
 
     def item_pubdate(self, obj):
         return obj.date
