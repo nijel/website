@@ -12,7 +12,7 @@ class WebTemplateView(TemplateView):
     page_title = ''
 
     def get_context_data(self, *args, **kwargs):
-        context = super(TagListView, self).get_context_data(*args, **kwargs)
+        context = super(WebTemplateView, self).get_context_data(*args, **kwargs)
         context['title'] = self.page_title
         return context
 
