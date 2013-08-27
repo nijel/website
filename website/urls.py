@@ -1,6 +1,7 @@
 # -*- coding: UTF-8 -*-
 from django.conf.urls.defaults import *
 from django.utils.translation import ugettext as _, ugettext_lazy
+from django.views.generic import RedirectView
 
 from django.contrib import admin
 admin.autodiscover()
@@ -74,6 +75,6 @@ urlpatterns = patterns('',
     (r'^media/(?P<path>.*)$', 'django.views.static.serve',
         {'document_root': './media'}),
 
-    (r'^software/ukolovnik/demo/$', 'django.views.generic.simple.redirect_to', {'url': 'http://ukolovnik.cihar.com/'}),
-    (r'^thing/.*$', 'django.views.generic.simple.redirect_to', {'url': '/donate/'}),
+    (r'^software/ukolovnik/demo/$', RedirectView.as_view(url='http://ukolovnik.cihar.com/')),
+    (r'^thing/.*$', RedirectView.as_view(url='/donate/')),
 )
