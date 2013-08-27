@@ -6,6 +6,15 @@ from django.conf import settings
 import os
 import glob
 from software.data import *
+from django.views.generic.base import TemplateView
+
+class WebTemplateView(TemplateView):
+    page_title = ''
+
+    def get_context_data(self, *args, **kwargs):
+        context = super(TagListView, self).get_context_data(*args, **kwargs)
+        context['title'] = self.page_title
+        return context
 
 def index(request):
     return render_to_response('software/index.html', RequestContext(request, {
