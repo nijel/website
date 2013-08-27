@@ -83,7 +83,7 @@ class BlogEntry(models.Model):
             'title': title,
             'summary': self.summary,
             'language': self.language,
-            'tags': ','join([t.name for t in self.all_tags()],
+            'tags': ','.join([t.name for t in self.all_tags()],
         }
 
     def get_flattr_url(self):
