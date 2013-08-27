@@ -17,9 +17,6 @@ class LatestEntriesFeedRSS2(Feed):
     description = "Random thoughts about everything..."
     utm_source = 'rss2'
 
-    def categories(self):
-        return [t.name for t in Tag.objects.order_by('slug')]
-
     def items(self):
         return BlogEntry.objects.filter(date__lte = datetime.datetime.now()).order_by('-date')[:10]
 
