@@ -53,7 +53,7 @@ class TagListView(ListView):
         result = BlogEntry.objects.filter(tags=self.tag)
         if 'lang' in self.request.GET:
             result = result.filter(language=self.request.GET['lang'])
-        return result
+        return result.order_by('-date')
 
     def get_context_data(self, *args, **kwargs):
         context = super(TagListView, self).get_context_data(*args, **kwargs)
