@@ -50,7 +50,10 @@ class TagListView(ListView):
 
     def get_queryset(self):
         self.tag = get_object_or_404(Tag, slug=self.kwargs['slug'])
-        result = BlogEntry.objects.filter(tags=self.tag)
+        result = BlogEntry.objects.filter(
+            tags=self.tag,
+            date__lte = datetime.datetime.today()
+        )
         if 'lang' in self.request.GET:
             result = result.filter(language=self.request.GET['lang'])
         return result.order_by('-date')
