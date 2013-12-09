@@ -2,7 +2,7 @@ from django import template
 from django.utils.html import escape
 from django.contrib.auth.models import User
 from django.conf import settings
-from django.utils.hashcompat import md5_constructor
+import hashlib
 
 import urllib
 
@@ -21,7 +21,7 @@ def get_user(user):
     return user
 
 def gravatar_for_email(email, size=80):
-    url = "%savatar/%s/?" % (GRAVATAR_URL_PREFIX, md5_constructor(email.lower()).hexdigest())
+    url = "%savatar/%s/?" % (GRAVATAR_URL_PREFIX, hashlib.md5(email.lower()).hexdigest())
     url += urllib.urlencode({"s": str(size), "default": GRAVATAR_DEFAULT_IMAGE})
     return escape(url)
 
