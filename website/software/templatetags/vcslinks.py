@@ -23,7 +23,7 @@ def githublink(project, repository):
         })
 
 @register.simple_tag
-def gitlink(project, repository)
+def gitlink(project, repository):
     """
     Link to gitorious repository.
 
