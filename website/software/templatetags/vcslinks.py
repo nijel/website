@@ -19,7 +19,7 @@ def githublink(project, repository):
         'host': 'GitHub',
         'project': project,
         'repository': repository,
-        'ohlohid': project,
+        'ohlohid': repository,
         })
 
 @register.simple_tag
@@ -37,5 +37,5 @@ def gitlink(project, repository):
         'host': 'Gitorious',
         'project': project,
         'repository': repository,
-        'ohlohid': repository.
+        'ohlohid': repository,
         })
