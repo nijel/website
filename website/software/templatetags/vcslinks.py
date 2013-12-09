@@ -5,11 +5,12 @@ register = Library()
 
 
 @register.simple_tag
-def githublink(project, repository, ohlohid):
+def githublink(project, repository):
     """
+    Link to GitHub repository.
     Usage:
 
-    {% githublink project repository [ohloh] %}
+    {% githublink project repository %}
     """
     return render_to_string('software/gitlink.html', {
         'checkout': 'git://github.com/%s/%s.git' % (project, repository),
@@ -18,15 +19,17 @@ def githublink(project, repository, ohlohid):
         'host': 'GitHub',
         'project': project,
         'repository': repository,
-        'ohlohid': self.ohlohid,
+        'ohlohid': project,
         })
 
 @register.simple_tag
-def gitlink(project, repository, ohlohid=None)
+def gitlink(project, repository)
     """
+    Link to gitorious repository.
+
     Usage:
 
-    {% gitlink project repository [ohloh] %}
+    {% gitlink project repository %}
     """
     return render_to_string('software/gitlink.html', {
         'checkout': 'git://gitorious.org/%s/%s.git' % (project, repository),
@@ -34,5 +37,5 @@ def gitlink(project, repository, ohlohid=None)
         'host': 'Gitorious',
         'project': project,
         'repository': repository,
-        'ohlohid': ohlohid,
+        'ohlohid': repository.
         })
