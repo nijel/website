@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2013-03-01 11:25+0100\n"
+"POT-Creation-Date: 2013-12-09 19:06+0100\n"
 "PO-Revision-Date: 2013-03-01 11:31+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
@@ -20,93 +20,91 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 1.5-dev\n"
 
-#: urls.py:12
+#: urls.py:14
 msgid "cihar.com"
 msgstr "cihar.com"
 
-#: urls.py:13 html/core.html:102
+#: urls.py:15 html/core.html:102
 msgid "License"
 msgstr "Licence"
 
-#: urls.py:14 html/core.html:104
+#: urls.py:16 html/core.html:104
 msgid "Search"
 msgstr "Vyhledávání"
 
-#: urls.py:15 html/core.html:103 html/index.html:81
+#: urls.py:17 html/core.html:103 html/index.html:81
 msgid "Donate"
 msgstr "Přispějte"
 
-#: urls.py:16
+#: urls.py:18
 msgid "Thanks for donation"
 msgstr "Děkuji za příspěvěk"
 
-#: urls.py:17 html/core.html:33
+#: urls.py:19 html/core.html:33
 msgid "Contact"
 msgstr "Kontakt"
 
-#: urls.py:24 html/core.html:36
+#: urls.py:26 html/core.html:36
 msgid "Publications"
 msgstr "Publikace"
 
-#: urls.py:52
+#: urls.py:54
 msgid "Various articles"
 msgstr "Různé články"
 
-#: urls.py:53 html/publications/index.html:79
+#: urls.py:55 html/publications/index.html:79
 #: html/publications/misc/debian-repository-howto.html:6
 #: html/publications/misc/index.html:9
 msgid "Debian repository howto"
 msgstr "Návod na repository pro Debian"
 
-#: urls.py:55 html/publications/index.html:81
+#: urls.py:57 html/publications/index.html:81
 #: html/publications/misc/index.html:11
 msgid "Tricks for Alcatel 501"
 msgstr "Triky pro Alcatel 501"
 
-#: urls.py:56 html/publications/index.html:82
+#: urls.py:58 html/publications/index.html:82
 #: html/publications/misc/index.html:12
 msgid "Service menu in Alcatel 501"
 msgstr "Servisní menu Alcatel 501"
 
-#: urls.py:57
+#: urls.py:59
 msgid "State and future of phpMyAdmin"
 msgstr "Stav a budoucnost phpMyAdmina"
 
-#: urls.py:58
+#: urls.py:60
 msgid "Expert Python Programming review"
 msgstr "Recenze knihy Expert Python Programming"
 
-#: urls.py:61
+#: urls.py:63
 msgid "Talks"
 msgstr "Přednášky"
 
-#: urls.py:62
+#: urls.py:64
 msgid "Talks 2006"
 msgstr "Přednášky 2006"
 
-#: urls.py:63
+#: urls.py:65
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
 
-#: urls.py:64
+#: urls.py:66
 msgid "Talks 2012"
 msgstr "Přednášky 2012"
 
-#: urls.py:65
+#: urls.py:67
 msgid "Online translating using Weblate - openSUSE Conference 2012"
 msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012"
 
-#: urls.py:67
-#| msgid "Talks 2012"
+#: urls.py:69
 msgid "Talks 2013"
 msgstr "Přednášky 2013"
 
-#: urls.py:68
-#| msgid "Python Bindings"
+#: urls.py:70
 msgid "Python training at SUSE"
 msgstr "Výuka Pythonu v SUSE"
 
-#: html/base.html:22
+#: html/base.html:23 html/software/ukolovnik.html:44
 msgid "Screenshots"
 msgstr "Obrázky"
 
@@ -182,7 +180,7 @@ msgstr "Blog"
 msgid "http://cihar.com/software/"
 msgstr "/software/"
 
-#: html/core.html:35 html/index.html:42 software/views.py:13
+#: html/core.html:35 html/index.html:42 software/views.py:22
 msgid "Software"
 msgstr "Programy"
 
@@ -1010,7 +1008,7 @@ msgid "Battery state."
 msgstr "Stav baterie."
 
 #: html/publications/misc/alcatel-501-service-menu.html:243
-#: html/software/debian.html:57
+#: html/software/debian.html:48
 msgid "Description"
 msgstr "Popis"
 
@@ -1330,15 +1328,15 @@ msgstr ""
 "licencí, musíte získat písemné povolení od autora. Archív obsahuje i "
 "ukázkový program alcatest, který ukazuje jednoduché použití."
 
-#: html/software/alcasync.html:18 html/software/codeconv.html:48
-#: html/software/debian.html:55 html/software/debian.html.py:89
+#: html/software/alcasync.html:18 html/software/codeconv.html:53
+#: html/software/debian.html:46 html/software/debian.html.py:80
 #: html/software/diva.html:17 html/software/dofcalc.html:19
 #: html/software/enca.html:21 html/software/filebrowser.html:15
 #: html/software/gepes.html:29 html/software/hotsanic.html:18
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
-#: html/software/photo-uploader.html:64 html/software/polld.html:17
-#: html/software/slovnik.html:63 html/software/ukolovnik.html:52
-#: html/software/winexit.html:37
+#: html/software/photo-uploader.html:59 html/software/polld.html:17
+#: html/software/slovnik.html:63 html/software/ukolovnik.html:48
+#: html/software/winexit.html:42
 msgid "Download"
 msgstr "Stáhnout"
 
@@ -1346,7 +1344,17 @@ msgstr "Stáhnout"
 msgid "Other download options"
 msgstr "Další možnosti stažení"
 
-#: html/software/codeconv.html:9
+#: html/software/codeconv.html:9 html/software/winexit.html:9
+msgid ""
+"\n"
+"This tool is no longer developed nor maintained. Should you be interested in "
+"maintaining it, please <a href=\"/contact/\">contact me</a>.\n"
+msgstr ""
+"\n"
+"Tento program již není udržován. Pokud máte zájem se o něj starat, <a href="
+"\"/contact/\">ozvěte se mi</a>.\n"
+
+#: html/software/codeconv.html:14
 msgid ""
 "\n"
 "Program for charset conversion on Windows- CodeConv. Although this program "
@@ -1359,23 +1367,23 @@ msgstr ""
 "není udržován, mnoho lidí ho stále používá, protože má oproti jiným několik "
 "výhod:\n"
 
-#: html/software/codeconv.html:17
+#: html/software/codeconv.html:22
 msgid "Unlimited file size"
 msgstr "Neomezená velikost souborů"
 
-#: html/software/codeconv.html:19
+#: html/software/codeconv.html:24
 msgid "Optimised for conversion of large files"
 msgstr "Optimalizováno pro konverzi velkých souborů"
 
-#: html/software/codeconv.html:20
+#: html/software/codeconv.html:25
 msgid "Explorer context menu extension"
 msgstr "Kontextové menu pro Průzkumík"
 
-#: html/software/codeconv.html:21
+#: html/software/codeconv.html:26
 msgid "Very fast on large files due to intelligent prereading"
 msgstr "Velmi rychlý na velkých souborech díky inteligetnímu předčítání"
 
-#: html/software/codeconv.html:22
+#: html/software/codeconv.html:27
 msgid ""
 "Supports all 8-bit charsets ever used for Czech (however unicode is not "
 "supported)"
@@ -1383,24 +1391,24 @@ msgstr ""
 "Podporuje všechna 8-bitové kódování, která se kdy pro češtinu používala (ale "
 "unicode není podporován)"
 
-#: html/software/codeconv.html:23
+#: html/software/codeconv.html:28
 msgid "Provides simple input charset detection which works in most cases"
 msgstr "Nabízí jednoduchou detekci vstupního kódování"
 
-#: html/software/codeconv.html:24
+#: html/software/codeconv.html:29
 msgid "Conversion of all files in folders"
 msgstr "Převod všech souborů ve složce"
 
-#: html/software/codeconv.html:26
+#: html/software/codeconv.html:31
 msgid "Support for removing accents"
 msgstr "Podpora pro odstranění háčků a čárek"
 
-#: html/software/codeconv.html:29 html/software/gitlink.html:2
-#: html/software/winexit.html:20
+#: html/software/codeconv.html:34 html/software/gitlink.html:2
+#: html/software/winexit.html:25
 msgid "Sources"
 msgstr "Zdrojové kódy"
 
-#: html/software/codeconv.html:32 html/software/winexit.html:23
+#: html/software/codeconv.html:37 html/software/winexit.html:28
 msgid ""
 "\n"
 "As I do not use Windows anymore, this program looks for new maintainer. "
@@ -1412,7 +1420,7 @@ msgstr ""
 "Protože již Windows nepoužívám, tento program hledá nového správce. Pořád má "
 "poměrně dost uživatelů a po pár vylepšeních by jich určitě ještě přibylo.\n"
 
-#: html/software/codeconv.html:40
+#: html/software/codeconv.html:45
 msgid ""
 "\n"
 "For compiling sources you will need some more Delphi components, these\n"
@@ -1425,7 +1433,7 @@ msgstr ""
 "pro Delphi, ty které jsem napsal já jsou dostupné <a href=\"http://dl.cihar."
 "com/codeconv/source\">zde na jednom místě</a>.\n"
 
-#: html/software/codeconv.html:51
+#: html/software/codeconv.html:56
 msgid ""
 "\n"
 "The latest version 2.7 is available in following variants:\n"
@@ -1433,11 +1441,11 @@ msgstr ""
 "\n"
 "Poslední verze 2.7 je dostupná v následujících variantách:\n"
 
-#: html/software/codeconv.html:57
+#: html/software/codeconv.html:62
 msgid "English installer"
 msgstr "Anglický instalátor"
 
-#: html/software/codeconv.html:58
+#: html/software/codeconv.html:63
 msgid "Czech installer"
 msgstr "Český instalátor"
 
@@ -1498,15 +1506,11 @@ msgstr "Jak ho použít?"
 msgid "Just add following lines to your sources:"
 msgstr "Stačí přidat následující řádky do zdrojů:"
 
-#: html/software/debian.html:31
-msgid "Alternatively, you can use ftp:"
-msgstr "Alternativně můžete použít ftp:"
-
-#: html/software/debian.html:39
+#: html/software/debian.html:30
 msgid "Security"
 msgstr "Bezpečnost"
 
-#: html/software/debian.html:42
+#: html/software/debian.html:33
 msgid ""
 "All packages are signed by gpg key ID <code>E64A2AA53714DD6A</code> "
 "(fingerprint: <code>51D4 73F3 8F6D C708 53D4 2E5D E64A 2AA5 3714 DD6A</"
@@ -1522,28 +1526,28 @@ msgstr ""
 "net). Tento klíč je podepsaný mým klíčem, který snad máte v důvěryhodných "
 "klíčích :-)."
 
-#: html/software/debian.html:45
+#: html/software/debian.html:36
 msgid "Binary Packages Listing"
 msgstr "Seznam binárních balíčků"
 
-#: html/software/debian.html:49 html/software/debian.html.py:83
+#: html/software/debian.html:40 html/software/debian.html.py:74
 #, python-format
 msgid "Section %(section)s"
 msgstr "Sekce %(section)s"
 
-#: html/software/debian.html:54 html/software/debian.html.py:88
+#: html/software/debian.html:45 html/software/debian.html.py:79
 msgid "Name"
 msgstr "Název"
 
-#: html/software/debian.html:56 html/software/debian.html.py:90
+#: html/software/debian.html:47 html/software/debian.html.py:81
 msgid "Version"
 msgstr "Verze"
 
-#: html/software/debian.html:79
+#: html/software/debian.html:70
 msgid "Source Packages Listing"
 msgstr "Seznam zdrojových balíčků"
 
-#: html/software/debian.html:91
+#: html/software/debian.html:82
 msgid "Other"
 msgstr "Další"
 
@@ -1732,17 +1736,22 @@ msgstr "Checkout:"
 msgid "Web browser:"
 msgstr "Webový prohlížeč:"
 
-#: html/software/gitlink.html:11
-msgid "Daily snapshots:"
-msgstr "Denní snapshoty:"
-
-#: html/software/gitlink.html:11
-msgid "download here"
-msgstr "stáhnout zde"
-
-#: html/software/gitlink.html:13
+#: html/software/gitlink.html:12
 msgid "Statistics:"
 msgstr "Statistiky:"
+
+#: html/software/gitlink.html:19
+#, fuzzy
+#| msgid "Bug tracker"
+msgid "Bug reports"
+msgstr "Sledování chyb"
+
+#: html/software/gitlink.html:21
+#, python-format
+msgid ""
+"Use <a href=\"%(issues)s\">GitHub issue tracker</a> for reporting bugs. You "
+"can provide patches there as well."
+msgstr ""
 
 #: html/software/hotsanic.html:10
 msgid ""
@@ -1989,7 +1998,7 @@ msgstr ""
 "Statistiky serveru jsou dostupné na <a href=\"http://www.pool.ntp.org/"
 "scores/77.78.110.71\">pool.ntp.org</a>."
 
-#: html/software/ntp.html:12 html/software/photo-uploader.html:48
+#: html/software/ntp.html:12 html/software/photo-uploader.html:43
 msgid "Usage"
 msgstr "Použití"
 
@@ -2004,22 +2013,12 @@ msgstr ""
 #: html/software/photo-uploader.html:11
 msgid ""
 "\n"
-"This tool is no longer developed nor maintained. Should you be interested in "
-"maintaining it, please <a href=\"/contact/\">contact me</a>.\n"
-msgstr ""
-"\n"
-"Tento program již není udržován. Pokud máte zájem se o něj starat, <a href="
-"\"/contact/\">ozvěte se mi</a>.\n"
-
-#: html/software/photo-uploader.html:16
-msgid ""
-"\n"
 "Simple Python script to upload photos to minilab.\n"
 msgstr ""
 "\n"
 "Jednoduchý skipt v Pythonu pro nahrávání fotografií do minilabu.\n"
 
-#: html/software/photo-uploader.html:21
+#: html/software/photo-uploader.html:16
 msgid ""
 "\n"
 "Currently supported digilabs or other sites:\n"
@@ -2027,15 +2026,15 @@ msgstr ""
 "\n"
 "Podporované digilaby a další služby:\n"
 
-#: html/software/photo-uploader.html:39
+#: html/software/photo-uploader.html:34
 msgid "Recent blog posts about Photo uploader"
 msgstr "Poslední zápisky v blogu o Photo uploaderu"
 
-#: html/software/photo-uploader.html:41 html/software/ukolovnik.html:37
+#: html/software/photo-uploader.html:36 html/software/ukolovnik.html:37
 msgid "Requirements"
 msgstr "Požadavky"
 
-#: html/software/photo-uploader.html:43
+#: html/software/photo-uploader.html:38
 msgid ""
 "\n"
 "For running this tool, you need Python with PycURL installed.\n"
@@ -2043,7 +2042,7 @@ msgstr ""
 "\n"
 "Pro běh tohoto skriptu potřebujete Python s nainstalovaným PycURL.\n"
 
-#: html/software/photo-uploader.html:50
+#: html/software/photo-uploader.html:45
 msgid ""
 "\n"
 "For basic uploading, just run <code>photo-upload -s service *.jpg</code>, "
@@ -2056,7 +2055,7 @@ msgstr ""
 "více parametrů je popsáno v <a href=\"/software/photo-uploader/doc/"
 "\">manuálu</a>.\n"
 
-#: html/software/photo-uploader.html:57
+#: html/software/photo-uploader.html:52
 msgid ""
 "\n"
 "This tool does not currently attempt to make any complicated thinks like\n"
@@ -2409,18 +2408,18 @@ msgstr ""
 "\n"
 "Potřebujete PHP a MySQL, jakákoliv novější verze by měla být podporována.\n"
 
-#: html/software/ukolovnik.html:44
-msgid "Demo and screenshots"
-msgstr "Ukázka a obrázky"
-
 #: html/software/ukolovnik.html:46
+#, fuzzy
+#| msgid ""
+#| "\n"
+#| "You can try <a href=\"http://ukolovnik.cihar.com/\">testing installation</"
+#| "a>\n"
+#| "(login with demo:demo) or view some <a href=\"/software/ukolovnik/"
+#| "screenshots/\">screenshots</a>\n"
+#| "showing this application.\n"
 msgid ""
-"\n"
-"You can try <a href=\"http://ukolovnik.cihar.com/\">testing installation</"
-"a>\n"
-"(login with demo:demo) or view some <a href=\"/software/ukolovnik/"
-"screenshots/\">screenshots</a>\n"
-"showing this application.\n"
+"You can view some <a href=\"/software/ukolovnik/screenshots/\">screenshots</"
+"a> showing this application."
 msgstr ""
 "\n"
 "Můžete si zkusit <a href=\"http://ukolovnik.cihar.com/\">ukázkovou "
@@ -2438,7 +2437,7 @@ msgstr ""
 "Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
 "dokončen, ale už ho používaly některé stránky.\n"
 
-#: html/software/winexit.html:9 software/data.py:227
+#: html/software/winexit.html:14 software/data.py:227
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2446,7 +2445,7 @@ msgstr ""
 "Nástroj pro odlogování uživatele, vypnutí, usínání, hybernaci a restartování "
 "počítače."
 
-#: html/software/winexit.html:13
+#: html/software/winexit.html:18
 msgid ""
 "\n"
 "Just type <code>WinExit /x</code> to perform some action. You can use "
@@ -2460,7 +2459,7 @@ msgstr ""
 "pro snadnější použití, ale nezapomeňte upravit cestu k programu\n"
 "pokud je umístíte do jiného adresáře než WinExit.exe.\n"
 
-#: html/software/winexit.html:31
+#: html/software/winexit.html:36
 msgid ""
 "\n"
 "The sources are available within the zip file.\n"
@@ -2468,7 +2467,7 @@ msgstr ""
 "\n"
 "Zdrojový kód je dostupný v zip archívu.\n"
 
-#: html/software/winexit.html:40
+#: html/software/winexit.html:45
 msgid "Program with sources"
 msgstr "Program se zdrojovými kódy"
 
@@ -2544,11 +2543,11 @@ msgstr "2006-11-linuxalt.odp (prezentace OpenDocument)"
 msgid "2006-11-linuxalt.pdf (PDF)"
 msgstr "2006-11-linuxalt.pdf (PDF)"
 
-#: html/talks/linuxalt-2006.html:32 html/talks/python-2013.html:16
+#: html/talks/linuxalt-2006.html:32 html/talks/osc-weblate-2012.html:21
 msgid "Online at Speaker Deck"
 msgstr "Online na Speaker Decku"
 
-#: html/talks/linuxalt-2006.html:35 html/talks/osc-weblate-2012.html:23
+#: html/talks/linuxalt-2006.html:35 html/talks/osc-weblate-2012.html:24
 msgid "Videos"
 msgstr "Videa"
 
@@ -2564,8 +2563,8 @@ msgstr "Střední kvalita"
 msgid "High quality"
 msgstr "Vysoká kvalita"
 
-#: html/talks/linuxalt-2006.html:43 html/talks/osc-weblate-2012.html:29
-#: html/talks/python-2013.html:20
+#: html/talks/linuxalt-2006.html:43 html/talks/osc-weblate-2012.html:30
+#: html/talks/python-2013.html:23
 msgid "Related links"
 msgstr "Související odkazy"
 
@@ -2577,8 +2576,7 @@ msgstr "Programy"
 msgid "Phones and Linux"
 msgstr "Telefony a Linux"
 
-#: html/talks/linuxalt-2006.html:71 html/talks/osc-weblate-2012.html:38
-#: html/talks/python-2013.html:30
+#: html/talks/linuxalt-2006.html:71 html/talks/osc-weblate-2012.html:39
 msgid ""
 "\n"
 "All documents on this page are released under GNU FDL without invariant "
@@ -2612,7 +2610,15 @@ msgstr ""
 "motivaci k napsání dalšího nástroje pro online překlad a některé důležité "
 "vlastnosti, které u konkurence nenajdete."
 
-#: html/talks/osc-weblate-2012.html:26
+#: html/talks/osc-weblate-2012.html:19
+msgid "weblate-linuxdays.odp (OpenDocument presentation)"
+msgstr "weblate-linuxdays.odp (prezentace OpenDocument)"
+
+#: html/talks/osc-weblate-2012.html:20
+msgid "weblate-linuxdays.pdf (PDF)"
+msgstr "weblate-linuxdays.pdf (PDF)"
+
+#: html/talks/osc-weblate-2012.html:27
 msgid "Online at blip.tv"
 msgstr "Online na blip.tv"
 
@@ -2620,29 +2626,19 @@ msgstr "Online na blip.tv"
 msgid "Python training held at Prague SUSE office."
 msgstr "Výuka Pythonu v pražské kanceláři SUSE."
 
-#: html/talks/python-2013.html:14
-msgid "weblate-linuxdays.odp (OpenDocument presentation)"
-msgstr "weblate-linuxdays.odp (prezentace OpenDocument)"
-
-#: html/talks/python-2013.html:15
-msgid "weblate-linuxdays.pdf (PDF)"
-msgstr "weblate-linuxdays.pdf (PDF)"
-
-#: html/talks/python-2013.html:23
-#| msgid "Documentation"
+#: html/talks/python-2013.html:26
 msgid "Python 2 documentation"
 msgstr "Dokumentace Pythonu 2"
 
-#: html/talks/python-2013.html:24
-#| msgid "Documentation"
+#: html/talks/python-2013.html:27
 msgid "Python 3 documentation"
 msgstr "Dokumentace Pythonu 3"
 
-#: html/talks/python-2013.html:25
+#: html/talks/python-2013.html:28
 msgid "Python Package Index"
 msgstr "Python Package Index"
 
-#: html/talks/python-2013.html:26
+#: html/talks/python-2013.html:29
 msgid "Standard Python library documentation"
 msgstr "Dokumentace standardních knihoven Pythonu"
 
@@ -2924,7 +2920,7 @@ msgstr "Veřejně dostupný NTP server."
 msgid "Publicly available Jabber server."
 msgstr "Veřejně dostupný Jabber server."
 
-#: software/views.py:86
+#: software/views.py:95
 #, python-format
 msgid "%s screenshots"
 msgstr "%s - obrázky"
@@ -3003,6 +2999,18 @@ msgstr "Větev pro verze %s."
 #, python-format
 msgid "Maintenance branch for %s releases."
 msgstr "Větev pro údržbu verze %s."
+
+#~ msgid "Alternatively, you can use ftp:"
+#~ msgstr "Alternativně můžete použít ftp:"
+
+#~ msgid "Daily snapshots:"
+#~ msgstr "Denní snapshoty:"
+
+#~ msgid "download here"
+#~ msgstr "stáhnout zde"
+
+#~ msgid "Demo and screenshots"
+#~ msgstr "Ukázka a obrázky"
 
 #~ msgid "Tracks"
 #~ msgstr "Tracks"
@@ -4544,8 +4552,8 @@ msgstr "Větev pro údržbu verze %s."
 #~ "%(program)s</a>.\n"
 #~ msgstr ""
 #~ "\n"
-#~ "Děkujeme vám za zájem o stažení <a href=\"/%(program_name)s\">%(program)"
-#~ "s</a>.\n"
+#~ "Děkujeme vám za zájem o stažení <a href=\"/%(program_name)s\">"
+#~ "%(program)s</a>.\n"
 
 #~ msgid ""
 #~ "\n"
@@ -5017,9 +5025,6 @@ msgstr "Větev pro údržbu verze %s."
 
 #~ msgid "Mailing list"
 #~ msgstr "Mailing listy"
-
-#~ msgid "Bug tracker"
-#~ msgstr "Sledování chyb"
 
 #~ msgid "Jabber chat room"
 #~ msgstr "Jabber konference"
