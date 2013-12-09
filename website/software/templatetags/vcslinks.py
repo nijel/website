@@ -3,107 +3,36 @@ from django.template.loader import render_to_string
 
 register = Library()
 
-class GitHubLinkNode(Node):
-    def __init__(self, project, repository, ohlohid = None, snapshots = None):
-        self.project = Variable(project)
-        self.repository = Variable(repository)
-        self.ohlohid = ohlohid
-        if snapshots is None:
-            self.snapshots = Variable(repository)
-        else:
-            self.snapshots = Variable(snapshots)
 
-    def render(self, context):
-        project = self.project.resolve(context)
-        repository = self.repository.resolve(context)
-        snapshots = self.snapshots.resolve(context)
-
-        return render_to_string('software/gitlink.html', {
-            'checkout': 'git://github.com/%s/%s.git' % (project, repository),
-            'browser': 'http://github.com/%s/%s' % (project, repository),
-            'issues': 'http://github.com/%s/%s/issues' % (project, repository),
-            'host': 'GitHub',
-            'project': project,
-            'repository': repository,
-            'snapshots': snapshots,
-            'ohlohid': self.ohlohid,
-            })
-
-@register.tag
-def githublink(parser, token):
+@register.simple_tag
+def githublink(project, repository, ohlohid):
     """
     Usage:
 
-    {% githublink project repository [ohloh] [snapshots] %}
+    {% githublink project repository [ohloh] %}
     """
+    return render_to_string('software/gitlink.html', {
+        'checkout': 'git://github.com/%s/%s.git' % (project, repository),
+        'browser': 'http://github.com/%s/%s' % (project, repository),
+        'issues': 'http://github.com/%s/%s/issues' % (project, repository),
+        'host': 'GitHub',
+        'project': project,
+        'repository': repository,
+        'ohlohid': self.ohlohid,
+        })
 
-    bits = token.split_contents()
-    if len(bits) > 5 or len(bits) < 3:
-        raise TemplateSyntaxError, 'githublink needs 2 or 3 or 4 arguments (got %d = %s)' % (len(bits), bits)
-
-    project = bits[1]
-    repository = bits[2]
-
-    if len(bits) >= 5:
-        snapshots = bits[4]
-    else:
-        snapshots = None
-
-    if len(bits) >= 4:
-        ohloh = bits[3]
-    else:
-        ohloh = None
-
-    return GitHubLinkNode(project, repository, ohloh, snapshots)
-
-class GitLinkNode(Node):
-    def __init__(self, project, repository, ohlohid = None, snapshots = None):
-        self.project = Variable(project)
-        self.repository = Variable(repository)
-        self.ohlohid = ohlohid
-        if snapshots is None:
-            self.snapshots = Variable(project)
-        else:
-            self.snapshots = Variable(snapshots)
-
-    def render(self, context):
-        project = self.project.resolve(context)
-        repository = self.repository.resolve(context)
-        snapshots = self.snapshots.resolve(context)
-
-        return render_to_string('software/gitlink.html', {
-            'checkout': 'git://gitorious.org/%s/%s.git' % (project, repository),
-            'browser': 'http://gitorious.org/%s/%s' % (project, repository),
-            'host': 'Gitorious',
-            'project': project,
-            'repository': repository,
-            'snapshots': snapshots,
-            'ohlohid': self.ohlohid,
-            })
-
-@register.tag
-def gitlink(parser, token):
+@register.simple_tag
+def gitlink(project, repository, ohlohid=None)
     """
     Usage:
 
-    {% gitlink project repository [ohloh] [snapshots] %}
+    {% gitlink project repository [ohloh] %}
     """
-
-    bits = token.split_contents()
-    if len(bits) > 5 or len(bits) < 3:
-        raise TemplateSyntaxError, 'gitlink needs 2 or 3 or 4 arguments (got %d = %s)' % (len(bits), bits)
-
-    project = bits[1]
-    repository = bits[2]
-
-    if len(bits) >= 5:
-        snapshots = bits[4]
-    else:
-        snapshots = None
-
-    if len(bits) >= 4:
-        ohloh = bits[3]
-    else:
-        ohloh = None
-
-    return GitLinkNode(project, repository, ohloh, snapshots)
+    return render_to_string('software/gitlink.html', {
+        'checkout': 'git://gitorious.org/%s/%s.git' % (project, repository),
+        'browser': 'http://gitorious.org/%s/%s' % (project, repository),
+        'host': 'Gitorious',
+        'project': project,
+        'repository': repository,
+        'ohlohid': ohlohid,
+        })
