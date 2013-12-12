@@ -1,2 +1,9 @@
 #!/bin/sh
 ./manage.py makemessages -a  -i 'ext/*'
+
+sed -i 's/"Report-Msgid-Bugs-To:.*/"Report-Msgid-Bugs-To: michal@cihar.com\\n"/' locale/*/*/*.po
+
+# Commit changes
+git add locale/*/*/*.po
+
+git commit -m 'Update po files'
