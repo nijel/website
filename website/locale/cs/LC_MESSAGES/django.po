@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2013-12-12 14:03+0100\n"
-"PO-Revision-Date: 2013-03-01 11:31+0200\n"
+"PO-Revision-Date: 2013-12-12 14:07+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <http://l10n.cihar.com/projects/website/master/cs/>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 1.5-dev\n"
+"X-Generator: Weblate 1.9-dev\n"
 
 #: urls.py:14
 msgid "cihar.com"
@@ -1452,6 +1452,9 @@ msgid ""
 "\"http://www.debian.org/\">Debian</a>. These packages are available in "
 "Debian as well, but might be a bit older than what you can get here."
 msgstr ""
+"Tento repozitář obsahuje každodenní balíčky slovníků pro <a "
+"href=\"http://www.debian.org/\">Debian</a>. Tyto balíčky jsou dostupné i v "
+"Debianu, ale mohou tam být o trochu starší než naleznete zde."
 
 #: html/software/debian.html:12
 msgid ""
@@ -1712,10 +1715,9 @@ msgid "Statistics:"
 msgstr "Statistiky:"
 
 #: html/software/gitlink.html:19
-#, fuzzy
 #| msgid "Bug tracker"
 msgid "Bug reports"
-msgstr "Sledování chyb"
+msgstr "Chlášení chyb"
 
 #: html/software/gitlink.html:21
 #, python-format
@@ -1723,6 +1725,8 @@ msgid ""
 "Use <a href=\"%(issues)s\">GitHub issue tracker</a> for reporting bugs. You "
 "can provide patches there as well."
 msgstr ""
+"Pro hlášení chyb použijte <a href=\"%(issues)s\">sledování chyb na "
+"GitHubu</a>. Také tam můžete nabídnout opravy."
 
 #: html/software/hotsanic.html:10
 msgid ""
@@ -2380,7 +2384,6 @@ msgstr ""
 "Potřebujete PHP a MySQL, jakákoliv novější verze by měla být podporována.\n"
 
 #: html/software/ukolovnik.html:46
-#, fuzzy
 #| msgid ""
 #| "\n"
 #| "You can try <a href=\"http://ukolovnik.cihar.com/\">testing installation</"
@@ -2392,10 +2395,9 @@ msgid ""
 "You can view some <a href=\"/software/ukolovnik/screenshots/\">screenshots</"
 "a> showing this application."
 msgstr ""
-"\n"
-"Můžete si zkusit <a href=\"http://ukolovnik.cihar.com/\">ukázkovou "
-"instalaci</a> (přihlaste se jako demo:demo) nebo si prohlédnout pár <a href="
-"\"/software/ukolovnik/screenshots/\">obrázků</a> ukazujících tuto aplikaci.\n"
+"Můžete si prohlédnout pár <a "
+"href=\"/software/ukolovnik/screenshots/\">obrázků</a> ukazujících tuto "
+"aplikaci."
 
 #: html/software/wessie.html:10
 msgid ""
