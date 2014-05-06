@@ -6,5 +6,6 @@ class BlogEntryAdmin(admin.ModelAdmin):
     prepopulated_fields = {'slug': ('title',)}
     search_fields = ['title', 'slug']
     ordering = ('-date',)
+    date_hierarchy = 'date'
 
 admin.site.register(BlogEntry, BlogEntryAdmin)
