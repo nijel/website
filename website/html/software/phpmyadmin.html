@@ -1,9 +1,7 @@
 {% extends "base.html" %}
 {% load vcslinks %}
 {% load blogposts %}
-{% load filelinks %}
 {% load i18n %}
-{% load phpmyadmin %}
 
 {% block content %}
 <h2>{% trans "About" %}</h2>
@@ -12,26 +10,6 @@
 </p>
 
 {% blogposts "phpmyadmin" _("Recent blog posts about phpMyAdmin") %}
-
-
-<h2>{% trans "Daily snapshots download" %}</h2>
-
-<p>
-{% blocktrans %}You can get here daily snapshots from <a href="http://www.phpmyadmin.net/home_page/improve.php#devel">phpMyAdmin git repository</a>. For released version please go to <a href="http://www.phpmyadmin.net/home_page/downloads.php">official download page</a>.{% endblocktrans %}
-</p>
-
-{% load_pma_versions %}
-
-{% for version in pma_versions %}
-<h3>{{ version.tag }}</h3>
-<p>{{ version.name }}</p>
-
-<ul>
-{% for file in version.files %}
-<li>{% filelink file %}</li>
-{% endfor %}
-</ul>
-{% endfor %}
 
 {% include "software/donate.html" %}
 
