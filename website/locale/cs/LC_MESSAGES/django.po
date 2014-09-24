@@ -304,11 +304,11 @@ msgstr "Bitcoin"
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
 "peer network</a> and send me Bitcoins to "
-"<code>14e4wDDEUuzycjqnnZhzQJMKZLq9aa8Y9h</code>."
+"<code>1JAwZCkurwNj4xUVoRQBttGrF9rfydEBF2</code>."
 msgstr ""
 "Můžete také použít <a href=\"http://www.bitcoin.org/cs\">peer-to-peer síť "
 "Bitcoin</a> a poslat mi Bitcoiny na "
-"<code>14e4wDDEUuzycjqnnZhzQJMKZLq9aa8Y9h</code>."
+"<code>1JAwZCkurwNj4xUVoRQBttGrF9rfydEBF2</code>."
 
 #: html/donate_page.html:39
 msgid "PayPal"
