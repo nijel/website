@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2014-09-30 14:27+0200\n"
+"POT-Creation-Date: 2014-10-08 15:56+0200\n"
 "PO-Revision-Date: 2014-03-05 12:47+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
@@ -145,31 +145,35 @@ msgstr "Kanál s komentáři blogu"
 msgid "Google+"
 msgstr "Google+"
 
-#: html/core.html:87
+#: html/core.html:81
+msgid "Twitter"
+msgstr "Twitter"
+
+#: html/core.html:88
 msgid "Support me"
 msgstr "Podpořte mě"
 
-#: html/core.html:102 urls.py:15
+#: html/core.html:103 urls.py:15
 msgid "License"
 msgstr "Licence"
 
-#: html/core.html:103
+#: html/core.html:104
 msgid "Support me by donating money"
 msgstr "Podpořte mě finančním příspěvkem"
 
-#: html/core.html:103 html/index.html:81 urls.py:17
+#: html/core.html:104 html/index.html:81 urls.py:17
 msgid "Donate"
 msgstr "Přispějte"
 
-#: html/core.html:104
+#: html/core.html:105
 msgid "Search this site"
 msgstr "Hledat na těchto stránkách"
 
-#: html/core.html:104 urls.py:16
+#: html/core.html:105 urls.py:16
 msgid "Search"
 msgstr "Vyhledávání"
 
-#: html/core.html:106
+#: html/core.html:107
 msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
@@ -3108,9 +3112,6 @@ msgstr "Výuka Pythonu v SUSE"
 
 #~ msgid "Identi.ca"
 #~ msgstr "Identi.ca"
-
-#~ msgid "Twitter"
-#~ msgstr "Twitter"
 
 #~ msgid ""
 #~ "\n"
