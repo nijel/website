@@ -1,0 +1,70 @@
+==================================================================
+https://keybase.io/nijel
+--------------------------------------------------------------------
+
+I hereby claim:
+
+  * I am an admin of https://cihar.com
+  * I am nijel (https://keybase.io/nijel) on keybase.
+  * I have a public key with fingerprint 63CB 1DF1 EF12 CF2A C0EE  5A32 9C27 B313 42B7 511D
+
+To claim this, I am signing this object:
+
+{
+    "body": {
+        "key": {
+            "fingerprint": "63cb1df1ef12cf2ac0ee5a329c27b31342b7511d",
+            "host": "keybase.io",
+            "key_id": "9c27b31342b7511d",
+            "uid": "8f7408aaf0d2655c90e7a7980550ed00",
+            "username": "nijel"
+        },
+        "service": {
+            "hostname": "cihar.com",
+            "protocol": "https:"
+        },
+        "type": "web_service_binding",
+        "version": 1
+    },
+    "ctime": 1414579348,
+    "expire_in": 157680000,
+    "prev": "fdfe1b954fa9b237d9e68c761ea5b3307aa08205870f992a48ed8addb429e809",
+    "seqno": 11,
+    "tag": "signature"
+}
+
+with the aforementioned key, yielding the PGP signature:
+
+-----BEGIN PGP MESSAGE-----
+Version: GnuPG v1
+
+owGbwMvMwMGYZf514/Xf4r6Mpw+8S2IICTgys1opKT+lUsmqWik7FUylZealpxYV
+FGXmlShZKZkZJycZpqQZpqYZGiWnGSUmG6SmmiYaG1kmG5knGRsamxglmZsaGqYo
+6Shl5BeDdACNSUosTtXLzAeKATnxmSlAUSzqS8ESFmnmJgYWiYlpBilGZqamyZYG
+qeaJ5pYWBqamBqkpBgYghcWpRXmJualA1XmZWak5SrU6SkChsszkVJCDQfZCpZMz
+MxKL9JLzc4G6CoryS/KT83OAwhklJQXFViBtJZUFIHXlqUnxUBPikzLzUoBeBuoo
+Sy0qzszPU7IyBKpMLskEGWloYmhiam5pbGKho5RaUZBZlBqfCVJham5mYQAEIHtS
+y4BGpqWkpRomWZqapCVaJhkZm6dYpppZJJubGaYmmiYZGxuYJyYaWBgZmFqYG6RZ
+WholmlikplgkpqQkmRhZploYWCqB/FSYlw802xDozsR0oJnFmel5iSWlRalKtVyd
+TDIsDIwcDGysTKBoY+DiFIBHZgL/X7lJhft19vyfHWO595Wt7eaDXysPOiz9MvXI
+XpbbS77fCl8xZWPZCqs+r3MPw3+If8vYm3gt8VB6g+jpPoZXrxe/9+g7nhN520fi
++ZEHPNbHdl6uFDHpKhGacHkZ59GvAb2PPt75M/EFx4u2pE/PGOeuNlwp/9Rz/8yz
+i5fPEL74p/zmsbb94c+Py15ceer4c47XNzeF5EaellOZ5OIQlN29z+Dw77a+WQVX
+l+x1X+XXKWS5qlLM+1J+Xq/wqoBXPmbR4qvLk5Smr5zJ8+rkZkVTrkel5s+NIxqF
+4xUmFfb5OthyBt8U/eN//dqbTLaOkkSx/fGvIwN4GzgnTpvlUvfrxPWlp7+2Xi45
+pfG3NOd59kWPKUmzHU1P1W77rea3/kyWnfSL3Hd6ZwttJFRmXHmn2mw43cRKIPr3
+DyN1dduXsXOrt6+9ukdN/O2JWW3i15KuHd6a/t15x3wN3g2d01YkRCb3LNAsd+ie
+4yzizmb8tclm7fWgZVpXu7NWvL/Noj0hdHL609BPXip/2S1zXeOePH5cPUs0OjRs
+om1M8zcNqaCcbL5LCxdNLuYzcW8qm+dxw0TYpPFN20IGgxnWf64x5EzmENHffXRP
+Y2jQCSb96X4Bpv1hqpzl22om3Ni4TCd5hnFT9vnQ30vabdaceash1PYo5maa0cyn
+TU9sVjxo+x22pfZQydd3V4pzk2piX3NKn/zhsZhX8o2oqToA
+=WAQC
+-----END PGP MESSAGE-----
+
+And finally, I am proving ownership of this host by posting or
+appending to this document.
+
+View my publicly-auditable identity here: https://keybase.io/nijel
+
+==================================================================
+
