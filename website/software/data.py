@@ -41,6 +41,34 @@ SCREENSHOTS = {
 
 PROGRAMS = [
     {
+        'id': 'weblate',
+        'name': 'Weblate',
+        'url': 'http://weblate.org/',
+        'description': mark_safe(ugettext_lazy('Weblate is web based translation tool with tight Git integration. It features simple and clean user interface, propagation of translations across subprojects or automatic linking to source files.')),
+        'links': [
+            {'name': ugettext_lazy('Demo server'), 'url': 'http://demo.weblate.org/'},
+            {'name': 'Github', 'url': 'http://github.com/nijel/weblate/'},
+            ],
+        'flattr': '571085/Weblate',
+        'screenshot': 'main.png',
+        'shotlink': 'http://weblate.org/',
+    },
+    {
+        'id': 'phpmyadmin',
+        'name': 'phpMyAdmin',
+        'url': 'http://www.phpmyadmin.net/',
+        'description': mark_safe(ugettext_lazy('<a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the administration of MySQL over the World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. The most frequently used operations are supported by the user interface (managing databases, tables, fields, relations, indexes, users, permissions, etc), while you still have the ability to directly execute any SQL statement.')),
+        'links': [
+            {'name': ugettext_lazy('Demo server'), 'url': 'http://demo.phpmyadmin.net/'},
+            {'name': 'Wiki', 'url': 'http://wiki.phpmyadmin.net/'},
+            {'name': 'Planet', 'url': 'http://planet.phpmyadmin.net/'},
+            {'name': ugettext_lazy('Daily snapshots'), 'url': '/software/phpmyadmin/'},
+            ],
+        'flattr': '56976/phpMyAdmin',
+        'screenshot': 'main-page.png',
+        'shotlink': 'http://www.phpmyadmin.net/home_page/try.php',
+    },
+    {
         'id': 'gammu',
         'name': 'Gammu',
         'url': 'http://wammu.eu/gammu/',
@@ -61,34 +89,6 @@ PROGRAMS = [
         'flattr': '56970/Wammu',
         'screenshot': 'wammu-displaysms.png',
         'shotlink': 'http://wammu.eu/screenshots/wammu/',
-    },
-    {
-        'id': 'phpmyadmin',
-        'name': 'phpMyAdmin',
-        'url': 'http://www.phpmyadmin.net/',
-        'description': mark_safe(ugettext_lazy('<a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the administration of MySQL over the World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. The most frequently used operations are supported by the user interface (managing databases, tables, fields, relations, indexes, users, permissions, etc), while you still have the ability to directly execute any SQL statement.')),
-        'links': [
-            {'name': ugettext_lazy('Demo server'), 'url': 'http://demo.phpmyadmin.net/'},
-            {'name': 'Wiki', 'url': 'http://wiki.phpmyadmin.net/'},
-            {'name': 'Planet', 'url': 'http://planet.phpmyadmin.net/'},
-            {'name': ugettext_lazy('Daily snapshots'), 'url': '/software/phpmyadmin/'},
-            ],
-        'flattr': '56976/phpMyAdmin',
-        'screenshot': 'main-page.png',
-        'shotlink': 'http://www.phpmyadmin.net/home_page/try.php',
-    },
-    {
-        'id': 'weblate',
-        'name': 'Weblate',
-        'url': 'http://weblate.org/',
-        'description': mark_safe(ugettext_lazy('Weblate is web based translation tool with tight Git integration. It features simple and clean user interface, propagation of translations across subprojects or automatic linking to source files.')),
-        'links': [
-            {'name': ugettext_lazy('Demo server'), 'url': 'http://demo.weblate.org/'},
-            {'name': 'Github', 'url': 'http://github.com/nijel/weblate/'},
-            ],
-        'flattr': '571085/Weblate',
-        'screenshot': 'main.png',
-        'shotlink': 'http://weblate.org/',
     },
     {
         'link': 'debian',
