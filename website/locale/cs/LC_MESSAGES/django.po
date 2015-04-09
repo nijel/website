@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2015-04-09 08:46+0200\n"
-"PO-Revision-Date: 2015-02-09 15:55+0200\n"
+"PO-Revision-Date: 2015-04-09 08:49+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2.2-dev\n"
+"X-Generator: Weblate 2.3-dev\n"
 
 #: html/base.html:23 html/software/ukolovnik.html:44
 msgid "Screenshots"
@@ -178,7 +178,6 @@ msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
 #: html/donate.html:2
-#, fuzzy
 #| msgid ""
 #| "<a href=\"http://cihar.com/donate/\">Donate</a> me to support my "
 #| "activities on\n"
@@ -188,8 +187,7 @@ msgid ""
 "on free software."
 msgstr ""
 "<a href=\"/donate/\">Přispějte mi</a> a podpořte moje aktivity na svoboném "
-"software nebo\n"
-"můžete také použít flattr:"
+"software."
 
 #: html/donate_page.html:7
 msgid ""
