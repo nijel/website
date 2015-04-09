@@ -49,7 +49,6 @@ PROGRAMS = [
             {'name': ugettext_lazy('Demo server'), 'url': 'http://demo.weblate.org/'},
             {'name': 'Github', 'url': 'http://github.com/nijel/weblate/'},
             ],
-        'flattr': '571085/Weblate',
         'screenshot': 'main.png',
         'shotlink': 'http://weblate.org/',
     },
@@ -64,7 +63,6 @@ PROGRAMS = [
             {'name': 'Planet', 'url': 'http://planet.phpmyadmin.net/'},
             {'name': ugettext_lazy('Daily snapshots'), 'url': '/software/phpmyadmin/'},
             ],
-        'flattr': '56976/phpMyAdmin',
         'screenshot': 'main-page.png',
         'shotlink': 'http://www.phpmyadmin.net/home_page/try.php',
     },
@@ -77,7 +75,6 @@ PROGRAMS = [
             {'name': 'Gammu SMSD', 'url': 'http://wammu.eu/smsd/'},
             {'name': 'python-gammu', 'url': 'http://wammu.eu/python-gammu/'},
             ],
-        'flattr': '56984/Gammu',
         'screenshot': 'gammu-screen.png',
         'shotlink': 'http://wammu.eu/screenshots/gammu/',
     },
@@ -86,7 +83,6 @@ PROGRAMS = [
         'name': 'Wammu',
         'url': 'http://wammu.eu/wammu/',
         'description': mark_safe(ugettext_lazy('<a href="http://wammu.eu/">Wammu</a> is a program to manage data in your cell phone such as contacts, calendar or messages. It is built on <a href="http://wammu.eu/libgammu/">Gammu library</a>, which provides abstraction layer to work with different cell phones from different vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).')),
-        'flattr': '56970/Wammu',
         'screenshot': 'wammu-displaysms.png',
         'shotlink': 'http://wammu.eu/screenshots/wammu/',
     },
@@ -146,7 +142,6 @@ PROGRAMS = [
 PAGES = {
     'phpmyadmin': {
         'title': ugettext_lazy('phpMyAdmin daily snapshots'),
-        'flattr': '80799/phpMyAdmin-daily-snapshots',
     },
     'polld': {
         'title': 'polld',
@@ -154,13 +149,11 @@ PAGES = {
     },
     'ukolovnik': {
         'title': ugettext_lazy('Ukolovnik todo manager'),
-        'flattr': '56990/Ukolovnik',
         'description': mark_safe(ugettext_lazy('Simple <a href="/software/ukolovnik/">todo application</a> using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.')),
         'screenshot': 'ukolovnik-oxygen.png',
     },
     'slovnik': {
         'title': ugettext_lazy('Dictionaries for StarDict'),
-        'flattr': '75685/Dictionaries-for-StarDict',
         'description': mark_safe(ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some <a href="/software/slovnik/">useful dictionaries</a> to it\'s format.')),
         'screenshot': 'stardict-1.png',
     },
@@ -168,27 +161,22 @@ PAGES = {
         'title': 'GePeS',
         'screenshot': '2011-10-27_10-56-53.png',
         'description': mark_safe(ugettext_lazy('Various GPS and compass based tools for Nokia N9 (Harmattan).')),
-        'flattr': '422721/GePeS',
     },
     'dofcalc': {
         'title': 'DOF Calc',
         'screenshot': '2011-10-26_10-46-40.png',
         'description': mark_safe(ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers for Nokia N9 (Harmattan)..')),
-        'flattr': '422718/DOF-Calc',
     },
     'enca': {
         'title': 'Enca',
-        'flattr': '56995/Enca-text-encoding-detection',
         'description': mark_safe(ugettext_lazy('Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.')),
     },
     'imap-utils': {
         'title': 'IMAP utils',
-        'flattr': '76178/IMAP-utils',
         'description': ugettext_lazy('Simple IMAP utilities written in Python.'),
     },
     'photo-uploader': {
         'title': 'Photo uploader',
-        'flattr': '76195/Photo-uploader',
         'description': ugettext_lazy('Simple application to upload photos to minilab.'),
     },
     'codeconv': {

@@ -38,11 +38,6 @@ def page(request, software):
     else:
         title = software
 
-    if 'flattr' in page:
-        flattr = page['flattr']
-    else:
-        flattr = None
-
     if 'screenshot' in page:
         screenshot = {
             'link': '/software/%s/screenshots/' % software,
@@ -54,7 +49,6 @@ def page(request, software):
 
     context = {
         'title': title,
-        'flattr': flattr,
         'screenshot': screenshot,
     }
 
@@ -94,14 +88,8 @@ def screenshots(request, software):
     elif 'title' in page:
         title = _('%s screenshots') % page['title']
 
-    if 'flattr' in page:
-        flattr = page['flattr']
-    else:
-        flattr = None
-
     return render_to_response('software/screenshots.html', RequestContext(request, {
         'title': title,
-        'flattr': flattr,
         'screenshots': screenshots,
         'backlink': '/software/%s/' % software,
         'backtext': page['title'],

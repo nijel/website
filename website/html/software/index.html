@@ -31,14 +31,6 @@ like phpMyAdmin or Gammu.
 {% endfor %}
 {% endif %}
 
-{% if program.flattr %}
-<p>
-<strong>{% trans "Flattr:" %}</strong> 
-<a href="http://flattr.com/thing/{{ program.flattr }}">
-<img src="http://api.flattr.com/button/flattr-badge-large.png" alt="{% trans "Flattr this" %}" title="{% trans "Flattr this" %}" /></a>
-</p>
-{% endif %}
-
 {% endfor %}
 
 {% endblock %}
