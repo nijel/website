@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2015-02-23 11:11+0100\n"
+"POT-Creation-Date: 2015-04-09 08:46+0200\n"
 "PO-Revision-Date: 2015-02-09 15:55+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
@@ -73,7 +73,7 @@ msgstr ""
 "\n"
 "Poslední možnost která (občas) funguje je klasická pošta:\n"
 
-#: html/core.html:4 html/search.html:9
+#: html/core.html:4
 msgid "en"
 msgstr "cs"
 
@@ -161,7 +161,7 @@ msgstr "Licence"
 msgid "Support me by donating money"
 msgstr "Podpořte mě finančním příspěvkem"
 
-#: html/core.html:104 html/index.html:81 urls.py:17
+#: html/core.html:104 html/index.html:85 urls.py:17
 msgid "Donate"
 msgstr "Přispějte"
 
@@ -178,19 +178,18 @@ msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
 #: html/donate.html:2
+#, fuzzy
+#| msgid ""
+#| "<a href=\"http://cihar.com/donate/\">Donate</a> me to support my "
+#| "activities on\n"
+#| "free software or use flattr:"
 msgid ""
 "<a href=\"http://cihar.com/donate/\">Donate</a> me to support my activities "
-"on\n"
-"free software or use flattr:"
+"on free software."
 msgstr ""
 "<a href=\"/donate/\">Přispějte mi</a> a podpořte moje aktivity na svoboném "
 "software nebo\n"
 "můžete také použít flattr:"
-
-#: html/donate.html:7 html/software/donate.html:14 html/software/index.html:38
-#: html/software/listing.html:14
-msgid "Flattr this"
-msgstr "Oflatrujte toto"
 
 #: html/donate_page.html:7
 msgid ""
@@ -223,25 +222,10 @@ msgstr ""
 "budu rád.\n"
 
 #: html/donate_page.html:24
-msgid "Micropayments"
-msgstr "Mikroplatby"
-
-#: html/donate_page.html:27
-msgid ""
-"\n"
-"You can appreciate my work using micropayments as well, by flattring some "
-"of\n"
-"<a href=\"https://flattr.com/profile/nijel\">my projects</a>.\n"
-msgstr ""
-"\n"
-"Moji práci můžete ocenit i mikroplatbami, například na <a href=\"https://"
-"flattr.com/profile/nijel\">flattr.com</a>.\n"
-
-#: html/donate_page.html:33
 msgid "Bitcoin"
 msgstr "Bitcoin"
 
-#: html/donate_page.html:36
+#: html/donate_page.html:27
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
 "peer network</a> and send me Bitcoins to "
@@ -251,11 +235,11 @@ msgstr ""
 "Bitcoin</a> a poslat mi Bitcoiny na "
 "<code>1JAwZCkurwNj4xUVoRQBttGrF9rfydEBF2</code>."
 
-#: html/donate_page.html:39
+#: html/donate_page.html:30
 msgid "PayPal"
 msgstr "PayPal"
 
-#: html/donate_page.html:42
+#: html/donate_page.html:33
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
@@ -270,11 +254,11 @@ msgstr ""
 "na <code>michal@cihar.com</code> nebo použít tlačítko níže. Nepotřebujete na "
 "to účet u PayPalu, stačí kreditní karta.\n"
 
-#: html/donate_page.html:59
+#: html/donate_page.html:50
 msgid "Wire transfer"
 msgstr "Převod peněz"
 
-#: html/donate_page.html:62
+#: html/donate_page.html:53
 msgid ""
 "\n"
 "If you want, you can use wire transfer as well to send me money. Use "
@@ -285,7 +269,7 @@ msgstr ""
 "Pokud chcete, můžete také použít přímý převod peněz. Pro platbu\n"
 "budete potřebovat následující informace:\n"
 
-#: html/donate_page.html:70
+#: html/donate_page.html:61
 msgid ""
 "\n"
 "If you have an account in Czech Republic, you can use local (and cheaper) "
@@ -296,11 +280,11 @@ msgstr ""
 "Pokud máte účet v České republice, můžete také použít\n"
 "převod na účet 2300081892 / 2010.\n"
 
-#: html/donate_page.html:76
+#: html/donate_page.html:67
 msgid "Other possibilities"
 msgstr "Další možnosti"
 
-#: html/donate_page.html:79
+#: html/donate_page.html:70
 msgid ""
 "\n"
 "As most of my development is related to Gammu project, I will welcome any\n"
@@ -393,11 +377,11 @@ msgstr ""
 "\n"
 "Podívejte se na <a href=\"/software/\">moje další programy</a>!\n"
 
-#: html/index.html:70
+#: html/index.html:74
 msgid "Other Contents"
 msgstr "Další obsah"
 
-#: html/index.html:73
+#: html/index.html:77
 msgid ""
 "\n"
 "Besides above mentioned software, you can find here some \n"
@@ -409,7 +393,7 @@ msgstr ""
 "<a href=\"/publications/\">publikované texty</a> nebo materiály\n"
 "k <a href=\"/talks/\">přednáškám</a>.\n"
 
-#: html/index.html:84
+#: html/index.html:88
 msgid ""
 "\n"
 "Did I help you? Want to appreciate my work on free software? <a\n"
@@ -1192,10 +1176,6 @@ msgstr ""
 "\"http://www.enyo.de/fw/software/apt-secure/\">APT 0.6</a> a novějšího mohli "
 "ověřit původ balíčků:"
 
-#: html/search.html:6
-msgid "Loading"
-msgstr "Nahrávám"
-
 #: html/software/alcasync.html:8 html/software/codeconv.html:7
 #: html/software/diva.html:7 html/software/dofcalc.html:8
 #: html/software/enca.html:8 html/software/filebrowser.html:7
@@ -1539,7 +1519,7 @@ msgstr ""
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
 "vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
-#: html/software/enca.html:10 software/data.py:182
+#: html/software/enca.html:10 software/data.py:172
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1746,10 +1726,6 @@ msgstr ""
 #: html/software/index.html:23
 msgid "Website:"
 msgstr "Stránky:"
-
-#: html/software/index.html:36
-msgid "Flattr:"
-msgstr "Flattr:"
 
 #: html/software/jabber.html:9
 msgid ""
@@ -1990,7 +1966,7 @@ msgstr ""
 "fotografií. Vše co umí je nahrát fotky a otevřít internetový prohlížeč, ve "
 "kterém můžete upravit a dokončit objednávku.\n"
 
-#: html/software/phpmyadmin.html:9 software/data.py:60
+#: html/software/phpmyadmin.html:9 software/data.py:59
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2336,7 +2312,7 @@ msgstr ""
 "Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
 "dokončen, ale už ho používaly některé stránky.\n"
 
-#: html/software/winexit.html:14 software/data.py:227
+#: html/software/winexit.html:14 software/data.py:215
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2687,15 +2663,15 @@ msgstr ""
 "integrací Gitu. Má jednoduché uživatelské rozhraní, propaguje překlady mezi "
 "podprojekty nebo automaticky přidává odkazy na zdrojové soubory."
 
-#: software/data.py:49 software/data.py:62
+#: software/data.py:49 software/data.py:61
 msgid "Demo server"
 msgstr "Ukázkový server"
 
-#: software/data.py:65
+#: software/data.py:64
 msgid "Daily snapshots"
 msgstr "Denní snapshoty"
 
-#: software/data.py:75
+#: software/data.py:73
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
@@ -2705,7 +2681,7 @@ msgstr ""
 "projektu a také utilita pro příkazovou řádku, kterou můžete ovládat váš "
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
-#: software/data.py:88
+#: software/data.py:85
 msgid ""
 "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2719,19 +2695,19 @@ msgstr ""
 "poskytuje abstrakci pro práci s různými telefony od mnoha výrobců (například "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/data.py:148
+#: software/data.py:144
 msgid "phpMyAdmin daily snapshots"
 msgstr "Denní snapshoty phpMyAdmina"
 
-#: software/data.py:153
+#: software/data.py:148
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/data.py:156
+#: software/data.py:151
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
 
-#: software/data.py:158
+#: software/data.py:152
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2743,11 +2719,11 @@ msgstr ""
 "kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
 "detekovány odkazy."
 
-#: software/data.py:162
+#: software/data.py:156
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/data.py:164
+#: software/data.py:157
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
@@ -2756,11 +2732,11 @@ msgstr ""
 "převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
 "formátu."
 
-#: software/data.py:170
+#: software/data.py:163
 msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
 msgstr "Různé nástroje používající GPS a kompas v Nokii N9 (Harmattan)."
 
-#: software/data.py:176
+#: software/data.py:168
 msgid ""
 "Simple tool in Qt Quick to calculate depth of field for photographers for "
 "Nokia N9 (Harmattan).."
@@ -2768,39 +2744,39 @@ msgstr ""
 "Jednoduchý nástroj napsaný v Qt Quick pro spočítání hloubky ostrosti pro "
 "fotografy pro Nokii N9 (Harmattan)."
 
-#: software/data.py:187
+#: software/data.py:176
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/data.py:192
+#: software/data.py:180
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/data.py:196
+#: software/data.py:184
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/data.py:201
+#: software/data.py:189
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/data.py:205
+#: software/data.py:193
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/data.py:210
+#: software/data.py:198
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/data.py:213
+#: software/data.py:201
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/data.py:214
+#: software/data.py:202
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/data.py:218
+#: software/data.py:206
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -2810,20 +2786,20 @@ msgstr ""
 "(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
 "kdekoliv kde funguje KDE 3.x."
 
-#: software/data.py:223
+#: software/data.py:211
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
-#: software/data.py:232
+#: software/data.py:220
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr "Jsem vývojář Debianu a zde můžete nalézt některé balíčky."
 
-#: software/data.py:239
+#: software/data.py:227
 msgid "Publicly available NTP server."
 msgstr "Veřejně dostupný NTP server."
 
-#: software/data.py:243
+#: software/data.py:231
 msgid "Publicly available Jabber server."
 msgstr "Veřejně dostupný Jabber server."
 
@@ -2883,7 +2859,7 @@ msgstr "Zdrojáky, komprimované 7zipem"
 msgid "You can download sources for current version %s:"
 msgstr "Můžete si stáhnout zdrojové kódy pro aktuální verzi %s:"
 
-#: software/views.py:95
+#: software/views.py:89
 #, python-format
 msgid "%s screenshots"
 msgstr "%s - obrázky"
@@ -2935,6 +2911,28 @@ msgstr "Přednášky 2013"
 #: urls.py:70
 msgid "Python training at SUSE"
 msgstr "Výuka Pythonu v SUSE"
+
+#~ msgid "Flattr this"
+#~ msgstr "Oflatrujte toto"
+
+#~ msgid "Micropayments"
+#~ msgstr "Mikroplatby"
+
+#~ msgid ""
+#~ "\n"
+#~ "You can appreciate my work using micropayments as well, by flattring some "
+#~ "of\n"
+#~ "<a href=\"https://flattr.com/profile/nijel\">my projects</a>.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Moji práci můžete ocenit i mikroplatbami, například na <a href=\"https://"
+#~ "flattr.com/profile/nijel\">flattr.com</a>.\n"
+
+#~ msgid "Loading"
+#~ msgstr "Nahrávám"
+
+#~ msgid "Flattr:"
+#~ msgstr "Flattr:"
 
 #~ msgid "Daily snapshots download"
 #~ msgstr "Stažení denních snapshotů"
