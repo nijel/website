@@ -86,9 +86,6 @@ class BlogEntry(models.Model):
             'tags': ','.join([t.name for t in self.all_tags()]),
         }
 
-    def get_flattr_url(self):
-        return self.generate_share_url('https://flattr.com/submit/auto?user_id=nijel&url=%(url)s&title=%(title)s&description=%(summary)s&language=%(language)s&tags=blog,%(tags)s&category=text')
-
     def get_twitter_url(self):
         return self.generate_share_url('http://twitter.com/share?url=%(url)s&text=%(title)s&via=mcihar')
 
