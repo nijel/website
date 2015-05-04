@@ -33,6 +33,10 @@ deb-src http://dl.cihar.com/debian unstable main contrib non-free
 {% blocktrans %}All packages are signed by gpg key ID <code>E64A2AA53714DD6A</code> (fingerprint: <code>51D4 73F3 8F6D C708 53D4 2E5D E64A 2AA5 3714 DD6A</code>).  This key is used only for signing of packages, do not accept it for anything else.  You should be able to fetch it from keyserver (eg.  subkeys.pgp.net). This key is signed by my regullar key, which you might have in near your trust path :-).{% endblocktrans %}
 </p>
 
+<p>{% trans "To automatically trust the key, you need to import it to apt:" %}</p>
+
+<pre>gpg --recv-keys E64A2AA53714DD6A &amp;&amp; gpg --export --armor E64A2AA53714DD6A | apt-key add -</pre>
+
 <h3>{% trans "Binary Packages Listing" %}</h3>
 {% for section in pkglist %}
 
