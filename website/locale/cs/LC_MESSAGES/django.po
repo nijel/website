@@ -9,17 +9,101 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2015-04-09 08:46+0200\n"
+"POT-Creation-Date: 2015-05-04 11:42+0200\n"
 "PO-Revision-Date: 2015-04-09 08:49+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2.3-dev\n"
+
+#: urls.py:14
+msgid "cihar.com"
+msgstr "cihar.com"
+
+#: urls.py:15 html/core.html:103
+msgid "License"
+msgstr "Licence"
+
+#: urls.py:16 html/core.html:105
+msgid "Search"
+msgstr "Vyhledávání"
+
+#: urls.py:17 html/core.html:104 html/index.html:85
+msgid "Donate"
+msgstr "Přispějte"
+
+#: urls.py:18
+msgid "Thanks for donation"
+msgstr "Děkuji za příspěvek"
+
+#: urls.py:19 html/core.html:33
+msgid "Contact"
+msgstr "Kontakt"
+
+#: urls.py:26 html/core.html:36
+msgid "Publications"
+msgstr "Publikace"
+
+#: urls.py:54
+msgid "Various articles"
+msgstr "Různé články"
+
+#: urls.py:55 html/publications/index.html:79
+#: html/publications/misc/debian-repository-howto.html:6
+#: html/publications/misc/index.html:9
+msgid "Debian repository howto"
+msgstr "Návod na repository pro Debian"
+
+#: urls.py:57 html/publications/index.html:81
+#: html/publications/misc/index.html:11
+msgid "Tricks for Alcatel 501"
+msgstr "Triky pro Alcatel 501"
+
+#: urls.py:58 html/publications/index.html:82
+#: html/publications/misc/index.html:12
+msgid "Service menu in Alcatel 501"
+msgstr "Servisní menu Alcatel 501"
+
+#: urls.py:59
+msgid "State and future of phpMyAdmin"
+msgstr "Stav a budoucnost phpMyAdmina"
+
+#: urls.py:60
+msgid "Expert Python Programming review"
+msgstr "Recenze knihy Expert Python Programming"
+
+#: urls.py:63
+msgid "Talks"
+msgstr "Přednášky"
+
+#: urls.py:64
+msgid "Talks 2006"
+msgstr "Přednášky 2006"
+
+#: urls.py:65
+msgid "Mobile phones in Linux - LinuxAlt 2006"
+msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
+
+#: urls.py:66
+msgid "Talks 2012"
+msgstr "Přednášky 2012"
+
+#: urls.py:67
+msgid "Online translating using Weblate - openSUSE Conference 2012"
+msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012"
+
+#: urls.py:69
+msgid "Talks 2013"
+msgstr "Přednášky 2013"
+
+#: urls.py:70
+msgid "Python training at SUSE"
+msgstr "Výuka Pythonu v SUSE"
 
 #: html/base.html:23 html/software/ukolovnik.html:44
 msgid "Screenshots"
@@ -89,10 +173,6 @@ msgstr "Domů"
 msgid "http://cihar.com/contact/"
 msgstr "/contact/"
 
-#: html/core.html:33 urls.py:19
-msgid "Contact"
-msgstr "Kontakt"
-
 #: html/core.html:34 html/core.html.py:76
 msgid "Blog"
 msgstr "Blog"
@@ -108,10 +188,6 @@ msgstr "Programy"
 #: html/core.html:36
 msgid "http://cihar.com/publications/"
 msgstr "/publications/"
-
-#: html/core.html:36 urls.py:26
-msgid "Publications"
-msgstr "Publikace"
 
 #: html/core.html:37
 msgid "http://photos.cihar.com/gallery/"
@@ -153,35 +229,19 @@ msgstr "Twitter"
 msgid "Support me"
 msgstr "Podpořte mě"
 
-#: html/core.html:103 urls.py:15
-msgid "License"
-msgstr "Licence"
-
 #: html/core.html:104
 msgid "Support me by donating money"
 msgstr "Podpořte mě finančním příspěvkem"
 
-#: html/core.html:104 html/index.html:85 urls.py:17
-msgid "Donate"
-msgstr "Přispějte"
-
 #: html/core.html:105
 msgid "Search this site"
 msgstr "Hledat na těchto stránkách"
-
-#: html/core.html:105 urls.py:16
-msgid "Search"
-msgstr "Vyhledávání"
 
 #: html/core.html:107
 msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
 #: html/donate.html:2
-#| msgid ""
-#| "<a href=\"http://cihar.com/donate/\">Donate</a> me to support my "
-#| "activities on\n"
-#| "free software or use flattr:"
 msgid ""
 "<a href=\"http://cihar.com/donate/\">Donate</a> me to support my activities "
 "on free software."
@@ -586,6 +646,14 @@ msgstr ""
 "(VČETNĚ NEDBALOSTI) NA JAKÉMKOLIV ZPŮSOBU POUŽITÍ TOHOTO SOFTWARE, I V "
 "PŘÍPADĚ, ŽE DRŽITEL PRÁV BYL UPOZORNĚN NA MOŽNOST TAKOVÝCH ŠKOD."
 
+#: html/title.html:19
+msgid "Page Not Found"
+msgstr "Stránka nebyla nalezena"
+
+#: html/title.html:21
+msgid "Server Error"
+msgstr "Chyba serveru"
+
 #: html/publications/index.html:9
 msgid ""
 "\n"
@@ -627,22 +695,6 @@ msgstr "Recenze"
 #: html/publications/index.html:76 html/publications/misc/index.html:6
 msgid "Various publications"
 msgstr "Různé publikace"
-
-#: html/publications/index.html:79
-#: html/publications/misc/debian-repository-howto.html:6
-#: html/publications/misc/index.html:9 urls.py:55
-msgid "Debian repository howto"
-msgstr "Návod na repository pro Debian"
-
-#: html/publications/index.html:81 html/publications/misc/index.html:11
-#: urls.py:57
-msgid "Tricks for Alcatel 501"
-msgstr "Triky pro Alcatel 501"
-
-#: html/publications/index.html:82 html/publications/misc/index.html:12
-#: urls.py:58
-msgid "Service menu in Alcatel 501"
-msgstr "Servisní menu Alcatel 501"
 
 #: html/publications/index.html:85
 msgid "Diploma thesis"
@@ -911,7 +963,7 @@ msgid "Battery state."
 msgstr "Stav baterie."
 
 #: html/publications/misc/alcatel-501-service-menu.html:243
-#: html/software/debian.html:48
+#: html/software/debian.html:52
 msgid "Description"
 msgstr "Popis"
 
@@ -1232,7 +1284,7 @@ msgstr ""
 "ukázkový program alcatest, který ukazuje jednoduché použití."
 
 #: html/software/alcasync.html:18 html/software/codeconv.html:53
-#: html/software/debian.html:46 html/software/debian.html.py:80
+#: html/software/debian.html:50 html/software/debian.html.py:84
 #: html/software/diva.html:17 html/software/dofcalc.html:19
 #: html/software/enca.html:21 html/software/filebrowser.html:15
 #: html/software/gepes.html:29 html/software/hotsanic.html:18
@@ -1428,27 +1480,31 @@ msgstr ""
 "klíčích :-)."
 
 #: html/software/debian.html:36
+msgid "To automatically trust the key, you need to import it to apt:"
+msgstr ""
+
+#: html/software/debian.html:40
 msgid "Binary Packages Listing"
 msgstr "Seznam binárních balíčků"
 
-#: html/software/debian.html:40 html/software/debian.html.py:74
+#: html/software/debian.html:44 html/software/debian.html.py:78
 #, python-format
 msgid "Section %(section)s"
 msgstr "Sekce %(section)s"
 
-#: html/software/debian.html:45 html/software/debian.html.py:79
+#: html/software/debian.html:49 html/software/debian.html.py:83
 msgid "Name"
 msgstr "Název"
 
-#: html/software/debian.html:47 html/software/debian.html.py:81
+#: html/software/debian.html:51 html/software/debian.html.py:85
 msgid "Version"
 msgstr "Verze"
 
-#: html/software/debian.html:70
+#: html/software/debian.html:74
 msgid "Source Packages Listing"
 msgstr "Seznam zdrojových balíčků"
 
-#: html/software/debian.html:82
+#: html/software/debian.html:86
 msgid "Other"
 msgstr "Další"
 
@@ -2515,14 +2571,6 @@ msgstr "Python Package Index"
 msgid "Standard Python library documentation"
 msgstr "Dokumentace standardních knihoven Pythonu"
 
-#: html/title.html:19
-msgid "Page Not Found"
-msgstr "Stránka nebyla nalezena"
-
-#: html/title.html:21
-msgid "Server Error"
-msgstr "Chyba serveru"
-
 #: software/data.py:6
 msgid "Ukolovnik 0.1"
 msgstr "Ukolovnik 0.1"
@@ -2801,6 +2849,11 @@ msgstr "Veřejně dostupný NTP server."
 msgid "Publicly available Jabber server."
 msgstr "Veřejně dostupný Jabber server."
 
+#: software/views.py:89
+#, python-format
+msgid "%s screenshots"
+msgstr "%s - obrázky"
+
 #: software/templatetags/filelinks.py:17
 msgid "0 bytes"
 msgstr "0 bajtů"
@@ -2856,59 +2909,6 @@ msgstr "Zdrojáky, komprimované 7zipem"
 #, python-format
 msgid "You can download sources for current version %s:"
 msgstr "Můžete si stáhnout zdrojové kódy pro aktuální verzi %s:"
-
-#: software/views.py:89
-#, python-format
-msgid "%s screenshots"
-msgstr "%s - obrázky"
-
-#: urls.py:14
-msgid "cihar.com"
-msgstr "cihar.com"
-
-#: urls.py:18
-msgid "Thanks for donation"
-msgstr "Děkuji za příspěvek"
-
-#: urls.py:54
-msgid "Various articles"
-msgstr "Různé články"
-
-#: urls.py:59
-msgid "State and future of phpMyAdmin"
-msgstr "Stav a budoucnost phpMyAdmina"
-
-#: urls.py:60
-msgid "Expert Python Programming review"
-msgstr "Recenze knihy Expert Python Programming"
-
-#: urls.py:63
-msgid "Talks"
-msgstr "Přednášky"
-
-#: urls.py:64
-msgid "Talks 2006"
-msgstr "Přednášky 2006"
-
-#: urls.py:65
-msgid "Mobile phones in Linux - LinuxAlt 2006"
-msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
-
-#: urls.py:66
-msgid "Talks 2012"
-msgstr "Přednášky 2012"
-
-#: urls.py:67
-msgid "Online translating using Weblate - openSUSE Conference 2012"
-msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012"
-
-#: urls.py:69
-msgid "Talks 2013"
-msgstr "Přednášky 2013"
-
-#: urls.py:70
-msgid "Python training at SUSE"
-msgstr "Výuka Pythonu v SUSE"
 
 #~ msgid "Flattr this"
 #~ msgstr "Oflatrujte toto"
