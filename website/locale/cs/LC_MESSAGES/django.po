@@ -10,10 +10,10 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2015-05-18 14:19+0200\n"
-"PO-Revision-Date: 2015-05-04 14:10+0200\n"
+"PO-Revision-Date: 2015-05-18 14:23+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1970,30 +1970,32 @@ msgid ""
 "Python module and command line utility to interact with <a href=\"http://www."
 "odorik.cz/\">Odorik</a> API."
 msgstr ""
+"Modul v Pythonu a program pro příkazovou řádku umožňující práci s <a href=\""
+"http://www.odorik.cz/\">Odorik</a> API."
 
 #: html/software/odorik.html:12
-#, fuzzy
 msgid "Examples"
-msgstr "Příklad"
+msgstr "Příklady"
 
 #: html/software/odorik.html:14
 msgid "Figuring out current account balance:"
-msgstr ""
+msgstr "Zjištění zůstatku na účtu:"
 
 #: html/software/odorik.html:21
 msgid "Figuring out current data usage for a number:"
-msgstr ""
+msgstr "Zjištění aktuálního využití dat:"
 
 #: html/software/odorik.html:31
-#, fuzzy
 msgid "Sending a SMS message:"
-msgstr "posílání a zápis zpráv"
+msgstr "Odeslání SMS zprávy:"
 
 #: html/software/odorik.html:40
 msgid ""
 "There is comprehensive API and command line documentation at <a href="
 "\"http://odorik.readthedocs.org/en/latest/\">readthedocs.org</a>."
 msgstr ""
+"Kompletní dokumentace API a příkazové řádky je na <a href=\""
+"http://odorik.readthedocs.org/en/latest/\">readthedocs.org</a>."
 
 #: html/software/odorik.html:45 html/software/slovnik.html:56
 msgid "Installation"
@@ -2001,7 +2003,7 @@ msgstr "Instalace"
 
 #: html/software/odorik.html:47
 msgid "Install from GitHub repository or use pip:"
-msgstr ""
+msgstr "Instalujte z GitHubu nebo použijte pip:"
 
 #: html/software/photo-uploader.html:11
 msgid ""
