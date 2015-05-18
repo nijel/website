@@ -87,6 +87,9 @@ PROGRAMS = [
         'shotlink': 'http://wammu.eu/screenshots/wammu/',
     },
     {
+        'link': 'odorik',
+    },
+    {
         'link': 'debian',
     },
     {
@@ -170,6 +173,10 @@ PAGES = {
     'enca': {
         'title': 'Enca',
         'description': mark_safe(ugettext_lazy('Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.')),
+    },
+    'odorik': {
+        'title': 'Odorik',
+        'description': mark_safe(ugettext_lazy('Python module and command line utility to interact with <a href="http://www.odorik.cz/">Odorik</a> API.')),
     },
     'imap-utils': {
         'title': 'IMAP utils',
