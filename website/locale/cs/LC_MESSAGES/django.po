@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2015-05-20 14:01+0200\n"
+"POT-Creation-Date: 2015-05-20 14:49+0200\n"
 "PO-Revision-Date: 2015-05-20 14:02+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1534,7 +1534,7 @@ msgstr ""
 msgid "Recent blog posts about Enca"
 msgstr "Poslední zápisky v blogu o Ence"
 
-#: html/software/enca.html:15 html/software/odorik.html:56
+#: html/software/enca.html:15 html/software/odorik.html:58
 #: html/talks/linuxalt-2006.html:64
 msgid "Documentation"
 msgstr "Dokumentace"
@@ -1918,26 +1918,32 @@ msgstr ""
 "\"http://www.odorik.cz/\">Odorik</a> API."
 
 #: html/software/odorik.html:12
+#, fuzzy
+#| msgid "Recent blog posts about Meego"
+msgid "Recent blog posts about Odorik"
+msgstr "Poslední zápisky v blogu o Meego"
+
+#: html/software/odorik.html:14
 msgid "Examples"
 msgstr "Příklady"
 
-#: html/software/odorik.html:14
+#: html/software/odorik.html:16
 msgid "Figuring out current account balance:"
 msgstr "Zjištění zůstatku na účtu:"
 
-#: html/software/odorik.html:19
+#: html/software/odorik.html:21
 msgid "Figuring out current data usage for a number:"
 msgstr "Zjištění aktuálního využití dat:"
 
-#: html/software/odorik.html:27
+#: html/software/odorik.html:29
 msgid "Sending a SMS message:"
 msgstr "Odeslání SMS zprávy:"
 
-#: html/software/odorik.html:31
+#: html/software/odorik.html:33
 msgid "Account summary:"
 msgstr "Souhrn účtu:"
 
-#: html/software/odorik.html:59
+#: html/software/odorik.html:61
 msgid ""
 "There is comprehensive API and command line documentation at <a href="
 "\"http://odorik.readthedocs.org/en/latest/\">readthedocs.org</a>."
@@ -1945,11 +1951,11 @@ msgstr ""
 "Kompletní dokumentace API a příkazové řádky je na <a href=\"http://odorik."
 "readthedocs.org/en/latest/\">readthedocs.org</a>."
 
-#: html/software/odorik.html:64 html/software/slovnik.html:56
+#: html/software/odorik.html:66 html/software/slovnik.html:56
 msgid "Installation"
 msgstr "Instalace"
 
-#: html/software/odorik.html:66
+#: html/software/odorik.html:68
 msgid "Install from GitHub repository or use pip:"
 msgstr "Instalujte z GitHubu nebo použijte pip:"
 
