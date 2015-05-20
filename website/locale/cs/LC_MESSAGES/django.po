@@ -1947,7 +1947,7 @@ msgid ""
 "\"http://odorik.readthedocs.org/en/latest/\">readthedocs.org</a>."
 msgstr ""
 "Kompletní dokumentace API a příkazové řádky je na <a href=\"http://odorik."
-"readthedocs.org/en/latest/\">readthedocs.org</a>."
+"readthedocs.org/cs/latest/\">readthedocs.org</a>."
 
 #: html/software/odorik.html:66 html/software/slovnik.html:56
 msgid "Installation"
