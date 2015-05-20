@@ -1918,10 +1918,8 @@ msgstr ""
 "\"http://www.odorik.cz/\">Odorik</a> API."
 
 #: html/software/odorik.html:12
-#, fuzzy
-#| msgid "Recent blog posts about Meego"
 msgid "Recent blog posts about Odorik"
-msgstr "Poslední zápisky v blogu o Meego"
+msgstr "Poslední zápisky v blogu o modulu Odorik"
 
 #: html/software/odorik.html:14
 msgid "Examples"
