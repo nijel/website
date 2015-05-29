@@ -110,7 +110,7 @@ urlpatterns = patterns(
         BlogIndexView.as_view(),
     ),
     (
-        r'^archives/english(?P<tag>.+)/$',
+        r'^archives/(english|linux_|_)(?P<tag>.+)/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
     (
