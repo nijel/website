@@ -114,6 +114,14 @@ urlpatterns = patterns(
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
     (
+        r'^archives/debian_gammu_phpmyadmin/$',
+        RedirectView.as_view(url='/archives/phpmyadmin/'),
+    ),
+    (
+        r'^archives/wammu_gammu_coding/$',
+        RedirectView.as_view(url='/archives/gammu/'),
+    ),
+    (
         r'^archives/(?P<tag>.*)_releases/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
