@@ -122,6 +122,10 @@ urlpatterns = patterns(
         RedirectView.as_view(url='/archives/gammu/'),
     ),
     (
+        r'^archives/photo_uploader/$',
+        RedirectView.as_view(url='/photo-uploader/'),
+    ),
+    (
         r'^archives/(?P<tag>.*)_releases/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
