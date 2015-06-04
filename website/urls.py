@@ -77,5 +77,6 @@ urlpatterns = patterns('',
         {'document_root': './media'}),
 
     (r'^software/ukolovnik/demo/$', RedirectView.as_view(url='http://ukolovnik.cihar.com/')),
+    (r'^slovnik-debian/$', RedirectView.as_view(url='/software/slovnik/')),
     (r'^thing/.*$', RedirectView.as_view(url='/donate/')),
 )
