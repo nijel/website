@@ -123,7 +123,7 @@ urlpatterns = patterns(
     ),
     (
         r'^archives/photo_uploader/$',
-        RedirectView.as_view(url='/photo-uploader/'),
+        RedirectView.as_view(url='/archives/photo-uploader/'),
     ),
     (
         r'^archives/(?P<tag>.*)_releases/$',
