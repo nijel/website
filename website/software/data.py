@@ -1,5 +1,4 @@
-from django.utils.translation import ugettext as _, ugettext_lazy
-from django.utils.safestring import mark_safe
+from django.utils.translation import ugettext_lazy
 from debrepo import debrepo_context
 
 SCREENSHOTS = {
@@ -44,7 +43,7 @@ PROGRAMS = [
         'id': 'weblate',
         'name': 'Weblate',
         'url': 'http://weblate.org/',
-        'description': mark_safe(ugettext_lazy('Weblate is web based translation tool with tight Git integration. It features simple and clean user interface, propagation of translations across subprojects or automatic linking to source files.')),
+        'description': ugettext_lazy('Weblate is web based translation tool with tight Git integration. It features simple and clean user interface, propagation of translations across subprojects or automatic linking to source files.'),
         'links': [
             {'name': ugettext_lazy('Demo server'), 'url': 'http://demo.weblate.org/'},
             {'name': 'Github', 'url': 'http://github.com/nijel/weblate/'},
@@ -56,7 +55,7 @@ PROGRAMS = [
         'id': 'phpmyadmin',
         'name': 'phpMyAdmin',
         'url': 'http://www.phpmyadmin.net/',
-        'description': mark_safe(ugettext_lazy('<a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the administration of MySQL over the World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. The most frequently used operations are supported by the user interface (managing databases, tables, fields, relations, indexes, users, permissions, etc), while you still have the ability to directly execute any SQL statement.')),
+        'description': ugettext_lazy('<a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the administration of MySQL over the World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. The most frequently used operations are supported by the user interface (managing databases, tables, fields, relations, indexes, users, permissions, etc), while you still have the ability to directly execute any SQL statement.'),
         'links': [
             {'name': ugettext_lazy('Demo server'), 'url': 'http://demo.phpmyadmin.net/'},
             {'name': 'Wiki', 'url': 'http://wiki.phpmyadmin.net/'},
@@ -82,7 +81,7 @@ PROGRAMS = [
         'id': 'wammu',
         'name': 'Wammu',
         'url': 'http://wammu.eu/wammu/',
-        'description': mark_safe(ugettext_lazy('<a href="http://wammu.eu/">Wammu</a> is a program to manage data in your cell phone such as contacts, calendar or messages. It is built on <a href="http://wammu.eu/libgammu/">Gammu library</a>, which provides abstraction layer to work with different cell phones from different vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).')),
+        'description': ugettext_lazy('<a href="http://wammu.eu/">Wammu</a> is a program to manage data in your cell phone such as contacts, calendar or messages. It is built on <a href="http://wammu.eu/libgammu/">Gammu library</a>, which provides abstraction layer to work with different cell phones from different vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others).'),
         'screenshot': 'wammu-displaysms.png',
         'shotlink': 'http://wammu.eu/screenshots/wammu/',
     },
@@ -152,31 +151,31 @@ PAGES = {
     },
     'ukolovnik': {
         'title': ugettext_lazy('Ukolovnik todo manager'),
-        'description': mark_safe(ugettext_lazy('Simple <a href="/software/ukolovnik/">todo application</a> using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.')),
+        'description': ugettext_lazy('Simple <a href="/software/ukolovnik/">todo application</a> using PHP and MySQL. It does not provide user authentication, only simple task sorting into categories and personal/work issues. It automatically detects links and formats text of entries.'),
         'screenshot': 'ukolovnik-oxygen.png',
     },
     'slovnik': {
         'title': ugettext_lazy('Dictionaries for StarDict'),
-        'description': mark_safe(ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some <a href="/software/slovnik/">useful dictionaries</a> to it\'s format.')),
+        'description': ugettext_lazy('As I like StarDict much, I decided to hack scripts that will convert some <a href="/software/slovnik/">useful dictionaries</a> to it\'s format.'),
         'screenshot': 'stardict-1.png',
     },
     'gepes': {
         'title': 'GePeS',
         'screenshot': '2011-10-27_10-56-53.png',
-        'description': mark_safe(ugettext_lazy('Various GPS and compass based tools for Nokia N9 (Harmattan).')),
+        'description': ugettext_lazy('Various GPS and compass based tools for Nokia N9 (Harmattan).'),
     },
     'dofcalc': {
         'title': 'DOF Calc',
         'screenshot': '2011-10-26_10-46-40.png',
-        'description': mark_safe(ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers for Nokia N9 (Harmattan)..')),
+        'description': ugettext_lazy('Simple tool in Qt Quick to calculate depth of field for photographers for Nokia N9 (Harmattan)..'),
     },
     'enca': {
         'title': 'Enca',
-        'description': mark_safe(ugettext_lazy('Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.')),
+        'description': ugettext_lazy('Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.'),
     },
     'odorik': {
         'title': 'Odorik',
-        'description': mark_safe(ugettext_lazy('Python module and command line utility to interact with <a href="http://www.odorik.cz/">Odorik</a> API.')),
+        'description': ugettext_lazy('Python module and command line utility to interact with <a href="http://www.odorik.cz/">Odorik</a> API.'),
     },
     'imap-utils': {
         'title': 'IMAP utils',

@@ -17,7 +17,9 @@ like phpMyAdmin or Gammu.
 <a class="smallshot" href="{{ program.shotlink }}"><img src="{{ program.smallshot }}" alt="{{ program.shottitle }}" /></a>
 {% endif %}
 <p>
+{% autoescape off %}
 {{ program.description }}
+{% endautoescape %}
 </p>
 <p>
 <strong>{% trans "Website:" %}</strong> <a href="{{ program.url }}">{{ program.url }}</a>
