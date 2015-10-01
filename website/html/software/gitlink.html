@@ -15,9 +15,9 @@ Development uses <a href="http://git-scm.com/">Git</a> as a version control syst
 {% endif %}
 </ul>
 
-
+{% if issues %}
 <h2>{% trans "Bug reports" %}</h2>
 <p>
 {% blocktrans %}Use <a href="{{ issues }}">GitHub issue tracker</a> for reporting bugs. You can provide patches there as well.{% endblocktrans %}
 </p>
-
+{% endif %}
