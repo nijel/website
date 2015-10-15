@@ -8,4 +8,9 @@ class BlogEntryAdmin(admin.ModelAdmin):
     ordering = ('-date',)
     date_hierarchy = 'date'
 
+    def save_model(self, request, obj, form, change):
+        if getattr(obj, 'author', None) is None:
+            obj.author = request.user
+        obj.save()
+
 admin.site.register(BlogEntry, BlogEntryAdmin)

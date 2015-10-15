@@ -60,7 +60,7 @@ class TagListView(ListView):
 
     def get_context_data(self, *args, **kwargs):
         context = super(TagListView, self).get_context_data(*args, **kwargs)
-        context['title'] = 'Archives'
+        context['title'] = 'Blog Archives for {0}'.format(self.tag)
         context['tag'] = self.tag
         context['tags'] = Tag.objects.order_by('slug')
         return context
@@ -155,7 +155,7 @@ class BlogListView(ListView):
 
     def get_context_data(self, *args, **kwargs):
         context = super(BlogListView, self).get_context_data(*args, **kwargs)
-        context['title'] = 'Archives'
+        context['title'] = 'Blog Archives'
         context['tags'] = Tag.objects.order_by('slug')
         return context
 
