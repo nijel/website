@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2015-10-15 09:50+0200\n"
-"PO-Revision-Date: 2015-05-20 14:02+0200\n"
+"PO-Revision-Date: 2015-10-15 09:51+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2.3-dev\n"
+"X-Generator: Weblate 2.5-dev\n"
 
 #: urls.py:14
 msgid "cihar.com"
@@ -357,7 +357,6 @@ msgid "About me"
 msgstr "O mě"
 
 #: html/index.html:24
-#, fuzzy
 msgid ""
 "\n"
 "Welcome, my name Michal Čihař and I live in \n"
@@ -380,6 +379,7 @@ msgstr ""
 "(<a href=\"http://www.czechtourism.com/\">Česká republika</a>).\n"
 "Přispívám do mnoha svobodných softwarových projektů jako například\n"
 "<a href=\"http://www.debian.org/\">Debian</a>, \n"
+"<a href=\"https://weblate.org/\">Weblate</a>, \n"
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
 "nebo <a href=\"http://wammu.eu/\">Gammu a Wammu</a>.\n"
 "Kromě toho jsem také napsal některé další \n"
@@ -1999,7 +1999,7 @@ msgstr "Instalujte z GitHubu nebo použijte pip:"
 
 #: html/software/photo-uploader.html:11
 msgid "I'm sorry, but this software is not maintained anymore."
-msgstr ""
+msgstr "Tento program už nadále není udržován."
 
 #: html/software/photo-uploader.html:14
 msgid ""
