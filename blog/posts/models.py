@@ -21,7 +21,7 @@ class BlogEntry(models.Model):
     body = MarkupField(default_markup_type='markdown')
     summary = models.TextField(blank = True)
     language = models.CharField(choices = LANGUAGES, default = 'en_GB', max_length = 10)
-    author = models.ForeignKey(User)
+    author = models.ForeignKey(User, editable=False)
     comments = models.IntegerField(choices = ((0,'Auto'),(1,'Force enabled'),(-1,'Force disabled')), default = 0)
 
     def get_absolute_url(self):
