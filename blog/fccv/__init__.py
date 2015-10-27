@@ -1,23 +1,23 @@
 """
 Comment validation for Django 1.0+. It runs comments through a chain
-of validators, which can be easily extended. Built-in checks include: one which 
+of validators, which can be easily extended. Built-in checks include: one which
 derives its score from the number of links in a comment; one which checks if
 the commenter's IP has been banned or has submitted questionable (non-public)
-comments in the past; and one which compares the comment to a series of 
+comments in the past; and one which compares the comment to a series of
 blacklists, deriving scores from the resulting Tanimoto coefficients and
 the weights assigned to the blacklists.
 
-To add more validators, configure FCCV_VALIDATORS in your Django 
-settings, adding the path to any callable you want to use for scoring 
-comments. A validator function should take two arguments -- the comment and 
+To add more validators, configure FCCV_VALIDATORS in your Django
+settings, adding the path to any callable you want to use for scoring
+comments. A validator function should take two arguments -- the comment and
 the request -- and return either None, if it declines to make a call on the
-comment, or a score between 0 and 1, indicating the probability that the 
+comment, or a score between 0 and 1, indicating the probability that the
 comment is spam.
 
 The scores from all validators are combined to determine whether a comment is
-spam. There are two thresholds determining the disposition of a comment: if 
-the comment scores above FCCV_PUBLIC_THRESHOLD, its is_public 
-attribute will be set to False. If it scores above 
+spam. There are two thresholds determining the disposition of a comment: if
+the comment scores above FCCV_PUBLIC_THRESHOLD, its is_public
+attribute will be set to False. If it scores above
 FCCV_REJECT_THRESHOLD, the request will be rejected outright.
 
 """
@@ -26,8 +26,8 @@ import operator
 import re
 
 from django.conf import settings
-from django.contrib.comments.models import Comment
-from django.contrib.comments.signals import comment_will_be_posted
+from django_comments.models import Comment
+from django_comments.signals import comment_will_be_posted
 from django.contrib.sites.models import Site
 from django.core.exceptions import ImproperlyConfigured
 from django.utils.html import strip_tags
@@ -155,47 +155,47 @@ def check_string(s):
             else:
                 score += .1
     return score
-    
+
 def check_text(text):
     """
-    Returns the combined Tanimoto coefficients of the supplied text and 
+    Returns the combined Tanimoto coefficients of the supplied text and
     each of a set of predefined blacklists.
     """
     logger = logging.getLogger('fccv.check_blacklists')
-    
+
     # process text into usable words
     text = text.lower()
     text = SPLITTER.sub(' ', text)
     words = set()
     for phrase in parse_phrases(text):
-        if (len(phrase) > 2 
+        if (len(phrase) > 2
             and not phrase.isdigit()
             and not phrase == 'href'
-            and not phrase.startswith('http') 
+            and not phrase.startswith('http')
             and phrase not in STOP_WORDS
         ):
             words.add(phrase)
     if settings.DEBUG:
         logger.debug("""words from text: %s""" % words)
-    
+
     score = 0.0
     for blacklist in Blacklist.objects.select_related():
         spam_phrases = set([phrase.phrase for phrase in blacklist.phrases.all()])
         if settings.DEBUG:
             logger.debug("""blacklist %s words: %s""" % (blacklist.name, spam_phrases))
-        
+
         intersection = words & spam_phrases
         intersection_count = float(len(intersection))
-        
+
         tc = intersection_count / (len(spam_phrases) + len(words) - intersection_count)
-        
+
         weighted_score = max(0.0, min(1.0, tc * blacklist.weight))
-        
+
         if settings.DEBUG:
             logger.debug("""Weighted score from blacklist %s: %s  TC: %s  Spam words in text: %s""" % (blacklist.name, weighted_score, tc, intersection))
-        
+
         score += weighted_score
-    
+
     score = max(0.0, min(1.0, score))
     if settings.DEBUG:
         logger.debug("""Combined score: %s""" % score)
@@ -207,7 +207,7 @@ def check_typepad_antispam(comment, request):
         from akismet import Akismet
     except:
         return None
-    
+
     if hasattr(settings, 'TYPEPAD_ANTISPAM_API_KEY'):
         ak = Akismet(
             key=settings.TYPEPAD_ANTISPAM_API_KEY,
@@ -228,12 +228,12 @@ def check_typepad_antispam(comment, request):
             'comment_type': 'comment',
             'comment_author': comment.user_name.encode('utf-8'),
         }
-        
+
         if ak.comment_check(comment.comment.encode('utf-8'), data=data, build_data=True):
             if settings.DEBUG:
                 logger.debug("""TypePad AntiSpam thought this comment was spam.""")
             return .5
-    
+
     return None
 
 def parse_phrases(str):
@@ -279,9 +279,9 @@ def validate_comment(sender, comment, request, **kwargs):
         except AttributeError:
             raise ImproperlyConfigured('Module "%s" does not define a "%s" callable comment validator' % (module, attr))
         validators.append(func)
-    
+
     reject_threshold = getattr(settings, 'FCCV_REJECT_THRESHOLD', 0.9)
-    
+
     score = 0.0
     for validator in validators:
         validator_score = validator(comment, request)
@@ -289,7 +289,7 @@ def validate_comment(sender, comment, request, **kwargs):
             logger.debug("""Score from validator %s: %s""" % (validator, validator_score))
         if validator_score:
             score += validator_score
-    
+
     if score > reject_threshold:
         logger.info("""Rejected comment with score of %s:""" % (score) + """ IP Address: "%(ip_address)s" Name: "%(user_name)s" Email: "%(user_email)s" URL: "%(user_url)s" Comment: "%(comment)s" """ % comment.__dict__)
         return False

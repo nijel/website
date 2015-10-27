@@ -1,7 +1,7 @@
 from django.contrib import admin
 
-from django.contrib.comments.admin import CommentsAdmin
-from django.contrib.comments.models import Comment
+from django_comments.admin import CommentsAdmin
+from django_comments.models import Comment
 
 from fccv.models import BannedIP, Blacklist, Phrase
 
@@ -22,7 +22,7 @@ admin.site.register(BannedIP, BannedIPAdmin)
 class BatchCommentsAdmin(CommentsAdmin):
     actions = ['ban_ip_addresses', 'delete_selected', 'mark_not_public', 'mark_public', 'mark_not_removed', 'mark_removed']
     list_display = ('name', 'submit_date', 'link_to_item', 'content_type', 'object_pk', 'ip_address', 'is_public', 'is_removed')
-    
+
     def link_to_item(self, obj):
         """
         Add a link to the related item in comments' list
@@ -31,27 +31,27 @@ class BatchCommentsAdmin(CommentsAdmin):
         return u'<a href="../../%s/%s/%s/" title="Access in admin">%s</a>' % (\
                                    item.__class__._meta.app_label,
                                    item.__class__._meta.module_name,
-                                   item.id, 
+                                   item.id,
                                    item)
     link_to_item.short_description = u'Commented Item'
     link_to_item.allow_tags = True
-    
+
     def mark_not_public(self, request, queryset):
         queryset.update(is_public=False)
         self.message_user(request, "Marked %d comments not public." % queryset.count())
-    
+
     def mark_public(self, request, queryset):
         queryset.update(is_public=True)
         self.message_user(request, "Marked %d comments public." % queryset.count())
-    
+
     def mark_not_removed(self, request, queryset):
         queryset.update(is_removed=False)
         self.message_user(request, "Marked %d comments not removed." % queryset.count())
-    
+
     def mark_removed(self, request, queryset):
         queryset.update(is_removed=True)
         self.message_user(request, "Marked %d comments removed." % queryset.count())
-    
+
     def ban_ip_addresses(self, request, queryset):
         existing_addresses = set()
         new_addresses = set()
