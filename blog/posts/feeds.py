@@ -5,7 +5,7 @@ from taggit.models import Tag
 from models import BlogEntry
 from django.shortcuts import get_object_or_404
 from django.utils.feedgenerator import Atom1Feed, Rss201rev2Feed, RssUserland091Feed
-from django.contrib.comments.feeds import LatestCommentFeed
+from django_comments.feeds import LatestCommentFeed
 from django.template.loader import render_to_string
 
 import datetime
