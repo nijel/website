@@ -3,3 +3,4 @@
 web.db
 *~
 *.mo
+/django_comments
