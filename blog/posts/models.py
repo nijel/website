@@ -3,6 +3,10 @@ from django.db import models
 from taggit.managers import TaggableManager
 from markupfield.fields import MarkupField
 from django.contrib.auth.models import User
+from django.conf import settings
+from django_comments.signals import comment_will_be_posted
+from django_comments.models import Comment
+import akismet
 import datetime
 import html2text
 
@@ -100,3 +104,35 @@ class BlogEntry(models.Model):
 
     def get_google_url(self):
         return self.generate_share_url('http://www.google.com/bookmarks/mark?op=add&bkmk=%(url)s&title=%(title)s')
+
+
+def spam_check(sender, comment, request, **kwargs):
+    akismet.USERAGENT = 'blog.cihar.com/0.1'
+
+    try:
+        real_key = akismet.verify_key(
+            settings.AKISMET_API_KEY,
+            'http://blog.cihar.com',
+        )
+        if real_key:
+            is_spam = akismet.comment_check(
+                settings.AKISMET_API_KEY,
+                'http://blog.cihar.com',
+                request.META['REMOTE_ADDR'],
+                request.META['HTTP_USER_AGENT'],
+                comment_content=comment.comment
+            )
+            if is_spam:
+                return False
+            else:
+                return True
+    except akismet.AkismetError, e:
+        print 'Something went wrong, allowing comment'
+        print e.response, e.statuscode
+        return True
+
+comment_will_be_posted.connect(
+    spam_check,
+    sender=Comment,
+    dispatch_uid="comment_spam_check_akismet"
+)
