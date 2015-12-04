@@ -1,3 +1,4 @@
 *.swp
 *.pyc
 blog.db
+/django_comments
