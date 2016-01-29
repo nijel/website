@@ -72,6 +72,9 @@ urlpatterns = [
     url(r'^talks/2013/$', WebTemplateView.as_view(template_name='talks/index-2013.html', page_title=ugettext_lazy('Talks 2013'))),
     url(r'^talks/2013/python/$', WebTemplateView.as_view(template_name='talks/python-2013.html', page_title=ugettext_lazy('Python training at SUSE'))),
 
+    url(r'^talks/2016/$', WebTemplateView.as_view(template_name='talks/index-2016.html', page_title=ugettext_lazy('Talks 2016'))),
+    url(r'^talks/2016/fosdem-weblate/$', WebTemplateView.as_view(template_name='talks/fosdem-weblate-2016.html', page_title=ugettext_lazy('Continuous translation with Weblate - FOSDEM 2016 (English)'))),
+
     url(r'^TCDJTCJVDANCF.html$', WebTemplateView.as_view(template_name='TCDJTCJVDANCF.html', page_title='TCDJTCJVDANCF')),
 
     url(r'^admin/doc/', include('django.contrib.admindocs.urls')),

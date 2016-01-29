@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% load filelinks %}
+
+{% block content %}
+
+<p>
+This has been presented 31. 1. 2016 on <a href="http://fosdem.org/2016/">FOSDEM Conference</a> in English language.
+</p>
+<h2>{% trans "Summary" %}</h2>
+<p>
+Translating actively developed project can be sometimes challenging, but there are ways to improve the workflow. With Weblate you can boost your translators community by giving them instant access to edit current strings and pushing them directly to your VCS.
+</p>
+
+<p>
+Tired of manual merging of translations, pulling them from third party services or receiving them by email? With Weblate the translations are instantly available in the VCS repository and translators automatically follow your development. Weblate can help you with other parts of the translation process as well - keeping in sync translations of multiple branches or doing quality checks on the translations. On top of that it retains proper attribution for translations as they are the authors of VCS commits.
+</p>
+
+<h2>{% trans "Presentations" %}</h2>
+<ul>
+<li>{% filelink "publications/fosdem-weblate-2016/weblate-2016-fosdem.odp" _("weblate-2016-fosdem.odp (OpenDocument presentation)") %}</li>
+<li>{% filelink "publications/fosdem-weblate-2016/weblate-2016-fosdem.pdf" _("weblate-2016-fosdem.pdf (PDF)") %}</li>
+<li><a href="https://speakerdeck.com/nijel/weblate-2016-fosdem">{% trans "Online at Speaker Deck" %}</a></li>
+</ul>
+
+<h2>{% trans "Videos" %}</h2>
+
+TODO
+
+<h2>{% trans "Related links" %}</h2>
+
+<ul>
+<li><a href="https://weblate.org/">Weblate</a></li>
+<li><a href="https://demo.weblate.org/">Weblate demo</a></li>
+<li><a href="https://github.com/nijel/weblate/">Weblate on GitHub</a></li>
+<li><a href="https://docs.weblate.org/">Documentation</a></li>
+</ul>
+
+
+<p>
+{% blocktrans %}
+All documents on this page are released under GNU FDL without invariant sections.
+{% endblocktrans %}
+</p>
+
+
+{% endblock %}
