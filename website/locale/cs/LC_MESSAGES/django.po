@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2015-10-15 09:50+0200\n"
+"POT-Creation-Date: 2016-03-24 10:18+0100\n"
 "PO-Revision-Date: 2015-10-15 09:51+0200\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,91 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2.5-dev\n"
 
-#: urls.py:14
-msgid "cihar.com"
-msgstr "cihar.com"
-
-#: urls.py:15 html/core.html:103
-msgid "License"
-msgstr "Licence"
-
-#: urls.py:16 html/core.html:105
-msgid "Search"
-msgstr "Vyhledávání"
-
-#: urls.py:17 html/core.html:104 html/index.html:86
-msgid "Donate"
-msgstr "Přispějte"
-
-#: urls.py:18
-msgid "Thanks for donation"
-msgstr "Děkuji za příspěvek"
-
-#: urls.py:19 html/core.html:33
-msgid "Contact"
-msgstr "Kontakt"
-
-#: urls.py:26 html/core.html:36
-msgid "Publications"
-msgstr "Publikace"
-
-#: urls.py:54
-msgid "Various articles"
-msgstr "Různé články"
-
-#: urls.py:55 html/publications/index.html:79
-#: html/publications/misc/debian-repository-howto.html:6
-#: html/publications/misc/index.html:9
-msgid "Debian repository howto"
-msgstr "Návod na repository pro Debian"
-
-#: urls.py:57 html/publications/index.html:81
-#: html/publications/misc/index.html:11
-msgid "Tricks for Alcatel 501"
-msgstr "Triky pro Alcatel 501"
-
-#: urls.py:58 html/publications/index.html:82
-#: html/publications/misc/index.html:12
-msgid "Service menu in Alcatel 501"
-msgstr "Servisní menu Alcatel 501"
-
-#: urls.py:59
-msgid "State and future of phpMyAdmin"
-msgstr "Stav a budoucnost phpMyAdmina"
-
-#: urls.py:60
-msgid "Expert Python Programming review"
-msgstr "Recenze knihy Expert Python Programming"
-
-#: urls.py:63
-msgid "Talks"
-msgstr "Přednášky"
-
-#: urls.py:64
-msgid "Talks 2006"
-msgstr "Přednášky 2006"
-
-#: urls.py:65
-msgid "Mobile phones in Linux - LinuxAlt 2006"
-msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
-
-#: urls.py:66
-msgid "Talks 2012"
-msgstr "Přednášky 2012"
-
-#: urls.py:67
-msgid "Online translating using Weblate - openSUSE Conference 2012"
-msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012"
-
-#: urls.py:69
-msgid "Talks 2013"
-msgstr "Přednášky 2013"
-
-#: urls.py:70
-msgid "Python training at SUSE"
-msgstr "Výuka Pythonu v SUSE"
-
-#: html/base.html:23 html/software/ukolovnik.html:44
+#: html/base.html:23 html/software/ukolovnik.html.py:44
 msgid "Screenshots"
 msgstr "Obrázky"
 
@@ -173,6 +89,10 @@ msgstr "Domů"
 msgid "http://cihar.com/contact/"
 msgstr "/contact/"
 
+#: html/core.html:33 urls.py:22
+msgid "Contact"
+msgstr "Kontakt"
+
 #: html/core.html:34 html/core.html.py:76
 msgid "Blog"
 msgstr "Blog"
@@ -181,13 +101,17 @@ msgstr "Blog"
 msgid "http://cihar.com/software/"
 msgstr "/software/"
 
-#: html/core.html:35 html/index.html:43 software/views.py:22
+#: html/core.html:35 html/index.html.py:43 software/views.py:22
 msgid "Software"
 msgstr "Programy"
 
 #: html/core.html:36
 msgid "http://cihar.com/publications/"
 msgstr "/publications/"
+
+#: html/core.html:36 urls.py:29
+msgid "Publications"
+msgstr "Publikace"
 
 #: html/core.html:37
 msgid "http://photos.cihar.com/gallery/"
@@ -229,13 +153,25 @@ msgstr "Twitter"
 msgid "Support me"
 msgstr "Podpořte mě"
 
+#: html/core.html:103 urls.py:18
+msgid "License"
+msgstr "Licence"
+
 #: html/core.html:104
 msgid "Support me by donating money"
 msgstr "Podpořte mě finančním příspěvkem"
 
+#: html/core.html:104 html/index.html.py:86 urls.py:20
+msgid "Donate"
+msgstr "Přispějte"
+
 #: html/core.html:105
 msgid "Search this site"
 msgstr "Hledat na těchto stránkách"
+
+#: html/core.html:105 urls.py:19
+msgid "Search"
+msgstr "Vyhledávání"
 
 #: html/core.html:107
 msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
@@ -630,14 +566,6 @@ msgstr ""
 "(VČETNĚ NEDBALOSTI) NA JAKÉMKOLIV ZPŮSOBU POUŽITÍ TOHOTO SOFTWARE, I V "
 "PŘÍPADĚ, ŽE DRŽITEL PRÁV BYL UPOZORNĚN NA MOŽNOST TAKOVÝCH ŠKOD."
 
-#: html/title.html:19
-msgid "Page Not Found"
-msgstr "Stránka nebyla nalezena"
-
-#: html/title.html:21
-msgid "Server Error"
-msgstr "Chyba serveru"
-
 #: html/publications/index.html:9
 msgid ""
 "\n"
@@ -676,9 +604,25 @@ msgstr ""
 msgid "Reviews"
 msgstr "Recenze"
 
-#: html/publications/index.html:76 html/publications/misc/index.html:6
+#: html/publications/index.html:76 html/publications/misc/index.html.py:6
 msgid "Various publications"
 msgstr "Různé publikace"
+
+#: html/publications/index.html:79
+#: html/publications/misc/debian-repository-howto.html:6
+#: html/publications/misc/index.html:9 urls.py:58
+msgid "Debian repository howto"
+msgstr "Návod na repository pro Debian"
+
+#: html/publications/index.html:81 html/publications/misc/index.html.py:11
+#: urls.py:60
+msgid "Tricks for Alcatel 501"
+msgstr "Triky pro Alcatel 501"
+
+#: html/publications/index.html:82 html/publications/misc/index.html.py:12
+#: urls.py:61
+msgid "Service menu in Alcatel 501"
+msgstr "Servisní menu Alcatel 501"
 
 #: html/publications/index.html:85
 msgid "Diploma thesis"
@@ -1210,16 +1154,16 @@ msgstr ""
 "\"http://www.enyo.de/fw/software/apt-secure/\">APT 0.6</a> a novějšího mohli "
 "ověřit původ balíčků:"
 
-#: html/software/alcasync.html:8 html/software/codeconv.html:7
-#: html/software/diva.html:7 html/software/dofcalc.html:8
-#: html/software/enca.html:8 html/software/filebrowser.html:7
-#: html/software/gepes.html:8 html/software/hotsanic.html:7
-#: html/software/imap-utils.html:9 html/software/jabber.html:7
-#: html/software/kalcatel.html:8 html/software/ntp.html:6
-#: html/software/odorik.html:7 html/software/photo-uploader.html:9
-#: html/software/phpmyadmin.html:7 html/software/polld.html:7
-#: html/software/slovnik.html:8 html/software/ukolovnik.html:8
-#: html/software/wessie.html:7 html/software/winexit.html:7
+#: html/software/alcasync.html:8 html/software/codeconv.html.py:7
+#: html/software/diva.html:7 html/software/dofcalc.html.py:8
+#: html/software/enca.html:8 html/software/filebrowser.html.py:7
+#: html/software/gepes.html:8 html/software/hotsanic.html.py:7
+#: html/software/imap-utils.html:9 html/software/jabber.html.py:7
+#: html/software/kalcatel.html:8 html/software/ntp.html.py:6
+#: html/software/odorik.html:7 html/software/photo-uploader.html.py:9
+#: html/software/phpmyadmin.html:7 html/software/polld.html.py:7
+#: html/software/slovnik.html:8 html/software/ukolovnik.html.py:8
+#: html/software/wessie.html:7 html/software/winexit.html.py:7
 msgid "About"
 msgstr "O programu"
 
@@ -1267,23 +1211,23 @@ msgstr ""
 "licencí, musíte získat písemné povolení od autora. Archív obsahuje i "
 "ukázkový program alcatest, který ukazuje jednoduché použití."
 
-#: html/software/alcasync.html:18 html/software/codeconv.html:53
+#: html/software/alcasync.html:18 html/software/codeconv.html.py:53
 #: html/software/debian.html:50 html/software/debian.html.py:84
-#: html/software/diva.html:17 html/software/dofcalc.html:19
-#: html/software/enca.html:21 html/software/filebrowser.html:15
-#: html/software/gepes.html:29 html/software/hotsanic.html:18
-#: html/software/imap-utils.html:35 html/software/kalcatel.html:48
-#: html/software/photo-uploader.html:62 html/software/polld.html:17
-#: html/software/slovnik.html:63 html/software/ukolovnik.html:48
+#: html/software/diva.html:17 html/software/dofcalc.html.py:22
+#: html/software/enca.html:21 html/software/filebrowser.html.py:15
+#: html/software/gepes.html:32 html/software/hotsanic.html.py:18
+#: html/software/imap-utils.html:35 html/software/kalcatel.html.py:48
+#: html/software/photo-uploader.html:62 html/software/polld.html.py:17
+#: html/software/slovnik.html:63 html/software/ukolovnik.html.py:48
 #: html/software/winexit.html:42
 msgid "Download"
 msgstr "Stáhnout"
 
-#: html/software/alcasync.html:23 html/software/kalcatel.html:53
+#: html/software/alcasync.html:23 html/software/kalcatel.html.py:53
 msgid "Other download options"
 msgstr "Další možnosti stažení"
 
-#: html/software/codeconv.html:9 html/software/winexit.html:9
+#: html/software/codeconv.html:9 html/software/winexit.html.py:9
 msgid ""
 "\n"
 "This tool is no longer developed nor maintained. Should you be interested in "
@@ -1342,12 +1286,12 @@ msgstr "Převod všech souborů ve složce"
 msgid "Support for removing accents"
 msgstr "Podpora pro odstranění háčků a čárek"
 
-#: html/software/codeconv.html:34 html/software/gitlink.html:2
+#: html/software/codeconv.html:34 html/software/gitlink.html.py:2
 #: html/software/winexit.html:25
 msgid "Sources"
 msgstr "Zdrojové kódy"
 
-#: html/software/codeconv.html:37 html/software/winexit.html:28
+#: html/software/codeconv.html:37 html/software/winexit.html.py:28
 msgid ""
 "\n"
 "As I do not use Windows anymore, this program looks for new maintainer. "
@@ -1514,7 +1458,12 @@ msgstr "Generátor playlistu"
 msgid "MP3 uploader and recompressor"
 msgstr "Nahrávač MP3 s možností změny komprese"
 
-#: html/software/dofcalc.html:10
+#: html/software/dofcalc.html:10 html/software/gepes.html.py:10
+#: html/software/photo-uploader.html:11
+msgid "I'm sorry, but this software is not maintained anymore."
+msgstr "Tento program už nadále není udržován."
+
+#: html/software/dofcalc.html:13
 msgid ""
 "DOF Calc helps you calculate the depth of field in your photographs for "
 "Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth "
@@ -1524,16 +1473,16 @@ msgstr ""
 "Nokii N9 (Harmattan). Pomůže vám vybrat vhodnou clonu pro hloubku ostrosti "
 "jakou si přejete. Zároveň umí spočítat hyperfokální vzdálenost."
 
-#: html/software/dofcalc.html:14
+#: html/software/dofcalc.html:17
 msgid "Compatible with all cameras and lenses as it is fully customizable."
 msgstr ""
 "Kompatibilní se všemi fotoaparáty a objektivy, protože je plně nastavitelné."
 
-#: html/software/dofcalc.html:17 html/software/gepes.html:27
+#: html/software/dofcalc.html:20 html/software/gepes.html.py:30
 msgid "Recent blog posts about Meego"
 msgstr "Poslední zápisky v blogu o Meego"
 
-#: html/software/dofcalc.html:22
+#: html/software/dofcalc.html:25
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
@@ -1574,7 +1523,7 @@ msgstr ""
 msgid "Recent blog posts about Enca"
 msgstr "Poslední zápisky v blogu o Ence"
 
-#: html/software/enca.html:15 html/software/odorik.html:58
+#: html/software/enca.html:15 html/software/odorik.html.py:58
 #: html/talks/linuxalt-2006.html:64
 msgid "Documentation"
 msgstr "Dokumentace"
@@ -1598,7 +1547,7 @@ msgstr ""
 "Jednoduchý skript v PHP pro zobrazování výpisů adresářů v PHP stránkách, "
 "volitelně umí zobrazovat i popisky a MD5 souborů.\n"
 
-#: html/software/gepes.html:10
+#: html/software/gepes.html:13
 msgid ""
 "Various GPS and compass based tools for Nokia N9 (Harmattan). It supports "
 "displaying of GPS coordinates, speed, sun rise and sun set for current "
@@ -1608,35 +1557,35 @@ msgstr ""
 "GPS souřadnice, rychlost, informace o východu a západu slunce a měsíce pro "
 "aktuální polohu, fázi měsíce, kompas a další."
 
-#: html/software/gepes.html:14
+#: html/software/gepes.html:17
 msgid "Currently supported features:"
 msgstr "Podporované funkce:"
 
-#: html/software/gepes.html:18
+#: html/software/gepes.html:21
 msgid "Displaying GPS data"
 msgstr "Zobrazení dat GPS"
 
-#: html/software/gepes.html:19
+#: html/software/gepes.html:22
 msgid "Showing compass with current azimuth"
 msgstr "Kompas ukazující aktuální azimut"
 
-#: html/software/gepes.html:20
+#: html/software/gepes.html:23
 msgid "Calculating moon phase"
 msgstr "Výpočet fáze měsíce"
 
-#: html/software/gepes.html:21
+#: html/software/gepes.html:24
 msgid "Calculating sun rise and set times for current location"
 msgstr "Výpočet času východu a západu slunce pro aktuální umístění"
 
-#: html/software/gepes.html:22
+#: html/software/gepes.html:25
 msgid "Calculaling sun rise, set and current azimuth for current location"
 msgstr "Výpočet azimutu východu a západu slunce pro aktuální umístění"
 
-#: html/software/gepes.html:23
+#: html/software/gepes.html:26
 msgid "Showing the sun azimuth on compass"
 msgstr "Zobrazení azimutu slunce na kompasu"
 
-#: html/software/gepes.html:32
+#: html/software/gepes.html:35
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/"
@@ -1646,11 +1595,11 @@ msgstr ""
 "Nejnovější verzi si můžete nainstalovat z <a href=\"http://store.ovi.com/"
 "content/206727\">Nokia Store</a>.\n"
 
-#: html/software/gepes.html:50
+#: html/software/gepes.html:53
 msgid "Translate"
 msgstr "Překlad"
 
-#: html/software/gepes.html:53
+#: html/software/gepes.html:56
 msgid ""
 "You can translate GePeS to your language on <a href=\"https://hosted.weblate."
 "org/engage/gepes/\">translation server</a>. Should your language be missing, "
@@ -1937,7 +1886,7 @@ msgstr ""
 "Statistiky serveru jsou dostupné na <a href=\"http://www.pool.ntp.org/"
 "scores/77.78.110.71\">pool.ntp.org</a>."
 
-#: html/software/ntp.html:12 html/software/photo-uploader.html:46
+#: html/software/ntp.html:12 html/software/photo-uploader.html.py:46
 msgid "Usage"
 msgstr "Použití"
 
@@ -1989,17 +1938,13 @@ msgstr ""
 "Kompletní dokumentace API a příkazové řádky je na <a href=\"http://odorik."
 "readthedocs.org/cs/latest/\">readthedocs.org</a>."
 
-#: html/software/odorik.html:66 html/software/slovnik.html:56
+#: html/software/odorik.html:66 html/software/slovnik.html.py:56
 msgid "Installation"
 msgstr "Instalace"
 
 #: html/software/odorik.html:68
 msgid "Install from GitHub repository or use pip:"
 msgstr "Instalujte z GitHubu nebo použijte pip:"
-
-#: html/software/photo-uploader.html:11
-msgid "I'm sorry, but this software is not maintained anymore."
-msgstr "Tento program už nadále není udržován."
 
 #: html/software/photo-uploader.html:14
 msgid ""
@@ -2021,7 +1966,7 @@ msgstr ""
 msgid "Recent blog posts about Photo uploader"
 msgstr "Poslední zápisky v blogu o Photo uploaderu"
 
-#: html/software/photo-uploader.html:39 html/software/ukolovnik.html:37
+#: html/software/photo-uploader.html:39 html/software/ukolovnik.html.py:37
 msgid "Requirements"
 msgstr "Požadavky"
 
@@ -2170,9 +2115,15 @@ msgid "German-Czech dictionary for StarDict"
 msgstr "Německo-Český slovník pro StarDict"
 
 #: html/software/slovnik.html:32
+#, fuzzy
+#| msgid ""
+#| "\n"
+#| "Daily snapshots of <a href=\"http://slovnik.hrach.eu/\">Česko-německý\n"
+#| "GNU/FDL slovník</a>.\n"
 msgid ""
 "\n"
-"Daily snapshots of <a href=\"http://slovnik.hrach.eu/\">Česko-německý\n"
+"Daily snapshots of <a href=\"http://gnu.nemeckoceskyslovnik.cz/\">Česko-"
+"německý\n"
 "GNU/FDL slovník</a>.\n"
 msgstr ""
 "\n"
@@ -2434,17 +2385,72 @@ msgstr ""
 msgid "Program with sources"
 msgstr "Program se zdrojovými kódy"
 
-#: html/talks/index-2006.html:7 html/talks/index.html:7
+#: html/talks/fosdem-weblate-2016.html:10 html/talks/linuxalt-2006.html:12
+#: html/talks/osc-weblate-2012.html.py:12 html/talks/python-2013.html:7
+msgid "Summary"
+msgstr "Shrnutí"
+
+#: html/talks/fosdem-weblate-2016.html:19 html/talks/linuxalt-2006.html:28
+#: html/talks/osc-weblate-2012.html.py:17 html/talks/python-2013.html:12
+msgid "Presentations"
+msgstr "Prezentace"
+
+#: html/talks/fosdem-weblate-2016.html:21
+#, fuzzy
+#| msgid "weblate-linuxdays.odp (OpenDocument presentation)"
+msgid "weblate-2016-fosdem.odp (OpenDocument presentation)"
+msgstr "weblate-linuxdays.odp (prezentace OpenDocument)"
+
+#: html/talks/fosdem-weblate-2016.html:22
+#, fuzzy
+#| msgid "weblate-linuxdays.pdf (PDF)"
+msgid "weblate-2016-fosdem.pdf (PDF)"
+msgstr "weblate-linuxdays.pdf (PDF)"
+
+#: html/talks/fosdem-weblate-2016.html:23 html/talks/linuxalt-2006.html:32
+#: html/talks/osc-weblate-2012.html.py:21
+msgid "Online at Speaker Deck"
+msgstr "Online na Speaker Decku"
+
+#: html/talks/fosdem-weblate-2016.html:26 html/talks/linuxalt-2006.html:35
+#: html/talks/osc-weblate-2012.html.py:24
+msgid "Videos"
+msgstr "Videa"
+
+#: html/talks/fosdem-weblate-2016.html:30 html/talks/linuxalt-2006.html:43
+#: html/talks/osc-weblate-2012.html.py:30 html/talks/python-2013.html:23
+msgid "Related links"
+msgstr "Související odkazy"
+
+#: html/talks/fosdem-weblate-2016.html:41 html/talks/linuxalt-2006.html:71
+#: html/talks/osc-weblate-2012.html.py:39
+msgid ""
+"\n"
+"All documents on this page are released under GNU FDL without invariant "
+"sections.\n"
+msgstr ""
+"\n"
+"Všechny dokumenty na této stránce jsou vydány pod GNU FDL bez neměnných "
+"částí.\n"
+
+#: html/talks/index-2006.html:7 html/talks/index.html.py:7
 msgid "Mobile phones in Linux - LinuxAlt 2006 (Czech)"
 msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006 (Česky)"
 
-#: html/talks/index-2012.html:7 html/talks/index.html:8
+#: html/talks/index-2012.html:7 html/talks/index.html.py:8
 msgid "Online translating using Weblate - openSUSE Conference 2012 (English)"
 msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012 (anglicky)"
 
-#: html/talks/index-2013.html:8 html/talks/index.html:9
+#: html/talks/index-2013.html:7 html/talks/index.html.py:9
 msgid "Python courses at SUSE (Czech)"
 msgstr "Výuka Pythonu v SUSE (Česky)"
+
+#: html/talks/index-2016.html:7 html/talks/index.html.py:10 urls.py:76
+#, fuzzy
+#| msgid ""
+#| "Online translating using Weblate - openSUSE Conference 2012 (English)"
+msgid "Continuous translation with Weblate - FOSDEM 2016 (English)"
+msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012 (anglicky)"
 
 #: html/talks/linuxalt-2006.html:8
 msgid ""
@@ -2455,11 +2461,6 @@ msgstr ""
 "\n"
 "Tato prezentace proběhla 4. 11. 2006 na konferenci <a href=\"http://www."
 "linuxalt.cz/\">LinuxAlt</a> v češtině.\n"
-
-#: html/talks/linuxalt-2006.html:12 html/talks/osc-weblate-2012.html:12
-#: html/talks/python-2013.html:7
-msgid "Summary"
-msgstr "Shrnutí"
 
 #: html/talks/linuxalt-2006.html:14
 msgid ""
@@ -2493,11 +2494,6 @@ msgstr "2006-11-linuxalt-text.odt (text OpenDocument)"
 msgid "2006-11-linuxalt-text.pdf (PDF)"
 msgstr "2006-11-linuxalt-text.pdf (PDF)"
 
-#: html/talks/linuxalt-2006.html:28 html/talks/osc-weblate-2012.html:17
-#: html/talks/python-2013.html:12
-msgid "Presentations"
-msgstr "Prezentace"
-
 #: html/talks/linuxalt-2006.html:30
 msgid "2006-11-linuxalt.odp (OpenDocument presentation)"
 msgstr "2006-11-linuxalt.odp (prezentace OpenDocument)"
@@ -2505,14 +2501,6 @@ msgstr "2006-11-linuxalt.odp (prezentace OpenDocument)"
 #: html/talks/linuxalt-2006.html:31
 msgid "2006-11-linuxalt.pdf (PDF)"
 msgstr "2006-11-linuxalt.pdf (PDF)"
-
-#: html/talks/linuxalt-2006.html:32 html/talks/osc-weblate-2012.html:21
-msgid "Online at Speaker Deck"
-msgstr "Online na Speaker Decku"
-
-#: html/talks/linuxalt-2006.html:35 html/talks/osc-weblate-2012.html:24
-msgid "Videos"
-msgstr "Videa"
 
 #: html/talks/linuxalt-2006.html:37
 msgid "Low quality"
@@ -2526,11 +2514,6 @@ msgstr "Střední kvalita"
 msgid "High quality"
 msgstr "Vysoká kvalita"
 
-#: html/talks/linuxalt-2006.html:43 html/talks/osc-weblate-2012.html:30
-#: html/talks/python-2013.html:23
-msgid "Related links"
-msgstr "Související odkazy"
-
 #: html/talks/linuxalt-2006.html:45
 msgid "Programs"
 msgstr "Programy"
@@ -2538,16 +2521,6 @@ msgstr "Programy"
 #: html/talks/linuxalt-2006.html:59
 msgid "Phones and Linux"
 msgstr "Telefony a Linux"
-
-#: html/talks/linuxalt-2006.html:71 html/talks/osc-weblate-2012.html:39
-msgid ""
-"\n"
-"All documents on this page are released under GNU FDL without invariant "
-"sections.\n"
-msgstr ""
-"\n"
-"Všechny dokumenty na této stránce jsou vydány pod GNU FDL bez neměnných "
-"částí.\n"
 
 #: html/talks/osc-weblate-2012.html:8
 msgid ""
@@ -2604,6 +2577,14 @@ msgstr "Python Package Index"
 #: html/talks/python-2013.html:29
 msgid "Standard Python library documentation"
 msgstr "Dokumentace standardních knihoven Pythonu"
+
+#: html/title.html:19
+msgid "Page Not Found"
+msgstr "Stránka nebyla nalezena"
+
+#: html/title.html:21
+msgid "Server Error"
+msgstr "Chyba serveru"
 
 #: software/data.py:5
 msgid "Ukolovnik 0.1"
@@ -2883,11 +2864,6 @@ msgstr "Veřejně dostupný NTP server."
 msgid "Publicly available Jabber server."
 msgstr "Veřejně dostupný Jabber server."
 
-#: software/views.py:89
-#, python-format
-msgid "%s screenshots"
-msgstr "%s - obrázky"
-
 #: software/templatetags/filelinks.py:17
 msgid "0 bytes"
 msgstr "0 bajtů"
@@ -2943,6 +2919,65 @@ msgstr "Zdrojáky, komprimované 7zipem"
 #, python-format
 msgid "You can download sources for current version %s:"
 msgstr "Můžete si stáhnout zdrojové kódy pro aktuální verzi %s:"
+
+#: software/views.py:89
+#, python-format
+msgid "%s screenshots"
+msgstr "%s - obrázky"
+
+#: urls.py:17
+msgid "cihar.com"
+msgstr "cihar.com"
+
+#: urls.py:21
+msgid "Thanks for donation"
+msgstr "Děkuji za příspěvek"
+
+#: urls.py:57
+msgid "Various articles"
+msgstr "Různé články"
+
+#: urls.py:62
+msgid "State and future of phpMyAdmin"
+msgstr "Stav a budoucnost phpMyAdmina"
+
+#: urls.py:63
+msgid "Expert Python Programming review"
+msgstr "Recenze knihy Expert Python Programming"
+
+#: urls.py:66
+msgid "Talks"
+msgstr "Přednášky"
+
+#: urls.py:67
+msgid "Talks 2006"
+msgstr "Přednášky 2006"
+
+#: urls.py:68
+msgid "Mobile phones in Linux - LinuxAlt 2006"
+msgstr "Mobilní telefony v Linuxu - LinuxAlt 2006"
+
+#: urls.py:69
+msgid "Talks 2012"
+msgstr "Přednášky 2012"
+
+#: urls.py:70
+msgid "Online translating using Weblate - openSUSE Conference 2012"
+msgstr "Online překlad pomocí Weblate - openSUSE Conference 2012"
+
+#: urls.py:72
+msgid "Talks 2013"
+msgstr "Přednášky 2013"
+
+#: urls.py:73
+msgid "Python training at SUSE"
+msgstr "Výuka Pythonu v SUSE"
+
+#: urls.py:75
+#, fuzzy
+#| msgid "Talks 2012"
+msgid "Talks 2016"
+msgstr "Přednášky 2012"
 
 #~ msgid "Other possibilities"
 #~ msgstr "Další možnosti"
