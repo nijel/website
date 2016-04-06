@@ -121,7 +121,7 @@ def spam_check(sender, comment, request, **kwargs):
                 'http://blog.cihar.com',
                 request.META['REMOTE_ADDR'],
                 request.META['HTTP_USER_AGENT'],
-                comment_content=comment.comment
+                comment_content=comment.comment.encode('utf-8')
             )
             if is_spam:
                 return False
