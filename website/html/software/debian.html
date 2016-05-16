@@ -39,7 +39,7 @@ deb-src http://dl.cihar.com/debian unstable main contrib non-free
 
 <p>{% trans "Alternatively you can fetch it from the keyserver:" %}</p>
 
-<pre>gpg --recv-keys DCE7B04E7C6E3CD9 &amp;&amp; gpg --export --armor DCE7B04E7C6E3CD9 | sudo apt-key add -</pre>
+<pre>apt-key adv --keyserver keys.gnupg.net --recv-keys DCE7B04E7C6E3CD9</pre>
 
 <h3>{% trans "Binary Packages Listing" %}</h3>
 {% for section in pkglist %}
