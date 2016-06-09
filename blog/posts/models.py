@@ -9,11 +9,14 @@ from django_comments.models import Comment
 import akismet
 import datetime
 import html2text
+import os.path
 
 LANGUAGES = (
     ('en_GB', 'English'),
     ('cs_CZ', 'Czech'),
     )
+
+IMAGES = os.path.join(settings.MEDIA_ROOT, 'og')
 
 # Create your models here.
 class BlogEntry(models.Model):
@@ -27,6 +30,16 @@ class BlogEntry(models.Model):
     language = models.CharField(choices = LANGUAGES, default = 'en_GB', max_length = 10)
     author = models.ForeignKey(User, editable=False)
     comments = models.IntegerField(choices = ((0,'Auto'),(1,'Force enabled'),(-1,'Force disabled')), default = 0)
+    image = models.FilePathField(
+        blank=True,
+        path=IMAGES,
+        match='.*\.png$'
+    )
+
+    def get_image_path(self):
+        if not self.image:
+            return None
+        return self.image[len(IMAGES):].lstrip('/')
 
     def get_absolute_url(self):
         return '/archives/%(year)d/%(month)02d/%(day)02d/%(slug)s/' % {
