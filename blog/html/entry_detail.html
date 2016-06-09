@@ -4,6 +4,7 @@
 
   {% block ogtags %}
   <meta property="article:published_time" content="{{ object.date.isoformat }}" />
+  <meta property="og:description" content="{{ object.summary }}" /> 
 {% for tag in object.all_tags %}
   <meta property="article:tag" content="{{ tag.name }}" />
 {% endfor %}

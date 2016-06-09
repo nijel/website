@@ -81,7 +81,7 @@ class BlogEntry(models.Model):
 
 
     def generate_share_url(self, template):
-        url = 'http://blog.cihar.com%s' % self.get_absolute_url()
+        url = 'https://blog.cihar.com%s' % self.get_absolute_url()
         title = u'Michal Čihař: %s' % self.title
         return template % {
             'url': url,
