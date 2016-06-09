@@ -2,7 +2,7 @@ from models import BlogEntry
 from django.contrib import admin
 
 class BlogEntryAdmin(admin.ModelAdmin):
-    list_display = ['title', 'date', 'author', 'slug']
+    list_display = ['title', 'date', 'author', 'slug', 'image']
     prepopulated_fields = {'slug': ('title',)}
     search_fields = ['title', 'slug']
     ordering = ('-date',)
