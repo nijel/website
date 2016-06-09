@@ -9,6 +9,12 @@
   <meta name="keywords" content="gammu,phpmyadmin,wammu,smsd,pentax,django,python" />
   <link rel="copyright" href="/license/" />
   <title>{% include "title.html" %} - Michal Čihař</title>
+  <meta property="og:site_name" content="Michal Čihař" />
+  <meta property="og:title" content="{% include "title.html" %}" />
+  <meta property="article:author" content="https://www.facebook.com/michal.cihar" />
+  <meta property="og:type" content="article" />
+  {% block ogtags %}
+  {% endblock %}
   <script type="text/javascript" src="/media/js/jquery-1.4.3.min.js"></script>
   <script type="text/javascript" src="/media/js/jquery.color.min.js"></script>
   <script type="text/javascript" src="/media/js/jquery.lightbox.min.js"></script>
