@@ -2,6 +2,10 @@
 
 {% load comments %}
 
+  {% block ogtags %}
+  <meta property="article:published_time" content="{{ object.date.isoformat }}" />
+  {% endblock %}
+
 {% block description %}{{ object.summary }}{% endblock %}
 
 {% block content %}
