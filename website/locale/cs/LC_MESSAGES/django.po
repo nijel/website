@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2016-05-12 08:55+0200\n"
+"POT-Creation-Date: 2016-06-22 17:33+0200\n"
 "PO-Revision-Date: 2016-05-12 09:02+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 2.7-dev\n"
 
-#: html/base.html:36 html/software/ukolovnik.html:44
+#: html/base.html:42 html/software/ukolovnik.html:44
 msgid "Screenshots"
 msgstr "Obrázky"
 
@@ -380,6 +380,12 @@ msgstr ""
 "\n"
 "Pomohl jsem vám? Chcete ocenit mojí práci na free software? <a href=\"/"
 "donate/\">Přispějte mi</a>.\n"
+
+#: html/index.html:96
+#, fuzzy
+#| msgid "Currently supported features:"
+msgid "Current supporters:"
+msgstr "Podporované funkce:"
 
 #: html/license.html:6
 msgid "Content License"
@@ -1392,13 +1398,6 @@ msgid "Security"
 msgstr "Bezpečnost"
 
 #: html/software/debian.html:33
-#| msgid ""
-#| "All packages are signed by gpg key ID <code>E64A2AA53714DD6A</code> "
-#| "(fingerprint: <code>51D4 73F3 8F6D C708 53D4 2E5D E64A 2AA5 3714 DD6A</"
-#| "code>).  This key is used only for signing of packages, do not accept it "
-#| "for anything else.  You should be able to fetch it from keyserver (eg.  "
-#| "subkeys.pgp.net). This key is signed by my regullar key, which you might "
-#| "have in near your trust path :-)."
 msgid ""
 "All packages are signed by gpg key ID <code>DCE7B04E7C6E3CD9</code> "
 "(fingerprint: <code>4732 8C5E CD1A 3840 0419  1F24 DCE7 B04E 7C6E 3CD9</"
@@ -1408,11 +1407,11 @@ msgid ""
 "near your trust path :-)."
 msgstr ""
 "Všech balíčky jsou podepsány gpg klíčem ID <code>1DCE7B04E7C6E3CD9</code> "
-"(fingerprint: <code>4732 8C5E CD1A 3840 0419  1F24 DCE7 B04E 7C6E "
-"3CD9</code>).  Tento klíč je používán jen pro podepisování balíčků, "
-"nepoužívejte ho na nic jiného. Klíč by měl být dostupný na keyserveru(např.  "
-"subkeys.pgp.net). Tento klíč je podepsaný mým klíčem, který snad máte v "
-"důvěryhodných klíčích :-)."
+"(fingerprint: <code>4732 8C5E CD1A 3840 0419  1F24 DCE7 B04E 7C6E 3CD9</"
+"code>).  Tento klíč je používán jen pro podepisování balíčků, nepoužívejte "
+"ho na nic jiného. Klíč by měl být dostupný na keyserveru(např.  subkeys.pgp."
+"net). Tento klíč je podepsaný mým klíčem, který snad máte v důvěryhodných "
+"klíčích :-)."
 
 #: html/software/debian.html:36
 msgid "To automatically trust the key, you need to import it to apt:"
@@ -1420,7 +1419,6 @@ msgstr ""
 "Pokud chcete klíči automaticky důvěřovat, můžete ho rovnou importovat do apt:"
 
 #: html/software/debian.html:40
-#| msgid "Alternatively, you can use ftp:"
 msgid "Alternatively you can fetch it from the keyserver:"
 msgstr "Alternativně ho můžete použít stáhnout z keyserveru:"
 
