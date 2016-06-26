@@ -33,10 +33,17 @@ class BlogEntry(models.Model):
     image = models.FilePathField(
         blank=True,
         path=IMAGES,
-        match='.*\.png$'
+        match='.*\.png$',
+        help_text='Opengraph image'
+    )
+    image_url = models.URLField(
+        blank=True,
+        help_text='Opengraph image URL'
     )
 
     def get_image_path(self):
+        if self.image_url:
+            return self.image_url
         if not self.image:
             return None
         return '/'.join(
