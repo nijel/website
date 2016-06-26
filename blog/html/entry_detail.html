@@ -7,7 +7,7 @@
   <meta property="og:description" content="{{ object.summary }}" /> 
   <meta property="og:url" content="https://blog.cihar.com{{ object.get_absolute_url}}" />
   {% if object.image %}
-  <meta property="og:image" content="https://blog.cihar.com/media/og/{{ object.get_image_path }}" />
+  <meta property="og:image" content="{{ object.get_image_path }}" />
   {% endif %}
 {% for tag in object.all_tags %}
   <meta property="article:tag" content="{{ tag.name }}" />

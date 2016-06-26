@@ -39,7 +39,10 @@ class BlogEntry(models.Model):
     def get_image_path(self):
         if not self.image:
             return None
-        return self.image[len(IMAGES):].lstrip('/')
+        return '/'.join(
+            'https://blog.cihar.com/media/og',
+            self.image[len(IMAGES):].lstrip('/')
+        )
 
     def get_absolute_url(self):
         return '/archives/%(year)d/%(month)02d/%(day)02d/%(slug)s/' % {
