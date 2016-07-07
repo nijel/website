@@ -10,10 +10,10 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2016-07-07 13:40+0200\n"
-"PO-Revision-Date: 2016-06-22 15:33+0000\n"
+"PO-Revision-Date: 2016-07-07 11:43+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2347,16 +2347,14 @@ msgstr ""
 
 #: html/software/utidylib.html:9 software/data.py:185
 msgid "Python module for the HTML tidy library."
-msgstr ""
+msgstr "Python modul pro knihovnu HTML tidy."
 
 #: html/software/utidylib.html:12
-#, fuzzy
 #| msgid "Recent blog posts about Odorik"
 msgid "Recent blog posts about uTidylib"
-msgstr "Poslední zápisky v blogu o modulu Odorik"
+msgstr "Poslední zápisky v blogu o modulu uTidylib"
 
 #: html/software/utidylib.html:17
-#, fuzzy
 #| msgid ""
 #| "There is comprehensive API and command line documentation at <a href="
 #| "\"http://odorik.readthedocs.org/en/latest/\">readthedocs.org</a>."
@@ -2364,14 +2362,13 @@ msgid ""
 "There is comprehensive API and command line documentation at <a href="
 "\"http://utidylib.readthedocs.io/en/latest/\">readthedocs.org</a>."
 msgstr ""
-"Kompletní dokumentace API a příkazové řádky je na <a href=\"http://odorik."
-"readthedocs.org/cs/latest/\">readthedocs.org</a>."
+"Kompletní dokumentace API a příkazové řádky je na <a href=\""
+"http://utidylib.readthedocs.io/en/latest/\">readthedocs.org</a>."
 
 #: html/software/utidylib.html:36
-#, fuzzy
 #| msgid "Install from GitHub repository or use pip:"
 msgid "Install from GitHub repository (pip version is currently outdated)."
-msgstr "Instalujte z GitHubu nebo použijte pip:"
+msgstr "Instalujte z GitHubu (pip není aktuální)."
 
 #: html/software/wessie.html:10
 msgid ""
