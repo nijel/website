@@ -89,6 +89,9 @@ PROGRAMS = [
         'link': 'odorik',
     },
     {
+        'link': 'utidylib',
+    },
+    {
         'link': 'debian',
     },
     {
@@ -176,6 +179,10 @@ PAGES = {
     'odorik': {
         'title': 'Odorik',
         'description': ugettext_lazy('Python module and command line utility to interact with <a href="http://www.odorik.cz/">Odorik</a> API.'),
+    },
+    'utidylib': {
+        'title': 'uTidylib',
+        'description': ugettext_lazy('Python module for the HTML tidy library.'),
     },
     'imap-utils': {
         'title': 'IMAP utils',
