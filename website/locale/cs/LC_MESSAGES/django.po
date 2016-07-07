@@ -2363,7 +2363,7 @@ msgstr ""
 
 #: html/software/utidylib.html:36
 #| msgid "Install from GitHub repository (pip version is currently outdated)."
-msgid "Please downalod from this page (pip version is currently outdated)."
+msgid "Please download from this page (pip version is currently outdated)."
 msgstr "Prosím stahujte z této stránky (pip není aktuální)."
 
 #: html/software/wessie.html:10
