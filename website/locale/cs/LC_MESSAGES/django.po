@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2016-06-22 17:33+0200\n"
+"POT-Creation-Date: 2016-07-07 13:40+0200\n"
 "PO-Revision-Date: 2016-06-22 15:33+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -382,7 +382,6 @@ msgstr ""
 "donate/\">Přispějte mi</a>.\n"
 
 #: html/index.html:96
-#| msgid "Currently supported features:"
 msgid "Current supporters:"
 msgstr "Podporují mě:"
 
@@ -1168,7 +1167,8 @@ msgstr ""
 #: html/software/odorik.html:7 html/software/photo-uploader.html:9
 #: html/software/phpmyadmin.html:7 html/software/polld.html:7
 #: html/software/slovnik.html:8 html/software/ukolovnik.html:8
-#: html/software/wessie.html:7 html/software/winexit.html:7
+#: html/software/utidylib.html:7 html/software/wessie.html:7
+#: html/software/winexit.html:7
 msgid "About"
 msgstr "O programu"
 
@@ -1224,7 +1224,7 @@ msgstr ""
 #: html/software/imap-utils.html:35 html/software/kalcatel.html:48
 #: html/software/photo-uploader.html:62 html/software/polld.html:17
 #: html/software/slovnik.html:63 html/software/ukolovnik.html:48
-#: html/software/winexit.html:42
+#: html/software/utidylib.html:20 html/software/winexit.html:42
 msgid "Download"
 msgstr "Stáhnout"
 
@@ -1516,7 +1516,7 @@ msgstr ""
 "Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
 "vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
 
-#: html/software/enca.html:10 software/data.py:174
+#: html/software/enca.html:10 software/data.py:177
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -1533,7 +1533,7 @@ msgid "Recent blog posts about Enca"
 msgstr "Poslední zápisky v blogu o Ence"
 
 #: html/software/enca.html:15 html/software/odorik.html:58
-#: html/talks/linuxalt-2006.html:64
+#: html/software/utidylib.html:14 html/talks/linuxalt-2006.html:64
 msgid "Documentation"
 msgstr "Dokumentace"
 
@@ -1907,7 +1907,7 @@ msgstr ""
 "Pokud chcete používat tento server, doporučuji nastavit ntp k používání pool."
 "ntp.org, jen tak se vyhnete problémům s případným výpadkem:"
 
-#: html/software/odorik.html:9 software/data.py:178
+#: html/software/odorik.html:9 software/data.py:181
 msgid ""
 "Python module and command line utility to interact with <a href=\"http://www."
 "odorik.cz/\">Odorik</a> API."
@@ -1948,10 +1948,11 @@ msgstr ""
 "readthedocs.org/cs/latest/\">readthedocs.org</a>."
 
 #: html/software/odorik.html:66 html/software/slovnik.html:56
+#: html/software/utidylib.html:34
 msgid "Installation"
 msgstr "Instalace"
 
-#: html/software/odorik.html:68
+#: html/software/odorik.html:68 html/software/utidylib.html:39
 msgid "Install from GitHub repository or use pip:"
 msgstr "Instalujte z GitHubu nebo použijte pip:"
 
@@ -2344,6 +2345,34 @@ msgstr ""
 "Můžete si prohlédnout pár <a href=\"/software/ukolovnik/screenshots/"
 "\">obrázků</a> ukazujících tuto aplikaci."
 
+#: html/software/utidylib.html:9 software/data.py:185
+msgid "Python module for the HTML tidy library."
+msgstr ""
+
+#: html/software/utidylib.html:12
+#, fuzzy
+#| msgid "Recent blog posts about Odorik"
+msgid "Recent blog posts about uTidylib"
+msgstr "Poslední zápisky v blogu o modulu Odorik"
+
+#: html/software/utidylib.html:17
+#, fuzzy
+#| msgid ""
+#| "There is comprehensive API and command line documentation at <a href="
+#| "\"http://odorik.readthedocs.org/en/latest/\">readthedocs.org</a>."
+msgid ""
+"There is comprehensive API and command line documentation at <a href="
+"\"http://utidylib.readthedocs.io/en/latest/\">readthedocs.org</a>."
+msgstr ""
+"Kompletní dokumentace API a příkazové řádky je na <a href=\"http://odorik."
+"readthedocs.org/cs/latest/\">readthedocs.org</a>."
+
+#: html/software/utidylib.html:36
+#, fuzzy
+#| msgid "Install from GitHub repository or use pip:"
+msgid "Install from GitHub repository (pip version is currently outdated)."
+msgstr "Instalujte z GitHubu nebo použijte pip:"
+
 #: html/software/wessie.html:10
 msgid ""
 "\n"
@@ -2355,7 +2384,7 @@ msgstr ""
 "Toto je můj pokus o CMS napsaný v PHP používající MySQL. Nebyl nikdy "
 "dokončen, ale už ho používaly některé stránky.\n"
 
-#: html/software/winexit.html:14 software/data.py:221
+#: html/software/winexit.html:14 software/data.py:228
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
@@ -2753,19 +2782,19 @@ msgstr ""
 "poskytuje abstrakci pro práci s různými telefony od mnoha výrobců (například "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
-#: software/data.py:146
+#: software/data.py:149
 msgid "phpMyAdmin daily snapshots"
 msgstr "Denní snapshoty phpMyAdmina"
 
-#: software/data.py:150
+#: software/data.py:153
 msgid "Simple polling daemon."
 msgstr "Jednoduchý čtecí démon."
 
-#: software/data.py:153
+#: software/data.py:156
 msgid "Ukolovnik todo manager"
 msgstr "Správce úkolů Ukolovnik"
 
-#: software/data.py:154
+#: software/data.py:157
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -2777,11 +2806,11 @@ msgstr ""
 "kategorií a na pracovní a soukromé. Text je automaticky formátován a jsou "
 "detekovány odkazy."
 
-#: software/data.py:158
+#: software/data.py:161
 msgid "Dictionaries for StarDict"
 msgstr "Slovníky pro StarDict"
 
-#: software/data.py:159
+#: software/data.py:162
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
@@ -2790,11 +2819,11 @@ msgstr ""
 "převedou <a href=\"/software/slovnik/\">užitečné slovníky</a> do jeho "
 "formátu."
 
-#: software/data.py:165
+#: software/data.py:168
 msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
 msgstr "Různé nástroje používající GPS a kompas v Nokii N9 (Harmattan)."
 
-#: software/data.py:170
+#: software/data.py:173
 msgid ""
 "Simple tool in Qt Quick to calculate depth of field for photographers for "
 "Nokia N9 (Harmattan).."
@@ -2802,39 +2831,39 @@ msgstr ""
 "Jednoduchý nástroj napsaný v Qt Quick pro spočítání hloubky ostrosti pro "
 "fotografy pro Nokii N9 (Harmattan)."
 
-#: software/data.py:182
+#: software/data.py:189
 msgid "Simple IMAP utilities written in Python."
 msgstr "Jednoduché utility pro IMAP napsané v Pythonu."
 
-#: software/data.py:186
+#: software/data.py:193
 msgid "Simple application to upload photos to minilab."
 msgstr "Jednoduchá aplikace pro nahrávání fotografií do minilabu."
 
-#: software/data.py:190
+#: software/data.py:197
 msgid "Charset conversion program for Windows."
 msgstr "Program pro převod kódování češtiny ve Windows."
 
-#: software/data.py:195
+#: software/data.py:202
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr "Nástroj pro zobrazování výpisů adresářů v PHP stránkách."
 
-#: software/data.py:199
+#: software/data.py:206
 msgid "Web site system written in PHP."
 msgstr "Systém pro správu stránek napsaný v PHP."
 
-#: software/data.py:204
+#: software/data.py:211
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr "Shellové skripty pro práci s MP3 přehrávačem Diva."
 
-#: software/data.py:207
+#: software/data.py:214
 msgid "HotSaNIC modules"
 msgstr "Moduly pro HotSaNIC"
 
-#: software/data.py:208
+#: software/data.py:215
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr "Jednoduché monitorovací moduly pro HotSaNIC"
 
-#: software/data.py:212
+#: software/data.py:219
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
@@ -2844,20 +2873,20 @@ msgstr ""
 "(testováno jen na 501). Program funguje na Linuxu, ale měl by fungovat "
 "kdekoliv kde funguje KDE 3.x."
 
-#: software/data.py:217
+#: software/data.py:224
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr "Utilita pro příkazovou řádku a knihovna pro práci s telefony Alcatel."
 
-#: software/data.py:226
+#: software/data.py:233
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
 msgstr "Jsem vývojář Debianu a zde můžete nalézt některé balíčky."
 
-#: software/data.py:233
+#: software/data.py:240
 msgid "Publicly available NTP server."
 msgstr "Veřejně dostupný NTP server."
 
-#: software/data.py:237
+#: software/data.py:244
 msgid "Publicly available Jabber server."
 msgstr "Veřejně dostupný Jabber server."
 
