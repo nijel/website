@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2016-08-16 10:59+0200\n"
-"PO-Revision-Date: 2016-07-07 11:57+0000\n"
+"PO-Revision-Date: 2016-08-16 09:18+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2.7-dev\n"
+"X-Generator: Weblate 2.8-dev\n"
 
 #: html/base.html:42 html/software/ukolovnik.html:44
 msgid "Screenshots"
@@ -1382,19 +1382,20 @@ msgstr "Poslední zápisky v blogu o Debianu"
 
 #: html/software/debian.html:16
 msgid "Ubuntu PPA Repositories"
-msgstr ""
+msgstr "Repozitáře Ubuntu PPA"
 
 #: html/software/debian.html:18
 msgid ""
 "I'm currently maintaining following PPA repositories with current upstream "
 "versions:"
 msgstr ""
+"V současné době se starám o následující PPA repozitáře, které obsahují "
+"nejnovější verze programů:"
 
 #: html/software/debian.html:25
-#, fuzzy
 #| msgid "Packages Repository"
 msgid "Debian Packages Repository"
-msgstr "Repozitář s balíčky"
+msgstr "Repozitář s debian balíčky"
 
 #: html/software/debian.html:27
 msgid "How to use?"
