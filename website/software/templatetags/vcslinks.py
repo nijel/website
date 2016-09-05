@@ -21,21 +21,3 @@ def githublink(project, repository):
         'repository': repository,
         'ohlohid': repository,
         })
-
-@register.simple_tag
-def gitlink(project, repository):
-    """
-    Link to gitorious repository.
-
-    Usage:
-
-    {% gitlink project repository %}
-    """
-    return render_to_string('software/gitlink.html', {
-        'checkout': 'git://gitorious.org/%s/%s.git' % (project, repository),
-        'browser': 'http://gitorious.org/%s/%s' % (project, repository),
-        'host': 'Gitorious',
-        'project': project,
-        'repository': repository,
-        'ohlohid': repository,
-        })
