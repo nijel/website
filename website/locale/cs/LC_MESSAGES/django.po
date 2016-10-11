@@ -2125,12 +2125,12 @@ msgstr "Anglicko-Český slovník pro StarDict"
 #: html/software/slovnik.html:24
 msgid ""
 "\n"
-"Daily snapshots of <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
+"Daily snapshots of <a href=\"http://www.svobodneslovniky.cz/\">GNU/FDL Anglicko-"
 "Český\n"
 "slovník</a>.\n"
 msgstr ""
 "\n"
-"Každodenní snapshoty <a href=\"http://slovnik.zcu.cz/\">GNU/FDL Anglicko-"
+"Každodenní snapshoty <a href=\"http://www.svobodneslovniky.cz/\">GNU/FDL Anglicko-"
 "Českého slovníku</a>.\n"
 
 #: html/software/slovnik.html:30
@@ -3349,11 +3349,11 @@ msgstr "Přednášky 2016"
 #~ msgid ""
 #~ "\n"
 #~ "You can add translation online on dictionary site - <a\n"
-#~ "href=\"http://slovnik.zcu.cz\">http://slovnik.zcu.cz</a>.\n"
+#~ "href=\"http://www.svobodneslovniky.cz\">http://www.svobodneslovniky.cz</a>.\n"
 #~ msgstr ""
 #~ "\n"
 #~ "Překlady můžete upravovat online na stránkách slovníku - <a\n"
-#~ "href=\"http://slovnik.zcu.cz\">http://slovnik.zcu.cz</a>.\n"
+#~ "href=\"http://www.svobodneslovniky.cz\">http://www.svobodneslovniky.cz</a>.\n"
 
 #, fuzzy
 #~ msgid ""
