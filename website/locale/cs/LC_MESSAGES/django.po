@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2016-08-16 10:59+0200\n"
+"POT-Creation-Date: 2016-10-17 14:25+0200\n"
 "PO-Revision-Date: 2016-08-16 09:18+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -78,7 +78,9 @@ msgid "en"
 msgstr "cs"
 
 #: html/core.html:32
-msgid "http://cihar.com/"
+#, fuzzy
+#| msgid "http://cihar.com/"
+msgid "https://cihar.com/"
 msgstr "/"
 
 #: html/core.html:32
@@ -86,7 +88,9 @@ msgid "Home"
 msgstr "Domů"
 
 #: html/core.html:33
-msgid "http://cihar.com/contact/"
+#, fuzzy
+#| msgid "http://cihar.com/contact/"
+msgid "https://cihar.com/contact/"
 msgstr "/contact/"
 
 #: html/core.html:33 urls.py:22
@@ -98,7 +102,9 @@ msgid "Blog"
 msgstr "Blog"
 
 #: html/core.html:35
-msgid "http://cihar.com/software/"
+#, fuzzy
+#| msgid "http://cihar.com/software/"
+msgid "https://cihar.com/software/"
 msgstr "/software/"
 
 #: html/core.html:35 html/index.html:43 software/views.py:22
@@ -106,7 +112,9 @@ msgid "Software"
 msgstr "Programy"
 
 #: html/core.html:36
-msgid "http://cihar.com/publications/"
+#, fuzzy
+#| msgid "http://cihar.com/publications/"
+msgid "https://cihar.com/publications/"
 msgstr "/publications/"
 
 #: html/core.html:36 urls.py:29
@@ -114,7 +122,9 @@ msgid "Publications"
 msgstr "Publikace"
 
 #: html/core.html:37
-msgid "http://photos.cihar.com/gallery/"
+#, fuzzy
+#| msgid "http://photos.cihar.com/gallery/"
+msgid "https://photos.cihar.com/gallery/"
 msgstr "http://photos.cihar.com/gallery/"
 
 #: html/core.html:37
@@ -174,12 +184,18 @@ msgid "Search"
 msgstr "Vyhledávání"
 
 #: html/core.html:107
-msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
+#, fuzzy
+#| msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
+msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
 
 #: html/donate.html:2
+#, fuzzy
+#| msgid ""
+#| "<a href=\"http://cihar.com/donate/\">Donate</a> me to support my "
+#| "activities on free software."
 msgid ""
-"<a href=\"http://cihar.com/donate/\">Donate</a> me to support my activities "
+"<a href=\"https://cihar.com/donate/\">Donate</a> me to support my activities "
 "on free software."
 msgstr ""
 "<a href=\"/donate/\">Přispějte mi</a> a podpořte moje aktivity na svoboném "
@@ -200,26 +216,10 @@ msgstr ""
 "jakou si zvolíte.\n"
 
 #: html/donate_page.html:14
-msgid "Amazon"
-msgstr "Amazon"
-
-#: html/donate_page.html:17
-msgid ""
-"\n"
-"I have created \n"
-"<a href=\"http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1\">wishlist</a> \n"
-"on Amazon, feel free to buy me something from that.\n"
-msgstr ""
-"\n"
-"Na Amazonu mám <a href=\"http://www.amazon.co.uk/gp/"
-"registry/3GVRYG2VNOZN1\">seznam přání</a>, pokud mi něco z něj zakoupíte, "
-"budu rád.\n"
-
-#: html/donate_page.html:24
 msgid "Bitcoin"
 msgstr "Bitcoin"
 
-#: html/donate_page.html:27
+#: html/donate_page.html:17
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
 "peer network</a> and send me Bitcoins to "
@@ -229,11 +229,11 @@ msgstr ""
 "Bitcoin</a> a poslat mi Bitcoiny na "
 "<code>1JAwZCkurwNj4xUVoRQBttGrF9rfydEBF2</code>."
 
-#: html/donate_page.html:30
+#: html/donate_page.html:20
 msgid "PayPal"
 msgstr "PayPal"
 
-#: html/donate_page.html:33
+#: html/donate_page.html:23
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
@@ -247,32 +247,6 @@ msgstr ""
 "konečně umožňuje přijímat platby do České republiky. Můžete mi poslat peníze "
 "na <code>michal@cihar.com</code> nebo použít tlačítko níže. Nepotřebujete na "
 "to účet u PayPalu, stačí kreditní karta.\n"
-
-#: html/donate_page.html:50
-msgid "Wire transfer"
-msgstr "Převod peněz"
-
-#: html/donate_page.html:53
-msgid ""
-"\n"
-"If you want, you can use wire transfer as well to send me money. Use "
-"following\n"
-"information to make the payment:\n"
-msgstr ""
-"\n"
-"Pokud chcete, můžete také použít přímý převod peněz. Pro platbu\n"
-"budete potřebovat následující informace:\n"
-
-#: html/donate_page.html:61
-msgid ""
-"\n"
-"If you have an account in Czech Republic, you can use local (and cheaper) "
-"wire\n"
-"transfer to account 2300081892 / 2010.\n"
-msgstr ""
-"\n"
-"Pokud máte účet v České republice, můžete také použít\n"
-"převod na účet 2300081892 / 2010.\n"
 
 #: html/donate_thanks.html:6
 msgid "Thanks"
@@ -293,21 +267,37 @@ msgid "About me"
 msgstr "O mě"
 
 #: html/index.html:24
+#, fuzzy
+#| msgid ""
+#| "\n"
+#| "Welcome, my name Michal Čihař and I live in \n"
+#| "<a href=\"http://www.praha.eu/\">Prague</a> \n"
+#| "(<a href=\"http://www.czechtourism.com/\">Czech republic</a>).\n"
+#| "I contribute to various free software projects like\n"
+#| "<a href=\"http://www.debian.org/\">Debian</a>, \n"
+#| "<a href=\"https://weblate.org/\">Weblate</a>, \n"
+#| "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
+#| "or <a href=\"http://wammu.eu/\">Gammu and Wammu</a>.\n"
+#| "Besides that I've also written some other \n"
+#| "<a href=\"/software/\">small tools</a>, \n"
+#| "which you can find on this website.\n"
+#| "If you want to know what I'm working on currently, you can check\n"
+#| "my <a href=\"http://blog.cihar.com/\">weblog</a>.\n"
 msgid ""
 "\n"
 "Welcome, my name Michal Čihař and I live in \n"
-"<a href=\"http://www.praha.eu/\">Prague</a> \n"
-"(<a href=\"http://www.czechtourism.com/\">Czech republic</a>).\n"
+"<a href=\"https://www.praha.eu/\">Prague</a> \n"
+"(<a href=\"https://www.czechtourism.com/\">Czech republic</a>).\n"
 "I contribute to various free software projects like\n"
-"<a href=\"http://www.debian.org/\">Debian</a>, \n"
+"<a href=\"https://www.debian.org/\">Debian</a>, \n"
 "<a href=\"https://weblate.org/\">Weblate</a>, \n"
-"<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
-"or <a href=\"http://wammu.eu/\">Gammu and Wammu</a>.\n"
+"<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
+"or <a href=\"https://wammu.eu/\">Gammu and Wammu</a>.\n"
 "Besides that I've also written some other \n"
 "<a href=\"/software/\">small tools</a>, \n"
 "which you can find on this website.\n"
 "If you want to know what I'm working on currently, you can check\n"
-"my <a href=\"http://blog.cihar.com/\">weblog</a>.\n"
+"my <a href=\"https://blog.cihar.com/\">weblog</a>.\n"
 msgstr ""
 "\n"
 "Vítejte, jmenuji se Michal Čihař a žiji v  \n"
@@ -398,9 +388,13 @@ msgstr ""
 "vyhrazena."
 
 #: html/license.html:12
+#, fuzzy
+#| msgid ""
+#| "Content is licensed under a <a href=\"http://creativecommons.org/licenses/"
+#| "by-sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
 msgid ""
-"Content is licensed under a <a href=\"http://creativecommons.org/licenses/by-"
-"sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
+"Content is licensed under a <a href=\"https://creativecommons.org/licenses/"
+"by-sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
 msgstr ""
 "Obsah těchto stránek je vydán pod licencí <a href=\"http://creativecommons."
 "org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte autora-Zachovejte "
@@ -1393,7 +1387,6 @@ msgstr ""
 "nejnovější verze programů:"
 
 #: html/software/debian.html:25
-#| msgid "Packages Repository"
 msgid "Debian Packages Repository"
 msgstr "Repozitář s debian balíčky"
 
@@ -1920,7 +1913,7 @@ msgstr ""
 "Pokud chcete používat tento server, doporučuji nastavit ntp k používání pool."
 "ntp.org, jen tak se vyhnete problémům s případným výpadkem:"
 
-#: html/software/odorik.html:9 software/data.py:181
+#: html/software/odorik.html:9
 msgid ""
 "Python module and command line utility to interact with <a href=\"http://www."
 "odorik.cz/\">Odorik</a> API."
@@ -2026,7 +2019,7 @@ msgstr ""
 "fotografií. Vše co umí je nahrát fotky a otevřít internetový prohlížeč, ve "
 "kterém můžete upravit a dokončit objednávku.\n"
 
-#: html/software/phpmyadmin.html:9 software/data.py:58
+#: html/software/phpmyadmin.html:9
 msgid ""
 "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2125,13 +2118,13 @@ msgstr "Anglicko-Český slovník pro StarDict"
 #: html/software/slovnik.html:24
 msgid ""
 "\n"
-"Daily snapshots of <a href=\"https://www.svobodneslovniky.cz/\">GNU/FDL Anglicko-"
-"Český\n"
+"Daily snapshots of <a href=\"https://www.svobodneslovniky.cz/\">GNU/FDL "
+"Anglicko-Český\n"
 "slovník</a>.\n"
 msgstr ""
 "\n"
-"Každodenní snapshoty <a href=\"https://www.svobodneslovniky.cz/\">GNU/FDL Anglicko-"
-"Českého slovníku</a>.\n"
+"Každodenní snapshoty <a href=\"https://www.svobodneslovniky.cz/\">GNU/FDL "
+"Anglicko-Českého slovníku</a>.\n"
 
 #: html/software/slovnik.html:30
 msgid "German-Czech dictionary for StarDict"
@@ -2759,6 +2752,31 @@ msgstr ""
 msgid "Demo server"
 msgstr "Ukázkový server"
 
+#: software/data.py:58
+#, fuzzy
+#| msgid ""
+#| "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
+#| "tool written in PHP intended to handle the administration of MySQL over "
+#| "the World Wide Web. phpMyAdmin supports a wide range of operations with "
+#| "MySQL. The most frequently used operations are supported by the user "
+#| "interface (managing databases, tables, fields, relations, indexes, users, "
+#| "permissions, etc), while you still have the ability to directly execute "
+#| "any SQL statement."
+msgid ""
+"<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
+"tool written in PHP intended to handle the administration of MySQL over the "
+"World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. "
+"The most frequently used operations are supported by the user interface "
+"(managing databases, tables, fields, relations, indexes, users, permissions, "
+"etc), while you still have the ability to directly execute any SQL statement."
+msgstr ""
+"<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> je svobodný nástroj "
+"napsaný v PHP určený pro správy MySQL databáze přes web. phpMyAdmin "
+"podporuje velké množství operací s ?MySQL. Ty nejpoužívanější jsou "
+"podporovány i v uživatelském rozhraní (správa databází, tabulek, sloupců, "
+"relací, indexů, uživatelů, oprávnění atd.), ale strále máte možnost přímo "
+"zadávat SQL dotazy."
+
 #: software/data.py:63
 msgid "Daily snapshots"
 msgstr "Denní snapshoty"
@@ -2774,10 +2792,18 @@ msgstr ""
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
 #: software/data.py:84
+#, fuzzy
+#| msgid ""
+#| "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in "
+#| "your cell phone such as contacts, calendar or messages. It is built on <a "
+#| "href=\"http://wammu.eu/libgammu/\">Gammu library</a>, which provides "
+#| "abstraction layer to work with different cell phones from different "
+#| "vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, "
+#| "Huawei and others)."
 msgid ""
-"<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in your "
+"<a href=\"https://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
-"\"http://wammu.eu/libgammu/\">Gammu library</a>, which provides abstraction "
+"\"https://wammu.eu/libgammu/\">Gammu library</a>, which provides abstraction "
 "layer to work with different cell phones from different vendors (including "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others)."
 msgstr ""
@@ -2835,6 +2861,18 @@ msgid ""
 msgstr ""
 "Jednoduchý nástroj napsaný v Qt Quick pro spočítání hloubky ostrosti pro "
 "fotografy pro Nokii N9 (Harmattan)."
+
+#: software/data.py:181
+#, fuzzy
+#| msgid ""
+#| "Python module and command line utility to interact with <a href=\"http://"
+#| "www.odorik.cz/\">Odorik</a> API."
+msgid ""
+"Python module and command line utility to interact with <a href=\"https://"
+"www.odorik.cz/\">Odorik</a> API."
+msgstr ""
+"Modul pro Python a program pro příkazovou řádku umožňující práci s <a href="
+"\"http://www.odorik.cz/\">Odorik</a> API."
 
 #: software/data.py:189
 msgid "Simple IMAP utilities written in Python."
@@ -3007,6 +3045,44 @@ msgstr "Výuka Pythonu v SUSE"
 #: urls.py:75
 msgid "Talks 2016"
 msgstr "Přednášky 2016"
+
+#~ msgid "Amazon"
+#~ msgstr "Amazon"
+
+#~ msgid ""
+#~ "\n"
+#~ "I have created \n"
+#~ "<a href=\"http://www.amazon.co.uk/gp/registry/3GVRYG2VNOZN1\">wishlist</"
+#~ "a> \n"
+#~ "on Amazon, feel free to buy me something from that.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Na Amazonu mám <a href=\"http://www.amazon.co.uk/gp/"
+#~ "registry/3GVRYG2VNOZN1\">seznam přání</a>, pokud mi něco z něj zakoupíte, "
+#~ "budu rád.\n"
+
+#~ msgid "Wire transfer"
+#~ msgstr "Převod peněz"
+
+#~ msgid ""
+#~ "\n"
+#~ "If you want, you can use wire transfer as well to send me money. Use "
+#~ "following\n"
+#~ "information to make the payment:\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Pokud chcete, můžete také použít přímý převod peněz. Pro platbu\n"
+#~ "budete potřebovat následující informace:\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "If you have an account in Czech Republic, you can use local (and cheaper) "
+#~ "wire\n"
+#~ "transfer to account 2300081892 / 2010.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Pokud máte účet v České republice, můžete také použít\n"
+#~ "převod na účet 2300081892 / 2010.\n"
 
 #~ msgid "Other possibilities"
 #~ msgstr "Další možnosti"
@@ -3349,11 +3425,13 @@ msgstr "Přednášky 2016"
 #~ msgid ""
 #~ "\n"
 #~ "You can add translation online on dictionary site - <a\n"
-#~ "href=\"http://www.svobodneslovniky.cz\">http://www.svobodneslovniky.cz</a>.\n"
+#~ "href=\"http://www.svobodneslovniky.cz\">http://www.svobodneslovniky.cz</"
+#~ "a>.\n"
 #~ msgstr ""
 #~ "\n"
 #~ "Překlady můžete upravovat online na stránkách slovníku - <a\n"
-#~ "href=\"http://www.svobodneslovniky.cz\">http://www.svobodneslovniky.cz</a>.\n"
+#~ "href=\"http://www.svobodneslovniky.cz\">http://www.svobodneslovniky.cz</"
+#~ "a>.\n"
 
 #, fuzzy
 #~ msgid ""
