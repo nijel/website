@@ -79,4 +79,4 @@ class CategoryFeedAtom(CategoryFeedRSS2):
 class CommentFeed(LatestCommentFeed):
     utm_source = 'rss-comments'
     def item_link(self, obj):
-        return 'http://blog.cihar.com%s?utm_source=%s#c%d' % (obj.content_object.get_absolute_url(), self.utm_source, obj.id)
+        return 'https://blog.cihar.com%s?utm_source=%s#c%d' % (obj.content_object.get_absolute_url(), self.utm_source, obj.id)
