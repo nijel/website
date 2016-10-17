@@ -82,7 +82,7 @@ urlpatterns = [
     url(r'^media/(?P<path>.*)$', django.views.static.serve,
         {'document_root': './media'}),
 
-    url(r'^software/ukolovnik/demo/$', RedirectView.as_view(url='http://ukolovnik.cihar.com/')),
+    url(r'^software/ukolovnik/demo/$', RedirectView.as_view(url='/software/ukolovnik/')),
     url(r'^slovnik-debian/$', RedirectView.as_view(url='/software/slovnik/')),
     url(r'^thing/.*$', RedirectView.as_view(url='/donate/')),
 ]

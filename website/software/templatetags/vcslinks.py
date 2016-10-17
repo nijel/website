@@ -14,8 +14,8 @@ def githublink(project, repository):
     """
     return render_to_string('software/gitlink.html', {
         'checkout': 'https://github.com/%s/%s.git' % (project, repository),
-        'browser': 'http://github.com/%s/%s' % (project, repository),
-        'issues': 'http://github.com/%s/%s/issues' % (project, repository),
+        'browser': 'https://github.com/%s/%s' % (project, repository),
+        'issues': 'https://github.com/%s/%s/issues' % (project, repository),
         'host': 'GitHub',
         'project': project,
         'repository': repository,

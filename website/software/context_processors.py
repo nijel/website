@@ -10,10 +10,10 @@ def translations(request):
     lang = get_language()
 
     if lang != 'cs':
-        langs.append({'url': 'http://cs.cihar.com%s' % path, 'name': u'Česky'})
+        langs.append({'url': 'https://cs.cihar.com%s' % path, 'name': u'Česky'})
 
     if lang != 'en':
-        langs.append({'url': 'http://cihar.com%s' % path, 'name': u'English'})
+        langs.append({'url': 'https://cihar.com%s' % path, 'name': u'English'})
 
     return {'translations': langs}
 

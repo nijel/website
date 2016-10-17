@@ -25,7 +25,7 @@ def filesizeformat(bytes):
     return _("%.1f GiB") % (bytes / (1024 * 1024 * 1024))
 
 class FileLinkNode(Node):
-    def __init__(self, name, text, server = 'http://dl.cihar.com/', fileprefix = None):
+    def __init__(self, name, text, server = 'https://dl.cihar.com/', fileprefix = None):
         self.name = Variable(name)
         self.server = server
         self.fileprefix = fileprefix
@@ -109,7 +109,7 @@ def debfilelink(parser, token):
     else:
         text = None
 
-    return FileLinkNode(name, text, server = 'http://debian.cihar.com/', fileprefix = 'debian')
+    return FileLinkNode(name, text, server = 'https://debian.cihar.com/', fileprefix = 'debian')
 
 class DownloadNode(Node):
     def __init__(self, version):
