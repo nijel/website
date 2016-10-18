@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2016-10-17 14:25+0200\n"
-"PO-Revision-Date: 2016-08-16 09:18+0000\n"
+"PO-Revision-Date: 2016-10-18 09:02+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2.8-dev\n"
+"X-Generator: Weblate 2.9-dev\n"
 
 #: html/base.html:42 html/software/ukolovnik.html:44
 msgid "Screenshots"
@@ -78,20 +78,16 @@ msgid "en"
 msgstr "cs"
 
 #: html/core.html:32
-#, fuzzy
-#| msgid "http://cihar.com/"
 msgid "https://cihar.com/"
-msgstr "/"
+msgstr "https://cs.cihar.com/"
 
 #: html/core.html:32
 msgid "Home"
 msgstr "Domů"
 
 #: html/core.html:33
-#, fuzzy
-#| msgid "http://cihar.com/contact/"
 msgid "https://cihar.com/contact/"
-msgstr "/contact/"
+msgstr "https://cs.cihar.com/contact/"
 
 #: html/core.html:33 urls.py:22
 msgid "Contact"
@@ -102,30 +98,24 @@ msgid "Blog"
 msgstr "Blog"
 
 #: html/core.html:35
-#, fuzzy
-#| msgid "http://cihar.com/software/"
 msgid "https://cihar.com/software/"
-msgstr "/software/"
+msgstr "https://cs.cihar.com/software/"
 
 #: html/core.html:35 html/index.html:43 software/views.py:22
 msgid "Software"
 msgstr "Programy"
 
 #: html/core.html:36
-#, fuzzy
-#| msgid "http://cihar.com/publications/"
 msgid "https://cihar.com/publications/"
-msgstr "/publications/"
+msgstr "https://cs.cihar.com/publications/"
 
 #: html/core.html:36 urls.py:29
 msgid "Publications"
 msgstr "Publikace"
 
 #: html/core.html:37
-#, fuzzy
-#| msgid "http://photos.cihar.com/gallery/"
 msgid "https://photos.cihar.com/gallery/"
-msgstr "http://photos.cihar.com/gallery/"
+msgstr "https://photos.cihar.com/gallery/"
 
 #: html/core.html:37
 msgid "Photography"
@@ -184,22 +174,16 @@ msgid "Search"
 msgstr "Vyhledávání"
 
 #: html/core.html:107
-#, fuzzy
-#| msgid "Powered by <a href=\"http://www.djangoproject.com/\">Django</a>"
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
-msgstr "Poháněno <a href=\"http://www.djangoproject.com/\">Djangem</a>"
+msgstr "Poháněno <a href=\"https://www.djangoproject.com/\">Djangem</a>"
 
 #: html/donate.html:2
-#, fuzzy
-#| msgid ""
-#| "<a href=\"http://cihar.com/donate/\">Donate</a> me to support my "
-#| "activities on free software."
 msgid ""
 "<a href=\"https://cihar.com/donate/\">Donate</a> me to support my activities "
 "on free software."
 msgstr ""
-"<a href=\"/donate/\">Přispějte mi</a> a podpořte moje aktivity na svoboném "
-"software."
+"<a href=\"https://cs.cihar.com/donate/\">Přispějte mi</a> a podpořte moje "
+"aktivity ve světě svobodného software."
 
 #: html/donate_page.html:7
 msgid ""
@@ -267,22 +251,6 @@ msgid "About me"
 msgstr "O mě"
 
 #: html/index.html:24
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "Welcome, my name Michal Čihař and I live in \n"
-#| "<a href=\"http://www.praha.eu/\">Prague</a> \n"
-#| "(<a href=\"http://www.czechtourism.com/\">Czech republic</a>).\n"
-#| "I contribute to various free software projects like\n"
-#| "<a href=\"http://www.debian.org/\">Debian</a>, \n"
-#| "<a href=\"https://weblate.org/\">Weblate</a>, \n"
-#| "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
-#| "or <a href=\"http://wammu.eu/\">Gammu and Wammu</a>.\n"
-#| "Besides that I've also written some other \n"
-#| "<a href=\"/software/\">small tools</a>, \n"
-#| "which you can find on this website.\n"
-#| "If you want to know what I'm working on currently, you can check\n"
-#| "my <a href=\"http://blog.cihar.com/\">weblog</a>.\n"
 msgid ""
 "\n"
 "Welcome, my name Michal Čihař and I live in \n"
@@ -301,18 +269,18 @@ msgid ""
 msgstr ""
 "\n"
 "Vítejte, jmenuji se Michal Čihař a žiji v  \n"
-"<a href=\"http://www.praha.eu/\">Praze</a> \n"
-"(<a href=\"http://www.czechtourism.com/\">Česká republika</a>).\n"
+"<a href=\"https://www.praha.eu/\">Praze</a> \n"
+"(<a href=\"https://www.czechtourism.com/\">Česká republika</a>).\n"
 "Přispívám do mnoha svobodných softwarových projektů jako například\n"
-"<a href=\"http://www.debian.org/\">Debian</a>, \n"
+"<a href=\"https://www.debian.org/\">Debian</a>, \n"
 "<a href=\"https://weblate.org/\">Weblate</a>, \n"
-"<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
-"nebo <a href=\"http://wammu.eu/\">Gammu a Wammu</a>.\n"
+"<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
+"nebo <a href=\"https://wammu.eu/\">Gammu a Wammu</a>.\n"
 "Kromě toho jsem také napsal některé další \n"
 "<a href=\"/software/\">nástroje</a>, \n"
 "které naleznete na těchto stránkách.\n"
 "Pokud vás zajímá na čem pracuji právě teď, můžete se podívat \n"
-"můj anglicky psaný <a href=\"http://blog.cihar.com/\">weblog</a>.\n"
+"můj anglicky psaný <a href=\"https://blog.cihar.com/\">weblog</a>.\n"
 
 #: html/index.html:41
 msgid "Recent blog posts"
@@ -388,17 +356,13 @@ msgstr ""
 "vyhrazena."
 
 #: html/license.html:12
-#, fuzzy
-#| msgid ""
-#| "Content is licensed under a <a href=\"http://creativecommons.org/licenses/"
-#| "by-sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
 msgid ""
 "Content is licensed under a <a href=\"https://creativecommons.org/licenses/"
 "by-sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
 msgstr ""
-"Obsah těchto stránek je vydán pod licencí <a href=\"http://creativecommons."
-"org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte autora-Zachovejte "
-"licenci 3.0 Unported</a> pokud není uvedeno jinak."
+"Obsah těchto stránek je vydán pod licencí <a href=\""
+"https://creativecommons.org/licenses/by-sa/3.0/deed.cs\">Creative Commons "
+"Uveďte autora-Zachovejte licenci 3.0 Unported</a> pokud není uvedeno jinak."
 
 #: html/license.html:14
 msgid "You are free"
@@ -2753,15 +2717,6 @@ msgid "Demo server"
 msgstr "Ukázkový server"
 
 #: software/data.py:58
-#, fuzzy
-#| msgid ""
-#| "<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
-#| "tool written in PHP intended to handle the administration of MySQL over "
-#| "the World Wide Web. phpMyAdmin supports a wide range of operations with "
-#| "MySQL. The most frequently used operations are supported by the user "
-#| "interface (managing databases, tables, fields, relations, indexes, users, "
-#| "permissions, etc), while you still have the ability to directly execute "
-#| "any SQL statement."
 msgid ""
 "<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -2770,7 +2725,7 @@ msgid ""
 "(managing databases, tables, fields, relations, indexes, users, permissions, "
 "etc), while you still have the ability to directly execute any SQL statement."
 msgstr ""
-"<a href=\"http://www.phpmyadmin.net/\">phpMyAdmin</a> je svobodný nástroj "
+"<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a> je svobodný nástroj "
 "napsaný v PHP určený pro správy MySQL databáze přes web. phpMyAdmin "
 "podporuje velké množství operací s ?MySQL. Ty nejpoužívanější jsou "
 "podporovány i v uživatelském rozhraní (správa databází, tabulek, sloupců, "
@@ -2792,14 +2747,6 @@ msgstr ""
 "telefon. Je napsaná v C a používá knihovnu libGammu."
 
 #: software/data.py:84
-#, fuzzy
-#| msgid ""
-#| "<a href=\"http://wammu.eu/\">Wammu</a> is a program to manage data in "
-#| "your cell phone such as contacts, calendar or messages. It is built on <a "
-#| "href=\"http://wammu.eu/libgammu/\">Gammu library</a>, which provides "
-#| "abstraction layer to work with different cell phones from different "
-#| "vendors (including Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, "
-#| "Huawei and others)."
 msgid ""
 "<a href=\"https://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a href="
@@ -2807,9 +2754,9 @@ msgid ""
 "layer to work with different cell phones from different vendors (including "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei and others)."
 msgstr ""
-"<a href=\"http://wammu.eu/\">Wammu</a> je program pro spravování údajů ve "
+"<a href=\"https://wammu.eu/\">Wammu</a> je program pro spravování údajů ve "
 "vašem mobilním telefonu. Umí spravovat kontakty, kalendář nebo zprávy. Wammu "
-"používá <a href=\"http://wammu.eu/libgammu\">knihovnu Gammu</a>, která "
+"používá <a href=\"https://wammu.eu/libgammu/\">knihovnu Gammu</a>, která "
 "poskytuje abstrakci pro práci s různými telefony od mnoha výrobců (například "
 "Nokia, Sony-Ericsson, Motorola, Samsung, Siemens, Huawei a další)."
 
@@ -2863,16 +2810,12 @@ msgstr ""
 "fotografy pro Nokii N9 (Harmattan)."
 
 #: software/data.py:181
-#, fuzzy
-#| msgid ""
-#| "Python module and command line utility to interact with <a href=\"http://"
-#| "www.odorik.cz/\">Odorik</a> API."
 msgid ""
 "Python module and command line utility to interact with <a href=\"https://"
 "www.odorik.cz/\">Odorik</a> API."
 msgstr ""
-"Modul pro Python a program pro příkazovou řádku umožňující práci s <a href="
-"\"http://www.odorik.cz/\">Odorik</a> API."
+"Modul pro Python a program pro příkazovou řádku umožňující práci s <a href=\""
+"https://www.odorik.cz/\">Odorik</a> API."
 
 #: software/data.py:189
 msgid "Simple IMAP utilities written in Python."
