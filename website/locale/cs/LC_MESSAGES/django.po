@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2017-09-25 17:07+0200\n"
-"PO-Revision-Date: 2016-10-18 09:02+0000\n"
+"PO-Revision-Date: 2017-09-25 15:12+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2.9-dev\n"
+"X-Generator: Weblate 2.17-dev\n"
 
 #: html/base.html:42 html/software/ukolovnik.html:44
 msgid "Screenshots"
@@ -204,19 +204,15 @@ msgid "Bitcoin"
 msgstr "Bitcoin"
 
 #: html/donate_page.html:17
-#, fuzzy, python-format
-#| msgid ""
-#| "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
-#| "peer network</a> and send me Bitcoins to "
-#| "<code>1JAwZCkurwNj4xUVoRQBttGrF9rfydEBF2</code>."
+#, python-format
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
 "peer network</a> and send me Bitcoins to <code><a href=\"bitcoin:%(address)s"
 "\">%(address)s</a></code>."
 msgstr ""
 "Můžete také použít <a href=\"http://www.bitcoin.org/cs\">peer-to-peer síť "
-"Bitcoin</a> a poslat mi Bitcoiny na "
-"<code>1JAwZCkurwNj4xUVoRQBttGrF9rfydEBF2</code>."
+"Bitcoin</a> a poslat mi Bitcoiny na <code><a href=\"bitcoin:%(address)s\""
+">%(address)s</a></code>."
 
 #: html/donate_page.html:20
 msgid "PayPal"
