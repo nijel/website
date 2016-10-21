@@ -1,6 +1,6 @@
 # -*- coding: UTF-8 -*-
-from django.conf.urls import patterns, include, url
-from django.utils.translation import ugettext as _, ugettext_lazy
+from django.conf.urls import include, url
+from django.utils.translation import ugettext_lazy
 from django.views.generic import RedirectView
 from software.views import WebTemplateView
 
