@@ -23,7 +23,7 @@ class BlogEntry(models.Model):
     title = models.CharField(max_length=100)
     slug = models.SlugField(db_index = True, unique_for_date='date')
     alternate_slug = models.SlugField(db_index=True, default='', blank=True)
-    date = models.DateTimeField(default=datetime.datetime.now, db_index = True)
+    date = models.DateTimeField(db_index = True)
     tags = TaggableManager()
     body = MarkupField(default_markup_type='markdown')
     summary = models.TextField(blank = True)
