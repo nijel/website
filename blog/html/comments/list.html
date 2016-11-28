@@ -9,7 +9,7 @@
 <meta itemprop="replyToUrl" content="{{ comment.content_object.get_absolute_url }}" />
 <span itemprop="creator">
     {% if comment.url %}
-    <a itemprop="url" href="{{ comment.url }}">
+    <a itemprop="url" href="{{ comment.url }}" rel="nofollow">
     {% endif %}
 <span itemprop="name">
     {{ comment.name }}
