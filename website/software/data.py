@@ -46,7 +46,7 @@ PROGRAMS = [
         'description': ugettext_lazy('Weblate is web based translation tool with tight Git integration. It features simple and clean user interface, propagation of translations across subprojects or automatic linking to source files.'),
         'links': [
             {'name': ugettext_lazy('Demo server'), 'url': 'https://demo.weblate.org/'},
-            {'name': 'Github', 'url': 'https://github.com/nijel/weblate/'},
+            {'name': 'Github', 'url': 'https://github.com/WeblateOrg/weblate/'},
             ],
         'screenshot': 'main.png',
         'shotlink': 'https://weblate.org/',
