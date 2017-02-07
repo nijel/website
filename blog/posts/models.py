@@ -136,12 +136,12 @@ def spam_check(sender, comment, request, **kwargs):
     try:
         real_key = akismet.verify_key(
             settings.AKISMET_API_KEY,
-            'http://blog.cihar.com',
+            'https://blog.cihar.com/',
         )
         if real_key:
             is_spam = akismet.comment_check(
                 settings.AKISMET_API_KEY,
-                'http://blog.cihar.com',
+                'https://blog.cihar.com/',
                 request.META['REMOTE_ADDR'],
                 request.META['HTTP_USER_AGENT'],
                 comment_content=comment.comment.encode('utf-8')
