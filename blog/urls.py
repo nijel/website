@@ -149,7 +149,7 @@ urlpatterns = [
     url(r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index.xml$', CategoryFeedRSS1()),
     url(r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-atom.xml$', CategoryFeedAtom()),
     url(
-        r'^archives/(?P<tag>[^/]*)/.*$',
+        r'^archives/(?P<tag>[^/]*)/[^/]*$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
     url(
