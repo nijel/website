@@ -75,7 +75,7 @@ class BlogEntry(models.Model):
         elif self.comments == -1:
             return True
         delta = datetime.datetime.now() - self.date
-        return delta.days > 60
+        return delta.days > 20
 
     def auto_language_tags(self):
         verbose_lang = self.get_language_display()
