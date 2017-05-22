@@ -1,12 +1,11 @@
 from django.core.paginator import Paginator
 from django.template import RequestContext, loader
 from django.shortcuts import render_to_response, get_object_or_404
-from django.views.generic.dates import DateDetailView
 from django.views.generic.base import TemplateView
 from django.views.generic.detail import BaseDetailView
-from  django.views.generic.dates import (
+from django.views.generic.dates import (
     DayArchiveView, MonthArchiveView, YearArchiveView,
-    ArchiveIndexView,
+    ArchiveIndexView, DateDetailView, _date_from_string,
 )
 from django.views.generic.list import ListView
 from django.http import HttpResponsePermanentRedirect, HttpResponseForbidden
@@ -93,11 +92,28 @@ class BlogEntryView(DateDetailView):
         self.kwargs['slug'] = self.kwargs['slug'].replace('___', '_')
         self.slug_field = 'slug'
 
+    def fixup_startswith(self):
+        self.slug_field = 'slug'
+        year = self.get_year()
+        month = self.get_month()
+        day = self.get_day()
+        date = _date_from_string(year, self.get_year_format(),
+                                 month, self.get_month_format(),
+                                 day, self.get_day_format())
+        lookup_kwargs = self._make_single_date_lookup(date)
+        queryset = self.get_queryset().filter(**lookup_kwargs)
+        for item in queryset:
+            if self.kwargs['slug'].startswith(item.slug):
+                self.kwargs['slug'] = item.slug
+                return
+        raise Http404('Failed to match')
+
     def fix_broken_url(self):
         fixups = (
             self.fixup_alternate,
             self.fixup_underscore,
             self.fixup_multi_underscore,
+            self.fixup_startswith,
         )
 
         for fixup in fixups:
