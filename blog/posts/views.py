@@ -81,18 +81,18 @@ class BlogEntryView(DateDetailView):
     def get_allow_future(self):
         return self.request.user.is_superuser
 
-    def fixup_alternate(self):
+    def fixup_alternate(self, slug):
         self.slug_field = 'alternate_slug'
 
-    def fixup_underscore(self):
-        self.kwargs['slug'] = self.kwargs['slug'].replace('-', '_')
+    def fixup_underscore(self, slug):
+        self.kwargs['slug'] = slug.replace('-', '_')
         self.slug_field = 'slug'
 
-    def fixup_multi_underscore(self):
-        self.kwargs['slug'] = self.kwargs['slug'].replace('___', '_')
+    def fixup_multi_underscore(self, slug):
+        self.kwargs['slug'] = slug.replace('___', '_')
         self.slug_field = 'slug'
 
-    def fixup_startswith(self):
+    def fixup_startswith(self, slug):
         self.slug_field = 'slug'
         year = self.get_year()
         month = self.get_month()
@@ -103,7 +103,7 @@ class BlogEntryView(DateDetailView):
         lookup_kwargs = self._make_single_date_lookup(date)
         queryset = self.get_queryset().filter(**lookup_kwargs)
         for item in queryset:
-            if self.kwargs['slug'].startswith(item.slug):
+            if slug.startswith(item.slug):
                 self.kwargs['slug'] = item.slug
                 return
         raise Http404('Failed to match')
@@ -115,10 +115,11 @@ class BlogEntryView(DateDetailView):
             self.fixup_multi_underscore,
             self.fixup_startswith,
         )
+        slug = self.kwargs['slug']
 
         for fixup in fixups:
             try:
-                fixup()
+                fixup(slug)
                 return super(BaseDetailView, self).get_object()
             except Http404:
                 continue
