@@ -1,5 +1,4 @@
-from django.shortcuts import render_to_response
-from django.template import RequestContext
+from django.shortcuts import render
 from django.http import Http404
 from django.utils.translation import ugettext as _, ugettext_lazy
 from django.conf import settings
@@ -17,10 +16,10 @@ class WebTemplateView(TemplateView):
         return context
 
 def index(request):
-    return render_to_response('software/index.html', RequestContext(request, {
+    return render(request, 'software/index.html', {
         'programs': PROGRAMS,
         'title': ugettext_lazy('Software'),
-    }))
+    })
 
 def page(request, software):
     try:
@@ -55,7 +54,7 @@ def page(request, software):
     if 'context' in page:
         context.update(page['context'](request))
 
-    return render_to_response(template, RequestContext(request, context))
+    return render(request, template, context)
 
 def screenshots(request, software):
     imgroot = os.path.join(settings.MEDIA_ROOT, 'screenshots', software)
@@ -88,9 +87,9 @@ def screenshots(request, software):
     elif 'title' in page:
         title = _('%s screenshots') % page['title']
 
-    return render_to_response('software/screenshots.html', RequestContext(request, {
+    return render(request, 'software/screenshots.html', {
         'title': title,
         'screenshots': screenshots,
         'backlink': '/software/%s/' % software,
         'backtext': page['title'],
-    }))
+    })
