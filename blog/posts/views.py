@@ -1,6 +1,6 @@
 from django.core.paginator import Paginator
 from django.template import RequestContext, loader
-from django.shortcuts import render_to_response, get_object_or_404
+from django.shortcuts import render, get_object_or_404
 from django.views.generic.base import TemplateView
 from django.views.generic.detail import BaseDetailView
 from django.views.generic.dates import (
@@ -30,10 +30,10 @@ def index(request):
     except ValueError:
         page = 1
 
-    return render_to_response('index.html', RequestContext(request, {
+    return render(request, 'index.html', {
         'paginator': paginator.page(page),
         'title': 'Weblog',
-    }))
+    })
 
 def pmaredir(request, path):
     params = '?utm_source=phpmyadmin.cz&utm_term=%s' % path
