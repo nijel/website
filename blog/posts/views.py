@@ -8,7 +8,7 @@ from django.views.generic.dates import (
     ArchiveIndexView, DateDetailView, _date_from_string,
 )
 from django.views.generic.list import ListView
-from django.http import HttpResponsePermanentRedirect, HttpResponseForbidden
+from django.http import HttpResponsePermanentRedirect
 from django.http import Http404
 
 from taggit.models import Tag
@@ -66,10 +66,12 @@ class TagListView(ListView):
 
 
 def csrf_failure(request, reason=''):
-    template = loader.get_template('csrf.html')
-    return HttpResponseForbidden(template.render(RequestContext(request, {
-        'reason': reason,
-    })))
+    return render(
+        request,
+        'csrf.html',
+        {'reason': reason},
+        status=403
+    )
 
 
 class BlogEntryView(DateDetailView):
