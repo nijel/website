@@ -4,10 +4,6 @@
 
 {% load pagify %}
 
-{% if not object_list %}
-<p>There were no posts this day!</p>
-{% else %}
-
 {% pagify object_list by 10 as page_obj %}
 
 {% for object in page_obj.object_list %}
@@ -15,8 +11,6 @@
 {% endfor %}
 
 {% include "pager.html" %}
-
-{% endif %}
 
 {% endblock %}
 

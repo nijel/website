@@ -148,7 +148,6 @@ class BlogDayArchiveView(DayArchiveView):
     allow_future = False
     template_name = 'list/day.html'
     month_format = '%m'
-    allow_empty = True
 
 class BlogMonthArchiveView(MonthArchiveView):
     model = BlogEntry
