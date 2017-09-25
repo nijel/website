@@ -14,7 +14,7 @@ are several ways to do so, it's up to you what you choose.
 <h3>{% trans "Bitcoin" %}</h3>
 
 <p>
-{% blocktrans %}You can also use <a href="http://www.bitcoin.org/">Bitcoin is a peer-to-peer network</a> and send me Bitcoins to <code>1JAwZCkurwNj4xUVoRQBttGrF9rfydEBF2</code>.{% endblocktrans %}
+{% blocktrans with "3BiJHa5D2h2sb3vYtBRQoMgQJJmQ1m8QzM" as address %}You can also use <a href="http://www.bitcoin.org/">Bitcoin is a peer-to-peer network</a> and send me Bitcoins to <code><a href="bitcoin:{{ address}}">{{ address }}</a></code>.{% endblocktrans %}
 </p>
 
 <h3>{% trans "PayPal" %}</h3>
