@@ -10,10 +10,10 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2017-10-09 15:22+0200\n"
-"PO-Revision-Date: 2017-09-25 15:12+0000\n"
+"PO-Revision-Date: 2017-10-09 13:25+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2168,10 +2168,8 @@ msgid "English-Czech dictionary"
 msgstr "Anglicko-Český slovník"
 
 #: html/software/slovnik.html:73
-#, fuzzy
-#| msgid "English-Czech dictionary"
 msgid "English-Czech dictionary source files"
-msgstr "Anglicko-Český slovník"
+msgstr "Anglicko-Český slovník, zdrojové soubory"
 
 #: html/software/slovnik.html:75
 msgid "English-Czech dictionary without accents"
@@ -2190,10 +2188,8 @@ msgid "German-Czech dictionary"
 msgstr "Německo-Český slovník"
 
 #: html/software/slovnik.html:80
-#, fuzzy
-#| msgid "German-Czech dictionary"
 msgid "German-Czech dictionary source files"
-msgstr "Německo-Český slovník"
+msgstr "Německo-Český slovník, zdrojové soubory"
 
 #: html/software/slovnik.html:81
 msgid "German-Czech dictionary without accents"
@@ -2212,10 +2208,8 @@ msgid "Czech foreign words dictionary"
 msgstr "Český slovník cizích slov"
 
 #: html/software/slovnik.html:86
-#, fuzzy
-#| msgid "Czech foreign words dictionary"
 msgid "Czech foreign words dictionary source files"
-msgstr "Český slovník cizích slov"
+msgstr "Český slovník cizích slov, zdrojové soubory"
 
 #: html/software/slovnik.html:90
 msgid ""
