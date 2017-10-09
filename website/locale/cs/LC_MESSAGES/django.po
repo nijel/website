@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2017-09-25 17:07+0200\n"
+"POT-Creation-Date: 2017-10-09 15:22+0200\n"
 "PO-Revision-Date: 2017-09-25 15:12+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -211,8 +211,8 @@ msgid ""
 "\">%(address)s</a></code>."
 msgstr ""
 "Můžete také použít <a href=\"http://www.bitcoin.org/cs\">peer-to-peer síť "
-"Bitcoin</a> a poslat mi Bitcoiny na <code><a href=\"bitcoin:%(address)s\""
-">%(address)s</a></code>."
+"Bitcoin</a> a poslat mi Bitcoiny na <code><a href=\"bitcoin:%(address)s\">"
+"%(address)s</a></code>."
 
 #: html/donate_page.html:20
 msgid "PayPal"
@@ -2167,39 +2167,57 @@ msgstr ""
 msgid "English-Czech dictionary"
 msgstr "Anglicko-Český slovník"
 
-#: html/software/slovnik.html:74
+#: html/software/slovnik.html:73
+#, fuzzy
+#| msgid "English-Czech dictionary"
+msgid "English-Czech dictionary source files"
+msgstr "Anglicko-Český slovník"
+
+#: html/software/slovnik.html:75
 msgid "English-Czech dictionary without accents"
 msgstr "Anglicko-Český slovník bez diakritiky"
 
-#: html/software/slovnik.html:75
+#: html/software/slovnik.html:76
 msgid "English-Czech dictionary without accents and tags"
 msgstr "Anglicko-Český slovník bez diakritiky a tagů"
 
-#: html/software/slovnik.html:76
+#: html/software/slovnik.html:77
 msgid "English-Czech dictionary without tags"
 msgstr "Anglicko-Český slovník bez tagů"
 
-#: html/software/slovnik.html:78
+#: html/software/slovnik.html:79
 msgid "German-Czech dictionary"
 msgstr "Německo-Český slovník"
 
-#: html/software/slovnik.html:79
+#: html/software/slovnik.html:80
+#, fuzzy
+#| msgid "German-Czech dictionary"
+msgid "German-Czech dictionary source files"
+msgstr "Německo-Český slovník"
+
+#: html/software/slovnik.html:81
 msgid "German-Czech dictionary without accents"
 msgstr "Německo-Český slovník bez diakritiky"
 
-#: html/software/slovnik.html:80
+#: html/software/slovnik.html:82
 msgid "German-Czech dictionary without accents and tags"
 msgstr "Německo-Český slovník bez diakritiky a tagů"
 
-#: html/software/slovnik.html:81
+#: html/software/slovnik.html:83
 msgid "German-Czech dictionary without tags"
 msgstr "Německo-Český slovník bez tagů"
 
-#: html/software/slovnik.html:83
+#: html/software/slovnik.html:85
 msgid "Czech foreign words dictionary"
 msgstr "Český slovník cizích slov"
 
-#: html/software/slovnik.html:87
+#: html/software/slovnik.html:86
+#, fuzzy
+#| msgid "Czech foreign words dictionary"
+msgid "Czech foreign words dictionary source files"
+msgstr "Český slovník cizích slov"
+
+#: html/software/slovnik.html:90
 msgid ""
 "\n"
 "Debian GNU/Linux users can use <code>non-free</code> section on any Debian\n"
@@ -2211,7 +2229,7 @@ msgstr ""
 "code> sekci na libovolném mirroru Debianu a nebo každodenní verze v mém <a "
 "href=\"/software/debian/\">APT repozitáři</a>.\n"
 
-#: html/software/slovnik.html:95
+#: html/software/slovnik.html:98
 msgid ""
 "\n"
 "RPM based distributions can find packages in \n"
@@ -2223,7 +2241,7 @@ msgstr ""
 "<a href=\"https://build.opensuse.org/project/show?project=Education\">\n"
 "openSUSE Build Service</a>.\n"
 
-#: html/software/slovnik.html:103
+#: html/software/slovnik.html:106
 msgid ""
 "\n"
 "If you want to create package for your favorite distribution, you might be\n"
