@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2017-11-30 13:54+0100\n"
-"PO-Revision-Date: 2017-10-09 13:25+0000\n"
+"PO-Revision-Date: 2017-11-30 13:41+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2.17-dev\n"
+"X-Generator: Weblate 2.18-dev\n"
 
 #: html/base.html:42 html/software/ukolovnik.html:44
 msgid "Screenshots"
@@ -1196,6 +1196,8 @@ msgid ""
 "To support Bitcoin network I've decided to run Bitcoin Core daemonm and "
 "ElectrumX server. You can freely use those services."
 msgstr ""
+"Abych podpořil Bitcoinovou síť, rozhodl jsem se provozovat démona Bitcoin "
+"Code a ElectrumX server. Tyto služby jsou volně dostupné."
 
 #: html/software/bitcoin.html:14
 msgid ""
@@ -1203,6 +1205,9 @@ msgid ""
 "\"https://blog.cihar.com/archives/2017/11/17/running-bitcoin-node-and-"
 "electrumx-server/\">follow instructions I've used to set this up</a>."
 msgstr ""
+"Pokud chcete provozovat podobnou službu, <a href=\""
+"https://blog.cihar.com/archives/2017/11/17/running-bitcoin-node-and-"
+"electrumx-server/\">můžete následovat můj návod</a>."
 
 #: html/software/bitcoin.html:18
 #, python-format
@@ -1210,12 +1215,12 @@ msgid ""
 "The service is provided for free, however I welcome donations to keep it "
 "running at %(address)s."
 msgstr ""
+"Služba je volně dostupná, příspěvky na její provoz můžete poslat na "
+"%(address)s."
 
 #: html/software/bitcoin.html:21
-#, fuzzy
-#| msgid "Recent blog posts about Odorik"
 msgid "Recent blog posts about cryptocurrencies"
-msgstr "Poslední zápisky v blogu o modulu Odorik"
+msgstr "Poslední zápisky v blogu o kryptoměnách"
 
 #: html/software/bitcoin.html:23 html/software/debian.html:27
 msgid "How to use?"
@@ -1224,34 +1229,36 @@ msgstr "Jak ho použít?"
 #: html/software/bitcoin.html:26
 msgid ""
 "You can configure your Electrum client to use btc.cihar.com as a server."
-msgstr ""
+msgstr "Můžete si nastavit vaše Electrum aby používalo server btc.cihar.com."
 
 #: html/software/bitcoin.html:29
 msgid "Links to products or services which you might find useful"
-msgstr ""
+msgstr "Odkazy na další služby, které by se vám mohly hodit"
 
 #: html/software/bitcoin.html:33
 msgid "Trezor, a secure hardware wallet"
-msgstr ""
+msgstr "Trezor, bezpečná hardwarová peněženka"
 
 #: html/software/bitcoin.html:36
 msgid "Genesis mining, a cloud mining of cryptocurrencies"
-msgstr ""
+msgstr "Genesis mining, těžení kryptoměn v cloudu"
 
 #: html/software/bitcoin.html:37 html/software/bitcoin.html:41
 #, python-format
 msgid "(you can also use %(code)s code for discount)"
-msgstr ""
+msgstr "(pro slevu také můžete také použít kód %(code)s)"
 
 #: html/software/bitcoin.html:40
 msgid "HashFlare, a cloud mining of cryptocurrencies"
-msgstr ""
+msgstr "HashFlare, těžení kryptoměn v cloudu"
 
 #: html/software/bitcoin.html:45
 msgid ""
 "These links include my refereal code, any bonus obtained this way will be "
 "used to improve this service."
 msgstr ""
+"Tyto odkazy obsahují můj kód, cokoliv tímto způsoben získám bude použito pro "
+"zlepšení této služby."
 
 #: html/software/codeconv.html:9 html/software/winexit.html:9
 msgid ""
@@ -2941,7 +2948,7 @@ msgstr "Jsem vývojář Debianu a zde můžete nalézt některé balíčky."
 
 #: software/data.py:244
 msgid "I am running a Bitcoin node and ElectrumX server."
-msgstr ""
+msgstr "Provozuji Bitcoinový node a ElectrumX server."
 
 #: software/data.py:250
 msgid "Publicly available NTP server."
