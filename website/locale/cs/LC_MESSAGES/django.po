@@ -1193,7 +1193,7 @@ msgstr "Další možnosti stažení"
 
 #: html/software/bitcoin.html:10
 msgid ""
-"To support Bitcoin network I've decided to run Bitcoin Core daemonm and "
+"To support Bitcoin network I've decided to run Bitcoin Core daemon and "
 "ElectrumX server. You can freely use those services."
 msgstr ""
 "Abych podpořil Bitcoinovou síť, rozhodl jsem se provozovat démona Bitcoin "
