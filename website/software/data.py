@@ -36,6 +36,7 @@ SCREENSHOTS = {
     'dofcalc/2011-10-26_10-46-40.png': ugettext_lazy('Main screen'),
     'dofcalc/2011-10-26_10-47-22.png': ugettext_lazy('Camera configuration'),
     'dofcalc/2011-10-26_10-47-46.png': ugettext_lazy('Lenses configuration'),
+    'bitcoin/bitcoin.png': 'Bitcoin',
 }
 
 PROGRAMS = [
@@ -93,6 +94,9 @@ PROGRAMS = [
     },
     {
         'link': 'debian',
+    },
+    {
+        'link': 'bitcoin',
     },
     {
         'link': 'slovnik',
@@ -234,6 +238,12 @@ PAGES = {
         'context': debrepo_context,
         'screenshot': 'swirl.png',
         'shotlink': 'https://www.debian.org/',
+    },
+    'bitcoin': {
+        'title': 'Bitcoin',
+        'description': ugettext_lazy('I am running a Bitcoin node and ElectrumX server.'),
+        'screenshot': 'bitcoin.png',
+        'shotlink': 'https://btc.cihar.com/',
     },
     'ntp': {
         'title': 'NTP server',

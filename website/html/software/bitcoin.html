@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "Bitcoin" %}</h2>
+
+<p>
+{% trans "To support Bitcoin network I've decided to run Bitcoin Core daemonm and ElectrumX server. You can freely use those services." %}
+</p>
+
+<p>
+{% blocktrans %}If you are interested in running similar service, you might <a href="https://blog.cihar.com/archives/2017/11/17/running-bitcoin-node-and-electrumx-server/">follow instructions I've used to set this up</a>.{% endblocktrans %}
+</p>
+
+<p>
+{% blocktrans with "3KPccmPtejpMczeog7dcFdqX4oTebYZ3tF" as address %}The service is provided for free, however I welcome donations to keep it running at {{ address }}.{% endblocktrans %}
+</p>
+
+{% blogposts "crypto" _("Recent blog posts about cryptocurrencies") %}
+
+<h2>{% trans "How to use?" %}</h2>
+
+<p>
+{% trans "You can configure your Electrum client to use btc.cihar.com as a server." %}
+</p>
+
+<h2>{% trans "Links to products or services which you might find useful" %}</h2>
+
+<ul>
+<li>
+    <a rel="nofollow" href="https://shop.trezor.io?a=572b241135e1">{% trans "Trezor, a secure hardware wallet" %}</a>
+</li>
+<li>
+    <a rel="nofollow" href="https://www.genesis-mining.com/a/1880051">{% trans "Genesis mining, a cloud mining of cryptocurrencies" %}</a> 
+    {% blocktrans with "Yy2U1G" as code %}(you can also use {{ code }} code for discount){% endblocktrans %}
+</li>
+<li>
+    <a rel="nofollow" href="https://hashflare.io/r/F7B6F64B">{% trans "HashFlare, a cloud mining of cryptocurrencies" %}</a>
+    {% blocktrans with "F7B6F64B" as code %}(you can also use {{ code }} code for discount){% endblocktrans %}
+</li>
+</ul>
+
+<p>{% trans "These links include my refereal code, any bonus obtained this way will be used to improve this service." %}</p>
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+
