@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2017-11-30 13:54+0100\n"
+"POT-Creation-Date: 2017-12-02 20:15+0100\n"
 "PO-Revision-Date: 2017-11-30 13:41+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -204,21 +204,45 @@ msgid "Bitcoin"
 msgstr "Bitcoin"
 
 #: html/donate_page.html:17
-#, python-format
+#, fuzzy, python-format
+#| msgid ""
+#| "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
+#| "peer network</a> and send me Bitcoins to <code><a href=\"bitcoin:"
+#| "%(address)s\">%(address)s</a></code>."
 msgid ""
 "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
-"peer network</a> and send me Bitcoins to <code><a href=\"bitcoin:%(address)s"
-"\">%(address)s</a></code>."
+"peer network</a> and donate me to <code><a href=\"bitcoin:%(address)s\">"
+"%(address)s</a></code>."
 msgstr ""
 "Můžete také použít <a href=\"http://www.bitcoin.org/cs\">peer-to-peer síť "
 "Bitcoin</a> a poslat mi Bitcoiny na <code><a href=\"bitcoin:%(address)s\">"
 "%(address)s</a></code>."
 
 #: html/donate_page.html:20
+#, fuzzy
+#| msgid "Bitcoin"
+msgid "Litecoin"
+msgstr "Bitcoin"
+
+#: html/donate_page.html:23
+#, fuzzy, python-format
+#| msgid ""
+#| "You can also use <a href=\"http://www.bitcoin.org/\">Bitcoin is a peer-to-"
+#| "peer network</a> and send me Bitcoins to <code><a href=\"bitcoin:"
+#| "%(address)s\">%(address)s</a></code>."
+msgid ""
+"You can also use Litecoin and donate me to <code><a href=\"litecoin:"
+"%(address)s\">%(address)s</a></code>."
+msgstr ""
+"Můžete také použít <a href=\"http://www.bitcoin.org/cs\">peer-to-peer síť "
+"Bitcoin</a> a poslat mi Bitcoiny na <code><a href=\"bitcoin:%(address)s\">"
+"%(address)s</a></code>."
+
+#: html/donate_page.html:27
 msgid "PayPal"
 msgstr "PayPal"
 
-#: html/donate_page.html:23
+#: html/donate_page.html:30
 msgid ""
 "\n"
 "<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
@@ -1205,9 +1229,9 @@ msgid ""
 "\"https://blog.cihar.com/archives/2017/11/17/running-bitcoin-node-and-"
 "electrumx-server/\">follow instructions I've used to set this up</a>."
 msgstr ""
-"Pokud chcete provozovat podobnou službu, <a href=\""
-"https://blog.cihar.com/archives/2017/11/17/running-bitcoin-node-and-"
-"electrumx-server/\">můžete následovat můj návod</a>."
+"Pokud chcete provozovat podobnou službu, <a href=\"https://blog.cihar.com/"
+"archives/2017/11/17/running-bitcoin-node-and-electrumx-server/\">můžete "
+"následovat můj návod</a>."
 
 #: html/software/bitcoin.html:18
 #, python-format
