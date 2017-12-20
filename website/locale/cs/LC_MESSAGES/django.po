@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2017-12-02 20:15+0100\n"
+"POT-Creation-Date: 2017-12-20 20:04+0100\n"
 "PO-Revision-Date: 2017-12-02 19:17+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -211,8 +211,8 @@ msgid ""
 "%(address)s</a></code>."
 msgstr ""
 "Můžete také použít <a href=\"http://www.bitcoin.org/cs\">peer-to-peer síť "
-"Bitcoin</a> a přispět mi na <code><a href=\"bitcoin:%(address)s\""
-">%(address)s</a></code>."
+"Bitcoin</a> a přispět mi na <code><a href=\"bitcoin:%(address)s\">"
+"%(address)s</a></code>."
 
 #: html/donate_page.html:20
 msgid "Litecoin"
@@ -224,8 +224,8 @@ msgid ""
 "You can also use Litecoin and donate me to <code><a href=\"litecoin:"
 "%(address)s\">%(address)s</a></code>."
 msgstr ""
-"Můžete také použít Litecoin a přispět mi na <code><a href=\""
-"bitcoin:%(address)s\">%(address)s</a></code>."
+"Můžete také použít Litecoin a přispět mi na <code><a href=\"bitcoin:"
+"%(address)s\">%(address)s</a></code>."
 
 #: html/donate_page.html:27
 msgid "PayPal"
@@ -1223,49 +1223,64 @@ msgstr ""
 "následovat můj návod</a>."
 
 #: html/software/bitcoin.html:18
-#, python-format
+#, fuzzy
+#| msgid ""
+#| "The service is provided for free, however I welcome donations to keep it "
+#| "running at %(address)s."
 msgid ""
 "The service is provided for free, however I welcome donations to keep it "
-"running at %(address)s."
+"runninng on following addresses."
 msgstr ""
 "Služba je volně dostupná, příspěvky na její provoz můžete poslat na "
 "%(address)s."
 
 #: html/software/bitcoin.html:21
+#, fuzzy
+#| msgid "Bitcoin"
+msgid "Bitcoin:"
+msgstr "Bitcoin"
+
+#: html/software/bitcoin.html:22
+#, fuzzy
+#| msgid "Litecoin"
+msgid "Litecoin:"
+msgstr "Litecoin"
+
+#: html/software/bitcoin.html:24
 msgid "Recent blog posts about cryptocurrencies"
 msgstr "Poslední zápisky v blogu o kryptoměnách"
 
-#: html/software/bitcoin.html:23 html/software/debian.html:27
+#: html/software/bitcoin.html:26 html/software/debian.html:27
 msgid "How to use?"
 msgstr "Jak ho použít?"
 
-#: html/software/bitcoin.html:26
+#: html/software/bitcoin.html:29
 msgid ""
 "You can configure your Electrum client to use btc.cihar.com as a server."
 msgstr "Můžete si nastavit vaše Electrum aby používalo server btc.cihar.com."
 
-#: html/software/bitcoin.html:29
+#: html/software/bitcoin.html:32
 msgid "Links to products or services which you might find useful"
 msgstr "Odkazy na další služby, které by se vám mohly hodit"
 
-#: html/software/bitcoin.html:33
+#: html/software/bitcoin.html:36
 msgid "Trezor, a secure hardware wallet"
 msgstr "Trezor, bezpečná hardwarová peněženka"
 
-#: html/software/bitcoin.html:36
+#: html/software/bitcoin.html:39
 msgid "Genesis mining, a cloud mining of cryptocurrencies"
 msgstr "Genesis mining, těžení kryptoměn v cloudu"
 
-#: html/software/bitcoin.html:37 html/software/bitcoin.html:41
+#: html/software/bitcoin.html:40 html/software/bitcoin.html:44
 #, python-format
 msgid "(you can also use %(code)s code for discount)"
 msgstr "(pro slevu také můžete také použít kód %(code)s)"
 
-#: html/software/bitcoin.html:40
+#: html/software/bitcoin.html:43
 msgid "HashFlare, a cloud mining of cryptocurrencies"
 msgstr "HashFlare, těžení kryptoměn v cloudu"
 
-#: html/software/bitcoin.html:45
+#: html/software/bitcoin.html:48
 msgid ""
 "These links include my refereal code, any bonus obtained this way will be "
 "used to improve this service."
