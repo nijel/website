@@ -9,11 +9,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
-"POT-Creation-Date: 2017-12-20 20:04+0100\n"
+"POT-Creation-Date: 2018-01-18 14:38+0100\n"
 "PO-Revision-Date: 2017-12-21 10:31+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -1242,37 +1242,96 @@ msgstr "Litecoin:"
 msgid "Recent blog posts about cryptocurrencies"
 msgstr "Poslední zápisky v blogu o kryptoměnách"
 
-#: html/software/bitcoin.html:26 html/software/debian.html:27
-msgid "How to use?"
+#: html/software/bitcoin.html:26
+#, fuzzy
+#| msgid "Frequently Asked Questions for Wammu and Gammu"
+msgid "Frequenty asked questions"
+msgstr "Často kladené dotazy pro Wammu a Gammu"
+
+#: html/software/bitcoin.html:28
+#, fuzzy
+#| msgid "How to use?"
+msgid "How to use this server?"
 msgstr "Jak ho použít?"
 
-#: html/software/bitcoin.html:29
+#: html/software/bitcoin.html:31
 msgid ""
 "You can configure your Electrum client to use btc.cihar.com as a server."
 msgstr "Můžete si nastavit vaše Electrum aby používalo server btc.cihar.com."
 
-#: html/software/bitcoin.html:32
+#: html/software/bitcoin.html:34
+msgid "My transaction is still unconfirmend, can you do something about that?"
+msgstr ""
+
+#: html/software/bitcoin.html:37
+msgid ""
+"You probably have sent the transaction with low fee or the Bitcoin network "
+"is congested. The server shows fee estimates on console during connection, "
+"but Electrum usually uses these so unless you set the fee manually or very "
+"low, the transaction should be included in blockchain in reasonable time."
+msgstr ""
+
+#: html/software/bitcoin.html:41
+msgid ""
+"If you want to check current network status and size of mempool (where not "
+"processed transactions are stored), you can look at <a href=\"https://jochen-"
+"hoenicke.de/queue/\">Johoe's Bitcoin Mempool Statistics</a> which can give "
+"you good idea how long transactions with certain fee are waiting."
+msgstr ""
+
+#: html/software/bitcoin.html:45
+msgid ""
+"To speed up the transaction you can use one of the transaction accelerators "
+"available, for example <a href=\"https://viabtc.com/tools/txaccelerator/"
+"\">ViaBTC Transaction Accelerator</a> (please note that they accept limited "
+"number of transactions for free every hour)."
+msgstr ""
+
+#: html/software/bitcoin.html:48
+msgid "My funds were stolen and I was last connected to your server"
+msgstr ""
+
+#: html/software/bitcoin.html:51
+msgid ""
+"The server has no control over your funds, as the Electrum server is not "
+"holding your private keys, these are stored only in your client. To send "
+"transaction it has to be signed by your private key, so most likely it has "
+"been stolen from your system (check for malware) or you've shared the "
+"private key with some online service which abused it. There is no way to "
+"recover from this, please handle your private key carefully."
+msgstr ""
+
+#: html/software/bitcoin.html:55
+msgid ""
+"The best way to store your private keys is to use hardware wallet, for "
+"example <a href=\"https://shop.trezor.io?a=572b241135e1\">Trezor</a>. With "
+"it the key is stored securely outside your computer and no funds can be sent "
+"without physical access to the hardware (you have to confirm transaction by "
+"pressing button on the device)."
+msgstr ""
+
+#: html/software/bitcoin.html:58
 msgid "Links to products or services which you might find useful"
 msgstr "Odkazy na další služby, které by se vám mohly hodit"
 
-#: html/software/bitcoin.html:36
+#: html/software/bitcoin.html:62
 msgid "Trezor, a secure hardware wallet"
 msgstr "Trezor, bezpečná hardwarová peněženka"
 
-#: html/software/bitcoin.html:39
+#: html/software/bitcoin.html:65
 msgid "Genesis mining, a cloud mining of cryptocurrencies"
 msgstr "Genesis mining, těžení kryptoměn v cloudu"
 
-#: html/software/bitcoin.html:40 html/software/bitcoin.html:44
+#: html/software/bitcoin.html:66 html/software/bitcoin.html:70
 #, python-format
 msgid "(you can also use %(code)s code for discount)"
 msgstr "(pro slevu také můžete také použít kód %(code)s)"
 
-#: html/software/bitcoin.html:43
+#: html/software/bitcoin.html:69
 msgid "HashFlare, a cloud mining of cryptocurrencies"
 msgstr "HashFlare, těžení kryptoměn v cloudu"
 
-#: html/software/bitcoin.html:48
+#: html/software/bitcoin.html:74
 msgid ""
 "These links include my refereal code, any bonus obtained this way will be "
 "used to improve this service."
@@ -1443,6 +1502,10 @@ msgstr ""
 #: html/software/debian.html:25
 msgid "Debian Packages Repository"
 msgstr "Repozitář s debian balíčky"
+
+#: html/software/debian.html:27
+msgid "How to use?"
+msgstr "Jak ho použít?"
 
 #: html/software/debian.html:30
 msgid "Just add following lines to your sources:"
@@ -4546,9 +4609,6 @@ msgstr "Přednášky 2016"
 
 #~ msgid "FAQ for Wammu and Gammu"
 #~ msgstr "ČKD pro Wammu a Gammu"
-
-#~ msgid "Frequently Asked Questions for Wammu and Gammu"
-#~ msgstr "Často kladené dotazy pro Wammu a Gammu"
 
 #~ msgid "Is my phone supported?"
 #~ msgstr "Je můj telefon podporován?"
