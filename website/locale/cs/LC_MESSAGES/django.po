@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: michal@cihar.com\n"
 "POT-Creation-Date: 2018-01-18 14:38+0100\n"
-"PO-Revision-Date: 2017-12-21 10:31+0000\n"
+"PO-Revision-Date: 2018-01-18 13:40+0000\n"
 "Last-Translator: Michal Čihař <michal@cihar.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/"
-">\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/master/cs/>"
+"\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2.18\n"
+"X-Generator: Weblate 2.19-dev\n"
 
 #: html/base.html:42 html/software/ukolovnik.html:44
 msgid "Screenshots"
@@ -1243,16 +1243,12 @@ msgid "Recent blog posts about cryptocurrencies"
 msgstr "Poslední zápisky v blogu o kryptoměnách"
 
 #: html/software/bitcoin.html:26
-#, fuzzy
-#| msgid "Frequently Asked Questions for Wammu and Gammu"
 msgid "Frequenty asked questions"
-msgstr "Často kladené dotazy pro Wammu a Gammu"
+msgstr "Často kladené dotazy"
 
 #: html/software/bitcoin.html:28
-#, fuzzy
-#| msgid "How to use?"
 msgid "How to use this server?"
-msgstr "Jak ho použít?"
+msgstr "Jak použít tento server?"
 
 #: html/software/bitcoin.html:31
 msgid ""
@@ -1261,7 +1257,7 @@ msgstr "Můžete si nastavit vaše Electrum aby používalo server btc.cihar.com
 
 #: html/software/bitcoin.html:34
 msgid "My transaction is still unconfirmend, can you do something about that?"
-msgstr ""
+msgstr "Moje transakce je stále nepotvrzená, můžete s tím něco udělat?"
 
 #: html/software/bitcoin.html:37
 msgid ""
@@ -1290,6 +1286,7 @@ msgstr ""
 #: html/software/bitcoin.html:48
 msgid "My funds were stolen and I was last connected to your server"
 msgstr ""
+"Moje prostředky byly ukradeny a naposled jsem byl připojen na váš server"
 
 #: html/software/bitcoin.html:51
 msgid ""
