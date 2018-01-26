@@ -4,10 +4,10 @@
 {% load i18n %}
 
 {% block content %}
-<h2>{% trans "Bitcoin" %}</h2>
+<h2>{% trans "Bitcoin and Litecoin" %}</h2>
 
 <p>
-{% trans "To support Bitcoin network I've decided to run Bitcoin Core daemon and ElectrumX server. You can freely use those services." %}
+{% blocktrans %}I'm running Bitcoin and Litecoin nodes together with ElectrumX servers for both networks.{% endblocktrans %}
 </p>
 
 <p>
@@ -28,7 +28,11 @@
 <h3>{% trans "How to use this server?" %}</h3>
 
 <p>
-{% trans "You can configure your Electrum client to use btc.cihar.com as a server." %}
+{% trans "You can configure your Electrum client to use btc.cihar.com as single server. Bitcoin server is running on ports 50001 (unencrypted) and 50002 (with SSL), Litecoin on 50003 (unencrypted) and 50004 (with SSL)." %}
+</p>
+
+<p>
+{% trans "The server is part of standard discovery of available servers, so your client might use it without any manual configuration. In this case you will be probably using different server each time you start Electrum." %}
 </p>
 
 <h3>{% trans "My transaction is still unconfirmend, can you do something about that?" %}</h3>
