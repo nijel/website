@@ -8,6 +8,7 @@
   <meta property="og:url" content="https://blog.cihar.com{{ object.get_absolute_url}}" />
   {% if object.image or object.image_url %}
   <meta property="og:image" content="{{ object.get_image_path }}" />
+  <meta property="twitter:image" content="{{ object.get_image_path }}" />
   {% endif %}
 {% for tag in object.all_tags %}
   <meta property="article:tag" content="{{ tag.name }}" />
