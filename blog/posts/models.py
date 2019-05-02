@@ -26,7 +26,6 @@ class BlogEntry(models.Model):
     summary = models.TextField(blank = True)
     language = models.CharField(choices = LANGUAGES, default = 'en_GB', max_length = 10)
     author = models.ForeignKey(User, editable=False)
-    comments = models.IntegerField(choices = ((0,'Auto'),(1,'Force enabled'),(-1,'Force disabled')), default = 0)
     image = models.FilePathField(
         blank=True,
         path=IMAGES,
@@ -64,15 +63,6 @@ class BlogEntry(models.Model):
         Returns sorted list of tags.
         '''
         return self.tags.order_by('slug')
-
-    @property
-    def comments_expired(self):
-        if self.comments == 1:
-            return False
-        elif self.comments == -1:
-            return True
-        delta = datetime.datetime.now() - self.date
-        return delta.days > 20
 
     def auto_language_tags(self):
         verbose_lang = self.get_language_display()
