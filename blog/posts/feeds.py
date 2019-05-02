@@ -5,7 +5,6 @@ from taggit.models import Tag
 from models import BlogEntry
 from django.shortcuts import get_object_or_404
 from django.utils.feedgenerator import Atom1Feed, Rss201rev2Feed, RssUserland091Feed
-from django_comments.feeds import LatestCommentFeed
 from django.template.loader import render_to_string
 
 import datetime
@@ -75,8 +74,3 @@ class CategoryFeedRSS1(CategoryFeedRSS2):
 class CategoryFeedAtom(CategoryFeedRSS2):
     feed_type = Atom1Feed
     subtitle = CategoryFeedRSS2.description
-
-class CommentFeed(LatestCommentFeed):
-    utm_source = 'rss-comments'
-    def item_link(self, obj):
-        return 'https://blog.cihar.com%s?utm_source=%s#c%d' % (obj.content_object.get_absolute_url(), self.utm_source, obj.id)

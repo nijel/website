@@ -11,7 +11,7 @@ from posts.views import (
     LicenseView, SearchView, TagListView, pmaredir,
 )
 from posts.feeds import LatestEntriesFeedRSS2, LatestEntriesFeedRSS1, LatestEntriesFeedAtom
-from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom, CommentFeed
+from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom
 
 from taggit.models import Tag
 
@@ -139,7 +139,7 @@ urlpatterns = [
     url(r'^atom.xml$', LatestEntriesFeedAtom()),
     url(r'^index.xml$', LatestEntriesFeedRSS1()),
     url(r'^rss.xml$', LatestEntriesFeedRSS2()),
-    url(r'^comments.xml$', CommentFeed()),
+    url(r'^comments.xml$', RedirectView.as_view(url='/atom.xml')),
 
     url(
         r'^archives/photo_uploader/index-rss.xml$',
