@@ -1,6 +1,6 @@
 from django.shortcuts import render
 from django.http import Http404
-from django.utils.translation import ugettext as _, ugettext_lazy
+from django.utils.translation import gettext as _, gettext_lazy
 from django.conf import settings
 import os
 import glob
@@ -18,7 +18,7 @@ class WebTemplateView(TemplateView):
 def index(request):
     return render(request, 'software/index.html', {
         'programs': PROGRAMS,
-        'title': ugettext_lazy('Software'),
+        'title': gettext_lazy('Software'),
     })
 
 def page(request, software):

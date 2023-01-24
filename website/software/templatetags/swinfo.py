@@ -41,7 +41,7 @@ def swinfo(parser, token):
 
     bits = token.split_contents()
     if len(bits) != 3 and len(bits) != 2:
-        raise TemplateSyntaxError, 'software needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits)
+        raise TemplateSyntaxError('software needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits))
 
     name = bits[1]
     if len(bits) == 3:

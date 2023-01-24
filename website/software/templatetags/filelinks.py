@@ -1,6 +1,6 @@
 from django.template import Library, Node, Variable, TemplateSyntaxError
 import os
-from django.utils.translation import ugettext as _, ungettext
+from django.utils.translation import gettext as _, ngettext
 from django.utils.safestring import mark_safe
 from django.conf import settings
 
@@ -17,7 +17,7 @@ def filesizeformat(bytes):
         return _(u"0 bytes")
 
     if bytes < 1024:
-        return ungettext("%(size)d byte", "%(size)d bytes", bytes) % {'size': bytes}
+        return ngettext("%(size)d byte", "%(size)d bytes", bytes) % {'size': bytes}
     if bytes < 1024 * 1024:
         return _("%.1f KiB") % (bytes / 1024)
     if bytes < 1024 * 1024 * 1024:
@@ -81,7 +81,7 @@ def filelink(parser, token):
 
     bits = token.split_contents()
     if len(bits) != 3 and len(bits) != 2:
-        raise TemplateSyntaxError, 'filelink needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits)
+        raise TemplateSyntaxError('filelink needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits))
 
     name = bits[1]
     if len(bits) == 3:
@@ -101,7 +101,7 @@ def debfilelink(parser, token):
 
     bits = token.split_contents()
     if len(bits) != 3 and len(bits) != 2:
-        raise TemplateSyntaxError, 'filelink needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits)
+        raise TemplateSyntaxError('filelink needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits))
 
     name = bits[1]
     if len(bits) == 3:
@@ -130,7 +130,7 @@ def dlnote(parser, token):
 
     bits = token.split_contents()
     if len(bits) != 2:
-        raise TemplateSyntaxError, 'software needs 1 argument (got %d = %s)' % (len(bits), bits)
+        raise TemplateSyntaxError('software needs 1 argument (got %d = %s)' % (len(bits), bits))
 
     version = bits[1]
 
