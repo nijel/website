@@ -1,4 +1,4 @@
-{% ifnotequal page_obj.paginator.num_pages 1 %}
+{% if page_obj.paginator.num_pages != 1 %}
 
 <ul class="pages">
 {% if page_obj.has_previous %}
@@ -20,5 +20,5 @@
 {% endif %}
 </ul>
 
-{% endifnotequal %}
+{% endif %}
 
