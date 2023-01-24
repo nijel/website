@@ -5,3 +5,4 @@ html2text
 markdown
 docutils
 rollbar
+python-debian
