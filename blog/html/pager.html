@@ -9,7 +9,7 @@
 <li class="disabled"><span>◀</span></li>
 {% endif %}
 {% for page in page_obj.paginator.page_range %}
-<li {% ifequal page page_obj.number %} class="active" {% endifequal %}><a href="?page={{ page }}{% if request.GET.lang %}&amp;lang={{ request.GET.lang }}{% endif %}">{{ page }}</a></li>
+<li {% if page == page_obj.number %} class="active" {% endif %}><a href="?page={{ page }}{% if request.GET.lang %}&amp;lang={{ request.GET.lang }}{% endif %}">{{ page }}</a></li>
 {% endfor %}
 {% if page_obj.has_next %}
 <li><a href="?page={{ page_obj.next_page_number }}{% if request.GET.lang %}&amp;lang={{ request.GET.lang }}{% endif %}">▶</a></li>
