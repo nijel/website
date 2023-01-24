@@ -5,6 +5,7 @@ from django.conf import settings
 import hashlib
 
 import urllib
+from urllib.parse import urlencode
 
 GRAVATAR_URL_PREFIX = getattr(settings, "GRAVATAR_URL_PREFIX", "http://www.gravatar.com/")
 GRAVATAR_DEFAULT_IMAGE = getattr(settings, "GRAVATAR_DEFAULT_IMAGE", "")
@@ -22,7 +23,7 @@ def get_user(user):
 
 def gravatar_for_email(email, size=80):
     url = "%savatar/%s/?" % (GRAVATAR_URL_PREFIX, hashlib.md5(email.lower().encode()).hexdigest())
-    url += urllib.urlencode({"s": str(size), "default": GRAVATAR_DEFAULT_IMAGE})
+    url += urlencode({"s": str(size), "default": GRAVATAR_DEFAULT_IMAGE})
     return escape(url)
 
 def gravatar_for_user(user, size=80):
