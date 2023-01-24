@@ -21,7 +21,7 @@ def get_user(user):
     return user
 
 def gravatar_for_email(email, size=80):
-    url = "%savatar/%s/?" % (GRAVATAR_URL_PREFIX, hashlib.md5(email.lower()).hexdigest())
+    url = "%savatar/%s/?" % (GRAVATAR_URL_PREFIX, hashlib.md5(email.lower().encode()).hexdigest())
     url += urllib.urlencode({"s": str(size), "default": GRAVATAR_DEFAULT_IMAGE})
     return escape(url)
 
