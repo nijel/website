@@ -1,4 +1,4 @@
-from models import BlogEntry
+from .models import BlogEntry
 from django.contrib import admin
 
 class BlogEntryAdmin(admin.ModelAdmin):

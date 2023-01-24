@@ -17,7 +17,7 @@ def get_user(user):
             user = User.objects.get(username=user)
         except User.DoesNotExist:
             # TODO: make better? smarter? strong? maybe give it wheaties?
-            raise Exception, "Bad user for gravatar."
+            raise Exception("Bad user for gravatar.")
     return user
 
 def gravatar_for_email(email, size=80):

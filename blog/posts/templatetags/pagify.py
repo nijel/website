@@ -34,10 +34,10 @@ def pagify(parser, token):
 
     bits = token.contents.split()
     if len(bits) != 6:
-        raise TemplateSyntaxError, 'pagify tag takes exactly 5 arguments'
+        raise TemplateSyntaxError('pagify tag takes exactly 5 arguments')
     if bits[2] != 'by':
-        raise TemplateSyntaxError, 'second argument to pagify tag must be "by"'
+        raise TemplateSyntaxError('second argument to pagify tag must be "by"')
     if bits[4] != 'as':
-        raise TemplateSyntaxError, 'fourth argument to pagify tag must be "as"'
+        raise TemplateSyntaxError('fourth argument to pagify tag must be "as"')
     return PagifyNode(bits[1], bits[3], bits[5])
 

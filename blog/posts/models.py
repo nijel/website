@@ -25,7 +25,7 @@ class BlogEntry(models.Model):
     body = MarkupField(default_markup_type='markdown')
     summary = models.TextField(blank = True)
     language = models.CharField(choices = LANGUAGES, default = 'en_GB', max_length = 10)
-    author = models.ForeignKey(User, editable=False)
+    author = models.ForeignKey(User, editable=False, on_delete=models.deletion.CASCADE)
     image = models.FilePathField(
         blank=True,
         path=IMAGES,

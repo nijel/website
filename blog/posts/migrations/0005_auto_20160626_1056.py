@@ -15,11 +15,11 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='blogentry',
             name='image_url',
-            field=models.URLField(blank=True, help_text=b'Opengraph image URL'),
+            field=models.URLField(blank=True, help_text='Opengraph image URL'),
         ),
         migrations.AlterField(
             model_name='blogentry',
             name='image',
-            field=models.FilePathField(blank=True, help_text=b'Opengraph image', match=b'.*\\.png$', path=b'/srv/media/og'),
+            field=models.FilePathField(blank=True, help_text='Opengraph image', match='.*\\.png$', path='/srv/media/og'),
         ),
     ]

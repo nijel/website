@@ -1,8 +1,4 @@
-from django.conf.urls import include, url
-
-# Uncomment the next two lines to enable the admin:
-from django.contrib import admin
-admin.autodiscover()
+from django.urls import include, re_path, path
 
 from posts.models import BlogEntry
 from posts.views import (
@@ -23,6 +19,9 @@ import django.views.static
 from django.conf import settings
 import os
 import datetime
+
+from django.contrib import admin
+admin.autodiscover()
 
 info_dict = {
 	'queryset': BlogEntry.objects.filter(date__lt = datetime.datetime.now()),
@@ -78,168 +77,163 @@ sitemaps = {
 }
 
 urlpatterns = [
-    url(
+    re_path(
         r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/$',
         BlogEntryView.as_view(),
     ),
-    url(
+    re_path(
         r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/.*$',
         RedirectView.as_view(url='/archives/%(year)s/%(month)s/%(day)s/%(slug)s/')
     ),
-    url(
+    re_path(
         r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/$',
         BlogDayArchiveView.as_view(),
     ),
-    url(
+    re_path(
         r'^archives/(?P<year>\d{4})/(?P<month>\d+)/$',
         BlogMonthArchiveView.as_view(),
     ),
-    url(
+    re_path(
         r'^archives/(?P<year>\d{4})/$',
         BlogYearArchiveView.as_view(),
     ),
 
-    url(
+    re_path(
         r'^archives/$',
         BlogListView.as_view(),
     ),
 
-    url(
+    re_path(
         r'^$',
         BlogIndexView.as_view(),
     ),
-    url(
+    re_path(
         r'^archives/(english|linux_|_)(?P<tag>.+)/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
-    url(
+    re_path(
         r'^archives/debian_gammu_phpmyadmin/$',
         RedirectView.as_view(url='/archives/phpmyadmin/'),
     ),
-    url(
+    re_path(
         r'^archives/wammu_gammu_coding/$',
         RedirectView.as_view(url='/archives/gammu/'),
     ),
-    url(
+    re_path(
         r'^archives/photo_uploader/$',
         RedirectView.as_view(url='/archives/photo-uploader/'),
     ),
-    url(
+    re_path(
         r'^archives/(?P<tag>.*)_releases/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
-    url(
+    re_path(
         r'^archives/(?P<tag>.*)_releases/index-rss.xml$',
         RedirectView.as_view(url='/archives/%(tag)s/index-rss.xml'),
     ),
-    url(
+    re_path(
         r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/$',
         TagListView.as_view(),
     ),
-    url(r'^atom.xml$', LatestEntriesFeedAtom()),
-    url(r'^index.xml$', LatestEntriesFeedRSS1()),
-    url(r'^rss.xml$', LatestEntriesFeedRSS2()),
-    url(r'^comments.xml$', RedirectView.as_view(url='/atom.xml')),
+    re_path(r'^atom.xml$', LatestEntriesFeedAtom()),
+    re_path(r'^index.xml$', LatestEntriesFeedRSS1()),
+    re_path(r'^rss.xml$', LatestEntriesFeedRSS2()),
+    re_path(r'^comments.xml$', RedirectView.as_view(url='/atom.xml')),
 
-    url(
+    re_path(
         r'^archives/photo_uploader/index-rss.xml$',
         RedirectView.as_view(url='/archives/photo-uploader/index-rss.xml'),
     ),
-    url(r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-rss.xml$', CategoryFeedRSS2()),
-    url(r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index.xml$', CategoryFeedRSS1()),
-    url(r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-atom.xml$', CategoryFeedAtom()),
-    url(
+    re_path(r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-rss.xml$', CategoryFeedRSS2()),
+    re_path(r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index.xml$', CategoryFeedRSS1()),
+    re_path(r'^archives/(?P<slug>[a-zA-Z0-9_.-]+)/index-atom.xml$', CategoryFeedAtom()),
+    re_path(
         r'^archives/(?P<tag>[^/]*)/[^/]*$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
-    url(
+    re_path(
         r'^export/(?P<tag>[^/]*)/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
 
-    url(
+    re_path(
         r'^license/$',
         LicenseView.as_view(),
     ),
-    url(
+    re_path(
         r'^search/$',
         SearchView.as_view(),
     ),
 
     # Comments
-    url(r'^comments/', include('django_comments.urls')),
+    re_path(r'^comments/', include('django_comments.urls')),
 
     # Sitemap
-    url(r'^sitemap.xml$', django.contrib.sitemaps.views.index, {'sitemaps': sitemaps}),
-    url(r'^sitemap-(?P<section>.+)\.xml$', django.contrib.sitemaps.views.sitemap, {'sitemaps': sitemaps}, name='django.contrib.sitemaps.views.sitemap'),
+    re_path(r'^sitemap.xml$', django.contrib.sitemaps.views.index, {'sitemaps': sitemaps}),
+    re_path(r'^sitemap-(?P<section>.+)\.xml$', django.contrib.sitemaps.views.sitemap, {'sitemaps': sitemaps}, name='django.contrib.sitemaps.views.sitemap'),
 
-    # Uncomment the admin/doc line below and add 'django.contrib.admindocs'
-    # to INSTALLED_APPS to enable admin documentation:
-    url(r'^admin/doc/', include('django.contrib.admindocs.urls')),
+    path("admin/", admin.site.urls),
 
-    # Uncomment the next line to enable the admin:
-    url(r'^admin/', include(admin.site.urls)),
-
-    url(
+    re_path(
         r'^media/(?P<path>.*)$', django.views.static.serve,
         {'document_root': './media'}
     ),
 
     # Broken links
-    url(r'^pmaredir/(?P<path>[^/]*)/$', pmaredir),
-    url(
+    re_path(r'^pmaredir/(?P<path>[^/]*)/$', pmaredir),
+    re_path(
         r'^pmaredir/$',
         RedirectView.as_view(url='/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz'),
     ),
-    url(
+    re_path(
         r'^(?P<link>\d{4}/.*)/index\.php$',
         RedirectView.as_view(url='/archives/%(link)s/'),
     ),
-    url(
+    re_path(
         r'^(?P<link>.*)/(_hide|_show|index\.php|comments/post/)$',
         RedirectView.as_view(url='/%(link)s'),
     ),
-    url(
+    re_path(
         r'^contact.php$',
         RedirectView.as_view(url='http://cihar.com/contact/'),
     ),
-    url(
+    re_path(
         r'^index.php$',
         RedirectView.as_view(url='/'),
     ),
-    url(
+    re_path(
         r'^sitemap.xml.gz$',
         RedirectView.as_view(url='/sitemap.xml'),
     ),
-    url(
+    re_path(
         r'^(?P<link>.*)/\)\.$',
         RedirectView.as_view(url='/%(link)s'),
     ),
-    url(
+    re_path(
         r'^(?P<link>.*)/&amp[^/]*$',
         RedirectView.as_view(url='/%(link)s'),
     ),
-    url(
+    re_path(
         r'^(?P<link>.*)/\)$',
         RedirectView.as_view(url='/%(link)s'),
     ),
-    url(
+    re_path(
         r'^(?P<link>.*)/\>$',
         RedirectView.as_view(url='/%(link)s'),
     ),
-    url(
+    re_path(
         r'^(?P<link>.*)/,$',
         RedirectView.as_view(url='/%(link)s'),
     ),
-    url(
+    re_path(
         r'^(?P<link>.*)/index\.php$',
         RedirectView.as_view(url='/%(link)s'),
     ),
-    url(
+    re_path(
         r'^mailto:.*$',
         RedirectView.as_view(url='http://cihar.com/contact/'),
     ),
-    url(
+    re_path(
         r'^thing/.*$',
         RedirectView.as_view(url='http://cihar.com/donate/'),
     ),

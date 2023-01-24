@@ -4,3 +4,4 @@ django-taggit
 html2text
 markdown
 docutils
+rollbar

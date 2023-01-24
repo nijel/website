@@ -15,6 +15,6 @@ class Migration(migrations.Migration):
         migrations.AddField(
             model_name='blogentry',
             name='image',
-            field=models.FilePathField(blank=True, match=b'.*\\.png$', path=b'/srv/media/og'),
+            field=models.FilePathField(blank=True, match='.*\\.png$', path='/srv/media/og'),
         ),
     ]

@@ -13,7 +13,7 @@ from django.http import Http404
 
 from taggit.models import Tag
 
-from models import BlogEntry
+from .models import BlogEntry
 
 import datetime
 
