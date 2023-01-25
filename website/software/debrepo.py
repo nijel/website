@@ -2,8 +2,6 @@ from debian import deb822
 from django.conf import settings
 import os.path
 
-def pkg_sort(a, b):
-    return cmp(a['name'], b['name'])
 
 def debrepo_context(request):
     pkglist = []
@@ -26,8 +24,7 @@ def debrepo_context(request):
                             sectionlist[pkg['package']] = {}
                         sectionlist[pkg['package']].update(data)
             if len(sectionlist) > 0:
-                packagelist = sectionlist.values()
-                packagelist.sort(cmp = pkg_sort)
+                packagelist = sorted(sectionlist.values(), key=lambda x: x["name"])
                 pkglist.append({'name': section, 'list': packagelist})
 
             sources_path = os.path.join(settings.DEBIAN_REPO_PATH, 'dists', 'sid', section, 'source', 'Sources')
