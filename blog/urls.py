@@ -98,29 +98,29 @@ urlpatterns = [
         BlogYearArchiveView.as_view(),
     ),
 
-    re_path(
-        r'^archives/$',
+    path(
+        'archives/',
         BlogListView.as_view(),
     ),
 
-    re_path(
-        r'^$',
+    path(
+        '',
         BlogIndexView.as_view(),
     ),
     re_path(
         r'^archives/(english|linux_|_)(?P<tag>.+)/$',
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
-    re_path(
-        r'^archives/debian_gammu_phpmyadmin/$',
+    path(
+        'archives/debian_gammu_phpmyadmin/',
         RedirectView.as_view(url='/archives/phpmyadmin/'),
     ),
-    re_path(
-        r'^archives/wammu_gammu_coding/$',
+    path(
+        'archives/wammu_gammu_coding/',
         RedirectView.as_view(url='/archives/gammu/'),
     ),
-    re_path(
-        r'^archives/photo_uploader/$',
+    path(
+        'archives/photo_uploader/',
         RedirectView.as_view(url='/archives/photo-uploader/'),
     ),
     re_path(
@@ -156,17 +156,17 @@ urlpatterns = [
         RedirectView.as_view(url='/archives/%(tag)s/'),
     ),
 
-    re_path(
-        r'^license/$',
+    path(
+        'license/',
         LicenseView.as_view(),
     ),
-    re_path(
-        r'^search/$',
+    path(
+        'search/',
         SearchView.as_view(),
     ),
 
     # Comments
-    re_path(r'^comments/', include('django_comments.urls')),
+    path('comments/', include('django_comments.urls')),
 
     # Sitemap
     re_path(r'^sitemap.xml$', django.contrib.sitemaps.views.index, {'sitemaps': sitemaps}),
@@ -181,8 +181,8 @@ urlpatterns = [
 
     # Broken links
     re_path(r'^pmaredir/(?P<path>[^/]*)/$', pmaredir),
-    re_path(
-        r'^pmaredir/$',
+    path(
+        'pmaredir/',
         RedirectView.as_view(url='/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz'),
     ),
     re_path(

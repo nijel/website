@@ -1,6 +1,7 @@
 from .models import BlogEntry
 from django.contrib import admin
 
+@admin.register(BlogEntry)
 class BlogEntryAdmin(admin.ModelAdmin):
     list_display = ['title', 'date', 'author', 'slug', 'image']
     prepopulated_fields = {'slug': ('title',)}
@@ -13,4 +14,3 @@ class BlogEntryAdmin(admin.ModelAdmin):
             obj.author = request.user
         obj.save()
 
-admin.site.register(BlogEntry, BlogEntryAdmin)
