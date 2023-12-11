@@ -5,6 +5,7 @@ from taggit.models import Tag
 from .models import BlogEntry
 from django.shortcuts import get_object_or_404
 from django.utils.feedgenerator import Atom1Feed, Rss201rev2Feed, RssUserland091Feed
+from django.utils import timezone
 from django.template.loader import render_to_string
 
 import datetime
@@ -20,7 +21,7 @@ class LatestEntriesFeedRSS2(Feed):
         return [t.name for t in Tag.objects.order_by('slug')]
 
     def items(self):
-        return BlogEntry.objects.filter(date__lte = datetime.datetime.now()).order_by('-date')[:10]
+        return BlogEntry.objects.filter(date__lte = timezone.now()).order_by('-date')[:10]
 
     def item_title(self, item):
         return item.title
@@ -57,7 +58,7 @@ class CategoryFeedRSS2(LatestEntriesFeedRSS2):
         return get_object_or_404(Tag, slug=slug)
 
     def items(self, obj):
-        return BlogEntry.objects.filter(tags=obj, date__lte = datetime.datetime.now()).order_by('-date')[:10]
+        return BlogEntry.objects.filter(tags=obj, date__lte = timezone.now()).order_by('-date')[:10]
 
     def title(self, obj):
         return u"Michal Čihař's Weblog, posts tagged by %s" % title(obj.name)

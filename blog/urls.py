@@ -19,12 +19,13 @@ import django.views.static
 from django.conf import settings
 import os
 import datetime
+from django.utils import timezone
 
 from django.contrib import admin
 admin.autodiscover()
 
 info_dict = {
-	'queryset': BlogEntry.objects.filter(date__lt = datetime.datetime.now()),
+	'queryset': BlogEntry.objects.filter(date__lt = timezone.now()),
 	'date_field': 'date',
 }
 
