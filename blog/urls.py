@@ -20,6 +20,8 @@ from django.conf import settings
 import os
 import datetime
 from django.utils import timezone
+from django.utils.timezone import make_aware
+
 
 from django.contrib import admin
 admin.autodiscover()
@@ -46,7 +48,7 @@ class IndexSitemap(Sitemap):
             return None
         (mode, ino, dev, nlink, uid, gid, size, atime, mtime, ctime) = os.stat(item[1])
         last_post = BlogEntry.objects.order_by('-date')[0]
-        return max(datetime.datetime.fromtimestamp(mtime), last_post.date)
+        return max(make_aware(datetime.datetime.fromtimestamp(mtime)), last_post.date)
 
 class PagesSitemap(Sitemap):
     changefreq = 'monthly'
@@ -65,7 +67,7 @@ class PagesSitemap(Sitemap):
         if item[1] is None:
             return None
         (mode, ino, dev, nlink, uid, gid, size, atime, mtime, ctime) = os.stat(item[1])
-        return datetime.datetime.fromtimestamp(mtime)
+        return make_aware(datetime.datetime.fromtimestamp(mtime))
 
 sitemaps = {
     'posts': GenericSitemap(
