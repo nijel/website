@@ -10,16 +10,15 @@ from django.views.generic.dates import (
 from django.views.generic.list import ListView
 from django.http import HttpResponsePermanentRedirect
 from django.http import Http404
+from django.utils import timezone
 
 from taggit.models import Tag
 
 from .models import BlogEntry
 
-import datetime
-
 def index(request):
 
-    paginator = Paginator(BlogEntry.objects.filter(date__lte = datetime.datetime.today()).order_by('-date'), 10, orphans = 1)
+    paginator = Paginator(BlogEntry.objects.filter(date__lte = timezone.now()).order_by('-date'), 10, orphans = 1)
 
     try:
         page = int(request.GET.get('page', '1'))
@@ -51,7 +50,7 @@ class TagListView(ListView):
         self.tag = get_object_or_404(Tag, slug=self.kwargs['slug'])
         result = BlogEntry.objects.filter(
             tags=self.tag,
-            date__lte = datetime.datetime.today()
+            date__lte = timezone.now()
         )
         if 'lang' in self.request.GET:
             result = result.filter(language=self.request.GET['lang'])
@@ -178,7 +177,7 @@ class BlogListView(ListView):
         return context
 
     def get_queryset(self):
-        return BlogEntry.objects.filter(date__lte = datetime.date.today()).order_by('-date')
+        return BlogEntry.objects.filter(date__lte = timezone.now()).order_by('-date')
 
 
 class BlogIndexView(ArchiveIndexView):
