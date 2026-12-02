@@ -5,7 +5,8 @@ published blog posts from the same tables the blog uses.
 
 ## Local development
 
-Install Python 3.12, uv, and GNU gettext. From the repository root, run:
+Install uv and GNU gettext. `uv sync` uses the Python version in
+`.python-version` and installs it if needed. From the repository root, run:
 
 ```sh
 uv sync --locked
