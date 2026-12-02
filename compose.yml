@@ -8,6 +8,8 @@ services:
     <<: *app
     build: .
     command: ["sh", "-ec", "python manage.py migrate --noinput && python manage.py seedsample"]
+    healthcheck:
+      disable: true
 
   website:
     <<: *app

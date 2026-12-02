@@ -113,5 +113,15 @@ The application runs as UID 10001. Give that user the required access to
 mounted directories.
 Configure the reverse proxy to route the two hostnames and any website aliases
 to their corresponding services. Django handles the legacy website redirects
-and both sites' bundled `/favicon.ico` and `/robots.txt`. Each service responds
-to `/healthz`.
+and both sites' bundled `/favicon.ico` and `/robots.txt`.
+
+### Monitoring
+
+Monitor `https://cihar.com/healthz` and `https://blog.cihar.com/healthz` for an
+HTTP 200 response with the plain-text body `ok` followed by a newline. This
+checks that Django can serve requests. Database availability can be monitored
+separately.
+
+Docker probes the same endpoint at `http://127.0.0.1:8000/healthz` inside each
+site container. If you override `DJANGO_ALLOWED_HOSTS`, include `127.0.0.1` for
+the container probe.

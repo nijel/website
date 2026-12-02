@@ -11,6 +11,13 @@ class SiteTests(SimpleTestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.content, b"ok\n")
         self.assertEqual(response.headers["Content-Type"], "text/plain")
+        self.assertIn("no-store", response.headers["Cache-Control"])
+
+    def test_health_over_http_with_https_redirect_enabled(self):
+        with self.settings(SECURE_SSL_REDIRECT=True, ALLOWED_HOSTS=["127.0.0.1"]):
+            response = self.client.get("/healthz", headers={"host": "127.0.0.1:8000"})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content, b"ok\n")
 
     def test_legacy_assets(self):
         for path, content_type in (

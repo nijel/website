@@ -88,6 +88,8 @@ jobs:
       - name: Verify the image and shared state
         run: |
           set -o pipefail
+          curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8000/healthz | grep -Fx 'ok'
+          curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8001/healthz | grep -Fx 'ok'
           curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8000/ | grep -F 'Sample blog post'
           curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8001/ | grep -F 'Sample blog post'
           curl -fsS http://localhost:8000/software/debian/ | grep -F 'Sample blog post'

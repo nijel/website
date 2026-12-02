@@ -3,10 +3,12 @@ from django.http import Http404, HttpRequest, HttpResponse
 from django.shortcuts import render
 from django.urls import path
 from django.utils.cache import patch_response_headers
+from django.views.decorators.cache import never_cache
 from django.views.static import serve
 
 
-def health(request):
+@never_cache
+def health(request: HttpRequest) -> HttpResponse:
     return HttpResponse("ok\n", content_type="text/plain")
 
 
