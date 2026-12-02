@@ -2,26 +2,34 @@
 
 ## Project Structure
 
-This repository will host the localized Django app for cihar.com and
-blog.cihar.com. The root currently contains `README.md`, `LICENSE`, and
-`.gitignore`. Use `legacy/website/` and `legacy/blog/`, when available, as
-local references for existing URLs, content, templates, and assets. Keep
-those checkouts outside version control for this repository.
+One Django project serves cihar.com and blog.cihar.com. The `config` package
+provides a settings and URL profile for each site. Keep site-specific code in
+`website` and `blog`, shared presentation in `common`, and blog models and
+queries in `posts`. Both profiles use the same database. Preserve the `posts`
+app label and migration history when moving code.
 
-As you add the Django scaffold, group code by Django app and keep migrations,
-tests, templates, and static assets with the app that owns them. Namespace
-templates and static assets by app name. Keep gettext catalogs in
-`locale/<language>/LC_MESSAGES/`.
+Keep migrations, tests, templates, and static assets with the Django app that
+owns them. Namespace templates and static assets by app name. Keep gettext
+catalogs in `locale/<language>/LC_MESSAGES/`.
+
+Use `legacy/website/` and `legacy/blog/` as ignored local references for existing
+URLs, content, templates, and assets. Commit reviewed site content and synthetic
+fixtures. Keep credentials, production databases, legacy imports, backups, and
+deployment-only media outside Git and the container build context.
 
 ## Local Development
 
-The root checkout has no build or test configuration yet. Once `manage.py`
-and the development dependencies are in place, run these from the repository root
-using the project's Python environment.
+Use the project's Python environment and run Django commands from the repository
+root. Set `DJANGO_SETTINGS_MODULE` to `config.settings.website` or
+`config.settings.blog` to select the profile.
 
-- `python manage.py check` checks Django configuration.
-- `python manage.py migrate` applies migrations to the local database.
-- `python manage.py runserver` starts the development server.
+- `python manage.py check` checks the selected profile.
+- `python manage.py migrate` applies migrations to the shared local database.
+- `python manage.py runserver` starts the selected development server.
+
+Build one container image for both profiles. Run one service per site and apply
+database migrations once per release. Supply production settings and secrets at
+runtime.
 
 ## Code Style and Localization
 
@@ -40,8 +48,8 @@ example, and compile them with `python manage.py compilemessages`.
 
 Add focused Django tests in `tests.py` or `tests/test_*.py`, using
 `test_*` method names. Cover affected URLs and rendered output, including
-language selection when it changes. Run `python manage.py test` once the
-scaffold is available. The repository has no coverage threshold yet.
+language selection when it changes. Run `python manage.py test` under both profiles. Cover cross-site behavior
+when changing the shared post model or publication queries.
 
 ## Commits and Pull Requests
 
