@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/website/website/\n"
-"POT-Creation-Date: 2026-12-02 11:09-0600\n"
+"POT-Creation-Date: 2026-12-02 11:21-0600\n"
 "PO-Revision-Date: 2026-12-02 17:16+0000\n"
 "Last-Translator: Michal Čihař <michal@weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/website/website/cs/"
@@ -136,11 +136,9 @@ msgstr "Vyhledávání"
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"https://www.djangoproject.com/\">Djangem</a>"
 
-#: html/license.html:6
 msgid "Content License"
 msgstr "Licence obsahu"
 
-#: common/templates/common/license.html:9
 #, python-format
 msgid ""
 "Copyright &copy; 2001 - %(current_year)s, Michal Čihař. All rights reserved."
@@ -148,7 +146,6 @@ msgstr ""
 "Copyright &copy; 2001 - %(current_year)s, Michal Čihař. Všechna práva "
 "vyhrazena."
 
-#: html/license.html:12
 msgid ""
 "Content is licensed under a <a href=\"https://creativecommons.org/licenses/"
 "by-sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
@@ -157,26 +154,21 @@ msgstr ""
 "creativecommons.org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte "
 "autora-Zachovejte licenci 3.0 Unported</a> pokud není uvedeno jinak."
 
-#: html/license.html:14
 msgid "You are free"
 msgstr "Dílo smíte"
 
-#: html/license.html:17
 msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
 msgstr ""
 "<strong>Šířit</strong> — kopírovat, distribuovat a  sdělovat dílo veřejnosti"
 
-#: html/license.html:18
 msgid "<strong>to Remix</strong> — to adapt the work"
 msgstr ""
 "<strong>Upravovat</strong> — pozměňovat, doplňovat, využívat celé nebo "
 "částečně v jiných dílech"
 
-#: html/license.html:21
 msgid "Under the following conditions:"
 msgstr "Za těchto podmínek:"
 
-#: html/license.html:24
 msgid ""
 "<strong>Attribution</strong> — You must attribute the work in the manner "
 "specified by the author or licensor (but not in any way that suggests that "
@@ -186,7 +178,6 @@ msgstr ""
 "tomto díle způsobem, který stanovil autor nebo poskytovatel licence (ne však "
 "tak, aby vznikl dojem, že podporují vás nebo způsob, jakým dílo užíváte)."
 
-#: html/license.html:25
 msgid ""
 "<strong>Share Alike</strong> — If you alter, transform, or build upon this "
 "work, you may distribute the resulting work only under the same or similar "
@@ -196,11 +187,9 @@ msgstr ""
 "nebo použijete ve svém díle, máte povinnost výsledek své práce šířit pod "
 "stejnou nebo slučitelnou licencí."
 
-#: html/license.html:28
 msgid "With the understanding that:"
 msgstr "Dále berete na vědomí:"
 
-#: html/license.html:31
 msgid ""
 "<strong>Waiver</strong> — Any of the above conditions can be waived if you "
 "get permission from the copyright holder."
@@ -208,7 +197,6 @@ msgstr ""
 "<strong>Jiné podmínky</strong> &mdash; Výše uvedené podmínky se na vás "
 "nevztahují, pokud jste k tomu získali souhlas nositele autorských práv."
 
-#: html/license.html:32
 msgid ""
 "<strong>Public Domain</strong> — Where the work or any of its elements is in "
 "the public domain under applicable law, that status is in no way affected by "
@@ -217,7 +205,6 @@ msgstr ""
 "<strong>Volná díla</strong> &mdash; Je-li dílo nebo jeho část volným dílem "
 "dle příslušného právního řádu, má status volného díla před licencí přednost."
 
-#: html/license.html:33
 msgid ""
 "<strong>Other Rights</strong> — In no way are any of the following rights "
 "affected by the license:"
@@ -225,7 +212,6 @@ msgstr ""
 "<strong>Další práva</strong> &mdash; Touto licencí nejsou dotčena "
 "následující práva:"
 
-#: html/license.html:35
 msgid ""
 "Your fair dealing or <strong>fair use</strong> rights, or other applicable "
 "copyright exceptions and limitations;"
@@ -233,11 +219,9 @@ msgstr ""
 "<strong>Volná užití</strong> díla, zákonné licence nebo jiná zákonná omezení "
 "autorského práva;"
 
-#: html/license.html:36
 msgid "The author's <strong>moral</strong> rights;"
 msgstr "Autorova <strong>osobnostní</strong> práva;"
 
-#: html/license.html:37
 msgid ""
 "Rights other persons may have either in the work itself or in how the work "
 "is used, such as <strong>publicity</strong> or privacy rights."
@@ -245,7 +229,6 @@ msgstr ""
 "Případná práva třetích osob k dílu samotnému nebo způsobům jeho užití, jako "
 "například práva na <strong>ochranu osobnosti</strong> a soukromí."
 
-#: html/license.html:40
 msgid ""
 "<strong>Notice</strong> — For any reuse or distribution, you must make clear "
 "to others the license terms of this work. The best way to do this is with a "
@@ -255,65 +238,25 @@ msgstr ""
 "povinnost ostatní seznámit s podmínkami této licence. Nejjednodušším "
 "způsobem je uvedení odkazu na tuto webovou stránku."
 
-msgid "Engine License"
-msgstr "Licence systému těchto stránek"
+msgid "Software License"
+msgstr "Licence softwaru"
 
+#, python-format
 msgid ""
-"Redistribution and use in source and binary forms, with or without "
-"modification, are permitted provided that the following conditions are met:"
+"The code written for these sites is licensed under the <a "
+"href=\"%(license_url)s\">GNU Affero General Public License, version 3 only "
+"(AGPL-3.0-only)</a>. Third-party components retain their own licenses."
 msgstr ""
-"Redistribuce a použití zdrojových i binárních forem díla, v původním i "
-"upravovaném tvaru, jsou povoleny za následujících podmínek:"
+"Kód napsaný pro tyto weby je vydán pod licencí <a "
+"href=\"%(license_url)s\">GNU Affero General Public License, výhradně ve "
+"verzi 3 (AGPL-3.0-only)</a>. Součásti třetích stran se řídí vlastními "
+"licencemi."
 
-msgid ""
-"Redistributions of source code must retain the above copyright notice, this "
-"list of conditions and the following disclaimer."
-msgstr ""
-"Šířený zdrojový kód musí obsahovat výše uvedenou informaci o copyrightu, "
-"tento seznam podmínek a níže uvedené zřeknutí se odpovědnosti."
+msgid "Source code"
+msgstr "Zdrojový kód"
 
-msgid ""
-"Redistributions in binary form must reproduce the above copyright notice, "
-"this list of conditions and the following disclaimer in the documentation "
-"and/or other materials provided with the distribution."
-msgstr ""
-"Šířený binární tvar musí nést výše uvedenou informaci o copyrightu, tento "
-"seznam podmínek a níže uvedené zřeknutí se odpovědnosti ve své dokumentaci a/"
-"nebo dalších poskytovaných materiálech."
-
-msgid ""
-"Neither the name of the Michal Čihař nor the names of its contributors may "
-"be used to endorse or promote products derived from this software without "
-"specific prior written permission."
-msgstr ""
-"Ani jméno vlastníka práv, ani jména přispěvatelů nemohou být použita při "
-"podpoře nebo právních aktech souvisejících s produkty odvozenými z tohoto "
-"software bez výslovného písemného povolení."
-
-msgid ""
-"THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS "
-"IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, "
-"THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR "
-"PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR "
-"CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, "
-"EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, "
-"PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; "
-"OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, "
-"WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR "
-"OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF "
-"ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
-msgstr ""
-"TENTO SOFTWARE JE POSKYTOVÁN DRŽITELEM LICENCE A JEHO PŘISPĚVATELI „JAK "
-"STOJÍ A LEŽÍ“ A JAKÉKOLIV VÝSLOVNÉ NEBO PŘEDPOKLÁDANÉ ZÁRUKY VČETNĚ, ALE "
-"NEJEN, PŘEDPOKLÁDANÝCH OBCHODNÍCH ZÁRUK A ZÁRUKY VHODNOSTI PRO JAKÝKOLIV "
-"ÚČEL JSOU POPŘENY. DRŽITEL, ANI PŘISPĚVATELÉ NEBUDOU V ŽÁDNÉM PŘÍPADĚ "
-"ODPOVĚDNI ZA JAKÉKOLIV PŘÍMÉ, NEPŘÍMÉ, NÁHODNÉ, ZVLÁŠTNÍ, PŘÍKLADNÉ NEBO "
-"VYPLÝVAJÍCÍ ŠKODY (VČETNĚ, ALE NEJEN, ŠKOD VZNIKLÝCH NARUŠENÍM DODÁVEK ZBOŽÍ "
-"NEBO SLUŽEB; ZTRÁTOU POUŽITELNOSTI, DAT NEBO ZISKŮ; NEBO PŘERUŠENÍM OBCHODNÍ "
-"ČINNOSTI) JAKKOLIV ZPŮSOBENÉ NA ZÁKLADĚ JAKÉKOLIV TEORIE O ZODPOVĚDNOSTI, AŤ "
-"UŽ PLYNOUCÍ Z JINÉHO SMLUVNÍHO VZTAHU, URČITÉ ZODPOVĚDNOSTI NEBO PŘEČINU "
-"(VČETNĚ NEDBALOSTI) NA JAKÉMKOLIV ZPŮSOBU POUŽITÍ TOHOTO SOFTWARE, I V "
-"PŘÍPADĚ, ŽE DRŽITEL PRÁV BYL UPOZORNĚN NA MOŽNOST TAKOVÝCH ŠKOD."
+msgid "Source releases"
+msgstr "Vydané verze zdrojového kódu"
 
 msgid "Page Not Found"
 msgstr "Stránka nebyla nalezena"
@@ -882,31 +825,6 @@ msgstr ""
 msgid "Current supporters:"
 msgstr "Podporují mě:"
 
-#: common/templates/common/license.html:43
-msgid "Software License"
-msgstr "Licence softwaru"
-
-#: common/templates/common/license.html:45
-#, python-format
-msgid ""
-"The code written for these sites is licensed under the <a "
-"href=\"%(license_url)s\">GNU Affero General Public License, version 3 only "
-"(AGPL-3.0-only)</a>. Third-party components retain their own licenses."
-msgstr ""
-"Kód napsaný pro tyto weby je vydán pod licencí <a "
-"href=\"%(license_url)s\">GNU Affero General Public License, výhradně ve "
-"verzi 3 (AGPL-3.0-only)</a>. Součásti třetích stran se řídí vlastními "
-"licencemi."
-
-#: common/templates/common/license.html:48
-msgid "Source code"
-msgstr "Zdrojový kód"
-
-#: common/templates/common/license.html:49
-msgid "Source releases"
-msgstr "Vydané verze zdrojového kódu"
-
-#: html/publications/index.html:9
 msgid ""
 "\n"
 "Debian packaging guide in Czech, published on <a href=\"http://"
@@ -2751,6 +2669,68 @@ msgstr "Výuka Pythonu v SUSE"
 
 msgid "Talks 2016"
 msgstr "Přednášky 2016"
+
+#~ msgid "Engine License"
+#~ msgstr "Licence systému těchto stránek"
+
+#~ msgid ""
+#~ "Redistribution and use in source and binary forms, with or without "
+#~ "modification, are permitted provided that the following conditions are "
+#~ "met:"
+#~ msgstr ""
+#~ "Redistribuce a použití zdrojových i binárních forem díla, v původním i "
+#~ "upravovaném tvaru, jsou povoleny za následujících podmínek:"
+
+#~ msgid ""
+#~ "Redistributions of source code must retain the above copyright notice, "
+#~ "this list of conditions and the following disclaimer."
+#~ msgstr ""
+#~ "Šířený zdrojový kód musí obsahovat výše uvedenou informaci o copyrightu, "
+#~ "tento seznam podmínek a níže uvedené zřeknutí se odpovědnosti."
+
+#~ msgid ""
+#~ "Redistributions in binary form must reproduce the above copyright notice, "
+#~ "this list of conditions and the following disclaimer in the documentation "
+#~ "and/or other materials provided with the distribution."
+#~ msgstr ""
+#~ "Šířený binární tvar musí nést výše uvedenou informaci o copyrightu, tento "
+#~ "seznam podmínek a níže uvedené zřeknutí se odpovědnosti ve své "
+#~ "dokumentaci a/nebo dalších poskytovaných materiálech."
+
+#~ msgid ""
+#~ "Neither the name of the Michal Čihař nor the names of its contributors "
+#~ "may be used to endorse or promote products derived from this software "
+#~ "without specific prior written permission."
+#~ msgstr ""
+#~ "Ani jméno vlastníka práv, ani jména přispěvatelů nemohou být použita při "
+#~ "podpoře nebo právních aktech souvisejících s produkty odvozenými z tohoto "
+#~ "software bez výslovného písemného povolení."
+
+#~ msgid ""
+#~ "THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS "
+#~ "IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED "
+#~ "TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A "
+#~ "PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER "
+#~ "OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, "
+#~ "EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, "
+#~ "PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR "
+#~ "PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF "
+#~ "LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING "
+#~ "NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS "
+#~ "SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+#~ msgstr ""
+#~ "TENTO SOFTWARE JE POSKYTOVÁN DRŽITELEM LICENCE A JEHO PŘISPĚVATELI „JAK "
+#~ "STOJÍ A LEŽÍ“ A JAKÉKOLIV VÝSLOVNÉ NEBO PŘEDPOKLÁDANÉ ZÁRUKY VČETNĚ, ALE "
+#~ "NEJEN, PŘEDPOKLÁDANÝCH OBCHODNÍCH ZÁRUK A ZÁRUKY VHODNOSTI PRO JAKÝKOLIV "
+#~ "ÚČEL JSOU POPŘENY. DRŽITEL, ANI PŘISPĚVATELÉ NEBUDOU V ŽÁDNÉM PŘÍPADĚ "
+#~ "ODPOVĚDNI ZA JAKÉKOLIV PŘÍMÉ, NEPŘÍMÉ, NÁHODNÉ, ZVLÁŠTNÍ, PŘÍKLADNÉ NEBO "
+#~ "VYPLÝVAJÍCÍ ŠKODY (VČETNĚ, ALE NEJEN, ŠKOD VZNIKLÝCH NARUŠENÍM DODÁVEK "
+#~ "ZBOŽÍ NEBO SLUŽEB; ZTRÁTOU POUŽITELNOSTI, DAT NEBO ZISKŮ; NEBO PŘERUŠENÍM "
+#~ "OBCHODNÍ ČINNOSTI) JAKKOLIV ZPŮSOBENÉ NA ZÁKLADĚ JAKÉKOLIV TEORIE O "
+#~ "ZODPOVĚDNOSTI, AŤ UŽ PLYNOUCÍ Z JINÉHO SMLUVNÍHO VZTAHU, URČITÉ "
+#~ "ZODPOVĚDNOSTI NEBO PŘEČINU (VČETNĚ NEDBALOSTI) NA JAKÉMKOLIV ZPŮSOBU "
+#~ "POUŽITÍ TOHOTO SOFTWARE, I V PŘÍPADĚ, ŽE DRŽITEL PRÁV BYL UPOZORNĚN NA "
+#~ "MOŽNOST TAKOVÝCH ŠKOD."
 
 #~ msgid "Blog comments feed"
 #~ msgstr "Kanál s komentáři blogu"
