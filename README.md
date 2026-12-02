@@ -96,14 +96,26 @@ The publish job uses the `ghcr-publish` GitHub environment, whose deployment
 branch policy allows only `main`. Set the package visibility to public before
 relying on anonymous pulls.
 
-To deploy, choose a `main` commit with a successful publish job and pull its
-image, replacing `FULL_COMMIT_SHA` with the commit's full SHA.
+The **Release** workflow runs Sundays at 10:00 UTC. To release on demand, wait
+for **Test and publish** to succeed on `main`, then open **Actions → Release →
+Run workflow** and select `main`. Both triggers promote the tested image for
+their exact commit, even if an earlier release used the same commit.
+
+GitHub releases use `vYEAR.MONTH.RELEASE`. The unpadded UTC month starts at 1
+and its release counter starts at 0. GHCR uses the same version without the
+`v` prefix. The workflow updates `latest` after publishing the GitHub release.
+If a run fails, rerun it in Actions to complete the same release. If the SHA
+image is still being published, wait for that CI run before retrying.
+
+To deploy, use the digest-qualified image reference in the GitHub release.
+To deploy a specific tested `main` commit, pull its SHA tag instead, replacing
+`FULL_COMMIT_SHA` with the commit's full SHA.
 
 ```sh
 docker pull ghcr.io/nijel/website:sha-FULL_COMMIT_SHA
 ```
 
-Use the printed digest in the image reference
+Use the release digest or the digest printed by the pull command in the image reference
 `ghcr.io/nijel/website@sha256:<digest>`. Back up the shared database, run
 `python manage.py migrate --noinput` once from that image, and deploy the same
 digest to both services. For the first production deployment, follow the

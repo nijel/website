@@ -19,6 +19,7 @@ jobs:
         with:
           version: "0.13.12"
           enable-cache: false
+      - run: python3 -m unittest discover -s .github/scripts
       - run: uv run --locked --only-group pre-commit prek run --all-files --show-diff-on-failure
         env:
           RUFF_OUTPUT_FORMAT: github
