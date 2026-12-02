@@ -1,30 +1,27 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load blogposts %}
-{% load filelinks %}
-{% load i18n %}
+{% load blogposts filelinks i18n vcslinks %}
 
 {% block content %}
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 
-<p class="notice">{% blocktrans %}I'm sorry, but this software is not maintained anymore.{% endblocktrans %}</p>
+<p class="notice">{% blocktranslate %}I'm sorry, but this software is not maintained anymore.{% endblocktranslate %}</p>
 
 <p>
-{% blocktrans %}DOF Calc helps you calculate the depth of field in your photographs for Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth of field you want. It also calculates hyperfocal distance.{% endblocktrans %}
+{% blocktranslate %}DOF Calc helps you calculate the depth of field in your photographs for Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth of field you want. It also calculates hyperfocal distance.{% endblocktranslate %}
 </p>
 
 <p>
-{% blocktrans %}Compatible with all cameras and lenses as it is fully customizable.{% endblocktrans %}
+{% blocktranslate %}Compatible with all cameras and lenses as it is fully customizable.{% endblocktranslate %}
 </p>
 
 {% blogposts "meego" _("Recent blog posts about Meego") %}
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 You can install current binary from <a href="http://store.ovi.com/content/179591">Nokia Store</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <p>
@@ -41,12 +38,10 @@ You can install current binary from <a href="http://store.ovi.com/content/179591
 
 {% githublink "nijel" "dof-calc" %}
 
-{% with "DOF Calc" as subject %}
+{% with subject="DOF Calc" %}
 {% include "website/software/contribute.html" %}
 {% endwith %}
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
-
+{% endblock content %}

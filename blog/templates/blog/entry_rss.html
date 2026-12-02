@@ -3,9 +3,8 @@
 {{ object.body.rendered|safe }}
 
 <p style="font-size: smaller;">
-Filed under: 
+Filed under:
 {% for tag in object.all_tags %}
 <a href="https://blog.cihar.com/archives/{{ tag.slug }}/">{{ tag.name }}</a>
 {% endfor %}
 </p>
-

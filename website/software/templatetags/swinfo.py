@@ -5,6 +5,7 @@ from website.software.data import PROGRAMS
 
 register = Library()
 
+
 class SoftwareNode(Node):
     def __init__(self, name, text):
         self.name = Variable(name)
@@ -17,19 +18,23 @@ class SoftwareNode(Node):
         name = self.name.resolve(context)
 
         for p in PROGRAMS:
-            if p['id'] == name:
+            if p["id"] == name:
                 program = p
                 break
 
         if self.text is None:
-            text = program['name']
+            text = program["name"]
         else:
             text = self.text.resolve(context)
 
-        return render_to_string('website/software/listing.html', {
-            'program': program,
-            'title': text,
-            })
+        return render_to_string(
+            "website/software/listing.html",
+            {
+                "program": program,
+                "title": text,
+            },
+        )
+
 
 @register.tag
 def swinfo(parser, token):
@@ -41,7 +46,9 @@ def swinfo(parser, token):
 
     bits = token.split_contents()
     if len(bits) != 3 and len(bits) != 2:
-        raise TemplateSyntaxError('software needs 1 or 2 arguments (got %d = %s)' % (len(bits), bits))
+        raise TemplateSyntaxError(
+            "software needs 1 or 2 arguments (got %d = %s)" % (len(bits), bits)
+        )
 
     name = bits[1]
     if len(bits) == 3:
@@ -50,5 +57,3 @@ def swinfo(parser, token):
         text = None
 
     return SoftwareNode(name, text)
-
-

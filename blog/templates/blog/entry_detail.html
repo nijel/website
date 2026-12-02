@@ -4,8 +4,8 @@
 
   {% block ogtags %}
   <meta property="article:published_time" content="{{ object.date.isoformat }}" />
-  <meta property="og:description" content="{{ object.summary }}" /> 
-  <meta property="og:url" content="https://blog.cihar.com{{ object.get_absolute_url}}" />
+  <meta property="og:description" content="{{ object.summary }}" />
+  <meta property="og:url" content="https://blog.cihar.com{{ object.get_absolute_url }}" />
   {% if object.image or object.image_url %}
   <meta property="og:image" content="{{ object.get_image_path }}" />
   <meta property="twitter:image" content="{{ object.get_image_path }}" />
@@ -13,7 +13,7 @@
 {% for tag in object.all_tags %}
   <meta property="article:tag" content="{{ tag.name }}" />
 {% endfor %}
-  {% endblock %}
+  {% endblock ogtags %}
 
 {% block description %}{{ object.summary }}{% endblock %}
 
@@ -29,7 +29,7 @@
 
 {% endif %}
 
-{% endblock %}
+{% endblock content %}
 
 {% block sidebar %}
 <div class="sidebox">
@@ -39,12 +39,11 @@
 {% for tag in object.all_tags %}
 <li><a href="/archives/{{ tag.slug }}/">Filed under {{ tag.name }}</a></li>
 {% endfor %}
-{% with object.date as dt %}
+{% with dt=object.date %}
 <li><a href="/archives/{{ dt.year }}/">Year {{ dt.year }} archive</a></li>
 <li><a href="/archives/{{ dt.year }}/{{ dt.month|stringformat:"02d" }}">Month {{ dt.month }}/{{ dt.year }} archive</a></li>
 {% endwith %}
 </ul>
 </div>
 </div>
-{% endblock %}
-
+{% endblock sidebar %}

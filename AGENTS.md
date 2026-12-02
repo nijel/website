@@ -35,8 +35,8 @@ runtime.
 
 Use four spaces for Python indentation, `snake_case` for modules and
 functions, and `PascalCase` for classes. Follow standard Django patterns
-and prefer type hints for new code. Use the repository's Ruff rules once
-configured.
+and prefer type hints for new code. Run `uv run --locked prek run --all-files`
+for the repository's linting and formatting checks, including Ruff.
 
 Mark user-facing interface text with Django's `gettext()` or
 `gettext_lazy()` in Python and `{% translate %}` or `{% blocktranslate %}`

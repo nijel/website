@@ -1,20 +1,19 @@
 {% extends "website/base.html" %}
-{% load i18n %}
-{% load filelinks %}
+{% load filelinks i18n %}
 
 {% block content %}
 
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 I've owned Diva MP3 player and wrote some shell scripts to ease uploading
 files to it and managing playlists. These are quite old and not maintained,
 but you can still find them useful.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <ul>
 <li>{% filelink "diva/gen_pl.sh" _("Playlist generator") %}</li>
@@ -24,4 +23,4 @@ but you can still find them useful.
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
+{% endblock content %}

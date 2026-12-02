@@ -13,7 +13,7 @@
   <meta property="og:type" content="article" />
   <link href="https://mastodon.social/@nijel" rel="me" />
   {% block ogtags %}
-  {% endblock %}
+  {% endblock ogtags %}
 
   <title>{% include "common/title.html" %} - Michal Čihař</title>
 
@@ -21,17 +21,18 @@
   <link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/rss.xml" title="Michal Čihař's Weblog (RSS 2.0)"/>
   <link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/index.xml" title="Michal Čihař's Weblog (RSS 1.0)"/>
 {% block extrahead %}
-{% endblock %}
-{% endblock %}
+{% endblock extrahead %}
+{% endblock core_head %}
+
 {% block sidefollow %}
 <div class="sidebox">
-<div class="boxtitle">{% trans "Planets" %}</div>
+<div class="boxtitle">{% translate "Planets" %}</div>
 <div class="boxcontent">
 <ul>
-<li><a href="http://planet.debian.org/">{% trans "Planet Debian" %}</a></li>
-<li><a href="https://planet.phpmyadmin.net/">{% trans "Planet phpMyAdmin" %}</a></li>
-<li><a href="http://planet.opensuse.org/">{% trans "Planet openSuSE" %}</a></li>
+<li><a href="http://planet.debian.org/">{% translate "Planet Debian" %}</a></li>
+<li><a href="https://planet.phpmyadmin.net/">{% translate "Planet phpMyAdmin" %}</a></li>
+<li><a href="http://planet.opensuse.org/">{% translate "Planet openSuSE" %}</a></li>
 </ul>
 </div>
 </div>
-{% endblock %}
+{% endblock sidefollow %}

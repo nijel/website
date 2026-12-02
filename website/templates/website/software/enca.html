@@ -1,24 +1,21 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load blogposts %}
-{% load filelinks %}
-{% load i18n %}
+{% load blogposts filelinks i18n vcslinks %}
 
 {% block content %}
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p>
-{% blocktrans %}Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.{% endblocktrans %}
+{% blocktranslate %}Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.{% endblocktranslate %}
 </p>
 
 {% blogposts "enca" _("Recent blog posts about Enca") %}
 
-<h2>{% trans "Documentation" %}</h2>
+<h2>{% translate "Documentation" %}</h2>
 
 <p>
-{% blocktrans %}The API documentation is available in the sources or <a href="/software/enca/doc/">here</a>.{% endblocktrans %}
+{% blocktranslate %}The API documentation is available in the sources or <a href="/software/enca/doc/">here</a>.{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
 {% dlnote "1.19" %}
@@ -33,4 +30,4 @@
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
+{% endblock content %}

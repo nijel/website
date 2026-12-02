@@ -10,22 +10,22 @@ from django.template.loader import render_to_string
 
 class LatestEntriesFeedRSS2(Feed):
     feed_type = Rss201rev2Feed
-    title = u"Michal Čihař's Weblog"
+    title = "Michal Čihař's Weblog"
     link = "/"
     description = "Random thoughts about everything..."
-    utm_source = 'rss2'
+    utm_source = "rss2"
 
     def categories(self):
-        return [t.name for t in Tag.objects.order_by('slug')]
+        return [t.name for t in Tag.objects.order_by("slug")]
 
     def items(self):
-        return BlogEntry.objects.published().order_by('-date')[:10]
+        return BlogEntry.objects.published().order_by("-date")[:10]
 
     def item_title(self, item):
         return item.title
 
     def item_description(self, item):
-        return render_to_string('blog/entry_rss.html', {'object': item})
+        return render_to_string("blog/entry_rss.html", {"object": item})
 
     def item_author_name(self, obj):
         return obj.author.get_full_name()
@@ -40,35 +40,40 @@ class LatestEntriesFeedRSS2(Feed):
         return obj.date
 
     def item_link(self, obj):
-        return '%s?utm_source=%s' % (obj.get_absolute_url(), self.utm_source)
+        return "%s?utm_source=%s" % (obj.get_absolute_url(), self.utm_source)
+
 
 class LatestEntriesFeedRSS1(LatestEntriesFeedRSS2):
     feed_type = RssUserland091Feed
-    utm_source = 'rss1'
+    utm_source = "rss1"
+
 
 class LatestEntriesFeedAtom(LatestEntriesFeedRSS2):
     feed_type = Atom1Feed
-    utm_source = 'atom1'
+    utm_source = "atom1"
     subtitle = LatestEntriesFeedRSS2.description
+
 
 class CategoryFeedRSS2(LatestEntriesFeedRSS2):
     def get_object(self, request, slug):
         return get_object_or_404(Tag, slug=slug)
 
     def items(self, obj):
-        return BlogEntry.objects.published().filter(tags=obj).order_by('-date')[:10]
+        return BlogEntry.objects.published().filter(tags=obj).order_by("-date")[:10]
 
     def title(self, obj):
-        return u"Michal Čihař's Weblog, posts tagged by %s" % title(obj.name)
+        return "Michal Čihař's Weblog, posts tagged by %s" % title(obj.name)
 
     def link(self, obj):
-        return '/archives/%s/' % obj.slug
+        return "/archives/%s/" % obj.slug
 
     def description(self, obj):
         return "Random thoughts about everything tagged by %s" % title(obj.name)
 
+
 class CategoryFeedRSS1(CategoryFeedRSS2):
     feed_type = RssUserland091Feed
+
 
 class CategoryFeedAtom(CategoryFeedRSS2):
     feed_type = Atom1Feed

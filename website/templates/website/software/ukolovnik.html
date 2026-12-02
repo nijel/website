@@ -1,51 +1,48 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load blogposts %}
-{% load filelinks %}
-{% load i18n %}
+{% load blogposts filelinks i18n vcslinks %}
 
 {% block content %}
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Simple todo application using PHP and MySQL. It does not provide user
 authentication, only simple task sorting into categories and personal/work
 issues. It automatically detects links and formats text of entries.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 You probably ask why another todo application. I just wasn't able to find any
 that fits my needs, look at features:
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 <ul>
-<li>{% trans "Flawlesly work with international alphabets" %}</li>
-<li>{% trans "Automatically detect URLs in text and make them clickable" %}</li>
-<li>{% trans "Light XHTML + CSS layout" %}</li>
-<li>{% trans "Color highlighting of important items" %}</li>
-<li>{% trans "User defined categories" %}</li>
-<li>{% trans "Split of categories to personal and non personal to allow tracking personal issues as well as work related" %}</li>
-<li>{% trans "Displays statistics about tasks" %}</li>
-<li>{% trans "PHP script" %}</li>
-<li>{% trans "Use MySQL for storing data (with support for charsets in recent versions)" %}</li>
+<li>{% translate "Flawlesly work with international alphabets" %}</li>
+<li>{% translate "Automatically detect URLs in text and make them clickable" %}</li>
+<li>{% translate "Light XHTML + CSS layout" %}</li>
+<li>{% translate "Color highlighting of important items" %}</li>
+<li>{% translate "User defined categories" %}</li>
+<li>{% translate "Split of categories to personal and non personal to allow tracking personal issues as well as work related" %}</li>
+<li>{% translate "Displays statistics about tasks" %}</li>
+<li>{% translate "PHP script" %}</li>
+<li>{% translate "Use MySQL for storing data (with support for charsets in recent versions)" %}</li>
 </ul>
 
 {% blogposts "ukolovnik" "Recent blog posts about Ukolovnik" %}
 
-<h2>{% trans "Requirements" %}</h2>
+<h2>{% translate "Requirements" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 You need PHP and MySQL, any recent version should be okay.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
-<h2>{% trans "Screenshots" %}</h2>
+<h2>{% translate "Screenshots" %}</h2>
 <p>
-{% blocktrans %}You can view some <a href="/software/ukolovnik/screenshots/">screenshots</a> showing this application.{% endblocktrans %}
+{% blocktranslate %}You can view some <a href="/software/ukolovnik/screenshots/">screenshots</a> showing this application.{% endblocktranslate %}
 </p>
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
 {% dlnote "1.5" %}
@@ -62,4 +59,4 @@ You need PHP and MySQL, any recent version should be okay.
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
+{% endblock content %}

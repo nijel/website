@@ -1,24 +1,21 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load blogposts %}
-{% load filelinks %}
-{% load i18n %}
+{% load blogposts filelinks i18n vcslinks %}
 
 {% block content %}
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p>
-{% blocktrans %}Python module for the HTML tidy library.{% endblocktrans %}
+{% blocktranslate %}Python module for the HTML tidy library.{% endblocktranslate %}
 </p>
 
 {% blogposts "utidylib" _("Recent blog posts about uTidylib") %}
 
-<h2>{% trans "Documentation" %}</h2>
+<h2>{% translate "Documentation" %}</h2>
 
 <p>
-{% blocktrans %}There is comprehensive API and command line documentation at <a href="http://utidylib.readthedocs.io/en/latest/">readthedocs.org</a>.{% endblocktrans %}
+{% blocktranslate %}There is comprehensive API and command line documentation at <a href="http://utidylib.readthedocs.io/en/latest/">readthedocs.org</a>.{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
 {% dlnote "0.4" %}
@@ -32,12 +29,12 @@
 
 {% githublink "nijel" "utidylib" %}
 
-<h2>{% trans "Installation" %}</h2>
+<h2>{% translate "Installation" %}</h2>
 
-<p>{% trans "Install from GitHub repository or use pip:" %}</p>
+<p>{% translate "Install from GitHub repository or use pip:" %}</p>
 
 <pre><code>pip install uTidylib</code></pre>
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
+{% endblock content %}

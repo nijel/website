@@ -1,61 +1,60 @@
 {% extends "website/base.html" %}
-{% load i18n %}
-{% load filelinks %}
+{% load filelinks i18n %}
 
 {% block content %}
 
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p class="warning">
-{% blocktrans %}
+{% blocktranslate %}
 This tool is no longer developed nor maintained. Should you be interested in maintaining it, please <a href="/contact/">contact me</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Program for charset conversion on Windows- CodeConv. Although this program is
 not maintained anymore, many people still find it useful as it has some
 advantages compared to others:
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <ul>
-    <li>{% trans "Unlimited file size" %}</li>
+    <li>{% translate "Unlimited file size" %}</li>
 
-    <li>{% trans "Optimised for conversion of large files" %}</li>
-    <li>{% trans "Explorer context menu extension" %}</li>
-    <li>{% trans "Very fast on large files due to intelligent prereading" %}</li>
-    <li>{% trans "Supports all 8-bit charsets ever used for Czech (however unicode is not supported)" %}</li>
-    <li>{% trans "Provides simple input charset detection which works in most cases" %}</li>
-    <li>{% trans "Conversion of all files in folders" %}</li>
+    <li>{% translate "Optimised for conversion of large files" %}</li>
+    <li>{% translate "Explorer context menu extension" %}</li>
+    <li>{% translate "Very fast on large files due to intelligent prereading" %}</li>
+    <li>{% translate "Supports all 8-bit charsets ever used for Czech (however unicode is not supported)" %}</li>
+    <li>{% translate "Provides simple input charset detection which works in most cases" %}</li>
+    <li>{% translate "Conversion of all files in folders" %}</li>
 
-    <li>{% trans "Support for removing accents" %}</li>
+    <li>{% translate "Support for removing accents" %}</li>
 </ul>
 
-<h2>{% trans "Sources" %}</h2>
+<h2>{% translate "Sources" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 As I do not use Windows anymore, this program looks for new maintainer. There
 is still quite larger user base and with some improvements, it can be
 definitely increased.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 For compiling sources you will need some more Delphi components, these
 written by me are available <a href="http://dl.cihar.com/codeconv/source">here
 on one place</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 The latest version 2.7 is available in following variants:
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <ul>
@@ -65,5 +64,4 @@ The latest version 2.7 is available in following variants:
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
+{% endblock content %}

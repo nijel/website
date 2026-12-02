@@ -10,14 +10,14 @@ $(function(){
         "show_extended_info": true,
         "text": {
             // For translating
-            "image":        "{% trans "Image" %}",
-            "of":           "{% trans "of" %}",
-            "close":        "{% trans "Close X" %}",
-            "closeInfo":    "{% trans "You can also click anywhere outside the image to close." %}",
-            "download":     "{% trans "Download." %}",
+            "image":        "{% translate "Image" %}",
+            "of":           "{% translate "of" %}",
+            "close":        "{% translate "Close X" %}",
+            "closeInfo":    "{% translate "You can also click anywhere outside the image to close." %}",
+            "download":     "{% translate "Download." %}",
             "help": {
-                "close":    "{% trans "Click to close" %}",
-                "interact": "{% trans "Hover to interact" %}",
+                "close":    "{% translate "Click to close" %}",
+                "interact": "{% translate "Hover to interact" %}",
             },
             "about": {
                 "text":     "jQuery Lightbox Plugin (balupton edition)",
@@ -28,10 +28,11 @@ $(function(){
     });
 });
 </script>
-{% endblock %}
+{% endblock extrahead %}
+
 {% block content %}
 
-<p>&laquo; <a href="{{ backlink }}">{% blocktrans %}Back to {{ backtext }}{% endblocktrans %}</a>.</p>
+<p>&laquo; <a href="{{ backlink }}">{% blocktranslate %}Back to {{ backtext }}{% endblocktranslate %}</a>.</p>
 
 <div class="gallery">
 <ul class="images">
@@ -45,4 +46,4 @@ $(function(){
 </ul>
 </div>
 
-{% endblock %}
+{% endblock content %}

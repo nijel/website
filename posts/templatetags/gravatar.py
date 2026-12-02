@@ -6,10 +6,13 @@ import hashlib
 
 from urllib.parse import urlencode
 
-GRAVATAR_URL_PREFIX = getattr(settings, "GRAVATAR_URL_PREFIX", "http://www.gravatar.com/")
+GRAVATAR_URL_PREFIX = getattr(
+    settings, "GRAVATAR_URL_PREFIX", "http://www.gravatar.com/"
+)
 GRAVATAR_DEFAULT_IMAGE = getattr(settings, "GRAVATAR_DEFAULT_IMAGE", "")
 
 register = template.Library()
+
 
 def get_user(user):
     if not isinstance(user, User):
@@ -20,27 +23,41 @@ def get_user(user):
             raise Exception("Bad user for gravatar.")
     return user
 
+
 def gravatar_for_email(email, size=80):
-    url = "%savatar/%s/?" % (GRAVATAR_URL_PREFIX, hashlib.md5(email.lower().encode()).hexdigest())
+    url = "%savatar/%s/?" % (
+        GRAVATAR_URL_PREFIX,
+        hashlib.md5(email.lower().encode()).hexdigest(),
+    )
     url += urlencode({"s": str(size), "default": GRAVATAR_DEFAULT_IMAGE})
     return escape(url)
+
 
 def gravatar_for_user(user, size=80):
     user = get_user(user)
     return gravatar_for_email(user.email, size)
 
+
 def gravatar_img_for_email(email, size=80):
     url = gravatar_for_email(email, size)
     return """<img src="%s" height="%s" width="%s"/>""" % (escape(url), size, size)
 
+
 def gravatar_img_for_user(user, size=80):
     user = get_user(user)
     url = gravatar_for_user(user)
-    return """<img src="%s" alt="Avatar for %s" height="%s" width="%s"/>""" % (url, user.username, size, size)
+    return """<img src="%s" alt="Avatar for %s" height="%s" width="%s"/>""" % (
+        url,
+        user.username,
+        size,
+        size,
+    )
+
 
 def gravatar(user, size=80):
     # backward compatibility
     return gravatar_img_for_user(user, size)
+
 
 register.simple_tag(gravatar)
 register.simple_tag(gravatar_for_user)

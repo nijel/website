@@ -1,38 +1,35 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load blogposts %}
-{% load filelinks %}
-{% load i18n %}
+{% load blogposts filelinks i18n vcslinks %}
 
 {% block content %}
 
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Set of simple utilities for managing IMAP emails.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <dl>
     <dt>imap-purge</dt>
 
-    <dd>{% trans "Purges old read and unread mails from folders." %}</dd>
+    <dd>{% translate "Purges old read and unread mails from folders." %}</dd>
     <dt>imap-folders</dt>
-    <dd>{% trans "Creates folders on IMAP." %}</dd>
+    <dd>{% translate "Creates folders on IMAP." %}</dd>
     <dt>imap-stats</dt>
-    <dd>{% trans "Shows summary about unread and unseen mails." %}</dd>
+    <dd>{% translate "Shows summary about unread and unseen mails." %}</dd>
     <dt>fetch-messages</dt>
 
-    <dd>{% trans "Downloads messages from specified folder." %}</dd>
+    <dd>{% translate "Downloads messages from specified folder." %}</dd>
     <dt>process-messages</dt>
-    <dd>{% trans "Pipes messages from specified folder to custom command." %}</dd>
+    <dd>{% translate "Pipes messages from specified folder to custom command." %}</dd>
     <dt>store-message</dt>
-    <dd>{% trans "Stores message in specified folder." %}</dd>
+    <dd>{% translate "Stores message in specified folder." %}</dd>
 </dl>
 
 {% blogposts "imap" "Recent blog posts about IMAP utils" %}
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
 {% dlnote "0.5" %}
@@ -50,6 +47,4 @@ Set of simple utilities for managing IMAP emails.
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
-
+{% endblock content %}

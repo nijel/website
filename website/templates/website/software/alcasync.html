@@ -1,31 +1,28 @@
 {% extends "website/base.html" %}
-{% load i18n %}
-{% load filelinks %}
-{% load vcslinks %}
+{% load filelinks i18n vcslinks %}
 
 {% block content %}
 
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 
-<p class="notice">{% blocktrans %}This software is not maintained anymore, so please use <a href="http://wammu.eu/">Gammu</a> instead. You will also get more features, stability and supported phones.{% endblocktrans %}</p>
+<p class="notice">{% blocktranslate %}This software is not maintained anymore, so please use <a href="http://wammu.eu/">Gammu</a> instead. You will also get more features, stability and supported phones.{% endblocktranslate %}</p>
 
-<p>{% blocktrans %}Original name of this library was alcatool, but because there already existed one <a href="http://www.nubz.org/alcatool/Home.html">AlcaTool</a> before, I decided to rename this to Alcasync.{% endblocktrans %}</p>
+<p>{% blocktranslate %}Original name of this library was alcatool, but because there already existed one <a href="http://www.nubz.org/alcatool/Home.html">AlcaTool</a> before, I decided to rename this to Alcasync.{% endblocktranslate %}</p>
 
-<p>{% blocktrans %}This code is independant on <a href="/software/kalcatel/">KAlcatel</a>, i.e. you can install one of them or both and one doesn't influence other.{% endblocktrans %}</p>
+<p>{% blocktranslate %}This code is independant on <a href="/software/kalcatel/">KAlcatel</a>, i.e. you can install one of them or both and one doesn't influence other.{% endblocktranslate %}</p>
 
-<p>{% blocktrans %}AlcaSync is code to work with Alcatel phone which is used by <a href="/software/kalcatel/">KAlcatel</a>. It is published under GPL licence so it can be also used in other GPL programs. If you want to use this in non GPLed program you must receive written permission from author. This package also contains simple application alcatest which shows how to use it.{% endblocktrans %}</p>
+<p>{% blocktranslate %}AlcaSync is code to work with Alcatel phone which is used by <a href="/software/kalcatel/">KAlcatel</a>. It is published under GPL licence so it can be also used in other GPL programs. If you want to use this in non GPLed program you must receive written permission from author. This package also contains simple application alcatest which shows how to use it.{% endblocktranslate %}</p>
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <ul>
 <li>{% filelink "kalcatel/0.3.1/alcasync-0.3.1.tar.gz" %}</li>
 <li>{% filelink "kalcatel/0.3.1/alcasync-0.3.1.tar.bz2" %}</li>
-<li><a href="http://dl.cihar.com/kalcatel/">{% trans "Other download options" %}</a></li>
+<li><a href="http://dl.cihar.com/kalcatel/">{% translate "Other download options" %}</a></li>
 </ul>
 
 {% githublink "nijel" "alcasync" %}
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
+{% endblock content %}

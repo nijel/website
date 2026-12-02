@@ -2,42 +2,42 @@
 {% load i18n %}
 {% block content %}
 
-<h2>{% trans "Email" %}</h2>
+<h2>{% translate "Email" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Preferred way to contact me is using email - <a href="mailto:michal@cihar.com">michal@cihar.com</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <h2>PGP</h2>
 
-<p>{% trans "To send me encrypted email, please use following PGP key:" %}</p>
+<p>{% translate "To send me encrypted email, please use following PGP key:" %}</p>
 
 <pre><code>63CB 1DF1 EF12 CF2A C0EE  5A32 9C27 B313 42B7 511D</code></pre>
 
-<p><a href="/media/michal-cihar.asc">{% trans "Download the PGP public key" %}</a></p>
+<p><a href="/media/michal-cihar.asc">{% translate "Download the PGP public key" %}</a></p>
 
-<h2>{% trans "Jabber" %}</h2>
+<h2>{% translate "Jabber" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 For urgent stuff you might want to use jabber - <a href="xmpp:michal@cihar.com">michal@cihar.com</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "IRC" %}</h2>
+<h2>{% translate "IRC" %}</h2>
 
 <p>
-{% blocktrans %}You can find me on FreeNode network as nijel.{% endblocktrans %}
+{% blocktranslate %}You can find me on FreeNode network as nijel.{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Snail mail" %}</h2>
+<h2>{% translate "Snail mail" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Last possibility that (sometimes) works is snail mail:
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <pre itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
@@ -48,4 +48,4 @@ Michal Čihař
 </pre>
 
 
-{% endblock %}
+{% endblock content %}

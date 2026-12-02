@@ -1,24 +1,22 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load blogposts %}
-{% load i18n %}
+{% load blogposts i18n vcslinks %}
 
 {% block content %}
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p>
-{% blocktrans %}Python module and command line utility to interact with <a href="http://www.odorik.cz/">Odorik</a> API.{% endblocktrans %}
+{% blocktranslate %}Python module and command line utility to interact with <a href="http://www.odorik.cz/">Odorik</a> API.{% endblocktranslate %}
 </p>
 
 {% blogposts "odorik" _("Recent blog posts about Odorik") %}
 
-<h2>{% trans "Examples" %}</h2>
+<h2>{% translate "Examples" %}</h2>
 
-<p>{% trans "Figuring out current account balance:" %}</p>
+<p>{% translate "Figuring out current account balance:" %}</p>
 
 <pre><code>$ odorik balance
 balance: 123.45</code></pre>
 
-<p>{% trans "Figuring out current data usage for a number:" %}</p>
+<p>{% translate "Figuring out current data usage for a number:" %}</p>
 
 <pre><code>$ odorik mobile-data --phone 00420789123456
 bytes_total: 111593707
@@ -26,11 +24,11 @@ bytes_down: 87039672
 bytes_up: 24554035
 price: 0</code></pre>
 
-<p>{% trans "Sending a SMS message:" %}</p>
+<p>{% translate "Sending a SMS message:" %}</p>
 
 <pre><code>$ odorik send-sms 00420789123456 "Ahoj, jak se mas?"</code></pre>
 
-<p>{% trans "Account summary:" %}</p>
+<p>{% translate "Account summary:" %}</p>
 
 <pre><code>$ odorik summary
 Pepa
@@ -55,20 +53,20 @@ call_price: 2.20
 sms_price: 0
 price: 2.20</code></pre>
 
-<h2>{% trans "Documentation" %}</h2>
+<h2>{% translate "Documentation" %}</h2>
 
 <p>
-{% blocktrans %}There is comprehensive API and command line documentation at <a href="http://odorik.readthedocs.org/en/latest/">readthedocs.org</a>.{% endblocktrans %}
+{% blocktranslate %}There is comprehensive API and command line documentation at <a href="http://odorik.readthedocs.org/en/latest/">readthedocs.org</a>.{% endblocktranslate %}
 </p>
 
 {% githublink "nijel" "odorik" %}
 
-<h2>{% trans "Installation" %}</h2>
+<h2>{% translate "Installation" %}</h2>
 
-<p>{% trans "Install from GitHub repository or use pip:" %}</p>
+<p>{% translate "Install from GitHub repository or use pip:" %}</p>
 
 <pre><code>pip install odorik</code></pre>
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
+{% endblock content %}

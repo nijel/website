@@ -1,18 +1,17 @@
 {% extends "website/base.html" %}
-{% load i18n %}
-{% load filelinks %}
+{% load filelinks i18n %}
 
 {% block content %}
 
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 This is just simple PHP script to display nicely listing of folder, optionally
 showing descriptions and MD5 sums of files.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <ul>
 <li>{% filelink "filebrowser/filebrowser.tar.bz2" %}</li>
@@ -20,6 +19,4 @@ showing descriptions and MD5 sums of files.
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
-
+{% endblock content %}

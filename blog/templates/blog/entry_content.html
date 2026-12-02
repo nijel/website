@@ -12,7 +12,7 @@
 {% endfor %}
 </span>
 </li>
-<li>Published on <span itemprop="datePublished" datetime="{{object.date|date:"c"}}">{{ object.date|date:"DATETIME_FORMAT" }}</span></li>
+<li>Published on <span itemprop="datePublished" datetime="{{ object.date|date:"c" }}">{{ object.date|date:"DATETIME_FORMAT" }}</span></li>
 <li class="last">Share:
 <a href="{{ object.get_twitter_url }}"><img width="16" height="16" src="/media/share/twitter.png" alt="Twitter" title="Tweet this post on twitter.com" /></a>
 <a href="{{ object.get_facebook_url }}"><img width="16" height="16" src="/media/share/facebook.png" alt="Facebook" title="Share this post on facebook.com" /></a>

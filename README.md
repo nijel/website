@@ -26,6 +26,14 @@ Open [the website](http://localhost:8000/) and [the blog](http://localhost:8001/
 Both use the same local `db.sqlite3`. To link website post lists to the local
 blog, set `CIHAR_BLOG_ORIGIN=http://localhost:8001` for the website.
 
+Install the Git pre-commit hook once per clone. Run prek manually to check all
+tracked files.
+
+```sh
+uv run --locked prek install
+uv run --locked prek run --all-files
+```
+
 Run tests with `uv run --locked python manage.py test --settings=config.settings.website`
 and `uv run --locked python manage.py test --settings=config.settings.blog`.
 

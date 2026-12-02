@@ -1,20 +1,18 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load filelinks %}
-{% load i18n %}
+{% load filelinks i18n vcslinks %}
 
 {% block content %}
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 This is simple daemon which periodically opens files (defined in /etc/polld).
 I use this for scanning partitions in card reader, which does not report card
 insertion/removal. With polld, they appear in 10 seconds after insertion and
 udev will then create appropriate device nodes.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
 {% dlnote "0.2" %}
@@ -27,10 +25,10 @@ udev will then create appropriate device nodes.
 
 {% githublink "nijel" "polld" %}
 
-{% with "polld contribution" as subject %}
+{% with subject="polld contribution" %}
 {% include "website/software/contribute.html" %}
 {% endwith %}
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
+{% endblock content %}

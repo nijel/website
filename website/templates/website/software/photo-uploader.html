@@ -1,24 +1,21 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load blogposts %}
-{% load i18n %}
-{% load filelinks %}
+{% load blogposts filelinks i18n vcslinks %}
 
 {% block content %}
 
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 
-<p class="notice">{% blocktrans %}I'm sorry, but this software is not maintained anymore.{% endblocktrans %}</p>
+<p class="notice">{% blocktranslate %}I'm sorry, but this software is not maintained anymore.{% endblocktranslate %}</p>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Simple Python script to upload photos to minilab.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Currently supported digilabs or other sites:
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <ul>
@@ -36,30 +33,30 @@ Currently supported digilabs or other sites:
 
 {% blogposts "photo-uploader" _("Recent blog posts about Photo uploader") %}
 
-<h2>{% trans "Requirements" %}</h2>
+<h2>{% translate "Requirements" %}</h2>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 For running this tool, you need Python with PycURL installed.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Usage" %}</h2>
+<h2>{% translate "Usage" %}</h2>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 For basic uploading, just run <code>photo-upload -s service *.jpg</code>, more
 detailed options are described in the <a href="/software/photo-uploader/doc/">manual</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 This tool does not currently attempt to make any complicated thinks like
 selecting format of photos. All it does is that it uploads photos and then
 allows you to open web browser to finish and customise your order.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
 {% dlnote "0.10" %}
@@ -75,5 +72,4 @@ allows you to open web browser to finish and customise your order.
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
+{% endblock content %}

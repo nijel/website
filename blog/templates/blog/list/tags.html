@@ -4,7 +4,7 @@
   <link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/archives/{{ tag.slug }}/index-atom.xml" title="Michal Čihař's Weblog, tagged {{ tag.name }} (Atom 1.0)"/>
   <link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/archives/{{ tag.slug }}/index-rss.xml" title="Michal Čihař's Weblog, tagged {{ tag.name }} (RSS 2.0)"/>
   <link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/archives/{{ tag.slug }}/index.xml" title="Michal Čihař's Weblog, tagged {{ tag.name }} (RSS 1.0)"/>
-{% endblock %}
+{% endblock extrahead %}
 
 {% block content %}
 
@@ -14,7 +14,7 @@
 
 {% include "blog/pager.html" %}
 
-{% endblock %}
+{% endblock content %}
 
 {% block sidebar %}
 <div class="sidebox">
@@ -27,4 +27,4 @@
 </ul>
 </div>
 </div>
-{% endblock %}
+{% endblock sidebar %}

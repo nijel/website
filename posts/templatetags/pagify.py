@@ -3,6 +3,7 @@ from django.core.paginator import Paginator
 
 register = Library()
 
+
 class PagifyNode(Node):
     def __init__(self, items, page_size, varname):
         self.items = Variable(items)
@@ -11,9 +12,9 @@ class PagifyNode(Node):
 
     def render(self, context):
         pages = Paginator(self.items.resolve(context), self.page_size)
-        request = context['request']
+        request = context["request"]
         try:
-            page_num = int(request.GET.get('page', 1))
+            page_num = int(request.GET.get("page", 1))
         except ValueError:
             page_num = 1
 
@@ -22,7 +23,8 @@ class PagifyNode(Node):
 
         context[self.varname] = pages.page(page_num)
 
-        return ''
+        return ""
+
 
 @register.tag
 def pagify(parser, token):
@@ -34,10 +36,9 @@ def pagify(parser, token):
 
     bits = token.contents.split()
     if len(bits) != 6:
-        raise TemplateSyntaxError('pagify tag takes exactly 5 arguments')
-    if bits[2] != 'by':
+        raise TemplateSyntaxError("pagify tag takes exactly 5 arguments")
+    if bits[2] != "by":
         raise TemplateSyntaxError('second argument to pagify tag must be "by"')
-    if bits[4] != 'as':
+    if bits[4] != "as":
         raise TemplateSyntaxError('fourth argument to pagify tag must be "as"')
     return PagifyNode(bits[1], bits[3], bits[5])
-

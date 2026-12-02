@@ -1,4 +1,3 @@
-
 {% extends "blog/base.html" %}
 {% load i18n %}
 
@@ -7,12 +6,12 @@
 <form action="{% comment_form_target %}" method="post">{% csrf_token %}
   {% if next %}<div style='display:none'><input type="hidden" name="next" value="{{ next }}" /></div>{% endif %}
     {% if form.errors %}
-    <h2>{% blocktrans count form.errors|length as counter %}Please correct the error below{% plural %}Please correct the errors below{% endblocktrans %}</h2>
+    <h2>{% blocktranslate count counter=form.errors|length %}Please correct the error below{% plural %}Please correct the errors below{% endblocktranslate %}</h2>
     {% else %}
-    <h2>{% trans "Preview your comment" %}</h2>
+    <h2>{% translate "Preview your comment" %}</h2>
       <blockquote>{{ comment|linebreaks }}</blockquote>
       <p>
-      {% trans "and" %} <input type="submit" name="submit" class="submit-post" value="{% trans "Post your comment" %}" id="submit" /> {% trans "or make changes" %}:
+      {% translate "and" %} <input type="submit" name="submit" class="submit-post" value="{% translate "Post your comment" %}" id="submit" /> {% translate "or make changes" %}:
       </p>
     {% endif %}
   <table>
@@ -36,10 +35,10 @@
   <tr class="submit">
   <td></td>
   <td>
-    <input type="submit" name="post" class="submit-post" value="{% trans "Post" %}" />
-    <input type="submit" name="preview" class="submit-preview" value="{% trans "Preview" %}" />
+    <input type="submit" name="post" class="submit-post" value="{% translate "Post" %}" />
+    <input type="submit" name="preview" class="submit-preview" value="{% translate "Preview" %}" />
   </td>
   </tr>
   </table>
 </form>
-{% endblock %}
+{% endblock content %}

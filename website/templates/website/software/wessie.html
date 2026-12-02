@@ -1,25 +1,23 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load i18n %}
+{% load i18n vcslinks %}
 
 {% block content %}
 
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 
 <p>
-{% blocktrans %}
-This is my attempt on CMS written in PHP using MySQL. It was never finalised 
+{% blocktranslate %}
+This is my attempt on CMS written in PHP using MySQL. It was never finalised
 however it was used on some sites.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 {% githublink "nijel" "wessie" %}
 
-{% with "Wessie contribution" as subject %}
+{% with subject="Wessie contribution" %}
 {% include "website/software/contribute.html" %}
 {% endwith %}
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
+{% endblock content %}

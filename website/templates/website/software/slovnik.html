@@ -1,71 +1,68 @@
 {% extends "website/base.html" %}
-{% load vcslinks %}
-{% load blogposts %}
-{% load filelinks %}
-{% load i18n %}
+{% load blogposts filelinks i18n vcslinks %}
 
 {% block content %}
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 As I like <a href="http://stardict.sourceforge.net/">StarDict</a> much, I
 decided to hack scripts that will convert some useful dictionaries to it's
 format.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 {% blogposts "stardict" _("Recent blog posts about StarDict") %}
 
-<h2>{% trans "Available dictionaries" %}</h2>
+<h2>{% translate "Available dictionaries" %}</h2>
 
-<h3>{% trans "English-Czech dictionary for StarDict" %}</h3>
+<h3>{% translate "English-Czech dictionary for StarDict" %}</h3>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Daily snapshots of <a href="https://www.svobodneslovniky.cz/">GNU/FDL Anglicko-Český
 slovník</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h3>{% trans "German-Czech dictionary for StarDict" %}</h3>
+<h3>{% translate "German-Czech dictionary for StarDict" %}</h3>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Daily snapshots of <a href="http://gnu.nemeckoceskyslovnik.cz/">Česko-německý
 GNU/FDL slovník</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h3>{% trans "Czech foreign words dictionary for StarDict" %}</h3>
+<h3>{% translate "Czech foreign words dictionary for StarDict" %}</h3>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Daily snapshots of <a href="http://slovnik-cizich-slov.abz.cz/">ABZ.cz:
 slovník cizích slov</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h3>{% trans "Dicts.info dictionaries" %}</h3>
+<h3>{% translate "Dicts.info dictionaries" %}</h3>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 <a href="http://dicts.info/">Dicts.info</a> website provide variety of
 dictionaries. You can download them there, but they prohibit further
 distribution, so I can not provide prebuilt dictionaries here. However you can
 download conversion tool bellow and use it to do conversion yourself.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Installation" %}</h2>
+<h2>{% translate "Installation" %}</h2>
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Unpack downloaded file content to a directory where StarDict looks for dictionaries (<code>/usr/share/stardict/dic</code> by default, or <code>~/.stardict/dic</code>, or <code>C:\Program files\stardict\dic\</code> on Windows, or <code>/opt/gtk/usr/share/stardict/dic</code> on Mac OS X).
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 You can download builds from <a href="http://dl.cihar.com/slovnik/">download server</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <ul>
@@ -87,32 +84,31 @@ You can download builds from <a href="http://dl.cihar.com/slovnik/">download ser
 </ul>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Debian GNU/Linux users can use <code>non-free</code> section on any Debian
 mirror for monthly releases or daily builds in my <a
 href="/software/debian/">APT repository</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <p>
-{% blocktrans %}
-RPM based distributions can find packages in 
+{% blocktranslate %}
+RPM based distributions can find packages in
 <a href="https://build.opensuse.org/project/show?project=Education">
 Education project in the openSUSE Build Service</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 If you want to create package for your favorite distribution, you might be
 interested in <a href="http://dl.cihar.com/slovnik/stable">"stable"</a>
 builds which are added each month.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 {% githublink "nijel" "stardicter" %}
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
+{% endblock content %}

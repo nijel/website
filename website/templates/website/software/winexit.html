@@ -1,45 +1,44 @@
 {% extends "website/base.html" %}
-{% load i18n %}
-{% load filelinks %}
+{% load filelinks i18n %}
 
 {% block content %}
 
-<h2>{% trans "About" %}</h2>
+<h2>{% translate "About" %}</h2>
 <p class="warning">
-{% blocktrans %}
+{% blocktranslate %}
 This tool is no longer developed nor maintained. Should you be interested in maintaining it, please <a href="/contact/">contact me</a>.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 <p>
-{% blocktrans %}Utility for shutting down, rebooting, hibernating and suspending computer and logging of user.{% endblocktrans %}
+{% blocktranslate %}Utility for shutting down, rebooting, hibernating and suspending computer and logging of user.{% endblocktranslate %}
 </p>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 Just type <code>WinExit /x</code> to perform some action. You can use included shortcuts
 to make it easier, but don't forget to modify path if they are located in
 other directory than WinExit.exe is.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
-<h2>{% trans "Sources" %}</h2>
+<h2>{% translate "Sources" %}</h2>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 As I do not use Windows anymore, this program looks for new maintainer. There
 is still quite larger user base and with some improvements, it can be
 definitely increased.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 <p>
-{% blocktrans %}
+{% blocktranslate %}
 The sources are available within the zip file.
-{% endblocktrans %}
+{% endblocktranslate %}
 </p>
 
 
-<h2>{% trans "Download" %}</h2>
+<h2>{% translate "Download" %}</h2>
 
 <ul>
 <li>{% filelink "misc/win/WinExit.zip" _("Program with sources") %}</li>
@@ -47,5 +46,4 @@ The sources are available within the zip file.
 
 {% include "website/software/donate.html" %}
 
-{% endblock %}
-
+{% endblock content %}
