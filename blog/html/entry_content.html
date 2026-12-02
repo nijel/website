@@ -1,0 +1,22 @@
+{% load comments %}
+
+<div itemprop="articleBody">
+{{ object.body.rendered|safe }}
+</div>
+
+<ul class="metainfo">
+<li>Written by <a href="mailto:{{ object.author.email }}">{{ object.author.get_full_name }}</a></li>
+<li>Filed under: <span itemprop="keywords">
+{% for tag in object.all_tags %}
+<a href="/archives/{{ tag.slug }}/">{{ tag.name }}</a>
+{% endfor %}
+</span>
+</li>
+<li>Published on <span itemprop="datePublished" datetime="{{object.date|date:"c"}}">{{ object.date|date:"DATETIME_FORMAT" }}</span></li>
+<li class="last">Share:
+<a href="{{ object.get_twitter_url }}"><img width="16" height="16" src="/media/share/twitter.png" alt="Twitter" title="Tweet this post on twitter.com" /></a>
+<a href="{{ object.get_facebook_url }}"><img width="16" height="16" src="/media/share/facebook.png" alt="Facebook" title="Share this post on facebook.com" /></a>
+</li>
+<li class="last">
+</li>
+</ul>

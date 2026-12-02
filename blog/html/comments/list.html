@@ -1,0 +1,31 @@
+{% load gravatar %}
+{% for comment in comment_list %}
+<div itemprop="comment" itemscope itemtype="http://schema.org/UserComments" class="comment" id="c{{ comment.id }}">
+
+<img src="{% gravatar_for_email comment.email 64 %}">
+
+<div class="header">
+<meta itemprop="discusses" content="{{ comment.content_object.title }}" />
+<meta itemprop="replyToUrl" content="{{ comment.content_object.get_absolute_url }}" />
+<span itemprop="creator">
+    {% if comment.url %}
+    <a itemprop="url" href="{{ comment.url }}" rel="nofollow">
+    {% endif %}
+<span itemprop="name">
+    {{ comment.name }}
+</span>
+    {% if comment.url %}
+    </a>
+    {% endif %}
+</span>
+    wrote on
+<span itemprop="commentTime" datetime="{{ comment.submit_date|date:"c" }}">
+    {{ comment.submit_date|date:"DATETIME_FORMAT" }}
+</span>
+</div>
+<div itemprop="commentText" class="content">
+    {{ comment.comment|linebreaks }}
+</div>
+<div class="clearer"></div>
+</div>
+{% endfor %}
