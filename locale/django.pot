@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cihar.com / website\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/website/website/\n"
-"POT-Creation-Date: 2026-12-02 11:09-0600\n"
+"POT-Creation-Date: 2026-12-02 11:21-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -169,7 +169,6 @@ msgid "Content License"
 msgstr ""
 
 #: common/templates/common/license.html:9
-#: common/templates/common/license.html:46
 #, python-format
 msgid ""
 "Copyright &copy; 2001 - %(current_year)s, Michal Čihař. All rights reserved."
@@ -258,48 +257,23 @@ msgid ""
 msgstr ""
 
 #: common/templates/common/license.html:43
-msgid "Engine License"
+msgid "Software License"
 msgstr ""
 
-#: common/templates/common/license.html:50
+#: common/templates/common/license.html:45
+#, python-format
 msgid ""
-"Redistribution and use in source and binary forms, with or without "
-"modification, are permitted provided that the following conditions are met:"
+"The code written for these sites is licensed under the <a "
+"href=\"%(license_url)s\">GNU Affero General Public License, version 3 only "
+"(AGPL-3.0-only)</a>. Third-party components retain their own licenses."
 msgstr ""
 
-#: common/templates/common/license.html:55
-msgid ""
-"Redistributions of source code must retain the above copyright notice, this "
-"list of conditions and the following disclaimer."
+#: common/templates/common/license.html:48
+msgid "Source code"
 msgstr ""
 
-#: common/templates/common/license.html:58
-msgid ""
-"Redistributions in binary form must reproduce the above copyright notice, "
-"this list of conditions and the following disclaimer in the documentation "
-"and/or other materials provided with the distribution."
-msgstr ""
-
-#: common/templates/common/license.html:61
-msgid ""
-"Neither the name of the Michal Čihař nor the names of its contributors may "
-"be used to endorse or promote products derived from this software without "
-"specific prior written permission."
-msgstr ""
-
-#: common/templates/common/license.html:66
-msgid ""
-"THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS "
-"IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, "
-"THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR "
-"PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR "
-"CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, "
-"EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, "
-"PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; "
-"OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, "
-"WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR "
-"OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF "
-"ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+#: common/templates/common/license.html:49
+msgid "Source releases"
 msgstr ""
 
 #: common/templates/common/title.html:19
