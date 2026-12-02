@@ -12,7 +12,7 @@ dependencies = [
   "gunicorn==27.0.1",
   "html2text==2025.4.15",
   "markdown==3.10.2",
-  "psycopg==3.3.4",
+  "psycopg==3.3.9",
   "python-debian==1.0.1",
 ]
 
