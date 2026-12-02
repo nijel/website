@@ -5,18 +5,19 @@ their infrastructure are ready. Rehearse on private databases while the legacy
 site continues serving traffic. The importer sanitizes the snapshot on the way
 into PostgreSQL. There is no prerequisite data migration on MariaDB.
 
-## Prepare the release and databases
+## Prepare the image and databases
 
-- Build one release image by digest. Provision a UTF-8 PostgreSQL 17 database,
-  both application services, and a private route that can serve the production
-  hostnames for smoke tests. Configure the existing media and download mounts.
+- Select a [published image by digest](../README.md#containers-and-deployment).
+  Provision a UTF-8 PostgreSQL 17 database, both application services, and a
+  private route that can serve the production hostnames for smoke tests.
+  Configure the existing media and download mounts.
 - Configure the migration job and both application services with
   `CIHAR_DB_ENGINE=postgresql` and the applicable `CIHAR_DB_NAME`,
   `CIHAR_DB_HOST`, `CIHAR_DB_PORT`, `CIHAR_DB_USER`, and `CIHAR_DB_PASSWORD`.
   Use the same database for all three. Set `DJANGO_SITE_ID=1` for the blog.
   Supply the [production runtime settings](../README.md#runtime-configuration)
   to the application services.
-- On the Docker host, set `RELEASE_IMAGE` to the release image digest,
+- On the Docker host, set `DEPLOY_IMAGE` to the full image reference by digest,
   `DOCKER_NETWORK` to the network that can reach PostgreSQL, and
   `TARGET_ENV_FILE` to a protected file with the runtime environment from
   the preceding step. The migration and import run as one-off containers
@@ -51,10 +52,10 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
 
    ```sh
    docker run --rm --network "$DOCKER_NETWORK" --env-file "$TARGET_ENV_FILE" \
-       "$RELEASE_IMAGE" python manage.py migrate --noinput --settings=config.settings.blog
+       "$DEPLOY_IMAGE" python manage.py migrate --noinput --settings=config.settings.blog
    ```
 
-3. Stream the fixture into the same release image. The importer honors any
+3. Stream the fixture into the same image. The importer honors any
    timezone offsets already in the JSON. For timestamps without an offset,
    rehearse with `Europe/Prague` and compare near-midnight archive URLs
    and displayed times with the live site. Use `--source-time-zone UTC` if
@@ -64,10 +65,10 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
 
    ```sh
    docker run --rm -i --network "$DOCKER_NETWORK" --env-file "$TARGET_ENV_FILE" \
-       "$RELEASE_IMAGE" python manage.py import_legacy_blog - \
+       "$DEPLOY_IMAGE" python manage.py import_legacy_blog - \
        --settings=config.settings.blog --source-time-zone Europe/Prague --dry-run < "$FIXTURE"
    docker run --rm -i --network "$DOCKER_NETWORK" --env-file "$TARGET_ENV_FILE" \
-       "$RELEASE_IMAGE" python manage.py import_legacy_blog - \
+       "$DEPLOY_IMAGE" python manage.py import_legacy_blog - \
        --settings=config.settings.blog --source-time-zone Europe/Prague < "$FIXTURE"
    ```
 
@@ -102,7 +103,7 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
    including admin actions and background jobs. Export a fresh JSON fixture
    while writes are paused.
 2. Migrate and import into a fresh production PostgreSQL target using the
-   rehearsed release and source timezone. Repeat the data verification and
+   rehearsed image digest and source timezone. Repeat the data verification and
    read-only smoke tests through the private route.
 3. Switch both sites together and keep writes paused through post-switch
    verification. If a check fails, route both sites back to MariaDB and resume

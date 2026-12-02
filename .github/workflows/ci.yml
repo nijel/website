@@ -1,11 +1,9 @@
-name: Test and release
+name: Test and publish
 
 on:
   pull_request:
   push:
     branches: [main]
-  release:
-    types: [published]
 
 permissions:
   contents: read
@@ -106,27 +104,28 @@ jobs:
       - name: Show container logs
         if: failure()
         run: docker compose -f compose.yml -f compose.postgresql.yml logs
-      - name: Save tested release image
-        if: github.event_name == 'release'
+      - name: Save the tested image
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: docker save cihar-websites:local | gzip -1 > image.tar.gz
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
-        if: github.event_name == 'release'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         with:
-          name: release-image
+          name: tested-image
           path: image.tar.gz
           retention-days: 1
 
   publish:
-    if: github.event_name == 'release'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: container
     runs-on: ubuntu-latest
+    environment: ghcr-publish
     permissions:
       contents: read
       packages: write
     steps:
       - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
         with:
-          name: release-image
+          name: tested-image
       - name: Push the tested image to GHCR
         env:
           GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -137,7 +136,3 @@ jobs:
           printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
           docker tag cihar-websites:local "$image:sha-$GITHUB_SHA"
           docker push "$image:sha-$GITHUB_SHA"
-          if [[ "$GITHUB_REF_NAME" =~ ^[[:alnum:]_][[:alnum:]_.-]{0,127}$ ]]; then
-            docker tag cihar-websites:local "$image:$GITHUB_REF_NAME"
-            docker push "$image:$GITHUB_REF_NAME"
-          fi

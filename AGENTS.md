@@ -28,8 +28,8 @@ root. Set `DJANGO_SETTINGS_MODULE` to `config.settings.website` or
 - `python manage.py runserver` starts the selected development server.
 
 Build one container image for both profiles. Run one service per site and apply
-database migrations once per release. Supply production settings and secrets at
-runtime.
+database migrations once per deployment. Supply production settings and secrets
+at runtime.
 
 ## Code Style and Localization
 

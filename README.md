@@ -65,7 +65,7 @@ override the canonical blog origin. Static files are collected to
 See [LICENSE](LICENSE) for new project code and [the legacy notices](LEGACY-NOTICES.md)
 for imported code and content.
 
-## Containers and releases
+## Containers and deployment
 
 Run `docker compose build migrate` and then `docker compose up` for the two local services and a one-time
 migration and sample-data job. Both services use the image built by Compose and
@@ -78,17 +78,26 @@ docker compose -f compose.yml -f compose.postgresql.yml build migrate
 docker compose -f compose.yml -f compose.postgresql.yml up --no-build
 ```
 
-For the first production deployment, follow the
+On each successful push to `main`, GitHub Actions publishes the image that
+passed the container smoke tests to `ghcr.io/nijel/website:sha-<full-commit-sha>`.
+The publish job uses the `ghcr-publish` GitHub environment, whose deployment
+branch policy allows only `main`. Set the package visibility to public before
+relying on anonymous pulls.
+
+To deploy, choose a `main` commit with a successful publish job and pull its
+image, replacing `FULL_COMMIT_SHA` with the commit's full SHA.
+
+```sh
+docker pull ghcr.io/nijel/website:sha-FULL_COMMIT_SHA
+```
+
+Use the printed digest in the image reference
+`ghcr.io/nijel/website@sha256:<digest>`. Back up the shared database, run
+`python manage.py migrate --noinput` once from that image, and deploy the same
+digest to both services. For the first production deployment, follow the
 [MariaDB to PostgreSQL migration runbook](docs/postgresql-migration.md).
 
-For production, back up the shared database, run `python manage.py migrate
---noinput` once from the release image, and deploy that image digest to both
-services. The application runs as UID 10001. Give that user the required access
-to mounted directories.
+The application runs as UID 10001. Give that user the required access to
+mounted directories.
 Configure the reverse proxy to route the two hostnames and any website aliases
 to their corresponding services. Each service responds to `/healthz`.
-
-GitHub Actions publishes the tested image to `ghcr.io/nijel/website` when you
-publish a GitHub release. The image has a full commit SHA tag and a release tag
-when the release name is a valid Docker tag. Set the package visibility to
-public before relying on anonymous pulls. Use a digest in production.
