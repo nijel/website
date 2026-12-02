@@ -26,6 +26,7 @@ LABEL org.opencontainers.image.source="https://github.com/nijel/website"
 ENV PATH=/opt/venv/bin:$PATH \
     PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
+    GRANIAN_BLOCKING_THREADS=4 \
     CIHAR_DATA_DIR=/data
 WORKDIR /app
 RUN apt-get update \
@@ -38,4 +39,4 @@ COPY --from=build /opt/venv/ /opt/venv/
 COPY --from=build /app/ /app/
 USER django
 EXPOSE 8000
-CMD ["gunicorn", "--bind", "0.0.0.0:8000", "--access-logfile", "-", "config.wsgi:application"]
+CMD ["granian", "--interface", "wsgi", "--host", "0.0.0.0", "--port", "8000", "--no-ws", "--access-log", "--respawn-failed-workers", "config.wsgi:application"]

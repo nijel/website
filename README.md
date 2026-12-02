@@ -42,9 +42,15 @@ and `uv run --locked python manage.py test --settings=config.settings.blog`.
 Select a profile with `DJANGO_SETTINGS_MODULE`. Set `DJANGO_PRODUCTION=1` and
 provide `DJANGO_SECRET_KEY` at runtime. Host allowlists default to the sites'
 existing hostnames and localhost. Override them with a space-separated
-`DJANGO_ALLOWED_HOSTS` when needed. Set `DJANGO_TRUST_PROXY_HTTPS=1` only behind
-a proxy that sets and sanitizes `X-Forwarded-Proto`. Configure additional trusted
-origins with `DJANGO_CSRF_TRUSTED_ORIGINS` using space-separated HTTPS origins.
+`DJANGO_ALLOWED_HOSTS` when needed. If a reverse proxy terminates HTTPS, have it
+overwrite `X-Forwarded-Proto` and set `DJANGO_TRUST_PROXY_HTTPS=1` on both site
+services. Configure additional trusted origins with `DJANGO_CSRF_TRUSTED_ORIGINS`
+using space-separated HTTPS origins.
+
+The container serves both Django profiles with Granian in WSGI mode. Each site
+container defaults to one worker with four request threads. Set
+`GRANIAN_WORKERS` or `GRANIAN_BLOCKING_THREADS` to adjust concurrency. Allow for
+the database connections that those threads can open across both services.
 
 Point both services and the migration job at the same database. SQLite is the
 local default. Set `CIHAR_DB_NAME` to override its database path. Production
