@@ -8,26 +8,26 @@ published blog posts from the same tables the blog uses.
 Install Python 3.12, uv, and GNU gettext. From the repository root, run:
 
 ```sh
-uv sync
-uv run python manage.py migrate
-uv run python manage.py seedsample
-uv run python manage.py compilemessages
-uv run python manage.py collectstatic --noinput
+uv sync --locked
+uv run --locked python manage.py migrate
+uv run --locked python manage.py seedsample
+uv run --locked python manage.py compilemessages
+uv run --locked python manage.py collectstatic --noinput
 ```
 
 Start the profiles in separate terminals:
 
 ```sh
-uv run python manage.py runserver 8000 --settings=config.settings.website
-uv run python manage.py runserver 8001 --settings=config.settings.blog
+uv run --locked python manage.py runserver 8000 --settings=config.settings.website
+uv run --locked python manage.py runserver 8001 --settings=config.settings.blog
 ```
 
 Open [the website](http://localhost:8000/) and [the blog](http://localhost:8001/).
 Both use the same local `db.sqlite3`. To link website post lists to the local
 blog, set `CIHAR_BLOG_ORIGIN=http://localhost:8001` for the website.
 
-Run tests with `uv run python manage.py test --settings=config.settings.website`
-and `uv run python manage.py test --settings=config.settings.blog`.
+Run tests with `uv run --locked python manage.py test --settings=config.settings.website`
+and `uv run --locked python manage.py test --settings=config.settings.blog`.
 
 ## Runtime configuration
 
@@ -56,3 +56,21 @@ override the canonical blog origin. Static files are collected to
 
 See [LICENSE](LICENSE) for new project code and [the legacy notices](LEGACY-NOTICES.md)
 for imported code and content.
+
+## Containers and releases
+
+Run `docker compose build migrate` and then `docker compose up` for the two local services and a one-time
+migration and sample-data job. Both services use the image built by Compose and
+share the same named database volume.
+
+For production, back up the shared database, run `python manage.py migrate
+--noinput` once from the release image, and deploy that image digest to both
+services. The application runs as UID 10001. Give that user the required access
+to mounted directories, including write access to the SQLite directory if used.
+Configure the reverse proxy to route the two hostnames and any website aliases
+to their corresponding services. Each service responds to `/healthz`.
+
+GitHub Actions publishes the tested image to `ghcr.io/nijel/website` when you
+publish a GitHub release. The image has a full commit SHA tag and a release tag
+when the release name is a valid Docker tag. Set the package visibility to
+public before relying on anonymous pulls. Use a digest in production.

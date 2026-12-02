@@ -1,0 +1,42 @@
+FROM ghcr.io/astral-sh/uv:0.13.9 AS uv
+
+FROM python:3.12-slim-bookworm AS build
+COPY --from=uv /uv /usr/local/bin/uv
+ENV UV_PROJECT_ENVIRONMENT=/opt/venv \
+    UV_PYTHON_DOWNLOADS=never \
+    PATH=/opt/venv/bin:$PATH
+WORKDIR /app
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends gettext tzdata \
+    && rm -rf /var/lib/apt/lists/*
+COPY pyproject.toml uv.lock ./
+RUN uv sync --locked --no-dev
+COPY LICENSE LEGACY-NOTICES.md manage.py ./
+COPY config/ config/
+COPY common/ common/
+COPY website/ website/
+COPY blog/ blog/
+COPY posts/ posts/
+COPY locale/ locale/
+RUN python manage.py compilemessages \
+    && python manage.py collectstatic --noinput
+
+FROM python:3.12-slim-bookworm
+LABEL org.opencontainers.image.source="https://github.com/nijel/website"
+ENV PATH=/opt/venv/bin:$PATH \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    CIHAR_DATA_DIR=/data \
+    CIHAR_DB_NAME=/data/db.sqlite3
+WORKDIR /app
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libpq5 tzdata \
+    && rm -rf /var/lib/apt/lists/* \
+    && groupadd --system --gid 10001 django \
+    && useradd --system --uid 10001 --gid django --no-create-home django \
+    && install -d -o django -g django /data
+COPY --from=build /opt/venv/ /opt/venv/
+COPY --from=build /app/ /app/
+USER django
+EXPOSE 8000
+CMD ["gunicorn", "--bind", "0.0.0.0:8000", "--access-logfile", "-", "config.wsgi:application"]
