@@ -63,6 +63,10 @@ repos:
     rev: v1.17.1
     hooks:
       - id: actionlint
+  - repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: v1.33.1
+    hooks:
+      - id: zizmor
   - repo: https://github.com/mongodb/kingfisher
     rev: v2.20.0
     hooks:
