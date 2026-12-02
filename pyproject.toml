@@ -11,7 +11,7 @@ dependencies = [
   "docutils==0.23.1",
   "granian==2.8.9",
   "html2text==2025.4.15",
-  "markdown==3.10.2",
+  "markdown==3.11.4",
   "psycopg==3.3.9",
   "python-debian==1.0.1",
 ]
