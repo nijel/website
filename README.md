@@ -59,10 +59,15 @@ requires `CIHAR_DB_ENGINE=postgresql` and `CIHAR_DB_NAME`. Set the applicable
 variables. PostgreSQL requires libpq. Keep the existing Django Sites row for the
 blog domain and use `DJANGO_SITE_ID` if its ID differs from 1.
 
-Set `CIHAR_MEDIA_ROOT` to the directory holding deployment-managed public blog
-media. Set `CIHAR_DOWNLOADS_ROOT` and `CIHAR_DEBIAN_ROOT` to the read-only
-filesystem paths used for download sizes and Debian package listings. The site
-continues to link to the public download host. Set `CIHAR_BLOG_ORIGIN` to
+The image includes the checked-in legacy `/media/` assets, including screenshots
+and local Open Graph images. The blog serves additional public files under
+`/media/` from `CIHAR_MEDIA_ROOT`. Preserve the separate `/images/blog/` archive
+at the reverse proxy during cutover. See the
+[media preparation instructions](docs/postgresql-migration.md#prepare-public-media-and-downloads).
+
+Set `CIHAR_DOWNLOADS_ROOT` and `CIHAR_DEBIAN_ROOT` to read-only mounts for
+download sizes and Debian package listings. Downloads still use the existing
+public hosts `dl.cihar.com` and `debian.cihar.com`. Set `CIHAR_BLOG_ORIGIN` to
 override the canonical blog origin. Static files are collected to
 `CIHAR_STATIC_ROOT`, which defaults to `staticfiles/`.
 

@@ -10,7 +10,6 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
 - Select a [published image by digest](../README.md#containers-and-deployment).
   Provision a UTF-8 PostgreSQL 17 database, both application services, and a
   private route that can serve the production hostnames for smoke tests.
-  Configure the existing media and download mounts.
 - Configure the migration job and both application services with
   `CIHAR_DB_ENGINE=postgresql` and the applicable `CIHAR_DB_NAME`,
   `CIHAR_DB_HOST`, `CIHAR_DB_PORT`, `CIHAR_DB_USER`, and `CIHAR_DB_PASSWORD`.
@@ -22,6 +21,26 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
   `TARGET_ENV_FILE` to a protected file with the runtime environment from
   the preceding step. The migration and import run as one-off containers
   from that same image.
+
+## Prepare public media and downloads
+
+- On the live blog host, locate the public tree served at `/images/blog/` and
+  copy it to the new host. Preserve the directory structure, filenames, and
+  case so links in posts and Open Graph previews keep working. Serve the copy
+  read-only at `https://blog.cihar.com/images/blog/` using the reverse proxy's
+  static file routing. Use the same mapping on the rehearsal route.
+- The image already contains the checked-in `/media/` assets, including the
+  site's screenshots and the blog's local Open Graph images. Copy any
+  additional public files served under `/media/` on the live blog, keeping
+  their paths relative to `/media/`. Mount the copy read-only in the blog
+  service and point `CIHAR_MEDIA_ROOT` at its in-container path.
+- Mount the existing download and Debian trees read-only in the website service
+  and set `CIHAR_DOWNLOADS_ROOT` and `CIHAR_DEBIAN_ROOT` to their in-container
+  paths. The app uses them to show sizes and package listings. Keep
+  `dl.cihar.com` and `debian.cihar.com` serving the download URLs.
+- If replacing the `cihar.com` proxy rules, preserve the redirect from
+  `/gammu/phonedb/history.png` to `http://wammu.eu/phones/history.png`. A blog
+  post embeds the old URL.
 
 ## Export and import
 
@@ -90,8 +109,14 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
   and moderation flags. Compare sample raw and rendered posts and comment text.
 - Open both sites with their production hostnames through the private route.
   Verify recent posts, software-page post lists, canonical and legacy archive
-  URLs, feeds, sitemaps, and public media. Verify that public comments are
-  visible and moderated comments stay hidden.
+  URLs, feeds, and sitemaps. Verify that public comments are visible and
+  moderated comments stay hidden.
+- On `blog.cihar.com`, verify that `/images/blog/2019/cleanup.jpg` and
+  `/images/blog/2017/weblate-future.svg` return the expected JPEG and SVG, and
+  that `/media/og/bitcoin.png` serves the bundled Open Graph image. On
+  `cihar.com`, confirm that `/gammu/phonedb/history.png` redirects to the
+  existing destination. Check `/software/dofcalc/` for download sizes and
+  `/software/debian/` for package listings and nonzero download sizes.
 - Test admin login with the existing account. On the rehearsal database,
   create a new record and check that its ID follows the imported sequence.
   Rehearse the traffic switch and the rollback with the team operating the
