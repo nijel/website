@@ -21,7 +21,7 @@ package = false
 
 [dependency-groups]
 dev = [{ include-group = "pre-commit" }]
-pre-commit = ["prek==0.5.12"]
+pre-commit = ["prek==0.6.0"]
 
 [tool.ruff.lint]
 select = ["E4", "E7", "E9", "F"]
