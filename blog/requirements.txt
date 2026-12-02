@@ -1,0 +1,7 @@
+django-markupfield
+django-contrib-comments
+django-taggit
+html2text
+markdown
+docutils
+rollbar

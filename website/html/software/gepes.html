@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "About" %}</h2>
+
+<p class="notice">{% blocktrans %}I'm sorry, but this software is not maintained anymore.{% endblocktrans %}</p>
+
+<p>
+{% blocktrans %}Various GPS and compass based tools for Nokia N9 (Harmattan). It supports displaying of GPS coordinates, speed, sun rise and sun set for current location, moon phase, compass and so on.{% endblocktrans %}
+</p>
+
+<p>
+{% blocktrans %}Currently supported features:{% endblocktrans %}
+</p>
+
+<ul>
+<li>{% blocktrans %}Displaying GPS data{% endblocktrans %}</li>
+<li>{% blocktrans %}Showing compass with current azimuth{% endblocktrans %}</li>
+<li>{% blocktrans %}Calculating moon phase{% endblocktrans %}</li>
+<li>{% blocktrans %}Calculating sun rise and set times for current location{% endblocktrans %}</li>
+<li>{% blocktrans %}Calculaling sun rise, set and current azimuth for current location{% endblocktrans %}</li>
+<li>{% blocktrans %}Showing the sun azimuth on compass{% endblocktrans %}</li>
+</ul>
+
+
+{% blogposts "meego" _("Recent blog posts about Meego") %}
+
+<h2>{% trans "Download" %}</h2>
+
+<p>
+{% blocktrans %}
+You can install current binary from <a href="http://store.ovi.com/content/206727">Nokia Store</a>.
+{% endblocktrans %}
+</p>
+
+<p>
+{% dlnote "0.3.0" %}
+</p>
+
+<ul>
+<li>{% filelink "gepes/gepes-0.3.0.tar.bz2" %}</li>
+<li>{% filelink "gepes/gepes-0.3.0.tar.gz" %}</li>
+<li>{% filelink "gepes/gepes-0.3.0.tar.lzma" %}</li>
+<li>{% filelink "gepes/gepes-0.3.0.zip" %}</li>
+</ul>
+
+{% githublink "nijel" "gepes" %}
+
+<h2>{% trans "Translate" %}</h2>
+
+<p>
+{% blocktrans %}You can translate GePeS to your language on <a href="https://hosted.weblate.org/engage/gepes/">translation server</a>. Should your language be missing, please <a href="mailto:michal@cihar.com?subject=GePeS translation">let me know</a>.{% endblocktrans %}
+</p>
+
+{% with "GePeS" as subject %}
+{% include "software/contribute.html" %}
+{% endwith %}
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+

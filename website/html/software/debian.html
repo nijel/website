@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "Debian Packages" %}</h2>
+<p>
+{% blocktrans %}This repository contain daily snapshots of dictionary packages for <a href="http://www.debian.org/">Debian</a>. These packages are available in Debian as well, but might be a bit older than what you can get here.{% endblocktrans %}
+</p>
+
+<p>{% blocktrans %}You can find list of my packages in Debian on my <a href="http://qa.debian.org/developer.php?login=nijel">package overview page</a>.{% endblocktrans %}</p>
+
+{% blogposts "debian" _("Recent blog posts about Debian") %}
+
+<h2>{% trans "Ubuntu PPA Repositories" %}</h2>
+
+<p>{% trans "I'm currently maintaining following PPA repositories with current upstream versions:" %}</p>
+
+<ul>
+<li><a href="https://launchpad.net/~nijel/+archive/ubuntu/ppa">Gammu PPA</a></li>
+<li><a href="https://launchpad.net/~nijel/+archive/ubuntu/phpmyadmin">phpMyAdmin PPA</a></li>
+</ul>
+
+<h2>{% trans "Debian Packages Repository" %}</h2>
+
+<h3>{% trans "How to use?" %}</h3>
+
+<p>
+    {% trans "Just add following lines to your sources:" %}
+</p>
+
+<pre>
+deb http://dl.cihar.com/debian unstable main contrib non-free
+deb-src http://dl.cihar.com/debian unstable main contrib non-free
+</pre>
+
+<h3>{% trans "Security" %}</h3>
+
+<p>
+{% blocktrans %}All packages are signed by gpg key ID <code>DCE7B04E7C6E3CD9</code> (fingerprint: <code>4732 8C5E CD1A 3840 0419  1F24 DCE7 B04E 7C6E 3CD9</code>).  This key is used only for signing of packages, do not accept it for anything else.  You should be able to fetch it from keyserver (eg.  subkeys.pgp.net). This key is signed by my regullar key, which you might have in near your trust path :-).{% endblocktrans %}
+</p>
+
+<p>{% trans "To automatically trust the key, you need to import it to apt:" %}</p>
+
+<pre>curl https://dl.cihar.com/debian/key.asc | sudo apt-key add -</pre>
+
+<p>{% trans "Alternatively you can fetch it from the keyserver:" %}</p>
+
+<pre>apt-key adv --keyserver keys.gnupg.net --recv-keys DCE7B04E7C6E3CD9</pre>
+
+<h3>{% trans "Binary Packages Listing" %}</h3>
+{% for section in pkglist %}
+
+
+<h4>{% blocktrans with section.name as section %}Section {{ section }}{% endblocktrans %}</h4>
+
+<table>
+<thead>
+<tr>
+    <th>{% trans "Name" %}</th>
+    <th>{% trans "Download" %}</th>
+    <th>{% trans "Version" %}</th>
+    <th>{% trans "Description" %}</th>
+</tr>
+</tr>
+{% for package in section.list %}
+<tr>
+    <td>{{ package.name }}</td>
+    <td>
+{% if package.path_all %}
+    {% debfilelink package.path_all "FILENAME" %}
+{% else %}
+    {% debfilelink package.path_i386 "FILENAME" %}<br />
+    {% debfilelink package.path_amd64 "FILENAME" %}
+{% endif %}
+    </td>
+    <td>{{ package.version }}</td>
+    <td>{{ package.description }}</td>
+</tr>
+{% endfor %}
+</table>
+
+{% endfor %}
+
+<h3>{% trans "Source Packages Listing" %}</h3>
+{% for section in srclist %}
+
+
+<h4>{% blocktrans with section.name as section %}Section {{ section }}{% endblocktrans %}</h4>
+
+<table>
+<thead>
+<tr>
+    <th>{% trans "Name" %}</th>
+    <th>{% trans "Download" %}</th>
+    <th>{% trans "Version" %}</th>
+    <th>{% trans "Other" %}</th>
+</tr>
+</tr>
+{% for package in section.list %}
+<tr>
+    <td>{{ package.name }}</td>
+    <td>
+    {% debfilelink package.dsc "FILENAME" %}<br />
+    {% debfilelink package.tar "FILENAME" %}
+{% if package.deb %}
+    <br />
+    {% debfilelink package.deb "FILENAME" %}
+{% endif %}
+    </td>
+    <td>{{ package.version }}</td>
+    <td>{% if package.vcs %}<a href="{{ package.vcs }}">VCS</a>{% endif %}</td>
+</tr>
+{% endfor %}
+</table>
+
+{% endfor %}
+
+{% include "software/donate.html" %}
+
+{% endblock %}
+

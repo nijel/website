@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% load filelinks %}
+
+{% block content %}
+
+<p>
+{% blocktrans %}
+This has been presented 20. 10. 2012 on <a href="http://conference.opensuse.org/">openSUSE Conference</a> in English language.
+{% endblocktrans %}
+</p>
+<h2>{% trans "Summary" %}</h2>
+<p>
+{% blocktrans %}Providing tool for online translation brings both benefits and some challenges. Weblate is tool to help you deal with some of the challenges and get most out of the benefits you can get. I will describe motivation to write yet another tool for this and some key features, which you will not find in competitors.{% endblocktrans %}
+</p>
+
+<h2>{% trans "Presentations" %}</h2>
+<ul>
+<li>{% filelink "publications/osc-weblate-2012/weblate-linuxdays.odp" _("weblate-linuxdays.odp (OpenDocument presentation)") %}</li>
+<li>{% filelink "publications/osc-weblate-2012/weblate-linuxdays.pdf" _("weblate-linuxdays.pdf (PDF)") %}</li>
+<li><a href="https://speakerdeck.com/nijel/online-translating-using-weblate">{% trans "Online at Speaker Deck" %}</a></li>
+</ul>
+
+<h2>{% trans "Videos" %}</h2>
+
+<ul>
+<li><a href="http://blip.tv/opensuse/osc12-online-translation-using-weblate-6410713">{% trans "Online at blip.tv" %}</a></li>
+</ul>
+
+<h2>{% trans "Related links" %}</h2>
+
+<ul>
+<li><a href="http://weblate.org/">Weblate</a></li>
+<li><a href="http://demo.weblate.org/">Weblate demo</a></li>
+<li><a href="http://github.com/nijel/weblate/">Weblate on GitHub</a></li>
+</ul>
+
+<p>
+{% blocktrans %}
+All documents on this page are released under GNU FDL without invariant sections.
+{% endblocktrans %}
+</p>
+
+
+{% endblock %}
+

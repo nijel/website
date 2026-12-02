@@ -1,0 +1,27 @@
+{% load i18n %}
+
+{% if title %}
+    {{ title }}
+{% else %}
+    {% if object.title %}
+        {{ object.title }}
+    {% else %}
+        {% if day %}
+            Archive for {{ day|date }}
+        {% else %}
+            {% if month %}
+                Archive for {{ month.month }}/{{ month.year }}
+            {% else %}
+                {% if year %}
+                    Archive for {{ year }}
+                {% else %}
+                    {% if request %}
+                        {% trans "Page Not Found" %}
+                    {% else %}
+                        {% trans "Server Error" %}
+                    {% endif %}
+                {% endif %}
+            {% endif %}
+        {% endif %}
+    {% endif %}
+{% endif %}

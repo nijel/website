@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block content %}
+
+<p>
+{% blocktrans %}
+If you want to give me some bounty for project I work on or you wish to
+sponsor some specific feature, you're welcome to send me a donation. There
+are several ways to do so, it's up to you what you choose.
+{% endblocktrans %}
+</p>
+
+<h3>{% trans "Bitcoin" %}</h3>
+
+<p>
+{% blocktrans with "3Q1y5jdRKWFerTSCRdFe4EjSE7TUukSxLg" as address %}You can also use <a href="http://www.bitcoin.org/">Bitcoin is a peer-to-peer network</a> and donate me to <code><a href="bitcoin:{{ address}}">{{ address }}</a></code>.{% endblocktrans %}
+</p>
+
+<h3>{% trans "Litecoin" %}</h3>
+
+<p>
+{% blocktrans with "MVMVS5nU3uHxRiRnd5vbKqt4zEcaenyEpm" as address %}You can also use Litecoin and donate me to <code><a href="litecoin:{{ address}}">{{ address }}</a></code>.{% endblocktrans %}
+</p>
+
+
+<h3>{% trans "PayPal" %}</h3>
+
+<p>
+{% blocktrans %}
+<a href="https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76">PayPal</a> now
+finally allows me to accept payments. You can send me money to
+<code>michal@cihar.com</code> or use button bellow to donate me. You don't need PayPal
+account for that, credit card is also accepted.
+{% endblocktrans %}
+</p>
+
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="image" src="https://www.paypal.com/en_US/i/btn/x-click-butcc-donate.gif" border="0" name="submit" alt="Make payments with PayPal - it's fast, free and secure!">
+
+<img alt="" border="0" src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1">
+<input type="hidden" name="encrypted" value="-----BEGIN PKCS7-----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-----END PKCS7-----
+">
+</form>
+
+{% endblock %}

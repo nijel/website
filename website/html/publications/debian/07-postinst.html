@@ -1,0 +1,227 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Balíčky pro Debian - 7. Skriptíky a debconf</h2>
+
+<blockquote>
+  <p>Balíček občas potřebuje něco provést během svojí instalace a stejně tak jako
+RPM umožňuje Debian začlenit různé skriptíky do různých fází instlace.</p>
+</blockquote>
+
+<p>Debian nabízí čtyři skripty, kterými můžete ovlivnit průběh instalace -
+<code>postinst</code>, <code>preinst</code>, <code>postrm</code>, <code>prerm</code> a <code>config</code>. Skript <code>config</code> je trochu
+specifický a spouští se ještě před instalování všech balíčků a jeho použití je
+v podstatě jen ve spojení s Debconfem, a umožní získat odpovědi uživatelů na
+různé dotazy. Jeho přesnější použití si probereme až společně se Debconfem.</p>
+
+<h3>Spouštění skriptíků</h3>
+
+<p>Každý skript dostává v prvním parametr typ akce která se právě provádí a pokud
+se jedná o aktualizaci, tak verzi balíčku ze kterého se aktualizuje. Celkové
+pořadí a možnosti spouštění skriptů je celkem komplikované tak zájemce o
+podrobné studium stavových diagramů odkáži na
+<a href="http://women.debian.org/wiki/English/MaintainerScripts">wiki</a>. Pro běžné
+použití nám však stačí zapamatovat si pořadí skriptů. </p>
+
+<p>Při instalaci se nejdříve pouští <code>preinst</code>, rozbalí se soubory a pustí se
+<code>postinst</code>. Při aktualizaci balíčku se nejdříve pouští <code>prerm</code> starého
+balíčku, pak <code>preinst</code> nového, rozbalí se soubory, <code>postrm</code> starého a
+<code>postinst</code> z nového balíčku. Poslední důležitá akce je odstranění balíčku, kdy
+se nejdříve pustí <code>prerm</code> skript a po odstranění souborů <code>postrm</code>. Pokud znáte
+i RPM, je dobré si uvědomit, že při aktualizaci je pořadí trochu jiné.</p>
+
+<h3>Co v nich potřebujeme?</h3>
+
+<p>Pro začátek jednoduchá odpověď: pro většinu standardních balíčků všechny
+potřebné akce (pokud vůbec nějaké jsou) do skriptíků vygeneruje automaticky
+Debhelper a nemusíme se o nic starat. Mezi takové akce patří například
+spouštění programu <code>ldconfig</code> při instalaci knihovny instalace init skriptů,
+kompilování byte kódu pro Python a podobně.</p>
+
+<p>Nicméně pokud náš balíček potřebuje například vytvoření nového systémového
+uživatele, už se bez psaní skriptů neobejdeme. Skriptíky pro každý balíček
+patří do adresáře <code>debian</code> a budou se jmenovat
+<code>debian/binární-balíček.jméno-skriptu</code>, například tedy
+<code>debian/hello.postinst</code>. Při psaní vlastních skriptů nesmíme zapomenout na
+Debhelper, který pořád může chtít vložit nějakou část do těchto skriptíků.
+Proto by každý námi vytvořený skript měl obsahovat speciální komentář, který
+značí, kam Debhelper může vkládat svůj kód:</p>
+
+<pre><code>#DEBHELPER#
+</code></pre>
+
+<h3>Debconf</h3>
+
+<p>Pokud od skriptů požadujeme nějakou interaktivitu s uživatelem, měl by pro
+tyto účely používat Debconf. Jakákoliv interaktivita by měla být omezena na
+nejnutnější možnou míru, takže pokud je možné použít vhodné výchozí hodnoty,
+je to vždy lepší než se ptát uživatele na každou konfigurační možnost ve vašem
+balíčku. Odpovědi uživatelů se ukládají do databáze a uživatel není vícekrát
+dotazován na věci, na které již jednou odpovídal. Jediná možnost jak zobrazit
+již odpovězené otázky je použitím <code>dpkg-reconfigure</code>.</p>
+
+<p>Debconf umožňuje získat informace od uživatele ve standardní formě a využívat
+právě používané grafické rozhraní. Zobrazování dialogů uživateli má část zvaná
+frontend, kterých existuje celá řada (GNOME, KDE, příkazová řádka, dialog,
+atd.).  Otázky pro Debconf je také možné překládat, takže uživateli budou
+zobrazeny podle jeho locales. Pro správné používání Debconfu potřebujeme
+upravit minimálně tyto soubory:</p>
+
+<ul>
+<li><code>debian/templates</code> - Tento soubor obsahuje šablony otázek, tedy jejich typ a
+anglické texty, které se zobrazí uživateli.</li>
+<li><code>debian/binární-balíček.config</code> - Skript který se pouští před instalací
+balíčku a měl by se uživatele zeptat na všechny dotazy.</li>
+<li><code>debian/binární-balíček.postinst</code> - Ve skriptu po instalaci balíčku budeme
+chtít získaná data nějak využít.</li>
+<li><code>debian/po</code> - Tento adresář může obsahovat překlady šablon.</li>
+<li><code>debian/rules</code> - Zde musíme přidat volání dalšího skriptu Debhelperu -
+<code>dh_installdebconf</code>, ten nainstaluje šablony na správné místo do balíčku a
+automaticky přidá do postrm skriptu kód na vymazání hodnot z databáze.</li>
+</ul>
+
+<h4>Šablony</h4>
+
+<p>Šablony používají podobný formát jako <code>debian/control</code>, takže napsat ji nebude
+nic těžkého:</p>
+
+<pre><code>Template: jméno-balíčku/jméno-otázky
+Type: typ-otázky
+Default: výchozí-hodnota
+Choices: volby, pro, výběrové, typy
+_Description: Název položky:
+ Podrobný popis položky.
+</code></pre>
+
+<p>Povinná pole jsou jen <code>Template</code>, <code>Type</code> a <code>Description</code>. To že jméno pole
+začíná na podtržítko, znamená že je možné toto pole přeložit. Obvykle se
+používá u <code>Description</code>, ale občas i u <code>Choices</code>. O překladu šablon se dozvíte
+více na konci dnešního článku. Jako jméno otázky použijte co nejjednodušší
+identifikátor, typ otázky je jeden z následujících:</p>
+
+<ul>
+<li>string - Textové pole pro zadání libovolného textu.</li>
+<li>password - Zadávání hesla.</li>
+<li>boolean - Možnost odpovědět ano nebo ne.</li>
+<li>select - Volba jedné z mnoha možností, možnosti se vypisují v poli <code>Choices</code>.</li>
+<li>multiselect - Volba libovolného počtu z mnoha možností, možnosti se vypisují
+v poli <code>Choices</code>.</li>
+<li>note - Zobrazení informační zprávy, v podstatě by se nemělo používat,
+protože jediná důležitá informace, která by měla být uživateli zobrazena je
+chyba a pro tu je speciální typ.</li>
+<li>error - Zobrazení chybové zprávy.</li>
+<li>title - Nastavení titulku.</li>
+<li>text - Zobrazení textu v rozhraní, zatím ho žádný frontend nepodporuje.</li>
+</ul>
+
+<h4>Konfigurační a poinstalační skript</h4>
+
+<p>Do konfiguračního skriptu musíme zapsat ptaní se na všechny otázky. Všechny
+potřebné funkce pro tuto činnost získáme ze skriptu
+<code>/usr/share/debconf/confmodule</code>. Příkazy začínají na <code>db_</code> a význam těch
+nejdůležitějších asi uhodnete z jejich názvů:</p>
+
+<ul>
+<li><code>db_input</code> - Připraví otázku k zobrazení. První parametr je důležitost
+otázky, druhý její identifikátor (hodnota <code>Template</code> z šablony).</li>
+<li><code>db_go</code> - Zobrazí otázku uživateli. Je možné připravit najednou více otázek
+a uživatel pak mezi nimi může přecházet. Při provedení se odpovědi ukládáají
+do databáze.</li>
+<li><code>db_get</code> - Načte odpověď na otázku z databáze. Jediný
+identifikátor otázky.</li>
+<li><code>db_set</code> - Nastaví odpověď na otázku do databáze. První parametr je
+identifikátor otázky, druhý pak hodnota, kterou chceme nastavit.</li>
+</ul>
+
+<p>Jednoduchý konfigurační soubor (<code>debian/binární-balíček.config</code>) by mohl
+vypadat nějak takto:</p>
+
+<pre><code>#!/bin/sh
+CONFIGFILE=/etc/foo.conf
+set -e
+. /usr/share/debconf/confmodule
+
+# Load config file, if it exists.
+if [ -e $CONFIGFILE ]; then
+    . $CONFIGFILE || true
+
+    # Store values from config file into
+    # debconf db.
+    db_set mypackage/foo "$FOO"
+    db_set mypackage/bar "$BAR"
+fi
+
+# Ask questions.
+db_input medium mypackage/foo || true
+db_input medium mypackage/bar || true
+db_go || true
+</code></pre>
+
+<p>Důležité je nepřepisovat uživatelovy změny v konfiguraci, proto pokud již
+konfigurační soubor existuje, načteme hodnoty z něj. Pak se zobrazí otázky. </p>
+
+<p>V poinstalačním skriptu (<code>debian/binární-balíček.postinst</code>) pak musíme tyto
+hodnoty načíst a zpracovat. Jako pokračování výše zmíněného příkladu je
+uložíme do konfiguračního souboru:</p>
+
+<pre><code>#!/bin/sh
+CONFIGFILE=/etc/foo.conf
+set -e
+. /usr/share/debconf/confmodule
+
+# Generate config file, if it doesn’t exist.
+# An alternative is to copy in a template
+# file from elsewhere.
+if [ ! -e $CONFIGFILE ]; then
+    echo "# Config file for my package" &gt; $CONFIGFILE
+    echo "FOO=" &gt;&gt; $CONFIGFILE
+    echo "BAR=" &gt;&gt; $CONFIGFILE
+fi
+
+# Substitute in the values from the debconf db.
+# There are obvious optimizations possible here.
+# The cp before the sed ensures we do not mess up
+# the config file’s ownership and permissions.
+db_get mypackage/foo
+FOO="$RET"
+db_get mypackage/bar
+BAR="$RET"
+cp -a -f $CONFIGFILE $CONFIGFILE.tmp
+
+# If the admin deleted or commented some variables but then set
+# them via debconf, (re-)add them to the conffile.
+test -z "$FOO" || grep -Eq ’^ *FOO=’ $CONFIGFILE || \
+    echo "FOO=" &gt;&gt; $CONFIGFILE
+test -z "$BAR" || grep -Eq ’^ *BAR=’ $CONFIGFILE || \
+    echo "BAR=" &gt;&gt; $CONFIGFILE
+
+sed -e "s/^ *FOO=.*/FOO=\"$FOO\"/" \
+    -e "s/^ *BAR=.*/BAR=\"$BAR\"/" \
+    &lt; $CONFIGFILE &gt; $CONFIGFILE.tmp
+mv -f $CONFIGFILE.tmp $CONFIGFILE
+
+#DEBHELPER#
+</code></pre>
+
+<p>Jak vidíme, tak kromě dvojího zavolání <code>db_get</code> se skript jen snaží bezpečně upravit
+konfigurační soubor.</p>
+
+<h4>Překládání šablon</h4>
+
+<p>Na závěr jsem si nechal překládání šablon. Pro používání překladů potřebujeme
+nejprve náš balíček trochu upravit. O podtržítku před překladatelnými texty
+jsem již mluvil v části o šablonách, dále je potřeba přidat kompilační
+závislost na <code>po-debconf</code> do <code>debian/control</code> a vytvořit soubor
+<code>debian/po/POTFILES.in</code> se seznamem souborů pro překlad - obvykle v něm bude
+jediná řádka:</p>
+
+<pre><code>[type: gettext/rfc822deb] templates
+</code></pre>
+
+<p>Nyní již můžeme pustit program <code>debconf-updatepo</code> (z balíčku <code>po-debconf</code>),
+který vygeneruje šablonu pro překlad <code>debian/po/templates.pot</code>. Tento soubor
+již můžeme předhodit překladatelům a začlenit zpět překlady do adresáře
+<code>debian/po</code> (například český překlad bude patřit do souboru
+<code>debian/po/cs.po</code>). Instalaci překladů na správné místo zařídí výše zmiňovaný
+<code>dh_installdebconf</code>.</p>
+{% endblock %}

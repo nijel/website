@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Balíčky pro Debian - 6. Instalace souborů</h2>
+
+<blockquote>
+  <p>Nyní už víme co to je Debhelper a známe některé jeho příkazy. Tu
+nejdůležitější část jsme však minule vynechali a podíváme se na ní dnes. Jak
+tedy správně rozdělit soubory do binárních balíčků?</p>
+</blockquote>
+
+<p>Pokud náš zdrojový balíček vytváří jediný binární, máme situaci jednoduchou,
+stačí provést instalaci do <code>debian/jméno-binárního-balíčku</code> a máme hotovo. V
+opačném případě musíme ještě nějak zajistit rozdělení souborů mezi
+jednotlivými balíčky. K tomu nám opět pomůže Debhelper a to konkrétně jeho
+příkaz <code>dh_install</code>. Kromě něho ještě existuje spousta jeho variant pro
+instalaci různých typů souborů, které si dnes také vysvětlíme.</p>
+
+<p>Většina skriptů dnes popisovaných umožňuje dva způsoby zadání souborů pro
+instalaci. Buď přímo na příkazové řádce, nebo ze souboru v adresáři <code>debian/</code>,
+který se jmenuje <code>jméno-balíčku.typ-souborů</code>, například <code>hello.dirs</code>. V
+některých situacích můžeme použít soubor pro všechny binární balíčky (nebo
+máme jen jeden), můžeme jméno balíčku vynechat a soubor se tedy bude jmenovat
+jen <code>dirs</code>. Toto zjednodušení však nefunguje pro všechny možnosti a proto ho
+používejte jen pokud je to opravdu nutné. Použitím jména balíčku bude vždy
+zřejmé k čemu tento soubor patří i po případné jeho reorganizaci. Zadávání
+parametrů na příkazové řádce se moc věnovat nebudu, protože mnohem
+přehlednější je používat oněch souborů.</p>
+
+<h3>dh_install</h3>
+
+<p>Tento skript je nejobecnějším pomocníkem při instalaci souborů. Do souboru
+<code>debian/jméno-balíčku.install</code> zapíšeme na každý řádek zdroj a cíl kam se má
+nainstalovat. Pokud cíl neuvedeme, uvažuje se stejný adresář jako je ve
+zdroji. Jako zdroj můžeme uvést soubor, adresář nebo více souborů pomocí
+žolíků. Jména zdrojových souborů se udávají relativně ke kořenovému adresáři
+zdrojových kódů, pokud však chceme jen přesouvat soubory z <code>debian/tmp</code>,
+můžeme změnit zdrojový adresář pomocí parametru:</p>
+
+<pre><code>dh_install --sourcedir=debian/tmp
+</code></pre>
+
+<p>Typickým příkladem pro použití <code>dh_install</code> je rozdělení souborů vzniklých
+instalací programu se sdílenou knihovnou. Nechť se tento program jmenuje <code>foo</code>
+a knihovna kterou obsahuje <code>libbar</code>. Správné rozdělení do balíčků by mělo
+vypadat tak, že binární balíček <code>foo</code> bude obsahovat program a dokumentaci k
+němu (typicky man stránky), balíček <code>libbar0</code> (knihovna má soname 0) pak
+knihovnu se jménem odpovídající soname a nakonec vývojový balíček <code>libbar-dev</code>
+hlavičkové soubory, symbolický odraz libbar.so a případně i statickou
+knihovnu.</p>
+
+<p>Pro tento účel budeme potřebovat pro každý balíček jeden soubor <code>.install</code>.
+U programu to bude celkem jednoduché - <code>debian/foo.install</code>:</p>
+
+<pre><code>usr/bin
+usr/share/man/man1
+</code></pre>
+
+<p>Pro knihovnu to si vystačíme s jediným záznamem - <code>debian/libbar0.install</code>:</p>
+
+<pre><code>usr/lib/libbar*.so.*
+</code></pre>
+
+<p>Nejvíce věcí musíme uvést u vývojového balíčku - <code>debian/libbar-dev.install</code>:</p>
+
+<pre><code>usr/include
+usr/lib/libbar*.so
+usr/share/man/man3
+</code></pre>
+
+<h3>Další skripty pro instalaci</h3>
+
+<p>Další skripty se chovají velmi podobně - buď pracují stejně jako <code>dh_install</code>
+se seznamem souborů, nebo přímo instalují nějaký soubor pojmenovaný podle výše
+zmíněné konvence. Nejprve si probereme ty obecnější, které se můžou hodit u
+téměř libovolného balíčku a na závěr zůstane stručný přehled speciálních,
+které budete potřebovat jen občas.</p>
+
+<h4>dh_installdirs</h4>
+
+<p>Tento skript má jednoduchý úkol vytvořit adresáře, seznam adresářů načítá ze
+souboru <code>debian/jméno-balíčku.dirs</code>. Ve většině případů je instalační skript
+programu dost chytrý na to aby si chybějící adresáře vytvořil, takže
+<code>dh_installdirs</code> vůbec nepotřebujeme.</p>
+
+<h4>dh_installdocs</h4>
+
+<p>Toto je oproti tomu velmi užitečný skript pro instalaci dokumentace. Různá
+README a TODO soubory totiž obvykle nikdo neinstaluje a proto správci balíčku
+nezbude než se o ně postarat. Stačí jejich seznam napsat do souboru
+<code>debian/jméno-balíčku.docs</code> a <code>dh_installdocs</code> se postará o jejich správné
+umístění (do adresáře <code>usr/share/docs/jméno-balíčku</code>). Stejně tak nainstaluje
+soubory <code>debian/README.Debian</code> a <code>debian/TODO</code> (případně s předponou jména
+balíčku).</p>
+
+<h4>dh_installexamples</h4>
+
+<p>Podobný jako předchozí, ale tentokrát se stará o instalaci příkladů do
+adresáře <code>usr/share/docs/jméno-balíčku/examples</code>. Seznam příkladů se načítá ze
+souboru <code>debian/jméno-balíčku.examples</code>.</p>
+
+<h4>dh_installchangelogs</h4>
+
+<p>Kromě dokumentace je ještě důležitý seznam změn a o ten se stará
+<code>dh_installchangelogs</code>. Do stejného adresáře jako dokumentaci nainstaluje
+ <code>debian/changelog</code> (pod jménem <code>changelog.Debian</code>) a případně i
+<code>debian/NEWS</code> (ten je nainstalován jako <code>NEWS.Debian</code>). Jako volitelný
+parametr mu můžeme zadat jméno souboru se změnami v tarballu, takže výsledné
+volání může vypadat například takto:</p>
+
+<pre><code>dh_installchangelogs ChangeLog
+</code></pre>
+
+<h4>Další nástroje</h4>
+
+<p>V podobném duchu existuje ještě asi 20 dalších nástrojů. Protože se s nimi
+však většinou nesetkáte, nebudu je již tak podrobně probírat. Nicméně i z
+těchto jsem vybral pár těch zajímavějších, které jen stručně vyjmenuji:</p>
+
+<ul>
+<li><code>dh_installman</code> - instalace man stránek, v Debianu je zvykem mít pro každý
+program man stránku a pokud jí autor programu neposkytuje, bude se nám tento
+skript hodit</li>
+<li><code>dh_installmenu</code> - Debian má vlastní systém pro správu menu v grafickém
+prostředí a tento skript vám umožní instalovat soubory pro něj. Dnes však je
+již trochu na ústupu a Ubuntu ho již v podstatě úplně nahradilo standardními
+desktop soubory podle Freedesktop.org.</li>
+<li><code>dh_installxfonts</code> - Pokud chceme zabalit nějaké fonty, tento skript vám
+pomůže je správně zaregistrovat do X.org.</li>
+<li><code>dh_installdebconf</code> - Skript pro instalaci šablon pro Debconf, nástroj
+umožňující získávat odpovědi od uživatele při instalaci balíčku. Popisu
+Debconfu se mimo jiné bude věnovat následující článek.</li>
+</ul>
+
+<h3>Závěr</h3>
+
+<p>Nyní již máte celkem slušný přehled co které skripty dělají a můžete se zkusit
+podívat do našeho ukázkového balíčku a zjistit, které skripty vůbec nejsou
+potřeba a naopak, které by se mohly dále hodit.</p>
+{% endblock %}

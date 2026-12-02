@@ -1,0 +1,7 @@
+*.swp
+*.pyc
+blog.db
+/django_comments
+/rollbar
+/markupfield
+/.venv

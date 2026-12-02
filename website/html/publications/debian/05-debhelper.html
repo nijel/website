@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Balíčky pro Debian - 5. Debhelper a ti druzí</h2>
+
+<blockquote>
+  <p>V minulém díle jsme sice vytvořili první balíček. Zatím jsme moc nezkoumali
+co zapříčinilo, že se nám vlastně zkompiloval.</p>
+</blockquote>
+
+<p>Jak již zaznělo v minulém díle, soubor <code>debian/rules</code> obsahuje <code>Makefile</code>,
+který zapříčiní vytvoření balíčku. Napsat vše co je potřeba pro vytvoření
+balíčku přímo do tohoto souboru asi není nejlepší, takže vzniklo několik
+nástrojů, které nám práci usnadní. Nejstarší a dnes již nepodporovaný byl
+<code>debmake</code>. Dnes již však téměř všechny balíčky používají <code>debhelper</code>. Ten se
+skládá ze sady mnoha příkazů, kde každý má na starosti jednu konkrétní část
+tvorby balíčku.</p>
+
+<h3>Nadstavby nad Debhelperem a jeho náhrady</h3>
+
+<p>Debhelper samozřejmě není jediný nástroj, který lze pro vytváření balíčků
+použít. Existuje mnoho projektů které se snaží <code>debian/rules</code> ještě
+zjednodušit, nebo případně automaticky generovat. Debhelper je však zdaleka
+nejpoužívanější a některé nadstavby jej stejně používají.</p>
+
+<p>Nejrozšířenější nadstavba je bezpochyby CDBS. Jedná se o sady include skriptů
+pro make, které u balíčků které se chovají standardně (například GNOME
+programy, Pythonovské moduly a podobně) umožní zcela vynechat vlastní psaní
+pravidel. Stačí do <code>debian/rules</code> napsat vhodné include a vše bude automaticky
+fungovat. Za vším tímto je však stále schován debhelper a pokud nám něco
+přestane fungovat, nevyhneme se jeho naučení.</p>
+
+<p>Dalším zajímavým projektem je YADA. Ten jde cestou podobnou RPM a veškeré
+informace o balíčku jsou uloženy v souboru <code>debian/packages</code>. YADA pak z něj
+vygeneruje <code>debian/control</code>, <code>debian/rules</code> a případně i další skriptíky.
+Tímto nástrojem se však zabývat nebudu, protože s ním nemám žádné zkušenosti.</p>
+
+<h3>Debhelper</h3>
+
+<p>Naším hlavním pomocníkem při vytváření <code>debian/rules</code> je tedy
+<a href="http://packages.debian.org/sid/debhelper">Debhelper</a>. Ten se v současné době
+skládá téměř z padesáti skriptů, z nichž má každý na starosti jinou část
+vytváření balíčku. Když se podíváme do našeho balíčku, zjistíme, že se jich i
+v takto jednoduchém balíčku používá poměrně dost. Hlavní příčina toho je, že
+každý skript se stará právě o jednu věc a tím je umožněna dostatečná
+granularita vytváření našeho skriptu.</p>
+
+<p>Všechny příkazy Debhelperu najdete zdokumentované v man stránkách, takže
+kdykoliv potřebujete o některém z nich podrobnější informace, příkaz man vám
+pomůže. Ty nejdůležitější si však popíšeme, buďto dnes nebo v některém z
+následujících dílů.</p>
+
+<p>Jak vlastně celkové vytváření balíčku funguje? Nejprve se standardně
+zkompiluje, instalace se pak provádí do adresáře <code>debian/jméno-binárního-balíčku</code>, kde
+se pak provedou závěrečné úpravy a tento adresář se zabalí do finálního
+balíčku. Pokud náš zdrojový balíček vytváří více balíčků, obvykle se instaluje
+do adresáře <code>debian/tmp</code> a jednotlivé části se pak za pomoci skriptů z
+debhlepera nakopíruje do správného adresáře pro daný balíček.</p>
+
+<h4>dh_testdir</h4>
+
+<p>Tento příkaz by se měl objevit na začátku každého pravidla a jediné co má na
+starosti je zkontrolovat, jestli se nacházíte ve správném adresáři (tedy
+nejvyšším adresáři zdrojáků).</p>
+
+<h4>dh_testroot</h4>
+
+<p>Další příkaz, který se vyskytuje často. Tentokrát jen pro pravidla, která
+mohou vytvářet soubory s právy superuživatele, tedy pro cíle jako <code>install</code>,
+<code>clean</code>, <code>binary-arch</code> a <code>binary-indep</code>. Jak již jeho název napovídá jen
+kontroluje, jestli máte dostatečná oprávnění. Jak již jsem upozorňoval v
+minulém díle, tak balíčky se nekompilují pod skutečným superuživatelem, ale v
+prostředí <code>fakeroot</code>.</p>
+
+<h4>dh_clean</h4>
+
+<p>Vyčistí adresář <code>debian</code> od dočasných souborů vzniklých při kompilaci a
+instalaci.</p>
+
+<h4>dh_install*</h4>
+
+<p>Skripty začínající na <code>dh_install</code> mají na starosti instalaci různých druhů
+souborů na správná místa do balíčků. Protože se jedná o poněkud obsáhlejší
+téma, bude jejich podrobnějšímu popisu věnován další díl.</p>
+
+<h4>dh_link</h4>
+
+<p>Skript <code>dh_link</code> slouží pro vytváření symbolických odkazů a opravu těch
+existujících podle Debian Policy. Pro vytváření se zadávají parametry ve
+stejném pořadí jako u příkazu <code>ln</code>.</p>
+
+<h4>dh_strip</h4>
+
+<p>Tento skript odstraní ladicí symboly z programů a knihoven v balíčku. Tím se
+sice balíček zmenší, ale v případě pádu je obtížnější získat přesný popis
+problému. Proto je doporučeno u většiny knihoven ještě vytvářet <code>-dbg</code>
+balíček, který bude obsahovat tyto ladicí symboly. Obsah tohoto balíčku
+vygeneruje <code>dh_strip</code> automaticky po zadání parametru
+<code>--dbg-package=jméno-debug-balíčku</code>.</p>
+
+<h4>dh_compress</h4>
+
+<p>Projde nainstalovanou dokumentaci a soubory větší než 4 KB zabalí gzipem.</p>
+
+<h4>dh_fixperms</h4>
+
+<p>Opraví práva u souborů v balíčku. Opraví například chybná práva pro
+standardní adresáře, odstraní setuid a setgid bity a podobně.</p>
+
+<h4>dh_installdeb</h4>
+
+<p>Zkopíruje skripty a informace o balíčku do adresáře
+<code>debian/jméno-binárního-balíčku/DEBIAN</code>. Z tohoto adresáře se po vytvoření
+balíčku stane archív <code>control.tar.gz</code>.</p>
+
+<h4>dh_shlibdeps</h4>
+
+<p>Zjistí závislosti na sdílených knihovnách a vytvoří proměnné pro nahrazení v
+závislostech, které posléze použije <code>dh_gencontrol</code>.</p>
+
+<h4>dh_gencontrol</h4>
+
+<p>Nahradí proměnné v souboru <code>debian/control</code> a zapíše verzi do
+<code>debian/jméno-binárního-balíčku/DEBIAN/control</code>.</p>
+
+<h4>dh_md5sums</h4>
+
+<p>Spočítá MD5 kontrolní součty souborů v balíčku a uloží je jako
+<code>debian/jméno-binárního-balíčku/DEBIAN/md5sums</code>.</p>
+
+<h4>dh_builddeb</h4>
+
+<p>Vytvoří binární balíček. Tento skript v podstatě jen zavolá <code>dpkg-deb</code> s
+vhodnými parametry a ten se již postará o vlastní vytvoření balíčku.</p>
+
+<h4>dh</h4>
+
+<p>Na závěr jsem si nechal nový přírůstek do rodiny debhelpera, jedná se o
+odpověď na různé zjednodušování <code>debian/rules</code> pomocí CDBS a podobných. Skript
+<code>dh</code> je pro standardní balíčky (v současné době používající autoconf,
+distutils, nebo Build.PL) schopen provést veškeré potřebné kroky a v případě
+ideálního balíčku může být soubor <code>debian/rules</code> zjednodušen až na tři řádky:</p>
+
+<pre><code>#!/usr/bin/make -f
+%:
+    dh $@
+</code></pre>
+
+<p>Ve skutečném světě to tak jednoduché většinou není, ale i tak si pomocí tohoto
+nástroje můžeme ušetřit dost práce.</p>
+
+<h3>Závěr</h3>
+
+<p>No nyní již máme stručný přehled toho co se při vytváření děje a příště se
+podíváme na část, kterou jsme dnes poněkud vynechali - instalaci souborů do
+správných balíčků a na správné místo.</p>
+{% endblock %}

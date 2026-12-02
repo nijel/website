@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% load filelinks %}
+
+{% block content %}
+
+<h2>{% trans "Summary" %}</h2>
+<p>
+{% blocktrans %}Python training held at Prague SUSE office.{% endblocktrans %}
+</p>
+
+<h2>{% trans "Presentations" %}</h2>
+<ul>
+<li>{% filelink "publications/python-2013/python-1.odp" "python-1.odp (OpenOffice/LibreOffice)" %}</li>
+<li>{% filelink "publications/python-2013/python-1.pdf" "python-1.pdf (PDF)" %}</li>
+<li>{% filelink "publications/python-2013/python-2.odp" "python-2.odp (OpenOffice/LibreOffice)" %}</li>
+<li>{% filelink "publications/python-2013/python-2.pdf" "python-2.pdf (PDF)" %}</li>
+<li>{% filelink "publications/python-2013/python-3.odp" "python-3.odp (OpenOffice/LibreOffice)" %}</li>
+<li>{% filelink "publications/python-2013/python-3.pdf" "python-3.pdf (PDF)" %}</li>
+</ul>
+
+
+<h2>{% trans "Related links" %}</h2>
+
+<ul>
+<li><a href="http://docs.python.org/2/">{% trans "Python 2 documentation" %}</a></li>
+<li><a href="http://docs.python.org/3/">{% trans "Python 3 documentation" %}</a></li>
+<li><a href="http://pypi.python.org/pypi">{% trans "Python Package Index" %}</a></li>
+<li><a href="http://docs.python.org/3/library/">{% trans "Standard Python library documentation" %}</a></li>
+<li><a href="http://diveintopython3.py.cz/">Ponořme se do Pythonu 3</a></li>
+</ul>
+
+{% endblock %}
