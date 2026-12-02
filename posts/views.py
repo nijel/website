@@ -128,7 +128,10 @@ class BlogEntryView(DateDetailView):
             if fixed_entry is None:
                 raise Http404("Could not find matching entry")
 
-            return HttpResponsePermanentRedirect(fixed_entry.get_absolute_url())
+            url = fixed_entry.get_absolute_url()
+            if url == request.path:
+                raise Http404("Could not find matching entry")
+            return HttpResponsePermanentRedirect(url)
 
 
 class BlogDayArchiveView(DayArchiveView):

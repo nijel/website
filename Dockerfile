@@ -26,8 +26,7 @@ LABEL org.opencontainers.image.source="https://github.com/nijel/website"
 ENV PATH=/opt/venv/bin:$PATH \
     PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    CIHAR_DATA_DIR=/data \
-    CIHAR_DB_NAME=/data/db.sqlite3
+    CIHAR_DATA_DIR=/data
 WORKDIR /app
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libpq5 tzdata \

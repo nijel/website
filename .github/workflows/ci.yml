@@ -30,8 +30,27 @@ jobs:
     strategy:
       matrix:
         profile: [website, blog]
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_DB: cihar
+          POSTGRES_USER: cihar
+          POSTGRES_PASSWORD: cihar
+        ports:
+          - 5432/tcp
+        options: >-
+          --health-cmd "pg_isready -U cihar -d cihar"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 15
     env:
       DJANGO_SETTINGS_MODULE: config.settings.${{ matrix.profile }}
+      CIHAR_DB_ENGINE: postgresql
+      CIHAR_DB_NAME: cihar
+      CIHAR_DB_USER: cihar
+      CIHAR_DB_PASSWORD: cihar
+      CIHAR_DB_HOST: 127.0.0.1
     steps:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v7
@@ -40,6 +59,10 @@ jobs:
           python-version: "3.12"
       - name: Install system dependencies
         run: sudo apt-get update && sudo apt-get install -y gettext libpq5
+      - name: Configure the database port
+        env:
+          CIHAR_DB_PORT: ${{ job.services.postgres.ports['5432'] }}
+        run: echo "CIHAR_DB_PORT=$CIHAR_DB_PORT" >> "$GITHUB_ENV"
       - run: uv lock --check
       - run: uv sync --locked
       - run: uv run --locked python manage.py compilemessages
@@ -52,13 +75,14 @@ jobs:
     needs: [lint, django]
     steps:
       - uses: actions/checkout@v6
-      - run: docker compose build migrate
-      - run: docker compose up --detach --no-build
+      - run: docker compose -f compose.yml -f compose.postgresql.yml build migrate
+      - run: docker compose -f compose.yml -f compose.postgresql.yml up --detach --no-build
       - name: Verify the image and shared state
         run: |
           set -o pipefail
           curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8000/ | grep -F 'Sample blog post'
           curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8001/ | grep -F 'Sample blog post'
+          curl -fsS http://localhost:8000/software/debian/ | grep -F 'Sample blog post'
           curl -fsS http://localhost:8000/media/style.css -o /dev/null
           curl -fsS http://localhost:8001/static/admin/css/base.css -o /dev/null
           docker run --rm cihar-websites:local sh -ec '
@@ -69,7 +93,7 @@ jobs:
           '
       - name: Show container logs
         if: failure()
-        run: docker compose logs
+        run: docker compose -f compose.yml -f compose.postgresql.yml logs
       - name: Save tested release image
         if: github.event_name == 'release'
         run: docker save cihar-websites:local | gzip -1 > image.tar.gz

@@ -67,20 +67,30 @@ WSGI_APPLICATION = "config.wsgi.application"
 
 DATA_DIR = Path(os.environ.get("CIHAR_DATA_DIR", BASE_DIR / "var"))
 database_engine = os.environ.get("CIHAR_DB_ENGINE", "sqlite3")
+if PRODUCTION and database_engine != "postgresql":
+    raise ImproperlyConfigured("Set CIHAR_DB_ENGINE=postgresql in production.")
+
 if database_engine == "sqlite3":
     DATABASES = {
         "default": {
             "ENGINE": "django.db.backends.sqlite3",
-            "NAME": os.environ.get("CIHAR_DB_NAME", BASE_DIR / "db.sqlite3"),
+            "NAME": os.environ.get(
+                "CIHAR_DB_NAME",
+                Path(os.environ.get("CIHAR_DATA_DIR", BASE_DIR)) / "db.sqlite3",
+            ),
         },
     }
 elif database_engine == "postgresql":
+    database_name = os.environ.get("CIHAR_DB_NAME", "")
+    if PRODUCTION and not database_name.strip():
+        raise ImproperlyConfigured("Set CIHAR_DB_NAME in production.")
     DATABASES = {
         "default": {
             "ENGINE": "django.db.backends.postgresql",
+            "NAME": database_name,
             **{
                 key: os.environ.get(f"CIHAR_DB_{key}", "")
-                for key in ("NAME", "USER", "PASSWORD", "HOST", "PORT")
+                for key in ("USER", "PASSWORD", "HOST", "PORT")
             },
         },
     }

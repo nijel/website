@@ -1,0 +1,36 @@
+x-database: &database
+  CIHAR_DB_ENGINE: postgresql
+  CIHAR_DB_NAME: cihar
+  CIHAR_DB_USER: cihar
+  CIHAR_DB_PASSWORD: cihar
+  CIHAR_DB_HOST: postgres
+
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: cihar
+      POSTGRES_USER: cihar
+      POSTGRES_PASSWORD: cihar
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "cihar", "-d", "cihar"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+    volumes:
+      - postgres:/var/lib/postgresql/data
+
+  migrate:
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment: *database
+
+  website:
+    environment: *database
+
+  blog:
+    environment: *database
+
+volumes:
+  postgres:

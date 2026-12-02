@@ -1,4 +1,4 @@
-from datetime import timedelta
+from datetime import UTC, datetime, timedelta
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
@@ -18,10 +18,11 @@ class SiteTests(TestCase):
             title="Published sample",
             slug="published-sample",
             body="Sample post body",
-            date=timezone.now() - timedelta(days=1),
+            date=datetime(2020, 7, 1, 22, 30, tzinfo=UTC),
+            alternate_slug="alternate-sample",
             image="/old/absolute/path/bitcoin.png",
         )
-        cls.post.tags.add("debian")
+        cls.post.tags.add("Debian")
         cls.future = BlogEntry.objects.create(
             author=author,
             title="Scheduled sample",
@@ -30,7 +31,7 @@ class SiteTests(TestCase):
             body="Sample future post body",
             date=timezone.now() + timedelta(days=2),
         )
-        cls.future.tags.add("debian")
+        cls.future.tags.add("Debian")
 
     def get(self, path):
         host = "cihar.com" if settings.CIHAR_SITE == "website" else "blog.cihar.com"
@@ -59,6 +60,20 @@ class SiteTests(TestCase):
     def test_blog_urls(self):
         if settings.CIHAR_SITE != "blog":
             self.skipTest("Blog profile")
+        canonical_url = "/archives/2020/07/02/published-sample/"
+        self.post.refresh_from_db()
+        self.assertEqual(self.post.get_absolute_url(), canonical_url)
+        for path in (
+            "/archives/2020/07/01/published-sample/",
+            "/archives/2020/07/02/alternate-sample/",
+        ):
+            with self.subTest(path=path):
+                self.assertRedirects(
+                    self.get(path),
+                    canonical_url,
+                    status_code=301,
+                    fetch_redirect_response=False,
+                )
         self.assertContains(self.get(self.post.get_absolute_url()), self.post.title)
         self.assertContains(
             self.get(self.post.get_absolute_url()), "/media/og/bitcoin.png"

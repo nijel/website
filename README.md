@@ -46,9 +46,9 @@ existing hostnames and localhost. Override them with a space-separated
 a proxy that sets and sanitizes `X-Forwarded-Proto`. Configure additional trusted
 origins with `DJANGO_CSRF_TRUSTED_ORIGINS` using space-separated HTTPS origins.
 
-Point both services and the migration job at the same database. For SQLite set
-`CIHAR_DB_NAME` to an absolute path on a writable shared volume. For PostgreSQL
-set `CIHAR_DB_ENGINE=postgresql` and the applicable `CIHAR_DB_NAME`,
+Point both services and the migration job at the same database. SQLite is the
+local default. Set `CIHAR_DB_NAME` to override its database path. Production
+requires `CIHAR_DB_ENGINE=postgresql` and `CIHAR_DB_NAME`. Set the applicable
 `CIHAR_DB_HOST`, `CIHAR_DB_PORT`, `CIHAR_DB_USER`, and `CIHAR_DB_PASSWORD`
 variables. PostgreSQL requires libpq. Keep the existing Django Sites row for the
 blog domain and use `DJANGO_SITE_ID` if its ID differs from 1.
@@ -71,10 +71,20 @@ Run `docker compose build migrate` and then `docker compose up` for the two loca
 migration and sample-data job. Both services use the image built by Compose and
 share the same named database volume.
 
+To run the same services with PostgreSQL locally, use the PostgreSQL overlay.
+
+```sh
+docker compose -f compose.yml -f compose.postgresql.yml build migrate
+docker compose -f compose.yml -f compose.postgresql.yml up --no-build
+```
+
+For the first production deployment, follow the
+[MariaDB to PostgreSQL migration runbook](docs/postgresql-migration.md).
+
 For production, back up the shared database, run `python manage.py migrate
 --noinput` once from the release image, and deploy that image digest to both
 services. The application runs as UID 10001. Give that user the required access
-to mounted directories, including write access to the SQLite directory if used.
+to mounted directories.
 Configure the reverse proxy to route the two hostnames and any website aliases
 to their corresponding services. Each service responds to `/healthz`.
 

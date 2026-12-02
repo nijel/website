@@ -3,6 +3,7 @@ from datetime import timedelta
 from django.contrib.auth import get_user_model
 from django.core.management.base import BaseCommand
 from django.utils import timezone
+from taggit.models import Tag
 
 from posts.models import BlogEntry
 
@@ -24,4 +25,5 @@ class Command(BaseCommand):
                 body="A synthetic example shared by the blog and website.",
                 date=timezone.now() - timedelta(days=1),
             )
-        post.tags.add("debian")
+        tag, _ = Tag.objects.get_or_create(slug="debian", defaults={"name": "Debian"})
+        post.tags.add(tag)

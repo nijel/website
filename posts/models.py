@@ -55,11 +55,14 @@ class BlogEntry(models.Model):
         return f"{settings.BLOG_ORIGIN}/media/og/{quote(Path(self.image).name)}"
 
     def get_absolute_url(self):
+        date = self.date
+        if timezone.is_aware(date):
+            date = timezone.localtime(date, timezone.get_default_timezone())
         return "/archives/%(year)d/%(month)02d/%(day)02d/%(slug)s/" % {
             "slug": self.slug,
-            "year": self.date.year,
-            "month": self.date.month,
-            "day": self.date.day,
+            "year": date.year,
+            "month": date.month,
+            "day": date.day,
         }
 
     def __unicode__(self):
