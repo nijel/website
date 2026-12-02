@@ -2,6 +2,7 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest import skipUnless
+from urllib.parse import urljoin
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
@@ -103,6 +104,82 @@ class WebsiteTests(TestCase):
 
     def test_retired_aktivity_url_returns_not_found(self):
         self.assertEqual(self.client.get("/aktivity/old").status_code, 404)
+
+    def test_legacy_documentation_redirects(self):
+        for path, target in (
+            ("/software/enca/doc", "https://ossrevival.org/enca/"),
+            ("/software/enca/doc/", "https://ossrevival.org/enca/"),
+            (
+                "/software/enca/doc/libenca-Analyser.html",
+                "https://ossrevival.org/enca/libenca-Analyser.html",
+            ),
+            ("/software/photo-uploader/doc", "/software/photo-uploader/"),
+            ("/software/photo-uploader/doc/", "/software/photo-uploader/"),
+            (
+                "/software/photo-uploader/doc/man/index.html",
+                "/software/photo-uploader/",
+            ),
+        ):
+            with self.subTest(path=path):
+                response = self.client.get(f"{path}?source=legacy%20link")
+                self.assertEqual(response.status_code, 301)
+                self.assertEqual(response["Location"], f"{target}?source=legacy%20link")
+
+    def test_legacy_index_and_publications_redirects_keep_website_hostname(self):
+        for host in ("cihar.com", "cs.cihar.com"):
+            for path, target, status in (
+                ("/index.html", "/", 302),
+                ("/publications/publications", "/publications/", 301),
+                ("/publications/publications/", "/publications/", 301),
+                (
+                    "/publications/publications/debian/01-uvod.html",
+                    "/publications/debian/01-uvod.html",
+                    301,
+                ),
+            ):
+                with self.subTest(host=host, path=path):
+                    response = self.client.get(
+                        f"{path}?ref=archive", secure=True, headers={"host": host}
+                    )
+                    self.assertEqual(response.status_code, status)
+                    self.assertEqual(
+                        urljoin(f"https://{host}{path}", response["Location"]),
+                        f"https://{host}{target}?ref=archive",
+                    )
+
+    def test_legacy_public_key_files_keep_their_root_urls_and_bytes(self):
+        static_root = settings.BASE_DIR / "website/static/website"
+        for filename, content_type in (
+            ("gpg-migration-2009.txt", "text/plain; charset=utf-8"),
+            ("michal-cihar.gpg", "application/octet-stream"),
+            ("michal-cihar.id_ed25519.pub", "application/octet-stream"),
+            ("michal-cihar.id_rsa.pub", "application/octet-stream"),
+        ):
+            for host in ("cihar.com", "cs.cihar.com"):
+                with self.subTest(host=host, filename=filename):
+                    response = self.client.get(f"/{filename}", headers={"host": host})
+                    self.assertEqual(response.status_code, 200)
+                    self.assertEqual(response["Content-Type"], content_type)
+                    self.assertEqual(
+                        b"".join(response.streaming_content),
+                        (static_root / filename).read_bytes(),
+                    )
+
+    def test_software_documentation_updates_in_both_languages(self):
+        for host, documentation, usage in (
+            ("cihar.com", "The API documentation is available", "For basic uploading"),
+            ("cs.cihar.com", "API dokumentace je dostupná", "Pro nahrání fotek"),
+        ):
+            with self.subTest(host=host):
+                enca = self.client.get("/software/enca/", headers={"host": host})
+                self.assertContains(enca, documentation)
+                self.assertContains(enca, 'href="https://ossrevival.org/enca/"')
+                photo_uploader = self.client.get(
+                    "/software/photo-uploader/", headers={"host": host}
+                )
+                self.assertContains(photo_uploader, usage)
+                self.assertContains(photo_uploader, "photo-upload -s ")
+                self.assertNotContains(photo_uploader, "/software/photo-uploader/doc/")
 
     def test_host_selects_language_and_translation_link(self):
         path = "/contact/?source=test&view=full"

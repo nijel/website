@@ -1,0 +1,63 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256,SHA1
+
+Wed, 17 Jun 2009 15:02:00 CEST
+
+For number of reasons, I'm going to replace my existing PGP key with new
+one.
+
+Both keys will be valid for some time, because the old key has not been
+compromised, but please try to migrate to new key as soon as possible.
+
+Current key is:
+
+pub   1024D/36E75604 2004-01-10
+      Key fingerprint = C7DB 6D75 EEA1 FE1B A255  EF80 DC35 52E8 36E7 5604
+
+New key is:
+
+pub   4096R/42B7511D 2009-06-17
+      Key fingerprint = 63CB 1DF1 EF12 CF2A C0EE  5A32 9C27 B313 42B7 511D
+
+You can get it from keyserver (or alternatively directly from
+<http://cihar.com/michal-cihar.gpg>):
+
+    gpg --keyserver subkeys.pgp.net --recv-key 42B7511D
+
+The new key is signed by current one, as you can verify:
+
+    gpg --check-sigs 42B7511D
+
+If you have signed my old key and you've checked mine signature on new
+key, you can sign new key:
+
+    gpg --sign-key 42B7511D
+
+And upload it back to keyserver:
+
+    gpg --keyserver subkeys.pgp.net --send-key 42B7511D
+
+I know this can cause troubles, but it has to be done sometimes and time
+before DebConf is good for this to get the new key signed by lot of
+people.
+
+- --
+	Michal Čihař | http://cihar.com | http://blog.cihar.com
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v1.4.9 (GNU/Linux)
+
+iQIcBAEBCAAGBQJKOOuYAAoJEJwnsxNCt1EdHx0P/3SIDtWkB9ezZ0umrmlTSwhG
+HAj0Vdf9/1ZHFKbcamNADFZ2/oUR6OuRaoskrfKpw2N7Y5yHC8JXd87XZuPzwfi7
+IYEqgGGj45+8YfL+WiByfuGX/O1vuWnTqvzilamPe6iW32ZqVr8tHMAJri3K301w
+Fk4ENxroRQ2ewJ4CqE6u1yjLXjeoOU72n/yp2Va5aKBhqXRxECy+lo1sI/14+7ii
+/eacFssQumnGQfTWVtYuIKIk+EHJ8rFEqvhayp/V4Hrx1AsTNSqFyMW6c7zKcgvy
+CSAoOHceT1vCmqwic687aJNc55LlAMUliYcSx2jVVjkpmQIZR8K5xHCp709AtPoc
+o7CFw7rvJwI935LDfDVvvo9CTn+rQeIEM5hBdEtkeIE7RUxg5kG/iDES+/YQSVzd
+i/7tQKXFVBajfJ0PiDkD8O3WAqQm7Aw6qIytLRUKFz+a3uwvq5RxkOxnvYI0dNJv
+fTfGuCu7AbAHMuf/MaE3nJN5lP9O2f8tlarEVL4hKp/z8zveE1US+sHckZH4loEA
+ib4jgmmeomiY3A7RTO5gdYZ+/eIVqm4Nd0IsiqdV7kAbUa2WXsRUBVH6HNYd2OOH
+55k7HRPe5u4YBOfEWHaIRtK0xV3C6sTkm7d0ZS0k1IYcibVOEIeqcYI9tzd5L1WA
+D7Lf8z9lI0aPjc0OosGJiEYEARECAAYFAko465gACgkQ3DVS6DbnVgSL6QCgqgA3
+Pa5et46iaOVjAu+kzwQT0CcAoI6EwvDx+0lZF+Tp5mKGp6rur6Pt
+=tl+g
+-----END PGP SIGNATURE-----

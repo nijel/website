@@ -1678,13 +1678,14 @@ msgstr "Poslední zápisky v blogu o Ence"
 msgid "Documentation"
 msgstr "Dokumentace"
 
-#: html/software/enca.html:18
+#: website/templates/website/software/enca.html:15
+#, python-format
 msgid ""
-"The API documentation is available in the sources or <a href=\"/software/"
-"enca/doc/\">here</a>."
+"The API documentation is available in the sources or <a href=\"%(docs_url)s\">"
+"here</a>."
 msgstr ""
-"API dokumentace je dostupná ve zdrojových kódech nebo <a href=\"/software/"
-"enca/doc/\">zde</a>."
+"API dokumentace je dostupná ve zdrojových kódech nebo <a href=\"%(docs_url)s\">"
+"zde</a>."
 
 #: html/software/filebrowser.html:9
 msgid ""
@@ -2129,18 +2130,13 @@ msgstr ""
 "\n"
 "Pro běh tohoto skriptu potřebujete Python s nainstalovaným PycURL.\n"
 
-#: html/software/photo-uploader.html:48
+#: website/templates/website/software/photo-uploader.html:45
 msgid ""
 "\n"
-"For basic uploading, just run <code>photo-upload -s service *.jpg</code>, "
-"more\n"
-"detailed options are described in the <a href=\"/software/photo-uploader/doc/"
-"\">manual</a>.\n"
+"For basic uploading, run <code>photo-upload -s service *.jpg</code>.\n"
 msgstr ""
 "\n"
-"Pro nahrání fotek stačí spustit <code>photo-upload -s služba *.jpg</code>, "
-"více parametrů je popsáno v <a href=\"/software/photo-uploader/doc/"
-"\">manuálu</a>.\n"
+"Pro nahrání fotek stačí spustit <code>photo-upload -s služba *.jpg</code>.\n"
 
 #: html/software/photo-uploader.html:55
 msgid ""

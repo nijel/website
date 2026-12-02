@@ -43,6 +43,19 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
       expires 30d;
   }
   ```
+
+- Copy `/srv/http/cihar.com/abc-blog/` from the legacy host, preserving relative
+  paths and case. Make it readable by Nginx and mount it read-only if Nginx runs
+  in a container. Add this location to the server blocks serving `cihar.com`
+  and `cs.cihar.com`, using the path visible to Nginx.
+
+  ```nginx
+  location /abc-blog/ {
+      alias /srv/http/cihar.com/abc-blog/;
+      autoindex off;
+  }
+  ```
+
 - The image already contains the checked-in `/media/` assets, including the
   site's screenshots and the blog's local Open Graph images. Copy any
   additional public files served under `/media/` on the live blog, keeping
@@ -53,9 +66,13 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
   paths. The app uses them to show sizes and package listings. Keep
   `dl.cihar.com` and `debian.cihar.com` serving the download URLs.
 - At cutover, send the legacy website URLs to Django by removing their old
-  Nginx rewrite rules from the new `cihar.com` server block. The website app
+  Nginx rewrite rules from the new website server blocks. The website app
   owns those redirects, including `/gammu/phonedb/history.png`. Both apps serve
   the bundled `/favicon.ico` and `/robots.txt` with 30-day caching.
+- Route the legacy Enca and Photo Uploader documentation URLs to Django and
+  remove their old Nginx file aliases. The image includes the signed GPG
+  migration statement and the public GPG and SSH keys at their original root
+  URLs. Route those files to Django as well.
 
 ## Export and import
 
@@ -125,7 +142,8 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
 - Open both sites with their production hostnames through the private route.
   Verify recent posts, software-page post lists, canonical and legacy archive
   URLs, feeds, and sitemaps. Verify that public comments are visible and
-  moderated comments stay hidden.
+  moderated comments stay hidden. Check that the Czech website navigation is
+  shown on `cs.cihar.com`.
 - On `blog.cihar.com`, verify that `/images/blog/2019/cleanup.jpg` and
   `/images/blog/2017/weblate-future.svg` return the expected JPEG and SVG, and
   that `/media/og/bitcoin.png` serves the bundled Open Graph image. Verify a
@@ -135,6 +153,11 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
   `/gammu/phonedb/history.png` returns a permanent redirect to
   `https://wammu.eu/phones/history.png`. Check `/software/dofcalc/` for download
   sizes and `/software/debian/` for package listings and nonzero download sizes.
+- On both website hostnames, check that `/abc-blog/kul/default.asp.html` and
+  `/abc-blog/stardict-1.png` match the originals and the archive root returns
+  HTTP 403. Compare the four public key and statement downloads with the
+  originals. Check a deep Enca documentation URL, an old Photo Uploader
+  manual URL, `/index.html`, and a URL with the duplicate publications prefix.
 - Test admin login with the existing account. On the rehearsal database,
   create a new record and check that its ID follows the imported sequence.
   Rehearse the traffic switch and the rollback with the team operating the

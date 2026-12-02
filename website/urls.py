@@ -14,9 +14,25 @@ handler403 = common_urls.permission_denied
 handler404 = common_urls.page_not_found
 handler500 = common_urls.server_error
 
+PUBLIC_KEY_FILES = {
+    "gpg-migration-2009.txt": "text/plain; charset=utf-8",
+    "michal-cihar.gpg": "application/octet-stream",
+    "michal-cihar.id_ed25519.pub": "application/octet-stream",
+    "michal-cihar.id_rsa.pub": "application/octet-stream",
+}
+
 urlpatterns = [
     *legacy_redirects,
     *common_urls.urlpatterns,
+    path("index.html", RedirectView.as_view(url="/", query_string=True)),
+    *(
+        path(
+            filename,
+            common_urls.legacy_media,
+            {"asset": filename, "content_type": content_type},
+        )
+        for filename, content_type in PUBLIC_KEY_FILES.items()
+    ),
     path(".well-known/<path:asset>", common_urls.well_known),
     # Example:
     # (r'^website/', include('website.foo.urls')),

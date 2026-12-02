@@ -10,7 +10,9 @@ def health(request):
     return HttpResponse("ok\n", content_type="text/plain")
 
 
-def legacy_media(request, asset):
+def legacy_media(
+    request: HttpRequest, asset: str, *, content_type: str | None = None
+) -> HttpResponse:
     site = settings.CIHAR_SITE
     roots = [
         settings.BASE_DIR / site / "static" / site,
@@ -22,9 +24,12 @@ def legacy_media(request, asset):
         raise Http404
     for root in roots:
         try:
-            return serve(request, asset, document_root=root)
+            response = serve(request, asset, document_root=root)
         except Http404:
             continue
+        if content_type is not None and response.streaming:
+            response["Content-Type"] = content_type
+        return response
     raise Http404
 
 

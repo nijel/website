@@ -18,6 +18,10 @@ def legacy_redirect(
 
 # Keep the Nginx rule order so specific legacy URLs win over prefix redirects.
 REDIRECTS = (
+    (r"^software/enca/doc(?:/(?P<suffix>.*))?$", "https://ossrevival.org/enca/"),
+    (r"^software/photo-uploader/doc(?:/.*)?$", "/software/photo-uploader/"),
+    (r"^publications/publications$", "/publications/"),
+    (r"^publications/(?P<suffix>publications/.*)$", "/"),
     (r"^(?P<suffix>.*)index.php$", "/"),
     (r"^gammu/report.*", "https://wammu.eu/support/bugs/"),
     (r"^gammu/python.*", "https://wammu.eu/python-gammu/"),
