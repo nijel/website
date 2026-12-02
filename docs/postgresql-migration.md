@@ -139,29 +139,61 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
 - Compare target counts with the fixture and investigate differences in the
   import report. Check IDs and relationships for posts, comments, tag links,
   and moderation flags. Compare sample raw and rendered posts and comment text.
-- Open both sites with their production hostnames through the private route.
-  Verify recent posts, software-page post lists, canonical and legacy archive
-  URLs, feeds, and sitemaps. Verify that public comments are visible and
-  moderated comments stay hidden. Check that the Czech website navigation is
-  shown on `cs.cihar.com`.
-- On `blog.cihar.com`, verify that `/images/blog/2019/cleanup.jpg` and
-  `/images/blog/2017/weblate-future.svg` return the expected JPEG and SVG, and
-  that `/media/og/bitcoin.png` serves the bundled Open Graph image. Verify a
-  known file under `/downloads/` against the original. Check that the Nginx
-  archive responses have 30-day caching and a valid download byte-range
-  request returns HTTP 206. On `cihar.com`, confirm that
-  `/gammu/phonedb/history.png` returns a permanent redirect to
-  `https://wammu.eu/phones/history.png`. Check `/software/dofcalc/` for download
-  sizes and `/software/debian/` for package listings and nonzero download sizes.
-- On both website hostnames, check that `/abc-blog/kul/default.asp.html` and
-  `/abc-blog/stardict-1.png` match the originals and the archive root returns
-  HTTP 403. Compare the four public key and statement downloads with the
-  originals. Check a deep Enca documentation URL, an old Photo Uploader
-  manual URL, `/index.html`, and a URL with the duplicate publications prefix.
-- Test admin login with the existing account. On the rehearsal database,
-  create a new record and check that its ID follows the imported sequence.
+- Run the [smoke-test links](#smoke-test-links) through the private route using
+  the production hostnames.
+- Sign in to the [blog admin](https://blog.cihar.com/admin/) with the existing
+  account. On the rehearsal database, create a new record and check that its ID
+  follows the imported sequence.
   Rehearse the traffic switch and the rollback with the team operating the
   infrastructure. Resolve unexpected data or URL differences before cutover.
+
+### Smoke-test links
+
+- Open the [English website](https://cihar.com/),
+  [Czech website](https://cs.cihar.com/), and [blog](https://blog.cihar.com/).
+  Check Czech navigation and compare the recent posts and software-page post
+  lists with the imported data. Check download sizes on
+  [DOF Calc](https://cihar.com/software/dofcalc/) and package listings and
+  nonzero download sizes on the [Debian page](https://cihar.com/software/debian/).
+- Open [Spring cleanup](https://blog.cihar.com/archives/2019/05/29/spring-cleanup/)
+  and its [legacy URL](https://blog.cihar.com/2019/05/29/spring-cleanup/index.php).
+  Confirm that the legacy URL lands on the canonical post. Compare the
+  [FOSDEM post's comments](https://blog.cihar.com/archives/2017/01/30/see-you-fosdem/)
+  with the fixture to check public and moderated comment visibility. Check the
+  [RSS feed](https://blog.cihar.com/rss.xml), [Atom feed](https://blog.cihar.com/atom.xml),
+  and [sitemap](https://blog.cihar.com/sitemap.xml).
+- Open the [archived JPEG](https://blog.cihar.com/images/blog/2019/cleanup.jpg),
+  [archived SVG](https://blog.cihar.com/images/blog/2017/weblate-future.svg), and
+  [bundled Open Graph image](https://blog.cihar.com/media/og/bitcoin.png).
+  Compare the [Gammu source archive](https://blog.cihar.com/downloads/2007-01/gammu-cmake.tar.bz2)
+  with the original. Check 30-day caching on the Nginx archive responses and
+  check for HTTP 206 when requesting a download range.
+
+  ```sh
+  curl --silent --show-error --range 0-15 --dump-header - --output /dev/null \
+      https://blog.cihar.com/downloads/2007-01/gammu-cmake.tar.bz2
+  ```
+
+- Open the ABC Blog [archived page](https://cihar.com/abc-blog/kul/default.asp.html)
+  and [PNG](https://cihar.com/abc-blog/stardict-1.png) on the English site and
+  the [same page](https://cs.cihar.com/abc-blog/kul/default.asp.html) and
+  [PNG](https://cs.cihar.com/abc-blog/stardict-1.png) on the Czech site. Compare
+  them with the originals and expect HTTP 403 at the archive root on the
+  [English site](https://cihar.com/abc-blog/) and [Czech site](https://cs.cihar.com/abc-blog/).
+- Compare the [signed GPG statement](https://cihar.com/gpg-migration-2009.txt),
+  [GPG public keys](https://cihar.com/michal-cihar.gpg),
+  [Ed25519 public key](https://cihar.com/michal-cihar.id_ed25519.pub), and
+  [RSA public key](https://cihar.com/michal-cihar.id_rsa.pub) with the originals.
+- Check the old [Gammu image URL](https://cihar.com/gammu/phonedb/history.png),
+  [Enca API page](https://cihar.com/software/enca/doc/libenca-Analyser.html),
+  and [Photo Uploader manual](https://cihar.com/software/photo-uploader/doc/).
+  Expect permanent redirects to `https://wammu.eu/phones/history.png`,
+  `https://ossrevival.org/enca/libenca-Analyser.html`, and
+  `/software/photo-uploader/`, respectively. Verify that the old index links
+  for [English](https://cihar.com/index.html) and [Czech](https://cs.cihar.com/index.html)
+  redirect to the homepage on the same hostname. The
+  [duplicate publications path](https://cihar.com/publications/publications/debian/01-uvod.html)
+  should redirect to `/publications/debian/01-uvod.html`.
 
 ## Cut over and retain rollback
 
@@ -171,8 +203,9 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
 2. Migrate and import into a fresh production PostgreSQL target using the
    rehearsed image digest and source timezone. Repeat the data verification and
    read-only smoke tests through the private route.
-3. Switch both sites together and keep writes paused through post-switch
-   verification. If a check fails, route both sites back to MariaDB and resume
-   legacy writes. If the checks pass, enable writes on PostgreSQL and retain
+3. Switch both sites together and keep writes paused while you repeat the
+   [smoke-test links](#smoke-test-links) over the public route. If a check fails,
+   route both sites back to MariaDB and resume legacy writes. If the checks
+   pass, enable writes on PostgreSQL and retain
    the legacy deployment and final export for the rollback window. Reconcile
    any PostgreSQL-only writes before rolling back after writes have resumed.
