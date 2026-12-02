@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
       - uses: astral-sh/setup-uv@v7
         with:
-          version: "0.13.9"
+          version: "0.13.12"
           python-version: "3.12"
       - run: uv run --locked --only-group pre-commit prek run --all-files --show-diff-on-failure
         env:
@@ -36,7 +36,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v7
         with:
-          version: "0.13.9"
+          version: "0.13.12"
           python-version: "3.12"
       - name: Install system dependencies
         run: sudo apt-get update && sudo apt-get install -y gettext libpq5
