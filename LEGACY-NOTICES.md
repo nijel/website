@@ -1,12 +1,20 @@
 # Legacy notices
 
+All first-party project code, including code inherited from the legacy sites,
+is now licensed under [AGPL-3.0-only](LICENSE). First-party site content is
+licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+unless otherwise stated. Third-party components and content retain their own
+license terms.
+
+## Historical notices
+
 Copyright © 2001–present, Michal Čihař. All rights reserved.
 
 The legacy website and blog license page states that site content is available
 under [Creative Commons Attribution-ShareAlike 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 unless otherwise stated. Third-party notices and terms apply where indicated.
 
-The engine license from the legacy sites follows.
+The legacy sites displayed the following engine license notice.
 
 Redistribution and use in source and binary forms, with or without modification,
 are permitted provided that the following conditions are met:

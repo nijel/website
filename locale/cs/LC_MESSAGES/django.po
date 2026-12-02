@@ -361,7 +361,7 @@ msgstr "Podporují mě:"
 msgid "Content License"
 msgstr "Licence obsahu"
 
-#: html/license.html:9 html/license.html:46
+#: common/templates/common/license.html:9
 #, python-format
 msgid ""
 "Copyright &copy; 2001 - %(current_year)s, Michal Čihař. All rights reserved."
@@ -476,71 +476,29 @@ msgstr ""
 "povinnost ostatní seznámit s podmínkami této licence. Nejjednodušším "
 "způsobem je uvedení odkazu na tuto webovou stránku."
 
-#: html/license.html:43
-msgid "Engine License"
-msgstr "Licence systému těchto stránek"
+#: common/templates/common/license.html:43
+msgid "Software License"
+msgstr "Licence softwaru"
 
-#: html/license.html:50
+#: common/templates/common/license.html:45
+#, python-format
 msgid ""
-"Redistribution and use in source and binary forms, with or without "
-"modification, are permitted provided that the following conditions are met:"
+"The code written for these sites is licensed under the <a "
+"href=\"%(license_url)s\">GNU Affero General Public License, version 3 only "
+"(AGPL-3.0-only)</a>. Third-party components retain their own licenses."
 msgstr ""
-"Redistribuce a použití zdrojových i binárních forem díla, v původním i "
-"upravovaném tvaru, jsou povoleny za následujících podmínek:"
+"Kód napsaný pro tyto weby je vydán pod licencí <a "
+"href=\"%(license_url)s\">GNU Affero General Public License, výhradně ve "
+"verzi 3 (AGPL-3.0-only)</a>. Součásti třetích stran se řídí vlastními "
+"licencemi."
 
-#: html/license.html:55
-msgid ""
-"Redistributions of source code must retain the above copyright notice, this "
-"list of conditions and the following disclaimer."
-msgstr ""
-"Šířený zdrojový kód musí obsahovat výše uvedenou informaci o copyrightu, "
-"tento seznam podmínek a níže uvedené zřeknutí se odpovědnosti."
+#: common/templates/common/license.html:48
+msgid "Source code"
+msgstr "Zdrojový kód"
 
-#: html/license.html:58
-msgid ""
-"Redistributions in binary form must reproduce the above copyright notice, "
-"this list of conditions and the following disclaimer in the documentation "
-"and/or other materials provided with the distribution."
-msgstr ""
-"Šířený binární tvar musí nést výše uvedenou informaci o copyrightu, tento "
-"seznam podmínek a níže uvedené zřeknutí se odpovědnosti ve své dokumentaci a/"
-"nebo dalších poskytovaných materiálech."
-
-#: html/license.html:61
-msgid ""
-"Neither the name of the Michal Čihař nor the names of its contributors may "
-"be used to endorse or promote products derived from this software without "
-"specific prior written permission."
-msgstr ""
-"Ani jméno vlastníka práv, ani jména přispěvatelů nemohou být použita při "
-"podpoře nebo právních aktech souvisejících s produkty odvozenými z tohoto "
-"software bez výslovného písemného povolení."
-
-#: html/license.html:66
-msgid ""
-"THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS"
-"\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE "
-"IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE "
-"ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE "
-"LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR "
-"CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF "
-"SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS "
-"INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN "
-"CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) "
-"ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE "
-"POSSIBILITY OF SUCH DAMAGE."
-msgstr ""
-"TENTO SOFTWARE JE POSKYTOVÁN DRŽITELEM LICENCE A JEHO PŘISPĚVATELI „JAK "
-"STOJÍ A LEŽÍ“ A JAKÉKOLIV VÝSLOVNÉ NEBO PŘEDPOKLÁDANÉ ZÁRUKY VČETNĚ, ALE "
-"NEJEN, PŘEDPOKLÁDANÝCH OBCHODNÍCH ZÁRUK A ZÁRUKY VHODNOSTI PRO JAKÝKOLIV "
-"ÚČEL JSOU POPŘENY. DRŽITEL, ANI PŘISPĚVATELÉ NEBUDOU V ŽÁDNÉM PŘÍPADĚ "
-"ODPOVĚDNI ZA JAKÉKOLIV PŘÍMÉ, NEPŘÍMÉ, NÁHODNÉ, ZVLÁŠTNÍ, PŘÍKLADNÉ NEBO "
-"VYPLÝVAJÍCÍ ŠKODY (VČETNĚ, ALE NEJEN, ŠKOD VZNIKLÝCH NARUŠENÍM DODÁVEK ZBOŽÍ "
-"NEBO SLUŽEB; ZTRÁTOU POUŽITELNOSTI, DAT NEBO ZISKŮ; NEBO PŘERUŠENÍM OBCHODNÍ "
-"ČINNOSTI) JAKKOLIV ZPŮSOBENÉ NA ZÁKLADĚ JAKÉKOLIV TEORIE O ZODPOVĚDNOSTI, AŤ "
-"UŽ PLYNOUCÍ Z JINÉHO SMLUVNÍHO VZTAHU, URČITÉ ZODPOVĚDNOSTI NEBO PŘEČINU "
-"(VČETNĚ NEDBALOSTI) NA JAKÉMKOLIV ZPŮSOBU POUŽITÍ TOHOTO SOFTWARE, I V "
-"PŘÍPADĚ, ŽE DRŽITEL PRÁV BYL UPOZORNĚN NA MOŽNOST TAKOVÝCH ŠKOD."
+#: common/templates/common/license.html:49
+msgid "Source releases"
+msgstr "Vydané verze zdrojového kódu"
 
 #: html/publications/index.html:9
 msgid ""

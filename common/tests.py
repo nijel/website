@@ -19,6 +19,19 @@ class SiteTests(SimpleTestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.content, b"ok\n")
 
+    def test_license(self):
+        response = self.client.get("/license/")
+        self.assertContains(response, "CC BY-SA 3.0")
+        self.assertContains(response, "AGPL-3.0-only")
+        self.assertContains(
+            response, 'href="https://www.gnu.org/licenses/agpl-3.0.html"'
+        )
+        self.assertContains(response, 'href="https://github.com/nijel/website"')
+        self.assertContains(
+            response, 'href="https://github.com/nijel/website/releases"'
+        )
+        self.assertNotContains(response, "Engine License")
+
     def test_legacy_assets(self):
         for path, content_type in (
             ("/media/style.css", "text/css"),

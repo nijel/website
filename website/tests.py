@@ -30,12 +30,19 @@ class WebsiteTests(TestCase):
             ("/contact/", 'href="mailto:michal@cihar.com"'),
             ("/donate/", 'href="bitcoin:'),
             ("/donate/thanks/", "Thanks a lot for your donation"),
-            ("/license/", "CC BY-SA 3.0"),
             ("/search/", "<gcse:search>"),
             ("/.well-known/keybase.txt", "https://keybase.io/nijel"),
         ):
             with self.subTest(path=path):
                 self.assertContains(self.client.get(path), content)
+
+    def test_czech_license(self):
+        response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
+        self.assertContains(response, "Licence obsahu")
+        self.assertContains(response, "Licence softwaru")
+        self.assertContains(response, "Kód napsaný pro tyto weby")
+        self.assertContains(response, "AGPL-3.0-only")
+        self.assertContains(response, "Zdrojový kód")
 
     def test_legacy_redirects(self):
         for path, destination in (

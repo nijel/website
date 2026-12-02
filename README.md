@@ -74,8 +74,13 @@ override the canonical blog origin. Static files are collected to
 
 ## Licensing
 
-See [LICENSE](LICENSE) for new project code and [the legacy notices](LEGACY-NOTICES.md)
-for imported code and content.
+All first-party project code, including code inherited from the legacy website
+and blog, is licensed under [AGPL-3.0-only](LICENSE).
+
+First-party site content is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+unless otherwise stated. Third-party components and content retain their own
+license terms. The [legacy notices](LEGACY-NOTICES.md) record the historical
+engine license.
 
 ## Containers and deployment
 
