@@ -1,0 +1,78 @@
+{% extends "website/base.html" %}
+{% load i18n %}
+{% load filelinks %}
+
+{% block content %}
+
+<p>
+{% blocktrans %}
+This has been presented 4. 11. 2006 on <a href="http://www.linuxalt.cz/">LinuxAlt</a> in Czech language.
+{% endblocktrans %}
+</p>
+<h2>{% trans "Summary" %}</h2>
+<p>
+{% blocktrans %}
+Almost everybody now has a mobile phone and having access to many information
+stored within it from computer seems to be a logical requirement. For Windows
+vendor usually offers more or less working program, but for other systems you
+have to help using third party tools. In this talk you will find out what you
+can use on Linux.
+{% endblocktrans %}
+</p>
+
+<h2>{% trans "Documents" %}</h2>
+<ul>
+<li>{% filelink "publications/linuxalt-2006/2006-11-linuxalt-text.odt" _("2006-11-linuxalt-text.odt (OpenDocument text)") %}</li>
+<li>{% filelink "publications/linuxalt-2006/2006-11-linuxalt-text.pdf" _("2006-11-linuxalt-text.pdf (PDF)") %}</li>
+</ul>
+<h2>{% trans "Presentations" %}</h2>
+<ul>
+<li>{% filelink "publications/linuxalt-2006/2006-11-linuxalt.odp" _("2006-11-linuxalt.odp (OpenDocument presentation)") %}</li>
+<li>{% filelink "publications/linuxalt-2006/2006-11-linuxalt.pdf" _("2006-11-linuxalt.pdf (PDF)") %}</li>
+<li><a href="https://speakerdeck.com/nijel/mobilni-telefony-v-linuxu">{% trans "Online at Speaker Deck" %}</a></li>
+</ul>
+
+<h2>{% trans "Videos" %}</h2>
+<ul>
+<li>{% filelink "MIRROR/linuxalt-2006/Mob_2006-11-04-low.avi" _("Low quality") %}</li>
+
+<li>{% filelink "MIRROR/linuxalt-2006/Mob_2006-11-04-medium.avi" _("Medium quality") %}</li>
+<li>{% filelink "MIRROR/linuxalt-2006/Mob_2006-11-04-high.avi" _("High quality") %}</li>
+
+</ul>
+<h2>{% trans "Related links" %}</h2>
+
+<h3>{% trans "Programs" %}</h3>
+<ul>
+<li><a href="http://wammu.eu/gammu/">Gammu</a></li>
+<li><a href="http://wammu.eu">Wammu</a></li>
+<li><a href="http://gnokii.org">Gnokii</a></li>
+<li><a href="http://opensync.org">OpenSync</a></li>
+<li><a href="http://kmobiletools.org">Kmobiletools</a></li>
+<li><a href="http://bitpim.org">BitPim</a></li>
+
+<li><a href="http://openobex.triq.net/">OpenObex</a></li>
+<li><a href="http://fma.sourceforge.net/">FMA</a></li>
+<li><a href="http://moto4lin.sourceforge.net/">Moto4Lin</a></li>
+<li><a href="http://www.hendrik-sattler.de/scmxx/">scmxx</a></li>
+</ul>
+<h3>{% trans "Phones and Linux" %}</h3>
+<ul>
+<li><a href="http://wammu.eu/phones/">Gammu phone database</a></li>
+<li><a href="http://tuxmobil.org/phones_linux.html">TuxMobil</a></li>
+</ul>
+<h3>{% trans "Documentation" %}</h3>
+<ul>
+
+<li><a href="http://www.etsi.org/">ETSI</a></li>
+<li><a href="http://www.openmobilealliance.org/">OMA</a></li>
+</ul>
+<p>
+{% blocktrans %}
+All documents on this page are released under GNU FDL without invariant sections.
+{% endblocktrans %}
+</p>
+
+
+{% endblock %}
+

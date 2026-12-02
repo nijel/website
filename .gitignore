@@ -224,3 +224,6 @@ __marimo__/
 
 # Legacy site sources
 /legacy
+
+# Local site state and generated assets
+/staticfiles/

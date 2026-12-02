@@ -1,0 +1,36 @@
+{% extends "website/base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "About" %}</h2>
+<p>
+{% blocktrans %}Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.{% endblocktrans %}
+</p>
+
+{% blogposts "enca" _("Recent blog posts about Enca") %}
+
+<h2>{% trans "Documentation" %}</h2>
+
+<p>
+{% blocktrans %}The API documentation is available in the sources or <a href="/software/enca/doc/">here</a>.{% endblocktrans %}
+</p>
+
+<h2>{% trans "Download" %}</h2>
+
+<p>
+{% dlnote "1.19" %}
+</p>
+
+<ul>
+<li>{% filelink "enca/enca-1.19.tar.xz" %}</li>
+<li>{% filelink "enca/enca-1.19.tar.gz" %}</li>
+</ul>
+
+{% githublink "nijel" "enca" %}
+
+{% include "website/software/donate.html" %}
+
+{% endblock %}

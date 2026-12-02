@@ -1,0 +1,25 @@
+{% extends "blog/base.html" %}
+
+{% block content %}
+
+{% for object in page_obj.object_list %}
+{% include "blog/entry.html" %}
+{% endfor %}
+
+{% include "blog/pager.html" %}
+
+{% endblock %}
+
+{% block sidebar %}
+<div class="sidebox">
+<div class="boxtitle">Tags</div>
+<div class="boxcontent">
+<ul>
+{% for tag in tags %}
+<li><a href="/archives/{{ tag.slug }}/">{{ tag.name }}</a></li>
+{% endfor %}
+</ul>
+</div>
+</div>
+{% endblock %}
+

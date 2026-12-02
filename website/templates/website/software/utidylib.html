@@ -1,0 +1,43 @@
+{% extends "website/base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "About" %}</h2>
+<p>
+{% blocktrans %}Python module for the HTML tidy library.{% endblocktrans %}
+</p>
+
+{% blogposts "utidylib" _("Recent blog posts about uTidylib") %}
+
+<h2>{% trans "Documentation" %}</h2>
+
+<p>
+{% blocktrans %}There is comprehensive API and command line documentation at <a href="http://utidylib.readthedocs.io/en/latest/">readthedocs.org</a>.{% endblocktrans %}
+</p>
+
+<h2>{% trans "Download" %}</h2>
+
+<p>
+{% dlnote "0.4" %}
+</p>
+
+<ul>
+<li>{% filelink "utidylib/uTidylib-0.6.tar.bz2" %}</li>
+<li>{% filelink "utidylib/uTidylib-0.6.tar.gz" %}</li>
+<li>{% filelink "utidylib/uTidylib-0.6.zip" %}</li>
+</ul>
+
+{% githublink "nijel" "utidylib" %}
+
+<h2>{% trans "Installation" %}</h2>
+
+<p>{% trans "Install from GitHub repository or use pip:" %}</p>
+
+<pre><code>pip install uTidylib</code></pre>
+
+{% include "website/software/donate.html" %}
+
+{% endblock %}

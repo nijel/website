@@ -1,0 +1,16 @@
+{% extends "website/base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "About" %}</h2>
+<p>
+{% blocktrans %}<a href="http://www.phpmyadmin.net/">phpMyAdmin</a> is a free software tool written in PHP intended to handle the administration of MySQL over the World Wide Web. phpMyAdmin supports a wide range of operations with MySQL. The most frequently used operations are supported by the user interface (managing databases, tables, fields, relations, indexes, users, permissions, etc), while you still have the ability to directly execute any SQL statement.{% endblocktrans %}
+</p>
+
+{% blogposts "phpmyadmin" _("Recent blog posts about phpMyAdmin") %}
+
+{% include "website/software/donate.html" %}
+
+{% endblock %}

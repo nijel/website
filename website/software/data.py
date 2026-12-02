@@ -260,15 +260,15 @@ for program in PROGRAMS:
         page = PAGES[program['link']]
         for key in page:
             program[key] = page[key]
-        if not 'name' in program:
+        if 'name' not in program:
             program['name'] = program['title']
-        if not 'url' in program:
+        if 'url' not in program:
             program['url'] = '/software/%s/' % program['link']
         program['id'] = program['link']
     if 'screenshot' in program:
         program['smallshot'] = '/media/screenshots/%s/tiny/%s' % (program['id'], program['screenshot'])
-        if not 'shotlink' in program:
+        if 'shotlink' not in program:
             program['shotlink'] = '/software/%s/screenshots/' % program['id']
-        if not 'shottitle' in program:
+        if 'shottitle' not in program:
             program['shottitle'] = SCREENSHOTS['%s/%s' % (program['id'], program['screenshot'])]
 

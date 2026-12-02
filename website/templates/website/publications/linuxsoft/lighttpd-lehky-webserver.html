@@ -1,0 +1,138 @@
+{% extends "website/base.html" %}
+
+{% block content %}
+<h2>Lighttpd - lehký webserver</h2>
+<p class="perex">Lehký ovšem v tomto případě neznamená ochuzení o
+funkce, ale spíš efektivní kód. Tento webserver umí většinu věcí co
+by člověk od webserveru očekával a navíc to umí velmi rychle. A
+kromě toho přidává i pár unikátních vlastností, které jinde běžné
+nejsou.</p>
+<p><a href="http://lighttpd.net/">Lighttpd</a> původně vznikl jako
+ukázka toho, že může existovat webserver, který zvládne <a href=
+"http://www.kegel.com/c10k.html">10000 požadavků za sekundu</a>.
+Jak je vidět po třech letech, implementace to byla docela úspěšná a
+tento server se začíná stále více prosazovat (alespoň podle
+Netcraftu). Oblast použití je poměrně široká, od různých zařízení
+používajících distribuci <a href="http://openwrt.org">OpenWrt</a>
+až po mnoho <a href=
+"http://trac.lighttpd.net/trac/wiki/PoweredByLighttpd">velkých
+webů</a> s několika milióny přístupů za den. To že Lighttpd zvládá
+takto rozdílné nasazení je dáno jeho architekturou, masivním
+interních cachováním a využítím maxima optimalizačních prostředů,
+které daná platforma nabízí.</p>
+<p>Lighttpd umí vše co webserver potřebuje, tedy rozumí si s
+HTTP/1.1, HTTPS, umí HTTP autentifikaci, virtuální hosting, zvládne
+servírovat velké soubory, přepisovat URL a přesměrovávat požadavky.
+Pokud vám tento výčet nestačil, zadejte do prohlížeče <a href=
+"http://lighttpd.net/">lighttpd.net</a> a zjistěte si, jestli je
+vámi požadovaná vlastnost podporovaná.</p>
+<p>V dnešní době se většina webů neobejde bez dynamického obsahu,
+ten je samozřejmě také podporován, ale na rozdíl od Apache se
+obvykle používá FastCGI, které umožňuje oddělení zpracování
+dynamického obsahu a jeho posílání dat klientu. Díky použitému
+síťovému protokolu je také možné mít více serverů, které
+zpracovávají dynamické stránky a jediný webserver, který na ně
+rozděluje požadavky a výsledky pak pošle klientům.</p>
+<h3>Instalace</h3>
+<p>Dost bylo teorie, pojďme si to vyzkoušet v praxi. Pro instalaci
+použijeme buď balíčky obsažené v distribuci nebo si <a href=
+"http://www.lighttpd.net/download/">stáhneme zdrojáky</a> a
+obvyklým postupem (<code>./configure; make; su -c 'make
+install'</code>) nainstalujeme.</p>
+<h3>Nastavení</h3>
+<p>Veškeré nastavení probíhá v konfiguračním souboru, který má
+podobu jednoduchého přiřazení hodnot. Kromě toho můžeme také
+definovat podmíněné parametry. Pokud nám distribuce nepřipravila
+init skripty, budeme si muset poradit se spouštěním sami, pro
+začátek nám postačí tyto příkazy:</p>
+<div class="codes">
+<pre>
+# Otestujeme konfiguraci
+lighttpd -t -f lighttpd.conf
+# Spustíme testovací server
+lighttpd -D -f lighttpd.conf
+</pre></div>
+<p>Nejjednodušší konfigurace webserveru je asi posílání statického
+obsahu bez virtuálních domén a podobných komplikací. Tomu také
+odpovídá minimální konfigurační soubor:</p>
+<div class="codes">
+<pre>
+server.document-root = "/srv/www.example.org"
+
+mimetype.assign = (
+  ".html" =&gt; "text/html", 
+  ".txt" =&gt; "text/plain",
+  ".jpg" =&gt; "image/jpeg",
+  ".png" =&gt; "image/png"
+)
+</pre></div>
+<p>Zde jsme jen nastavili odkud má server brát stránky a některé
+základní MIME typy pro servírovaný obsah (tuto část můžete použít z
+výchozího konfiguračního souboru, nebo vám tento krok distribuce
+ještě více usnadnila a generuje MIME typy z databáze v distribuci).
+Tímto jednoduchým nastavením ovšem moc díru do světa neuděláme,
+takže se v konfiguraci budeme muset ponořit hlouběji.</p>
+<p>Nejprve trochu zabezpečíme server. Nikdo snad nepochybuje o tom,
+že spouštění pod rootem není dobrý nápad:</p>
+<div class="codes">
+<pre>
+server.username            = "www-data"
+server.groupname           = "www-data"
+</pre></div>
+<p>Když uživatel přijde na náš server, tak asi nechce zadávat ještě
+jméno souboru, takže mu hned naservírujeme index.html:</p>
+<div class="codes">
+<pre>
+index-file.names = ( "index.html" )
+</pre></div>
+<p>V dnešní době už jen opravdu nejvytíženější služby mají
+samostatný webserver, ostatní používají jeden pro několik serverů.
+Toho jednoduše docílíme buď pomocí podmínek (jak je uvedeno v
+následující ukázce), nebo pomocí modulu pro virtuální hosting.</p>
+<div class="codes">
+<pre>
+$HTTP["host"] == "www2.example.org" {
+  server.document-root = "/srv/www2.example.org/"
+}
+</pre></div>
+<p>Jestli dbáme o bezpečnost hesel uživatelů a nechceme dopadnout
+jako Seznam, tak je vhodné také nastavit zabezpečený server
+používající SSL:</p>
+<div class="codes">
+<pre>
+$SERVER["socket"] == "0.0.0.0:443" {
+  ssl.pemfile = "/etc/certs/secure.example.org.pem"
+  ssl.engine = "enable"
+  server.document-root = "/srv/secure.example.org/"
+}
+</pre></div>
+<p>Poslední ukázkou zběžného průchodu konfiguračním souborem bude
+nastavení PHP. Ať již se nám tento jazyk líbí nebo ne, rozhodně je
+jeden z nejpoužívanějších pro webové aplikace a dost často se bez
+něj neobejdeme. Pro běh potřebujeme PHP kompilované s podporou
+FastCGI (při konfiguraci <code>--enable-fastcgi</code>, většina
+distribucí už takovou binárku obsahuje, obvykle se balíček jmenuje
+php-cgi). Pak již stačí nastavit Lighttpd aby ho používal:</p>
+<div class="codes">
+<pre>
+fastcgi.server = ( ".php" =&gt; (( 
+                     "bin-path" =&gt; "/usr/bin/php-cgi",
+                     "socket" =&gt; "/var/tmp/php.socket",
+                 )))
+</pre></div>
+<p>Tímto jsme samozřejmě nevyčerpali všechny možnosti, které nám
+konfigurace nabízí. Nastavit je možné téměř vše a existuje několik
+dalších modulů, které se vám určitě budou hodit. Jejich podrobnější
+popis najdete v <a href=
+"http://www.lighttpd.net/documentation/">dokumentaci</a> nebo na
+<a href="http://trac.lighttpd.net/trac/wiki/">wiki</a>
+projektu.</p>
+<h3>Zaujal vás Lighttpd?</h3>
+<p>Pokud pro přesvědčení o vhodnosti použití Lighttpd stále ještě
+váháte, vývojáři pro vás připravili <a href=
+"http://www.lighttpd.net/benchmark/">sadu benchmarků</a>, ze
+kterých je jasné, že je to ten nejrychlejší server :-). Ale raději
+mějte stejný názor jako Winston Churchill a statistiky pro
+konkrétní nasazení si vytvořte sami, třeba budete příjemně
+překvapeni.</p>
+{% endblock %}

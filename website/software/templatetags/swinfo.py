@@ -1,7 +1,7 @@
 from django.template import Library, Node, Variable, TemplateSyntaxError
 from django.template.loader import render_to_string
 
-from software.data import *
+from website.software.data import PROGRAMS
 
 register = Library()
 
@@ -26,7 +26,7 @@ class SoftwareNode(Node):
         else:
             text = self.text.resolve(context)
 
-        return render_to_string('software/listing.html', {
+        return render_to_string('website/software/listing.html', {
             'program': program,
             'title': text,
             })

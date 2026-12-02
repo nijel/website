@@ -4,7 +4,7 @@ from django.utils.translation import gettext as _, gettext_lazy
 from django.conf import settings
 import os
 import glob
-from software.data import *
+from website.software.data import PAGES, PROGRAMS, SCREENSHOTS
 from django.views.generic.base import TemplateView
 
 class WebTemplateView(TemplateView):
@@ -16,7 +16,7 @@ class WebTemplateView(TemplateView):
         return context
 
 def index(request):
-    return render(request, 'software/index.html', {
+    return render(request, 'website/software/index.html', {
         'programs': PROGRAMS,
         'title': gettext_lazy('Software'),
     })
@@ -30,7 +30,7 @@ def page(request, software):
     if 'template' in page:
         template = page['template']
     else:
-        template = 'software/%s.html' % software
+        template = 'website/software/%s.html' % software
 
     if 'title' in page:
         title = page['title']
@@ -57,7 +57,7 @@ def page(request, software):
     return render(request, template, context)
 
 def screenshots(request, software):
-    imgroot = os.path.join(settings.MEDIA_ROOT, 'screenshots', software)
+    imgroot = settings.BASE_DIR / 'website/static/website/screenshots' / software
     if not os.path.exists(imgroot):
         raise Http404('Screenshots %s not found!' % software)
 
@@ -87,7 +87,7 @@ def screenshots(request, software):
     elif 'title' in page:
         title = _('%s screenshots') % page['title']
 
-    return render(request, 'software/screenshots.html', {
+    return render(request, 'website/software/screenshots.html', {
         'title': title,
         'screenshots': screenshots,
         'backlink': '/software/%s/' % software,

@@ -1,0 +1,8 @@
+<h2>{{ title }}</h2>
+
+<ul>
+{% for post in posts %}
+<li><a href="{{ blog_origin }}{{ post.get_absolute_url }}?utm_source=cihar.com{% if tag %}&amp;utm_term={{ tag }}{% endif %}">{{ post.title }}</a>
+<div class="blogdate">{{ post.date|date:"DATETIME_FORMAT" }}</div></li>
+{% endfor %}
+</ul>

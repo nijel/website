@@ -1,0 +1,49 @@
+{% extends "blog/base.html" %}
+
+{% block content %}
+
+{% for object in latest %}
+{% include "blog/entry.html" %}
+{% endfor %}
+
+{% endblock %}
+
+{% block sidebar %}
+<div class="sidebox">
+<div class="boxtitle">Archives</div>
+<div class="boxcontent">
+<ul>
+{% for dt in date_list %}
+<li><a href="/archives/{{ dt.year }}/">{{ dt.year }}</a></li>
+{% endfor %}
+</ul>
+</div>
+</div>
+<div class="sidebox">
+<div class="boxtitle">Tags</div>
+<div class="boxcontent">
+<ul>
+{% for tag in tags %}
+<li><a href="/archives/{{ tag.slug }}/">{{ tag.name }}</a></li>
+{% endfor %}
+</ul>
+</div>
+</div>
+{% endblock %}
+
+{% block sidebottom %}
+<div class="sidebox">
+<div class="boxtitle">Links</div>
+<div class="boxcontent sponsors">
+<p>
+<a href="https://weblate.org/">Weblate</a> is my project for translation crowdsourcing.
+</p>
+<p>
+<a href="https://apartmancvikov.cz/">Apartmán Cvikov</a>
+</p>
+<p>
+<a rel="nofollow" href="https://trezor.io?offer_id=12&amp;aff_id=1592">Trezor for securely storing your Bitcoins</a>
+</p>
+</div>
+</div>
+{% endblock %}

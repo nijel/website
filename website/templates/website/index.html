@@ -1,0 +1,98 @@
+{% extends "website/base.html" %}
+{% load i18n %}
+{% load blogposts %}
+{% load swinfo %}
+
+{% block extrahead %}
+<link rel="openid.server" href="https://openid.cihar.com/" />
+<link rel="openid.delegate" href="https://openid.cihar.com/" />
+<link rel="openid2.provider" href="https://openid.cihar.com/" />
+<link rel="openid2.local_id" href="https://openid.cihar.com/" />
+<meta http-equiv="X-XRDS-Location" content="https://openid.cihar.com/index.php?q=xrds/nijel" />
+
+<link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/atom.xml" title="Michal Čihař's Weblog (Atom 1.0)"/>
+<link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/rss.xml" title="Michal Čihař's Weblog (RSS 2.0)"/>
+<link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/index.xml" title="Michal Čihař's Weblog (RSS 1.0)"/>
+
+{% endblock %}
+
+{% block content %}
+
+<h2>{% trans "About me" %}</h2>
+
+<p>
+{% blocktrans %}
+Welcome, my name Michal Čihař and I live in
+<a href="https://www.praha.eu/">Prague</a>
+(<a href="https://www.czechtourism.com/">Czech republic</a>).
+I contribute to various free software projects like
+<a href="https://www.debian.org/">Debian</a>,
+<a href="https://weblate.org/">Weblate</a>,
+<a href="https://www.phpmyadmin.net/">phpMyAdmin</a>
+or <a href="https://wammu.eu/">Gammu and Wammu</a>.
+Besides that I've also written some other
+<a href="/software/">small tools</a>,
+which you can find on this website.
+If you want to know what I'm working on currently, you can check
+my <a href="https://blog.cihar.com/">weblog</a>.
+{% endblocktrans %}
+</p>
+
+{% blogposts "" _("Recent blog posts") %}
+
+<h2><a href="/software/">{% trans "Software" %}</a></h2>
+
+<p>
+{% blocktrans %}
+I've created various software during past years, some of these are still
+alive, while others are not really developed or used anymore:
+{% endblocktrans %}
+</p>
+
+{% swinfo "weblate" %}
+
+{% swinfo "phpmyadmin" %}
+
+{% swinfo "slovnik" %}
+
+{% swinfo "gepes" %}
+
+{% swinfo "dofcalc" %}
+
+{% swinfo "wammu" _('Gammu, Gammu SMSD, Wammu and python-gammu') %}
+
+<h3><a href="/software/">{% trans "See more&hellip;" %}</a></h3>
+<p>
+{% blocktrans %}
+Check out other <a href="/software/">my software</a>!
+{% endblocktrans %}
+</p>
+
+<h2>{% trans "Other Contents" %}</h2>
+
+<p>
+{% blocktrans %}
+Besides above mentioned software, you can find here some
+<a href="/publications/">publications</a> I've made or materials
+for my <a href="/talks/">presentations</a>.
+{% endblocktrans %}
+</p>
+
+
+<h2>{% trans "Donate" %}</h2>
+
+<p>
+{% blocktrans %}
+Did I help you? Want to appreciate my work on free software? <a
+href="/donate">Donate to me</a>.
+{% endblocktrans %}
+</p>
+
+<p>
+{% trans "Current supporters:" %}
+</p>
+
+<ul>
+<li><a href="https://apartmancvikov.cz/">Apartmán Cvikov</a></li>
+</ul>
+{% endblock %}

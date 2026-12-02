@@ -1,0 +1,73 @@
+{% extends "website/base.html" %}
+{% load i18n %}
+
+{% block content %}
+
+<h2>{% trans "Debian repository howto" %}</h2>
+
+<p>{% blocktrans %}Structure of repository is simmilar to official repositories - packages are stored  in pool, package lists in dists. So here is apt-ftparchive configuration for my setup:{% endblocktrans %}</p>
+
+<pre>
+Dir {
+   ArchiveDir "/home/debbuild/packages";
+   CacheDir "/home/debbuild/ftparchive/";
+};
+
+Default {
+   Packages::Compress ". gzip bzip2";
+   Sources::Compress ". gzip bzip2";
+   Contents::Compress ". gzip bzip2";
+};
+
+TreeDefault {
+   BinCacheDB "packages-$(SECTION)-$(ARCH).db";
+   Directory "pool/$(SECTION)";
+   Packages "$(DIST)/$(SECTION)/binary-$(ARCH)/Packages";
+   SrcDirectory "pool/$(SECTION)";
+   Sources "$(DIST)/$(SECTION)/source/Sources";
+   Contents "$(DIST)/Contents-$(ARCH)";
+};
+
+Tree "dists/unstable" {
+    Sections "mc gammu slovnik";
+    Architectures "i386 source";
+}
+</pre>
+
+<p>
+{% blocktrans %}Using this configuration file, we can generate package lists and content lists (for searching using apt-file):{% endblocktrans %}
+</p>
+
+<pre>
+apt-ftparchive generate configuration_file
+</pre>
+
+<p>
+{% blocktrans %}I want my archive to be signed, so it is necessary to create Release file (it's also useful when somebody wants to use pinning). With help of apt-ftparchive, it's also an easy task. First we need to specify information about repository into configuration file:{% endblocktrans %}</p>
+
+<pre>
+APT::FTPArchive::Release::Codename "sid";
+APT::FTPArchive::Release::Origin "Michal Čihař";
+APT::FTPArchive::Release::Components "mc slovnik gammu";
+APT::FTPArchive::Release::Label "Unofficial packages";
+APT::FTPArchive::Release::Architectures "i386 all";
+APT::FTPArchive::Release::Suite "unstable";
+</pre>
+
+<p>{% blocktrans %}Now we can generate Release, content of this file is printed by issuing:{% endblocktrans %}</p>
+
+<pre>
+apt-ftparchive -c configuration_for_release release /home/debbuild/packages/dists/unstable &amp; \
+     /home/debbuild/packages/dists/unstable/Release
+</pre>
+
+<p>
+{% blocktrans %}Final step is to sign this file using GnuPG, so that users of <a href="http://www.enyo.de/fw/software/apt-secure/">APT 0.6</a> and newer can verify origin of packages:{% endblocktrans %}
+
+</p>
+
+<pre>
+gpg --output Release.gpg -ba Release
+</pre>
+
+{% endblock %}

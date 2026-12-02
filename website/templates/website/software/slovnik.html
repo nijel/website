@@ -1,0 +1,118 @@
+{% extends "website/base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "About" %}</h2>
+
+<p>
+{% blocktrans %}
+As I like <a href="http://stardict.sourceforge.net/">StarDict</a> much, I
+decided to hack scripts that will convert some useful dictionaries to it's
+format.
+{% endblocktrans %}
+</p>
+
+{% blogposts "stardict" _("Recent blog posts about StarDict") %}
+
+<h2>{% trans "Available dictionaries" %}</h2>
+
+<h3>{% trans "English-Czech dictionary for StarDict" %}</h3>
+<p>
+{% blocktrans %}
+Daily snapshots of <a href="https://www.svobodneslovniky.cz/">GNU/FDL Anglicko-Český
+slovník</a>.
+{% endblocktrans %}
+</p>
+
+<h3>{% trans "German-Czech dictionary for StarDict" %}</h3>
+<p>
+{% blocktrans %}
+Daily snapshots of <a href="http://gnu.nemeckoceskyslovnik.cz/">Česko-německý
+GNU/FDL slovník</a>.
+{% endblocktrans %}
+</p>
+
+<h3>{% trans "Czech foreign words dictionary for StarDict" %}</h3>
+<p>
+{% blocktrans %}
+Daily snapshots of <a href="http://slovnik-cizich-slov.abz.cz/">ABZ.cz:
+slovník cizích slov</a>.
+{% endblocktrans %}
+</p>
+
+<h3>{% trans "Dicts.info dictionaries" %}</h3>
+<p>
+{% blocktrans %}
+<a href="http://dicts.info/">Dicts.info</a> website provide variety of
+dictionaries. You can download them there, but they prohibit further
+distribution, so I can not provide prebuilt dictionaries here. However you can
+download conversion tool bellow and use it to do conversion yourself.
+{% endblocktrans %}
+</p>
+
+<h2>{% trans "Installation" %}</h2>
+<p>
+{% blocktrans %}
+Unpack downloaded file content to a directory where StarDict looks for dictionaries (<code>/usr/share/stardict/dic</code> by default, or <code>~/.stardict/dic</code>, or <code>C:\Program files\stardict\dic\</code> on Windows, or <code>/opt/gtk/usr/share/stardict/dic</code> on Mac OS X).
+{% endblocktrans %}
+</p>
+
+<h2>{% trans "Download" %}</h2>
+
+<p>
+{% blocktrans %}
+You can download builds from <a href="http://dl.cihar.com/slovnik/">download server</a>.
+{% endblocktrans %}
+</p>
+
+<ul>
+<li>{% filelink "slovnik/stardict-english-czech-latest.tar.gz" _("English-Czech dictionary") %}</li>
+<li>{% filelink "slovnik/stardict-english-czech-latest-source.tar.gz" _("English-Czech dictionary source files") %}</li>
+
+<li>{% filelink "slovnik/stardict-english-czech-latest-ascii.tar.gz" _("English-Czech dictionary without accents") %}</li>
+<li>{% filelink "slovnik/stardict-english-czech-latest-ascii-notags.tar.gz" _("English-Czech dictionary without accents and tags") %}</li>
+<li>{% filelink "slovnik/stardict-english-czech-latest-notags.tar.gz" _("English-Czech dictionary without tags") %}</li>
+
+<li>{% filelink "slovnik/stardict-german-czech-latest.tar.gz" _("German-Czech dictionary") %}</li>
+<li>{% filelink "slovnik/stardict-german-czech-latest-source.tar.gz" _("German-Czech dictionary source files") %}</li>
+<li>{% filelink "slovnik/stardict-german-czech-latest-ascii.tar.gz" _("German-Czech dictionary without accents") %}</li>
+<li>{% filelink "slovnik/stardict-german-czech-latest-ascii-notags.tar.gz" _("German-Czech dictionary without accents and tags") %}</li>
+<li>{% filelink "slovnik/stardict-german-czech-latest-notags.tar.gz" _("German-Czech dictionary without tags") %}</li>
+
+<li>{% filelink "slovnik/stardict-czech-latest.tar.gz" _("Czech foreign words dictionary") %}</li>
+<li>{% filelink "slovnik/stardict-czech-latest-source.tar.gz" _("Czech foreign words dictionary source files") %}</li>
+</ul>
+
+<p>
+{% blocktrans %}
+Debian GNU/Linux users can use <code>non-free</code> section on any Debian
+mirror for monthly releases or daily builds in my <a
+href="/software/debian/">APT repository</a>.
+{% endblocktrans %}
+</p>
+
+<p>
+{% blocktrans %}
+RPM based distributions can find packages in 
+<a href="https://build.opensuse.org/project/show?project=Education">
+Education project in the openSUSE Build Service</a>.
+{% endblocktrans %}
+</p>
+
+<p>
+{% blocktrans %}
+If you want to create package for your favorite distribution, you might be
+interested in <a href="http://dl.cihar.com/slovnik/stable">"stable"</a>
+builds which are added each month.
+{% endblocktrans %}
+</p>
+
+{% githublink "nijel" "stardicter" %}
+
+{% include "website/software/donate.html" %}
+
+{% endblock %}
+

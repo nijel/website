@@ -1,0 +1,8 @@
+
+
+
+{% for object in object_list %}
+
+<h3><a href="https://blog.cihar.com{{ object.get_absolute_url }}">{{ object.title }}</a></h3>
+{% include "blog/entry_rss.html" %}
+{% endfor %}

@@ -9,77 +9,67 @@ from posts.views import (
 from posts.feeds import LatestEntriesFeedRSS2, LatestEntriesFeedRSS1, LatestEntriesFeedAtom
 from posts.feeds import CategoryFeedRSS2, CategoryFeedRSS1, CategoryFeedAtom
 
-from taggit.models import Tag
-
-from django.contrib.sitemaps import GenericSitemap, Sitemap
+from django.contrib.sitemaps import Sitemap
 import django.contrib.sitemaps.views
 from django.views.generic import RedirectView
-import django.views.static
+from common import urls as common_urls
 
 from django.conf import settings
-import os
 import datetime
-from django.utils import timezone
-from django.utils.timezone import make_aware
 
 
 from django.contrib import admin
-admin.autodiscover()
+handler403 = common_urls.permission_denied
+handler404 = common_urls.page_not_found
+handler500 = common_urls.server_error
 
-info_dict = {
-	'queryset': BlogEntry.objects.filter(date__lt = timezone.now()),
-	'date_field': 'date',
-}
-
-class IndexSitemap(Sitemap):
-    changefreq = 'daily'
-    priority = 0.9
+class PostSitemap(Sitemap):
+    changefreq = "monthly"
+    priority = 1.0
 
     def items(self):
-        return [
-            ('/', '%s/index.html' % settings.HTML_ROOT),
-            ]
+        return BlogEntry.objects.published().order_by("-date")
 
-    def location(self, item):
-        return item[0]
+    def lastmod(self, post):
+        return post.date
 
-    def lastmod(self, item):
-        if item[1] is None:
-            return None
-        (mode, ino, dev, nlink, uid, gid, size, atime, mtime, ctime) = os.stat(item[1])
-        last_post = BlogEntry.objects.order_by('-date')[0]
-        return max(make_aware(datetime.datetime.fromtimestamp(mtime)), last_post.date)
 
 class PagesSitemap(Sitemap):
-    changefreq = 'monthly'
+    changefreq = "monthly"
     priority = 0.2
+    pages = {
+        "/license/": settings.BASE_DIR / "common/templates/common/license.html",
+        "/search/": settings.BASE_DIR / "blog/templates/blog/search.html",
+    }
 
     def items(self):
-        return [
-            ('/license/', '%s/license.html' % settings.HTML_ROOT),
-            ('/search/', '%s/search.html' % settings.HTML_ROOT),
-            ]
+        return list(self.pages)
 
     def location(self, item):
-        return item[0]
+        return item
 
     def lastmod(self, item):
-        if item[1] is None:
-            return None
-        (mode, ino, dev, nlink, uid, gid, size, atime, mtime, ctime) = os.stat(item[1])
-        return make_aware(datetime.datetime.fromtimestamp(mtime))
+        return datetime.datetime.fromtimestamp(
+            self.pages[item].stat().st_mtime, tz=datetime.UTC
+        )
 
-sitemaps = {
-    'posts': GenericSitemap(
-        info_dict,
-        priority=1.0,
-        changefreq='monthly'
-    ),
-    'pages': PagesSitemap(),
-    'index': IndexSitemap(),
-}
+
+class IndexSitemap(PagesSitemap):
+    changefreq = "daily"
+    priority = 0.9
+    pages = {"/": settings.BASE_DIR / "blog/templates/blog/index.html"}
+
+    def lastmod(self, item):
+        template_date = super().lastmod(item)
+        post = BlogEntry.objects.published().order_by("-date").first()
+        return max(template_date, post.date) if post else template_date
+
+
+sitemaps = {"posts": PostSitemap, "pages": PagesSitemap, "index": IndexSitemap}
+
 
 urlpatterns = [
+    *common_urls.urlpatterns,
     re_path(
         r'^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/$',
         BlogEntryView.as_view(),

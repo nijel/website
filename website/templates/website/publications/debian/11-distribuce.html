@@ -1,0 +1,175 @@
+{% extends "website/base.html" %}
+
+{% block content %}
+<h2>Balíčky pro Debian - 11. Distribuce jako taková</h2>
+
+<blockquote>
+  <p>Nyní již umíme vytvořit balíček a aby se k němu dostali uživatelé, je vhodné
+jej nějak zveřejnit. Můžeme se buďto snažit balíček dostat do distribuce,
+nebo jen zveřejnit ve vlastním repozitáři.</p>
+</blockquote>
+
+<h3>Vlastní repozitář</h3>
+
+<p>Na vytvoření jednoduchého repozitáře existuje nespočet nástrojů. Pro účely
+tohoto článku jsem zvolil <code>reprepro</code>, protože nabízí jednoduché rozhraní a
+přesto poskytuje velmi mnoho funkcí.</p>
+
+<p>Pro začátek si vytvoříme adresář kde budeme chtít aby reprepro pracovalo:</p>
+
+<pre><code>$ mkdir reprepro
+$ cd reprepro
+</code></pre>
+
+<p>Dále potřebujeme adresář pro nastavení:</p>
+
+<pre><code>$ mkdir conf
+</code></pre>
+
+<p>Minimálně musíme říci, jaké distribuce budeme v repozitáři mít, vytvoříme tedy
+<code>conf/distributions</code> (tato ukázka obsahuje jenom jednu distribuci, ale můžeme
+jich použít kolik jen chceme):</p>
+
+<pre><code>Origin: Stojan Jakotyč
+Label: Unofficial Packages
+Suite: unstable
+Codename: sid
+Architectures: i386 amd64 source
+Components: main contrib non-free
+Description: My playground
+</code></pre>
+
+<p>Nyní již reprepro můžeme normálně používat. Pokud jsme použili v konfiguraci
+distribucí <code>Suite</code>, můžeme si třeba nechat vygenerovat symbolické odkazy na
+kódová jména:</p>
+
+<pre><code>$ reprepro -b . createsymlinks
+</code></pre>
+
+<h4>Přidání balíčku</h4>
+
+<p>Parametr <code>-b</code> určuje cestu k pracovnímu stromu reprepro, v tomto případě je to
+tedy aktuální adresář. Jak vidíme reprepro už si nijak nestěžuje, takže můžeme
+třeba přidat první balíček do repozitáře:</p>
+
+<pre><code>$ reprepro -b . include unstable /tmp/ukolovnik_1.0-4_i386.changes 
+Exporting indices...
+</code></pre>
+
+<p>Když se nyní podíváme do pracovního adresáře, zjistíme, že se vytvořilo
+několik nových adresářů a souborů. Struktura je podobná jaka na jakémkoliv
+mirroru Debianu - tedy adresář <code>pool</code> obsahuje vlastní balíčky, kdežto <code>dists</code>
+seznamy balíčků pro dané distribuce. Dále si reprepro vytvoří adresář <code>db</code>,
+kde jsou uloženy jeho interní informace o repozitáři a balíčcích.</p>
+
+<p>Ručně přidávat balíčky je ale dost práce, tak je určitě lepší tento proces
+zautomatizovat. Podporu už pro to reprepro má, stačí mu v souboru
+<code>conf/incoming</code> říci, odkud si balíčky brát:</p>
+
+<pre><code>Name: incoming
+IncomingDir: /tmp/reprepro/incoming
+TempDir: /tmp/reprepro/tmp
+Allow: unstable&gt;sid
+Default: sid
+</code></pre>
+
+<p>První řádek určuje jméno této fronty, můžeme použít cokoliv, druhý adresář,
+kde se fronta nachází a třetí místo, kam se můžou odkládat dočasné soubory.
+Parametry <code>Allow</code> a <code>Default</code> určují pravidla pro nahrávání balíčků. Zde tedy
+balíček určený pro unstable skončí v distribuci sid a všechny ostatní také v
+distribuci sid. Zpracování pak spustíme následujícím příkazem, případně ho
+můžeme dát do cronu a nechat frontu zpracovávat automaticky:</p>
+
+<pre><code>$ reprepro -b . processincoming incoming
+Exporting indices...
+Deleting files no longer referenced...
+</code></pre>
+
+<h4>Generování indexů</h4>
+
+<p>Pokud Debian používáte již nějakou chvíli, asi víte, že program <code>apt-file</code> umí
+vyhledávat v seznamech souborů nenainstalovaných balíčků. Aby to ovšem
+fungovalo, musí v repozitáři být seznam souborů v balíčcích (soubor
+<code>Contents</code>). Program reprepro umí generovat i tento seznam, stačí zapnout tuto
+volbu v <code>conf/distributions</code>. Když už budeme v tomto souboru něco měnit,
+můžeme ještě zapnout bz2 kompresi pro všechny seznamy:</p>
+
+<pre><code>DebIndices: Packages Release . .gz .bz2
+DscIndices: Sources Release . .gz .bz2
+Contents: . .gz .bz2
+</code></pre>
+
+<h3>Balíček do distribuce</h3>
+
+<p>Pokud máme pocit, že by se balíček mohl hodit i někomu dalšímu, tak je dobré
+ho dostat do distribuce. Jakékoliv nové balíčky musejí před přijetím projít
+<a href="http://ftp-master.debian.org/new.html">frontou nových balíčků</a>, kde čekají na to, až je správce ftp repozitáře
+zkontrolují a přijmou do distribuce. Po této kontrole už není nahrávání nových
+verzí omezeno.</p>
+
+<p>Než se však pokusíme dostat náš výtvor do distribuce, měl by být balíček v co
+nejlepším stavu, abychom ušetřili práci sobě i dalším lidem, kteří se s
+balíčkem budou muset poprat. Pro základní kontrolu poslouží <code>lintian</code> popsaný
+dříve v seriálu, ale nemalou pozornost bychom měli věnovat také licencím
+jednotlivých souborů a jejich popisu v <code>debian/copyright</code>.</p>
+
+<p>Když si myslíme, že máme vše správně, můžeme pokročit k nahrávání. Jako
+naprostý nováček máme možnost jen si nechat balíček nějakým vývojářem nahrát
+do distribuce. Tomuto se říká sponzorování a sponzor je zodpovědný za kvalitu
+balíčku, přestože se o něj stará někdo jiný. Poté co získáme dostatek
+zkušeností, je možné se pokusit postoupit na vyšší úroveň a stát se Debian
+maintanerem, kdy už můžeme nahrávat svoje balíčky samostatně. Další možností k
+růstu je Debian developer, kdy již můžeme do distribuce nahrávat cokoliv
+(samozřejmě při dodržování daných pravidel).</p>
+
+<h4>Sponzorování</h4>
+
+<p>Jak již jsem napsal dříve, sponzorování balíčku je z počátku jediný způsob,
+jak dostat balíček do distribuce. Nejtěžším úkolem je (hned po vytvoření
+bezvadného balíčku) nalezení vývojáře, který bude ochotný balíček zkontrolovat
+a nahrát do distribuce. Pro tento účel nám poslouží server
+<a href="http://mentors.debian.net">http://mentors.debian.net</a>, kam balíčky pro sponzory můžeme nahrávat a
+mailing list <a href="http://lists.debian.org/debian-mentors/">debian-mentors</a>, na kterém se pokusíme nalézt sponzora.</p>
+
+<p>Lidí hledajících sponzora pro svůj balíček je hodně a čas vývojářů je omezený,
+tak je nutné zaujmout a dobře odvést svojí práci. Pokud se snažíme do
+distribuce dostat sto padesátý editor, tak určitě budeme mít mnohem těžší
+pozici, než při práci s nějakým zajímavým nástrojem nebo hrou. Snažte se proto
+při psaní mailu myslet na to, že musíte někoho zaujmout a uvést všechny
+relevantní informace, které by sponzor mohl potřebovat (na stránkách
+mentors.debian.net si můžete zkopírovat šablonu, která všechny potřebné
+informace bude obsahovat).</p>
+
+<p>V prvních balíčcích obvykle bude snadno dohledatelné chyby, takže když někdo
+má k našemu balíčku připomínky, obvykle se jedná o dobře míněné rady a snažte
+se jimi řídit. Nicméně se nebojte diskutovat o případných alternativních
+řešeních, nikdo není neomylný. Většina sponzorů má seznam věcí, které
+kontrolují, jeden z nich naleznete například <a href="http://people.debian.org/~mpalmer/sponsorship_checklist.html">zde</a>, tak občas nebývá od
+věci si takový seznam projít ještě před předhozením balíčku na mailing list a
+jeho veřejným pranýřováním :-).</p>
+
+<p>Pokud už se s nějakým sponzorem dohodneme na jednom balíčku, obvykle bývá i
+přístupnější nahrávání našich dalších balíčků, ale nemusí to být pravidlem.</p>
+
+<h4>Práce v týmu</h4>
+
+<p>V současné době je poměrně velká část balíčků spravována v týmech. Jedná se o
+poměrně snadnou možnost jak spravovat balíček bez toho, aby se člověk musel
+stát Debian maintainerem nebo developerem a nemusel složitě shánět sponsora,
+protože se v týmu snáze najde nějaký Debian developer, který balíček nahraje.
+Jinak se jedná o stejný případ jako sponzorování.</p>
+
+<h4>Debian maintainer</h4>
+
+<p>Pokud už máme za sebou nějakou práci na sponzorovaném balíčku, můžeme zkusit
+za tento balíček kompletně převzít zodpovědnost a stát se Debian maintainerem.
+Když se jím staneme, můžeme nahrávat svoje balíčky, které sponzor nahraje do
+distribuce s nastaveným příznakem <code>DM-Upload-Allowed</code>. Informace o tom jak se
+stát Debian maintainerem najdeme na <a href="http://wiki.debian.org/Maintainers">wiki</a>.</p>
+
+<h4>Debian developer</h4>
+
+<p>Jako Debian developer už můžeme nahrávat do distribuce cokoliv a musíme tedy
+splnit o něco <a href="http://www.debian.org/devel/join/newmaint">přísnější podmínky</a>. Nicméně tento postup je jasně
+definovaný a při troše štěstí není problém ho celý absolvovat během půl roku.</p>
+{% endblock %}

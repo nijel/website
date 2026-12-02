@@ -55,13 +55,10 @@ class FileLinkNode(Node):
             text = self.text.resolve(context)
             if text == 'FILENAME':
                 text = os.path.split(name)[1]
-        if self.fileprefix is None:
-            filepath = os.path.getsize(os.path.join(settings.FILES_PATH, name))
-        else:
-            filepath = os.path.getsize(os.path.join(settings.FILES_PATH, self.fileprefix, name))
+        parts = (self.fileprefix, name) if self.fileprefix else (name,)
         try:
-            size = filesizeformat(filepath)
-        except os.error:
+            size = filesizeformat(os.path.getsize(os.path.join(settings.FILES_PATH, *parts)))
+        except OSError:
             size = filesizeformat(0)
 
         return mark_safe('<a href="%(server)s%(name)s">%(text)s (%(size)s)</a>' % {

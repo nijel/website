@@ -1,0 +1,65 @@
+{% extends "website/base.html" %}
+{% load vcslinks %}
+{% load blogposts %}
+{% load filelinks %}
+{% load i18n %}
+
+{% block content %}
+<h2>{% trans "About" %}</h2>
+<p>
+{% blocktrans %}
+Simple todo application using PHP and MySQL. It does not provide user
+authentication, only simple task sorting into categories and personal/work
+issues. It automatically detects links and formats text of entries.
+{% endblocktrans %}
+</p>
+
+<p>
+{% blocktrans %}
+You probably ask why another todo application. I just wasn't able to find any
+that fits my needs, look at features:
+{% endblocktrans %}
+</p>
+<ul>
+<li>{% trans "Flawlesly work with international alphabets" %}</li>
+<li>{% trans "Automatically detect URLs in text and make them clickable" %}</li>
+<li>{% trans "Light XHTML + CSS layout" %}</li>
+<li>{% trans "Color highlighting of important items" %}</li>
+<li>{% trans "User defined categories" %}</li>
+<li>{% trans "Split of categories to personal and non personal to allow tracking personal issues as well as work related" %}</li>
+<li>{% trans "Displays statistics about tasks" %}</li>
+<li>{% trans "PHP script" %}</li>
+<li>{% trans "Use MySQL for storing data (with support for charsets in recent versions)" %}</li>
+</ul>
+
+{% blogposts "ukolovnik" "Recent blog posts about Ukolovnik" %}
+
+<h2>{% trans "Requirements" %}</h2>
+
+<p>
+{% blocktrans %}
+You need PHP and MySQL, any recent version should be okay.
+{% endblocktrans %}
+</p>
+<h2>{% trans "Screenshots" %}</h2>
+<p>
+{% blocktrans %}You can view some <a href="/software/ukolovnik/screenshots/">screenshots</a> showing this application.{% endblocktrans %}
+</p>
+<h2>{% trans "Download" %}</h2>
+
+<p>
+{% dlnote "1.5" %}
+</p>
+
+<ul>
+<li>{% filelink "ukolovnik/latest/ukolovnik-1.5.tar.bz2" %}</li>
+<li>{% filelink "ukolovnik/latest/ukolovnik-1.5.tar.gz" %}</li>
+<li>{% filelink "ukolovnik/latest/ukolovnik-1.5.zip" %}</li>
+<li>{% filelink "ukolovnik/latest/ukolovnik-1.5.7z" %}</li>
+</ul>
+
+{% githublink "nijel" "ukolovnik" %}
+
+{% include "website/software/donate.html" %}
+
+{% endblock %}

@@ -1,0 +1,170 @@
+{% extends "website/base.html" %}
+
+{% block content %}
+<h2>Munin - monitorování serverů</h2>
+<p class="perex">Jakmile má člověk nějaký server, u kterého je
+důležité aby neustále běžel, je potřeba nasadit nějaký monitorovací
+systém. Těch existuje celá řada a je potřeba vybrat takový, který
+vyhovuje požadovanými výstupy a možnostmi konfigurace. <a href=
+"http://munin.projects.linpro.no/">Munin</a> patří mezi ty
+jednodušší, ale i přesto nabízí mnoho užitečných funkcí, které
+často postačí.</p>
+<h3>Co je Munin?</h3>
+<p>Munin je flexibilní nástroj pro vytváření grafů snad jakýchkoliv
+údajů, které lze z počítače dostat. Vlastní tvorbu grafů a případně
+jiných výstupů má na starosti z cronu spouštěný skript, který
+zpracovává data ze serverů, na kterých běží sběrač dat munin-node.
+Vlastní data získávají pluginy, kterých již existuje velké
+množství, ale v případě potřeby je velmi snadné napsat vlastní
+plugin. Grafy jsou vykreslovány pomocí známého <a href=
+"http://people.ee.ethz.ch/~oetiker/webtools/rrdtool/">RRDtoolu</a>,
+takže o jejich kvalitu se není třeba obávat.</p>
+<h3>Instalace</h3>
+<p>Nejjednodušší cesta je v případě, že vaše distibuce již munin
+obsahuje, pak jen stačí použít její balíčkovací systém a vše
+potřebné (na server který bude generovat grafy balíček munin, na
+monitorované servery munin-node) nainstalovat:</p>
+<div class="codes">
+<pre>
+aptitude install munin munin-node
+</pre></div>
+<p>Pro některé distibuce jsou na <a href=
+"http://munin.projects.linpro.no/">stránkách projektu</a> k
+dispozici balíčky, ostatní si budou muset vystačit s ruční
+instalací která je popsána v tarballu (upravení instalačních cest,
+přidání uživatele, vytvoření záznamu v cronu a init skriptu).</p>
+<h3>Co monitorovat?</h3>
+<p>Na monitorovaných servech je potřeba ještě aktivovat správné
+pluginy. Jelikož většina z nich podporuje automatickou konfiguraci,
+je základní výběr poměrně snadný (některé distribuční balíčky toto
+dělají automaticky):</p>
+<div class="codes">
+<pre>
+munin-node-configure --shell | sh
+</pre></div>
+<p>Pokud vygerenovaný seznam nevyhovuje, je možné ručně přidat
+další pluginy (do adresáře <code>/etc/munin/plugins</code>). U
+pluginů které vyžadují jediný parametr se tento často udává jen
+jménem souboru (resp. symbolického odkazu). Takže třeba statistiky
+pingu na google.com začneme sbírat po vytvoření následujícího
+odkazu (a restartování <code>munin-node</code>):</p>
+<div class="codes">
+<pre>
+ln -s /usr/share/munin/plugins/ping_ ping_google.com
+</pre></div>
+<p>Složitější nastavení se již zapisuje do konfiguračního souboru
+<code>/etc/munin/plugin-conf.d/munin-node</code>. Pokud použijete
+balíčky, opět budete mít ušetřenu práci díky předvyplněným
+parametrům pro mnoho služeb.</p>
+<p>Poslední úkol, který před námi stojí je zadat seznam
+monitorovaných serverů do <code>/etc/munin/munin.conf</code>, a pak
+již se nám začnou sbírat data:</p>
+<div class="codes">
+<pre>
+[a.example.com]
+    address localhost
+[b.example.com]
+    address b.example.com
+</pre></div>
+<h3>Výstupy</h3>
+<p>Hlavním výstupem jsou pro Munin grafy. Jak to může vypadat je
+vidět na <a href="http://munin.ping.uio.no/">demonstrační
+instalaci</a>. Na úvodní stránce je přehledně vidět, které
+parametry se dostaly do nebezpečných hodnot, dále se již dostaneme
+na grafy jednotlivých parametrů.</p>
+<p>Kromě grafů je možné také nastavit notifikaci v případě
+překročení limitů. Notifikace může mít libovolnou podobu,
+nejjednodušší je asi posílat email, až po propojení s <a href=
+"http://www.nagios.org/">Nagiosem</a>. Vše se nastavuje na
+monitorovacím serveru v souboru <code>/etc/munin/munin.conf</code>.
+Inspirovat se můžeme třeba příklady v ukázkové konfiguraci a
+nastavit posílání emailů:</p>
+<div class="codes">
+<pre>
+contact.someuser.command mail -s "Munin notification" somejuser@fnord.comm
+</pre></div>
+<p>Pokud chceme různá varování zpracovat jiným způsobem (třeba
+některá přeposílat na mobil), je vhodné ještě vynutit posílání
+každé události v samostatném mailu:</p>
+<div class="codes">
+<pre>
+contact.someuser.max_messages 1
+</pre></div>
+<h3>Vlastní plugin</h3>
+<p>I když spektrum již napsaných pluginů je poměrně široké, stejně
+se může stát, že monitorování nějaké veličiny ještě nikdo
+nepotřeboval, a budeme si muset pomoci sami. Naštěstí pluginy pro
+Munin se píší snadno a můžete si pro ně vybrat libovolný
+programovací jazyk, takže by to neměl být velký problém. Jen je
+potřeba mít na paměti, že plugin se pouští poměrně často a neměl by
+být příliš náročný.</p>
+<p>Jako ukázkový vytvoříme plugin pro čtení teploty z jednoduchého
+teplotního čidla připojeného na sériový port, které přímo vypisuje
+hodnoty teploty.</p>
+<p>Nejjednodušší je asi použít shell, takže tedy skriptu dáme
+standardní hlavičku:</p>
+<div class="codes">
+<pre>
+#!/bin/sh
+</pre></div>
+<p>Jméno sériového portu určíme z názvu spuštěného programu:</p>
+<div class="codes">
+<pre>
+name=`basename $0 | sed 's/^temp_//g'`
+</pre></div>
+<p>Na parametr <code>config</code> musí plugin odpovědět parametry
+pro grafy. Lze nastavit prakticky vše co RRDtool umí, dále zadáváme
+název grafu a os, kategorii, ve které se má plugin zobrazit
+(<code>graph_category</code>) a dále nejméně jednu položku, která
+nadefinuje monitorovaná data (<code>název.label</code>):</p>
+<div class="codes">
+<pre>
+if [ "$1" = "config" ]; then
+    echo graph_title Temperature on $name
+    echo 'graph_args --base 1000 -l 0'
+    echo 'graph_category temperature'
+    echo "graph_vlabel temp in °C"
+    echo "temp.label $name"
+    exit 0
+fi
+</pre></div>
+<p>Protože se náš plugin umí sám nastavit, na parametr
+<code>autoconf</code> odpovíme <code>yes</code>:</p>
+<div class="codes">
+<pre>
+if [ "$1" = "autoconf" ]; then
+    echo yes
+    exit 0
+fi
+</pre></div>
+<p>Ostatní parametry si můžeme dovolit ignorovat a přímo vypsat
+aktuální hodnotu měření ve formátu <code>název.value
+hodnota</code>. Pro náš konkrétní případ je potřeba nastavit
+správné parametry sériovému portu a pak již jen upravit přečtené
+číslo do správné podoby:</p>
+<div class="codes">
+<pre>
+stty -F /dev/$name 500:5:cbd:8a3b:3:1c:7f:15:4:0:1:0:11:130:12:f:17:16:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0:0
+# výše uvedený text je celý na jednom řádku!
+echo -n "temp.value "
+head -n 1 /dev/$name  | tr -d C+
+</pre></div>
+<p>Podrobnější popis psaní pluginů samozřejmě najdete v
+dokumentaci, nebo ještě lépe na <a href=
+"http://munin.projects.linpro.no/wiki/HowToWritePlugins">wiki</a>
+projektu.</p>
+<h3>Pár slov na závěr</h3>
+<p>Munin je opravdu snadno nastavitelný systém, který díky
+automatické konfiguraci je dokonce schopný monitorovat základní
+parametry s minimální snahou obsluhy. Rozšiřitelnost dalšími
+pluginy je opravdu snadná a zvládne to kdokoliv se základní
+znalostí libovolného jazyka, ve kterém se rozhodne data
+spravovat.</p>
+<p>Drobnou vadou na kráse může být nemožnost konfigurovat intervaly
+měření (což by měly opravit nové verze). Dále určitě nepotěší
+nenažranost některých monitorovacích pluginů, které si zaslouží
+přepsat. Většina z nich ovšem již má své nástupce v bug trackeru,
+takže se tato situace snad také zlepší.</p>
+<p>Takže pokud chcete snadno získat přehled o stavu svých serverů,
+Munin může být ta správná volba pro vás.</p>
+{% endblock %}

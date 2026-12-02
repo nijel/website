@@ -1,0 +1,59 @@
+from django.conf import settings
+from django.http import Http404, HttpResponse
+from django.shortcuts import render
+from django.urls import path
+from django.views.static import serve
+
+
+def health(request):
+    return HttpResponse("ok\n", content_type="text/plain")
+
+
+def legacy_media(request, asset):
+    site = settings.CIHAR_SITE
+    roots = [
+        settings.BASE_DIR / site / "static" / site,
+        settings.BASE_DIR / "common" / "static" / "common",
+    ]
+    if site == "blog":
+        roots.append(settings.MEDIA_ROOT)
+    if any(part.startswith(".") for part in asset.split("/")):
+        raise Http404
+    for root in roots:
+        try:
+            return serve(request, asset, document_root=root)
+        except Http404:
+            continue
+    raise Http404
+
+
+def well_known(request, asset):
+    if any(part.startswith(".") for part in asset.split("/")):
+        raise Http404
+    root = settings.BASE_DIR / "website" / "static" / "website" / "well-known"
+    return serve(request, asset, document_root=root)
+
+
+def collected_static(request, asset):
+    return serve(request, asset, document_root=settings.STATIC_ROOT)
+
+
+def permission_denied(request, exception):
+    return render(request, "common/403.html", status=403)
+
+
+def page_not_found(request, exception):
+    return render(request, "common/404.html", status=404)
+
+
+def server_error(request):
+    return render(request, "common/500.html", status=500)
+
+
+urlpatterns = [
+    path("healthz", health),
+    path("favicon.ico", legacy_media, {"asset": "favicon.ico"}),
+    path("robots.txt", legacy_media, {"asset": "robots.txt"}),
+    path("media/<path:asset>", legacy_media),
+    path("static/<path:asset>", collected_static),
+]

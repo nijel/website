@@ -20,7 +20,7 @@ def debrepo_context(request):
                             'description': pkg['description'].split('\n')[0],
                             'long_description': pkg['description'].split('\n')[1:],
                         }
-                        if not pkg['package'] in sectionlist:
+                        if pkg['package'] not in sectionlist:
                             sectionlist[pkg['package']] = {}
                         sectionlist[pkg['package']].update(data)
             if len(sectionlist) > 0:

@@ -1,0 +1,39 @@
+{% extends "website/base.html" %}
+{% load i18n %}
+
+{% block content %}
+
+<p>
+{% blocktrans %}
+Here is various software on which I work. Some of it are just quick
+implementations of some missing functionality, but there are also big projects
+like phpMyAdmin or Gammu.
+{% endblocktrans %}
+</p>
+
+{% for program in programs %}
+<h2><a href="{{ program.url }}">{{ program.name }}</a></h2>
+{% if program.smallshot %}
+<a class="smallshot" href="{{ program.shotlink }}"><img src="{{ program.smallshot }}" alt="{{ program.shottitle }}" /></a>
+{% endif %}
+<p>
+{% autoescape off %}
+{{ program.description }}
+{% endautoescape %}
+</p>
+<p>
+<strong>{% trans "Website:" %}</strong> <a href="{{ program.url }}">{{ program.url }}</a>
+</p>
+
+{% if program.links %}
+{% for link in program.links %}
+<p>
+<strong>{{ link.name }}:</strong> <a href="{{ link.url }}">{{ link.url }}</a>
+</p>
+{% endfor %}
+{% endif %}
+
+{% endfor %}
+
+{% endblock %}
+

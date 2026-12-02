@@ -1,0 +1,51 @@
+{% extends "website/base.html" %}
+{% load i18n %}
+{% block content %}
+
+<h2>{% trans "Email" %}</h2>
+
+<p>
+{% blocktrans %}
+Preferred way to contact me is using email - <a href="mailto:michal@cihar.com">michal@cihar.com</a>.
+{% endblocktrans %}
+</p>
+
+<h2>PGP</h2>
+
+<p>{% trans "To send me encrypted email, please use following PGP key:" %}</p>
+
+<pre><code>63CB 1DF1 EF12 CF2A C0EE  5A32 9C27 B313 42B7 511D</code></pre>
+
+<p><a href="/media/michal-cihar.asc">{% trans "Download the PGP public key" %}</a></p>
+
+<h2>{% trans "Jabber" %}</h2>
+
+<p>
+{% blocktrans %}
+For urgent stuff you might want to use jabber - <a href="xmpp:michal@cihar.com">michal@cihar.com</a>.
+{% endblocktrans %}
+</p>
+
+<h2>{% trans "IRC" %}</h2>
+
+<p>
+{% blocktrans %}You can find me on FreeNode network as nijel.{% endblocktrans %}
+</p>
+
+<h2>{% trans "Snail mail" %}</h2>
+
+<p>
+{% blocktrans %}
+Last possibility that (sometimes) works is snail mail:
+{% endblocktrans %}
+</p>
+
+<pre itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+Michal Čihař
+<span itemprop="streetAddress">Zdiměřická 1439/8</span>
+<span itemprop="postalCode">149 00</span> - <span itemprop="addressLocality">Praha 4</span>
+<span itemprop="addressCountry">Czech Republic</span>
+</pre>
+
+
+{% endblock %}

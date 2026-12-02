@@ -1,5 +1,5 @@
 #!/bin/sh
-./manage.py makemessages -a  -i 'ext/*'
+python manage.py makemessages -a -i 'legacy/*'
 
 sed -i 's/"Report-Msgid-Bugs-To:.*/"Report-Msgid-Bugs-To: michal@cihar.com\\n"/' locale/*/*/*.po
 

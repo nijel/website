@@ -1,0 +1,157 @@
+{% extends "website/base.html" %}
+
+{% block content %}
+<h2>Balíčky pro Debian - 10. Speciální balíčky</h2>
+
+<blockquote>
+  <p>Balíček pro jednoduchý program už umíme, dnes se podíváme na některé
+speciální balíčky, které budou potřebovat trochu zvláštní péče.</p>
+</blockquote>
+
+<h3>Sdílené knihovny</h3>
+
+<p>Jak se rozdělují soubory do balíčků knihoven již bylo popsáno v díle věnujícím
+se programu <code>dh_install</code> - <a href="06-install.html">6. Instalace souborů</a>, takže už
+víme, že při balení knihovny budeme mít nejméně dva balíčky - <code>libbar0</code> a
+<code>libbar-dev</code>. Kromě nich je ještě dobré vytvořit balíček s ladicími
+informacemi <code>libbar0-dbg</code> (k tomu nám pomůže <code>dh_strip</code> popsaný dříve) a pokud
+knihovna obsahuje i větší množství dat, můžeme je od ní oddělit do balíčku
+<code>libbar-common</code>.</p>
+
+<p>Balíčků nám tedy může vzniknout mnoho a určitě by mezi nimi měly být nějaké
+závislosti, aby jsme dostali vždy funkční balíček. Pro vývojový balíček budeme
+určitě potřebovat knihovnu ve stejné verzi, proto musí záviset na 
+<code>libbar0 (= ${binary:Version})</code>. Balíček s daty je sice samostatně celkem k
+ničemu, ale i přes to si ho někdo může chtít nainstalovat bez knihovny
+(například může chtít použít data v něm obsažená v jiném programu), a proto
+použijeme jen doporučení (<code>Suggests</code>) na <code>libbar0</code>. Vlastní knihovna oproti
+tomu data určitě potřebovat bude, proto zde závislost musíme zavést, podle
+charakteru dat musíme vybrat, jak striktně budeme vyžadovat stejnou verzi.
+Obvykle se ovšem používá závislost na stejné nebo novější verzi, tedy 
+<code>libbar-common (&gt;= ${source:Version})</code>. Poslední je balíček s ladicími symboly
+a ten samozřejmě nemá smysl s jinou verzí knihovny, než ze které byl vytvořen
+- <code>libbar0 (= ${binary:Version})</code>.</p>
+
+<p>Ostatní problémy, se kterými se můžete při vytváření balíčků knihovny se již
+nijak neliší od jiných balíčků, ale na správné závislosti je třeba si dávat
+pozor.</p>
+
+<h3>Moduly a skripty v Pythonu</h3>
+
+<p>Moduly pro Python by v systému měly být k dispozici pokud možno pro všechny
+nainstalované verze Pythonu a měly by být zkompilované do byte-kódu. To je asi
+hlavní požadavek, který dal vzniknout dvěma programům pro přípravu pythoních
+balíčků - <code>python-central</code> a <code>python-support</code>. Oba v současné době nabízejí
+srovnatelné možnosti a jediný důvod proč budu dále popisovat <code>python-central</code>
+je ten, že jej používám, <code>python-support</code> by posloužil stejně dobře. Mezi
+autory těchto programů panuje sice menší nevraživost, ale to nevadí tomu, aby
+vám kterýkoliv z nich dobře posloužil.</p>
+
+<p>Oba dva přesunou moduly do svého adresáře a při instalaci je zkompilují do
+byte kódu a nějakým způsobem je předhodí Pythonu. Toto samozřejmě funguje jen
+pro moduly, které jsou napsané jen v Pythonu a neobsahují žádnou kompilovanou
+část. Tyto kompilované je potřeba při vytváření balíčku zkompilovat pro
+všechny podporované verze Pythonu. Program <code>pyversions</code> nám prozradí, které
+verze jsou v současné době podporvané a v <code>debian/rules</code> se pak podle toho
+musíme zařídit a použít všechny verze Pythonu, takže například kompilace bude
+vypadat následovně:</p>
+
+<pre><code>PYVERSIONS=$(shell pyversions -r)
+...
+build-stamp:
+    dh_testdir
+    # Build normal modules
+    set -e; \
+    for python in $(PYVERSIONS) ; do \
+        $$python setup.py build ; \
+    done
+</code></pre>
+
+<p>Dále ve finální fázi vytváření balíčku musíme spustit pomocný skript
+<code>dh\_pycentral</code>, který nám dopočítá některé substituční proměnné pro
+<code>debian/control</code> a vygeneruje skriptíky pro správné nainstalování modulů v
+systému.</p>
+
+<p>V souboru <code>debian/control</code> musíme kromě nových závislostí (<code>python-all-dev</code> a
+<code>python-central</code>) uvést několik nových polí:</p>
+
+<pre><code>Source: python-bar
+...
+XS-Python-Version: all
+
+Package: python-bar
+...
+Provides: ${python:Provides}
+XB-Python-Version: ${python:Versions}
+Depends: ${shlibs:Depends}, ${python:Depends}
+</code></pre>
+
+<p>Pole <code>XS-Python-Version</code> u zdrojového balíčku určuje, pro které verze Pythonu
+balíček je možné balíček zkompilovat, obvykle je to možné pro všechny a můžeme
+tedy použít hodnotu <code>all</code>. U binárního balíčku se pak do <code>XB-Python-Version</code>
+doplní, pro jaké verze Pythonu byl balíček zkompilován a v závislostech
+používáme další nově vygenerované proměnné.</p>
+
+<p>To by pro základní moduly pro Python mělo stačit, podrobnější popis
+Pproblematiky naleznete na <a href="http://wiki.debian.org/DebianPython/NewPolicy">wiki</a>.</p>
+
+<h3>Démoni</h3>
+
+<p>Poslední případ balíčku, který si dnes popíšeme jsou démoni. Tedy spíš cokoliv
+co se spouští při startu systému a má spouštěcí skript. Nejdůležitější část je
+vytvořit tento spouštěcí skript, vlastní instalaci a zařazení do startovací
+sekvence již zařídí <code>dh_installinit</code>. Spouštěcí skript umístíme do zdrojového
+balíčku jako <code>debian/binární-balíček.init</code>. </p>
+
+<p>Pokud démon má nějaké parametry z příkazové řádky, je vhodné dát uživateli
+možnost je změnit v konfiguračním souboru umístěném do <code>/etc/default/</code>. Tento
+adresář obsahuje části skriptů, které jsou obvykle použity ve spouštěcím
+skriptu právě pro specifikaci parametrů spouštěných služeb. Pokud ve zdrojovém
+balíčku budeme mít soubor <code>debian/binární-balíček.default</code>, nainstaluje ho
+<code>dh_installinit</code> jako <code>/etc/default/binární-balíček</code> a pak ho můžeme ze
+spouštěcího skriptu použít. </p>
+
+<p>Jak by tedy spouštěcí skript měl vypadat? Protože Debian dodržuje zásady LSB,
+měl by obsahovat standardní hlavičku s informace o službě kterou poskytuje.
+Pokud jsme vytvářeli balíček programem <code>dh_make</code>, ten nám vytvořil ukázkový
+spouštěcí skript jako <code>debian/init.d.ex</code> a tento nám může dobře posloužit jako
+základ pro další práci.</p>
+
+<h3>Používání databáze</h3>
+
+<p>Pokud program používá databázi, máme také možnost tyto databázi vytvářet v
+rámci skriptíků spouštěných při instalaci a vytvořit konfigurační soubor s
+přístupovými parametry do databáze. Veškerou tuto činnost má na starosti
+balíček <code>dbconfig-common</code>. Ten v současné době podporuje MySQL, PostgreSQL a
+SQLite a umožní základní nastavení databáze, vytvoření uživatelů a na případné 
+dotazy se ptá uživatele pomocí debconfu. </p>
+
+<p>Kompletní návod k použití zde vypisovat nebudu, ale v zásadě je použití
+jednoduché a ukážeme si ho na příkladu pro MySQL (pro jiné databáze stačí
+změnit mysql v následujících příkladech za odpovídající text). Stačí přidat
+skript pro vytváření potřebných tabulek do balíčku jako
+<code>/usr/share/dbconfig-common/data/jméno_balíčku/install/mysql</code> a ve skriptíkách
+přidat volání <code>dbconfig-common</code>. Do <code>jméno_balíčku.config</code> přijde jen
+konfigurace:</p>
+
+<pre><code>. /usr/share/debconf/confmodule
+if [ -f /usr/share/dbconfig-common/dpkg/config.mysql ]; then
+        . /usr/share/dbconfig-common/dpkg/config.mysql
+        dbc_go jméno_balíčku $@
+fi
+</code></pre>
+
+<p>V <code>jméno_balíčku.postinst</code> pak můžeme i třeba vygenerovat konfigurační soubor
+v PHP (<code>dbconfig-common</code> nabízí i jiné formáty):</p>
+
+<pre><code>. /usr/share/dbconfig-common/dpkg/postinst.mysql
+dbc_generate_include_owner=www-data
+dbc_generate_include=php:/etc/jméno_balíčku/config-db.php
+dbc_go jméno_balíčku $@
+</code></pre>
+
+<p>Pak už jen stačí zařídit, aby se vygenerovaný soubor nějak použil v aplikaci a
+vše by mělo automaticky fungovat. Podotýkám, že toto je nejjednodušší použití,
+ale je možné dělat i mnohem složitější operace, včetně aktualizace struktury
+databáze při aktualizaci na novou verzi.</p>
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends "common/core.html" %}
+{% load i18n %}
+
+{% block core_head %}
+<meta name="google-site-verification" content="MMEu4KD3D2jLqHm-EkEizkdmw85brebSQnS-QhaxVjM" />
+  <meta name="msvalidate.01" content="C54E764ED13C79FE061624935A59B560" />
+  <meta name="description" content="{% block description %}Michal Čihař's Weblog, random thoughts about everything...{% endblock %}" />
+  <meta name="keywords" content="gammu,phpmyadmin,wammu,smsd,pentax,django,python" />
+  <link rel="copyright" href="/license/" />
+  <meta property="og:site_name" content="Michal Čihař" />
+  <meta property="og:title" content="{% include "common/title.html" %}" />
+  <meta property="article:author" content="https://www.facebook.com/michal.cihar" />
+  <meta property="og:type" content="article" />
+  <link href="https://mastodon.social/@nijel" rel="me" />
+  {% block ogtags %}
+  {% endblock %}
+
+  <title>{% include "common/title.html" %} - Michal Čihař</title>
+
+  <link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/atom.xml" title="Michal Čihař's Weblog (Atom 1.0)"/>
+  <link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/rss.xml" title="Michal Čihař's Weblog (RSS 2.0)"/>
+  <link rel="alternate" type="application/rss+xml" href="https://blog.cihar.com/index.xml" title="Michal Čihař's Weblog (RSS 1.0)"/>
+{% block extrahead %}
+{% endblock %}
+{% endblock %}
+{% block sidefollow %}
+<div class="sidebox">
+<div class="boxtitle">{% trans "Planets" %}</div>
+<div class="boxcontent">
+<ul>
+<li><a href="http://planet.debian.org/">{% trans "Planet Debian" %}</a></li>
+<li><a href="https://planet.phpmyadmin.net/">{% trans "Planet phpMyAdmin" %}</a></li>
+<li><a href="http://planet.opensuse.org/">{% trans "Planet openSuSE" %}</a></li>
+</ul>
+</div>
+</div>
+{% endblock %}

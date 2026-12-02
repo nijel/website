@@ -1,0 +1,113 @@
+{% load i18n %}
+<!DOCTYPE html>
+
+<html lang="{% trans "en" %}">
+<!--! This is main page template used for all other pages. -->
+ <head profile="http://purl.org/uF/2008/03/ http://purl.org/uF/hAtom/0.1/">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="author" content="Michal &#268;iha&#345;" />
+  <meta name="copyright" content="Copyright &copy; 2003 - {{ current_year }} Michal &#268;iha&#345;" />
+
+{% block core_head %}
+{% endblock %}
+  
+  <link rel="stylesheet" type="text/css" href="/media/style.css" />
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="/media/touch-icon-iphone.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="/media/touch-icon-ipad.png" />
+  <link rel="apple-touch-icon" sizes="114x114" href="/media/touch-icon-iphone-retina.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="/media/touch-icon-ipad-retina.png" />
+
+  <meta name="robots" content="index, follow" />
+  
+ </head>
+
+ <body>
+    <header>
+    <h1>Michal Čihař - {% include "common/title.html" %}</h1>
+    <nav>
+    <ul class="menu">
+        <li><a href="{% trans "https://cihar.com/" %}">{% trans "Home" %}</a></li>
+        <li><a href="{% trans "https://cihar.com/contact/" %}">{% trans "Contact" %}</a></li>
+        <li><a href="https://blog.cihar.com/">{% trans "Blog" %}</a></li>
+        <li><a href="{% trans "https://cihar.com/software/" %}">{% trans "Software" %}</a></li>
+        <li><a href="{% trans "https://cihar.com/publications/" %}">{% trans "Publications" %}</a></li>
+        <li><a href="{% trans "https://photos.cihar.com/gallery/" %}">{% trans "Photography" %}</a></li>
+    </ul>
+    </nav>
+    </header>
+
+<div class="contentwrapper">
+<div class="content">
+{% if messages %}
+{% for message in messages %}
+<p{% if message.tags %} class="{{ message.tags }}"{% endif %}>{{ message }}</p>
+{% endfor %}
+{% endif %}
+{% block content %}
+{% endblock %}
+</div>
+</div>
+
+<aside>
+<div class="sidebar">
+
+{% if translations %}
+<div class="sidebox">
+<div class="boxtitle">{% trans "Translations" %}</div>
+<div class="boxcontent">
+<ul>
+{% for lang in translations %}
+<li><a href="{{ lang.url }}">{{ lang.name }}</a></li>
+{% endfor %}
+</ul>
+</div>
+</div>
+{% endif %}
+
+{% block sidebar %}
+{% endblock %}
+<div class="sidebox">
+<div class="boxtitle">{% trans "Follow me" %}</div>
+<div class="boxcontent">
+<ul>
+<li><a href="https://blog.cihar.com/">{% trans "Blog" %}</a></li>
+<li><a href="https://blog.cihar.com/rss.xml">{% trans "Blog RSS feed" %}</a></li>
+<li><a href="https://blog.cihar.com/atom.xml">{% trans "Blog Atom feed" %}</a></li>
+<li><a href="https://twitter.com/mcihar">{% trans "Twitter" %}</a></li>
+<li><a href="https://twitter.com/WeblateOrg">{% trans "Twitter for Weblate" %}</a></li>
+</ul>
+</div>
+</div>
+{% block sidefollow %}
+{% endblock %}
+<div class="sidebox">
+<div class="boxtitle">{% trans "Support me" %}</div>
+<div class="boxcontent">
+{% include site_donate_template %}
+{% block supportme %}{% endblock %}
+</div>
+</div>
+{% block sidebottom %}
+{% endblock %}
+
+</div>
+</aside>
+
+<footer>
+  <ul id="footer">
+    <li>Copyright &copy; 2001 - {{ current_year }} <span class="vcard"><a class="url fn" href="https://cihar.com/">Michal Čihař</a><a href="mailto:michal@cihar.com" class="email"></a></span></li>
+    <li><a href="/license/" rel="license">{% trans "License" %}</a></li>
+    <li><a href="https://cihar.com/donate/" rel="payment" title="{% trans "Support me by donating money" %}!">{% trans "Donate" %}</a></li>
+    <li><a href="/search/" title="{% trans "Search this site" %}">{% trans "Search" %}</a></li>
+
+    <li class="last">{% blocktrans %}Powered by <a href="https://www.djangoproject.com/">Django</a>{% endblocktrans %}</li>
+  </ul>
+</footer>
+
+{% include site_footer_template %}
+
+ </body>
+</html>
