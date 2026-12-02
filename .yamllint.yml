@@ -1,6 +1,9 @@
 extends: default
 
 rules:
+  comments:
+    # Renovate uses one space before the version comment on pinned actions.
+    min-spaces-from-content: 1
   document-start: disable
   line-length:
     max: 500
