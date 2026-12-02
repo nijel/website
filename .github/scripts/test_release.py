@@ -10,6 +10,7 @@ from release import (
     Registry,
     ReleasePlan,
     existing_plan_artifact,
+    has_successful_publish,
     next_version,
     prepare,
     publish_release,
@@ -21,6 +22,18 @@ MANIFEST = Manifest(b'{"schemaVersion":2}', MANIFEST_TYPES[0])
 DIGEST = MANIFEST.digest
 PLAN = ReleasePlan("2026.12.3", SOURCE, DIGEST)
 IMAGE = f"ghcr.io/nijel/website@{DIGEST}"
+PUBLISH_CHECK = {
+    "conclusion": "success",
+    "app": {"slug": "github-actions"},
+    "details_url": "https://github.com/nijel/website/actions/runs/23/job/45",
+}
+CI_RUN = {
+    "path": ".github/workflows/ci.yml",
+    "head_sha": SOURCE,
+    "head_branch": "main",
+    "event": "push",
+    "conclusion": "success",
+}
 
 
 class PrepareTests(unittest.TestCase):
@@ -35,12 +48,15 @@ class PrepareTests(unittest.TestCase):
 
     def test_prepare_uses_trigger_month_and_existing_git_and_image_tags(self):
         self.github.get.side_effect = [
-            {"workflow_runs": [{"id": 23}]},
+            CI_RUN,
             {"created_at": "2026-12-31T23:59:59Z"},
         ]
-        self.github.pages.return_value = [
-            [{"ref": "refs/tags/v2026.12.2"}],
-            [{"ref": "refs/tags/v2026.12.10"}],
+        self.github.pages.side_effect = [
+            [{"check_runs": [PUBLISH_CHECK]}],
+            [
+                [{"ref": "refs/tags/v2026.12.2"}],
+                [{"ref": "refs/tags/v2026.12.10"}],
+            ],
         ]
         self.registry.manifest.return_value = MANIFEST
         self.registry.tags.return_value = ["2026.12.12", "sha-example", "latest"]
@@ -50,23 +66,41 @@ class PrepareTests(unittest.TestCase):
         self.assertEqual(plan, ReleasePlan("2026.12.13", SOURCE, DIGEST))
         self.assertEqual(
             self.github.get.call_args_list[0],
+            call(f"{REPO}/actions/runs/23"),
+        )
+        self.assertEqual(
+            self.github.pages.call_args_list[0],
             call(
-                f"{REPO}/actions/workflows/ci.yml/runs?branch=main&event=push&head_sha={SOURCE}&status=success"
+                f"{REPO}/commits/{SOURCE}/check-runs?check_name=publish&status=completed"
             ),
         )
         self.registry.manifest.assert_called_once_with(f"sha-{SOURCE}")
 
     def test_missing_successful_ci(self):
-        self.github.get.return_value = {"workflow_runs": []}
+        self.github.pages.return_value = [{"check_runs": []}]
         with self.assertRaisesRegex(ValueError, "Wait for CI"):
             prepare(self.github, self.registry, REPO, "20", SOURCE)
         self.registry.manifest.assert_not_called()
 
     def test_missing_tested_image(self):
-        self.github.get.return_value = {"workflow_runs": [{"id": 23}]}
+        self.github.pages.return_value = [{"check_runs": [PUBLISH_CHECK]}]
+        self.github.get.return_value = CI_RUN
         self.registry.manifest.return_value = None
         with self.assertRaisesRegex(ValueError, "missing from GHCR"):
             prepare(self.github, self.registry, REPO, "20", SOURCE)
+
+    def test_only_successful_ci_for_the_exact_main_push_is_eligible(self):
+        self.github.pages.return_value = [{"check_runs": [PUBLISH_CHECK]}]
+        for override in (
+            {"path": ".github/workflows/release.yml"},
+            {"head_sha": "b" * 40},
+            {"head_branch": "feature"},
+            {"event": "pull_request"},
+            {"conclusion": "failure"},
+        ):
+            with self.subTest(override=override):
+                self.github.get.return_value = {**CI_RUN, **override}
+                self.assertFalse(has_successful_publish(self.github, REPO, SOURCE))
 
     def test_reuses_prior_run_plan(self):
         self.github.get.return_value = {"artifacts": [{"id": 12, "expired": False}]}

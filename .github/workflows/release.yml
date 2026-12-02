@@ -19,6 +19,7 @@ jobs:
       artifact_id: ${{ steps.plan.outputs.artifact_id || steps.upload.outputs.artifact-id }}
     permissions:
       actions: read
+      checks: read
       contents: read
       packages: read
     steps:

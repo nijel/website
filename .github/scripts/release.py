@@ -196,16 +196,42 @@ def existing_plan_artifact(github: API, repo: str, run_id: str) -> str:
     return str(artifacts[0]["id"])
 
 
+def has_successful_publish(github: API, repo: str, source_sha: str) -> bool:
+    checks = github.pages(
+        f"{repo}/commits/{source_sha}/check-runs?check_name=publish&status=completed"
+    )
+    repository = re.escape(repo.removeprefix("/repos"))
+    run_url = re.compile(
+        rf"https://github\.com{repository}/actions/runs/(\d+)/job/\d+", re.IGNORECASE
+    )
+    for page in checks:
+        for check in page["check_runs"]:
+            if (
+                check["conclusion"] != "success"
+                or (check["app"] or {}).get("slug") != "github-actions"
+            ):
+                continue
+            match = run_url.fullmatch(check["details_url"] or "")
+            if not match:
+                continue
+            run = github.get(f"{repo}/actions/runs/{match[1]}")
+            if (
+                run["path"] == ".github/workflows/ci.yml"
+                and run["head_sha"] == source_sha
+                and run["head_branch"] == "main"
+                and run["event"] == "push"
+                and run["conclusion"] == "success"
+            ):
+                return True
+    return False
+
+
 def prepare(
     github: API, registry: Registry, repo: str, run_id: str, source_sha: str
 ) -> ReleasePlan:
     if not SHA.fullmatch(source_sha):
         raise ValueError("Invalid release source commit")
-    query = urlencode(
-        {"branch": "main", "event": "push", "head_sha": source_sha, "status": "success"}
-    )
-    runs = github.get(f"{repo}/actions/workflows/ci.yml/runs?{query}")["workflow_runs"]
-    if not runs:
+    if not has_successful_publish(github, repo, source_sha):
         raise ValueError(f"Wait for CI to publish the tested image for {source_sha}")
     manifest = registry.manifest(f"sha-{source_sha}")
     if not manifest:
