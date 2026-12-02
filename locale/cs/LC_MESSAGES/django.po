@@ -12,8 +12,8 @@ msgstr ""
 "POT-Creation-Date: 2026-12-02 11:09-0600\n"
 "PO-Revision-Date: 2026-12-02 17:16+0000\n"
 "Last-Translator: Michal Čihař <michal@weblate.org>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/website/website/"
-"cs/>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/website/website/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -136,9 +136,11 @@ msgstr "Vyhledávání"
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"https://www.djangoproject.com/\">Djangem</a>"
 
+#: html/license.html:6
 msgid "Content License"
 msgstr "Licence obsahu"
 
+#: common/templates/common/license.html:9
 #, python-format
 msgid ""
 "Copyright &copy; 2001 - %(current_year)s, Michal Čihař. All rights reserved."
@@ -146,6 +148,7 @@ msgstr ""
 "Copyright &copy; 2001 - %(current_year)s, Michal Čihař. Všechna práva "
 "vyhrazena."
 
+#: html/license.html:12
 msgid ""
 "Content is licensed under a <a href=\"https://creativecommons.org/licenses/"
 "by-sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
@@ -154,21 +157,26 @@ msgstr ""
 "creativecommons.org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte "
 "autora-Zachovejte licenci 3.0 Unported</a> pokud není uvedeno jinak."
 
+#: html/license.html:14
 msgid "You are free"
 msgstr "Dílo smíte"
 
+#: html/license.html:17
 msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
 msgstr ""
 "<strong>Šířit</strong> — kopírovat, distribuovat a  sdělovat dílo veřejnosti"
 
+#: html/license.html:18
 msgid "<strong>to Remix</strong> — to adapt the work"
 msgstr ""
 "<strong>Upravovat</strong> — pozměňovat, doplňovat, využívat celé nebo "
 "částečně v jiných dílech"
 
+#: html/license.html:21
 msgid "Under the following conditions:"
 msgstr "Za těchto podmínek:"
 
+#: html/license.html:24
 msgid ""
 "<strong>Attribution</strong> — You must attribute the work in the manner "
 "specified by the author or licensor (but not in any way that suggests that "
@@ -178,6 +186,7 @@ msgstr ""
 "tomto díle způsobem, který stanovil autor nebo poskytovatel licence (ne však "
 "tak, aby vznikl dojem, že podporují vás nebo způsob, jakým dílo užíváte)."
 
+#: html/license.html:25
 msgid ""
 "<strong>Share Alike</strong> — If you alter, transform, or build upon this "
 "work, you may distribute the resulting work only under the same or similar "
@@ -187,9 +196,11 @@ msgstr ""
 "nebo použijete ve svém díle, máte povinnost výsledek své práce šířit pod "
 "stejnou nebo slučitelnou licencí."
 
+#: html/license.html:28
 msgid "With the understanding that:"
 msgstr "Dále berete na vědomí:"
 
+#: html/license.html:31
 msgid ""
 "<strong>Waiver</strong> — Any of the above conditions can be waived if you "
 "get permission from the copyright holder."
@@ -197,6 +208,7 @@ msgstr ""
 "<strong>Jiné podmínky</strong> &mdash; Výše uvedené podmínky se na vás "
 "nevztahují, pokud jste k tomu získali souhlas nositele autorských práv."
 
+#: html/license.html:32
 msgid ""
 "<strong>Public Domain</strong> — Where the work or any of its elements is in "
 "the public domain under applicable law, that status is in no way affected by "
@@ -205,6 +217,7 @@ msgstr ""
 "<strong>Volná díla</strong> &mdash; Je-li dílo nebo jeho část volným dílem "
 "dle příslušného právního řádu, má status volného díla před licencí přednost."
 
+#: html/license.html:33
 msgid ""
 "<strong>Other Rights</strong> — In no way are any of the following rights "
 "affected by the license:"
@@ -212,6 +225,7 @@ msgstr ""
 "<strong>Další práva</strong> &mdash; Touto licencí nejsou dotčena "
 "následující práva:"
 
+#: html/license.html:35
 msgid ""
 "Your fair dealing or <strong>fair use</strong> rights, or other applicable "
 "copyright exceptions and limitations;"
@@ -219,9 +233,11 @@ msgstr ""
 "<strong>Volná užití</strong> díla, zákonné licence nebo jiná zákonná omezení "
 "autorského práva;"
 
+#: html/license.html:36
 msgid "The author's <strong>moral</strong> rights;"
 msgstr "Autorova <strong>osobnostní</strong> práva;"
 
+#: html/license.html:37
 msgid ""
 "Rights other persons may have either in the work itself or in how the work "
 "is used, such as <strong>publicity</strong> or privacy rights."
@@ -229,6 +245,7 @@ msgstr ""
 "Případná práva třetích osob k dílu samotnému nebo způsobům jeho užití, jako "
 "například práva na <strong>ochranu osobnosti</strong> a soukromí."
 
+#: html/license.html:40
 msgid ""
 "<strong>Notice</strong> — For any reuse or distribution, you must make clear "
 "to others the license terms of this work. The best way to do this is with a "
@@ -864,125 +881,6 @@ msgstr ""
 
 msgid "Current supporters:"
 msgstr "Podporují mě:"
-
-#: html/license.html:6
-msgid "Content License"
-msgstr "Licence obsahu"
-
-#: common/templates/common/license.html:9
-#, python-format
-msgid ""
-"Copyright &copy; 2001 - %(current_year)s, Michal Čihař. All rights reserved."
-msgstr ""
-"Copyright &copy; 2001 - %(current_year)s, Michal Čihař. Všechna práva "
-"vyhrazena."
-
-#: html/license.html:12
-msgid ""
-"Content is licensed under a <a href=\"https://creativecommons.org/licenses/"
-"by-sa/3.0/\">CC BY-SA 3.0</a> unless stated otherwise."
-msgstr ""
-"Obsah těchto stránek je vydán pod licencí <a href=\"https://creativecommons."
-"org/licenses/by-sa/3.0/deed.cs\">Creative Commons Uveďte autora-Zachovejte "
-"licenci 3.0 Unported</a> pokud není uvedeno jinak."
-
-#: html/license.html:14
-msgid "You are free"
-msgstr "Dílo smíte"
-
-#: html/license.html:17
-msgid "<strong>to Share</strong> — to copy, distribute and transmit the work"
-msgstr ""
-"<strong>Šířit</strong> — kopírovat, distribuovat a  sdělovat dílo veřejnosti"
-
-#: html/license.html:18
-msgid "<strong>to Remix</strong> — to adapt the work"
-msgstr ""
-"<strong>Upravovat</strong> — pozměňovat, doplňovat, využívat celé nebo "
-"částečně v jiných dílech"
-
-#: html/license.html:21
-msgid "Under the following conditions:"
-msgstr "Za těchto podmínek:"
-
-#: html/license.html:24
-msgid ""
-"<strong>Attribution</strong> — You must attribute the work in the manner "
-"specified by the author or licensor (but not in any way that suggests that "
-"they endorse you or your use of the work)."
-msgstr ""
-"<strong>Uveďte autora</strong> — Máte povinnost uvést údaje o autorovi a "
-"tomto díle způsobem, který stanovil autor nebo poskytovatel licence (ne však "
-"tak, aby vznikl dojem, že podporují vás nebo způsob, jakým dílo užíváte)."
-
-#: html/license.html:25
-msgid ""
-"<strong>Share Alike</strong> — If you alter, transform, or build upon this "
-"work, you may distribute the resulting work only under the same or similar "
-"license to this one."
-msgstr ""
-"<strong>Zachovejte licenci</strong> — Pokud toto dílo jakkoliv  upravíte "
-"nebo použijete ve svém díle, máte povinnost výsledek své práce šířit pod "
-"stejnou nebo slučitelnou licencí."
-
-#: html/license.html:28
-msgid "With the understanding that:"
-msgstr "Dále berete na vědomí:"
-
-#: html/license.html:31
-msgid ""
-"<strong>Waiver</strong> — Any of the above conditions can be waived if you "
-"get permission from the copyright holder."
-msgstr ""
-"<strong>Jiné podmínky</strong> &mdash; Výše uvedené podmínky se na vás "
-"nevztahují, pokud jste k tomu získali souhlas nositele autorských práv."
-
-#: html/license.html:32
-msgid ""
-"<strong>Public Domain</strong> — Where the work or any of its elements is in "
-"the public domain under applicable law, that status is in no way affected by "
-"the license."
-msgstr ""
-"<strong>Volná díla</strong> &mdash; Je-li dílo nebo jeho část volným dílem "
-"dle příslušného právního řádu, má status volného díla před licencí přednost."
-
-#: html/license.html:33
-msgid ""
-"<strong>Other Rights</strong> — In no way are any of the following rights "
-"affected by the license:"
-msgstr ""
-"<strong>Další práva</strong> &mdash; Touto licencí nejsou dotčena "
-"následující práva:"
-
-#: html/license.html:35
-msgid ""
-"Your fair dealing or <strong>fair use</strong> rights, or other applicable "
-"copyright exceptions and limitations;"
-msgstr ""
-"<strong>Volná užití</strong> díla, zákonné licence nebo jiná zákonná omezení "
-"autorského práva;"
-
-#: html/license.html:36
-msgid "The author's <strong>moral</strong> rights;"
-msgstr "Autorova <strong>osobnostní</strong> práva;"
-
-#: html/license.html:37
-msgid ""
-"Rights other persons may have either in the work itself or in how the work "
-"is used, such as <strong>publicity</strong> or privacy rights."
-msgstr ""
-"Případná práva třetích osob k dílu samotnému nebo způsobům jeho užití, jako "
-"například práva na <strong>ochranu osobnosti</strong> a soukromí."
-
-#: html/license.html:40
-msgid ""
-"<strong>Notice</strong> — For any reuse or distribution, you must make clear "
-"to others the license terms of this work. The best way to do this is with a "
-"link to this web page."
-msgstr ""
-"<strong>Poznámka</strong> &mdash; Pokud budete toto dílo šířit, máte "
-"povinnost ostatní seznámit s podmínkami této licence. Nejjednodušším "
-"způsobem je uvedení odkazu na tuto webovou stránku."
 
 #: common/templates/common/license.html:43
 msgid "Software License"
