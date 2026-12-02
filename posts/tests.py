@@ -1,10 +1,11 @@
 import json
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from io import StringIO
 from unittest import skipUnless
 from unittest.mock import patch
 
 from django.contrib.admin.models import LogEntry
+from django.contrib.auth import get_user_model
 from django.contrib.auth.models import User
 from django.contrib.contenttypes.models import ContentType
 from django.contrib.sites.models import Site
@@ -12,7 +13,8 @@ from django.core import serializers
 from django.core.management import call_command
 from django.core.management.base import CommandError
 from django.db import connection
-from django.test import TransactionTestCase, override_settings
+from django.test import TestCase, TransactionTestCase, override_settings
+from django.urls import reverse
 from django_comments.models import Comment, CommentFlag
 from taggit.models import Tag, TaggedItem
 
@@ -119,3 +121,113 @@ class LegacyImportTests(TransactionTestCase):
         self.assertFalse(BlogEntry.objects.exists())
         self.assertFalse(User.objects.exists())
         self.assertEqual(Site.objects.get(pk=1).domain, "example.com")
+
+
+class PublishingTests(TestCase):
+    def test_staff_login_and_post_creation_in_admin(self):
+        admin = get_user_model().objects.create_superuser(
+            "sample-editor", password="sample-editor-test-password"
+        )
+        add_url = reverse("admin:posts_blogentry_add")
+        login_url = reverse("admin:login")
+        self.assertRedirects(self.client.get(add_url), f"{login_url}?next={add_url}")
+        response = self.client.post(
+            login_url,
+            {
+                "username": admin.username,
+                "password": "sample-editor-test-password",
+                "next": add_url,
+            },
+        )
+        self.assertRedirects(response, add_url)
+
+        response = self.client.post(
+            add_url,
+            {
+                "title": "Admin publishing example",
+                "slug": "admin-publishing-example",
+                "date_0": "2020-07-02",
+                "date_1": "09:00:00",
+                "body": "**Rendered** summary with a [link](https://example.test/).\n\nSecond paragraph.",
+                "body_markup_type": "markdown",
+                "language": "cs_CZ",
+                "tags": "Debian",
+            },
+        )
+        self.assertRedirects(response, reverse("admin:posts_blogentry_changelist"))
+        post = BlogEntry.objects.get(slug="admin-publishing-example")
+        self.assertEqual(post.author, admin)
+        self.assertEqual(post.date, datetime(2020, 7, 2, 7, tzinfo=UTC))
+        self.assertCountEqual(post.tags.names(), ["Czech", "Debian"])
+        self.assertIn("<strong>Rendered</strong>", post.body.rendered)
+        self.assertEqual(post.summary, "Rendered summary with a link.")
+
+    def test_restructuredtext_post_preserves_explicit_summary(self):
+        author = get_user_model().objects.create_user("sample-author")
+        post = BlogEntry.objects.create(
+            author=author,
+            title="Legacy markup example",
+            slug="legacy-markup",
+            date=datetime(2020, 7, 2, tzinfo=UTC),
+            body="An **important** example.",
+            body_markup_type="restructuredtext",
+            summary="Editorial summary.",
+        )
+        post.refresh_from_db()
+        self.assertHTMLEqual(
+            post.body.rendered, "<p>An <strong>important</strong> example.</p>"
+        )
+        self.assertEqual(post.summary, "Editorial summary.")
+        self.assertEqual(list(post.tags.names()), ["English"])
+
+
+class BlogCommandTests(TestCase):
+    def test_seed_sample_can_run_twice(self):
+        for _ in range(2):
+            call_command("seedsample", stdout=StringIO())
+        self.assertEqual(
+            get_user_model().objects.filter(username="sample-author").count(), 1
+        )
+        self.assertEqual(BlogEntry.objects.count(), 1)
+        post = BlogEntry.objects.published().get(slug="sample-post")
+        self.assertEqual(post.title, "Sample blog post")
+        self.assertTrue(post.tags.filter(slug="debian").exists())
+
+    def test_dumpblog_exports_only_tagged_posts_with_raw_markup(self):
+        author = get_user_model().objects.create_user("sample-author")
+        dated = datetime(2020, 7, 2, tzinfo=UTC)
+        for slug, date, tagged in (
+            ("newer-example", dated + timedelta(days=1), True),
+            ("unrelated-example", dated, False),
+            ("older-example", dated, True),
+        ):
+            post = BlogEntry.objects.create(
+                author=author,
+                title=slug,
+                slug=slug,
+                date=date,
+                body="**Exported** markup.",
+                summary="Export summary.",
+            )
+            if tagged:
+                post.tags.add("Debian")
+
+        result = StringIO()
+        call_command("dumpblog", "debian", stdout=result)
+        posts = json.loads(result.getvalue())
+        self.assertEqual(
+            [post["slug"] for post in posts], ["older-example", "newer-example"]
+        )
+        self.assertEqual(
+            posts[0],
+            {
+                "title": "older-example",
+                "slug": "older-example",
+                "date": "2020-07-02T00:00:00Z",
+                "body": "**Exported** markup.",
+                "body_markup_type": "markdown",
+                "summary": "Export summary.",
+                "image": "",
+                "image_url": "",
+            },
+        )

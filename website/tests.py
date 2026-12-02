@@ -1,0 +1,173 @@
+from datetime import UTC, datetime, timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest import skipUnless
+
+from django.conf import settings
+from django.contrib.auth import get_user_model
+from django.test import TestCase, override_settings
+from django.utils import timezone
+
+from posts.models import BlogEntry
+
+
+@skipUnless(settings.CIHAR_SITE == "website", "Website profile")
+@override_settings(ALLOWED_HOSTS=["cihar.com", "cs.cihar.com", "testserver"])
+class WebsiteTests(TestCase):
+    def test_public_pages(self):
+        for path, content in (
+            ("/software/", 'href="/software/dofcalc/"'),
+            ("/software/dofcalc/", "DOF Calc helps you calculate the depth of field"),
+            (
+                "/software/codeconv/screenshots/",
+                "/media/screenshots/codeconv/small/codeconv.png",
+            ),
+            ("/publications/", 'href="/publications/debian/01-uvod.html"'),
+            ("/publications/debian/01-uvod.html", "Balíčky pro Debian - 1. Úvod"),
+            ("/talks/", 'href="/talks/2012/osc-weblate/"'),
+            ("/talks/2012/osc-weblate/", "Online translating using Weblate"),
+            ("/contact/", 'href="mailto:michal@cihar.com"'),
+            ("/donate/", 'href="bitcoin:'),
+            ("/donate/thanks/", "Thanks a lot for your donation"),
+            ("/license/", "CC BY-SA 3.0"),
+            ("/search/", "<gcse:search>"),
+            ("/.well-known/keybase.txt", "https://keybase.io/nijel"),
+        ):
+            with self.subTest(path=path):
+                self.assertContains(self.client.get(path), content)
+
+    def test_legacy_redirects(self):
+        for path, destination in (
+            ("/software/ukolovnik/demo/", "/software/ukolovnik/"),
+            ("/slovnik-debian/", "/software/slovnik/"),
+            ("/thing/legacy/", "/donate/"),
+        ):
+            with self.subTest(path=path):
+                self.assertRedirects(self.client.get(path), destination)
+
+    def test_host_selects_language_and_translation_link(self):
+        path = "/contact/?source=test&view=full"
+        czech = self.client.get(path, headers={"host": "cs.cihar.com"})
+        self.assertContains(czech, '<html lang="cs">')
+        self.assertContains(
+            czech, '<a href="https://cs.cihar.com/software/">Programy</a>', html=True
+        )
+        self.assertContains(
+            czech,
+            '<a href="https://cihar.com/contact/?source=test&amp;view=full">English</a>',
+            html=True,
+        )
+        english = self.client.get(path, headers={"host": "cihar.com"})
+        self.assertContains(english, '<html lang="en">')
+        self.assertContains(
+            english, '<a href="https://cihar.com/software/">Software</a>', html=True
+        )
+        self.assertContains(
+            english,
+            '<a href="https://cs.cihar.com/contact/?source=test&amp;view=full">Česky</a>',
+            html=True,
+        )
+
+    @override_settings(BLOG_ORIGIN="https://blog.example.test")
+    def test_home_and_debian_embed_published_posts(self):
+        author = get_user_model().objects.create_user("sample-author")
+        dated = datetime(2020, 7, 1, 22, 30, tzinfo=UTC)
+        published = BlogEntry.objects.create(
+            author=author,
+            title="Published Debian example",
+            slug="published-debian",
+            date=dated,
+            body="Published post body",
+        )
+        published.tags.add("Debian")
+        other = BlogEntry.objects.create(
+            author=author,
+            title="Other published example",
+            slug="other-published",
+            date=dated - timedelta(days=1),
+            body="Other post body",
+        )
+        scheduled = BlogEntry.objects.create(
+            author=author,
+            title="Scheduled Debian example",
+            slug="scheduled-debian",
+            date=timezone.now() + timedelta(days=2),
+            body="Scheduled post body",
+        )
+        scheduled.tags.add("Debian")
+        url = "https://blog.example.test/archives/2020/07/02/published-debian/?utm_source=cihar.com"
+
+        home = self.client.get("/")
+        self.assertContains(home, f'<a href="{url}">{published.title}</a>', html=True)
+        self.assertContains(home, other.title)
+        self.assertNotContains(home, scheduled.title)
+
+        debian = self.client.get("/software/debian/")
+        self.assertContains(
+            debian,
+            f'<a href="{url}&amp;utm_term=debian">{published.title}</a>',
+            html=True,
+        )
+        self.assertNotContains(debian, other.title)
+        self.assertNotContains(debian, scheduled.title)
+
+    def test_debian_repository_lists_packages_and_sources(self):
+        downloads = Path(self.enterContext(TemporaryDirectory()))
+        repository = downloads / "debian"
+        section = repository / "dists/sid/main"
+        pool = "pool/main/e/example"
+        for architecture in ("i386", "amd64"):
+            package = f"example_1.2-3_{architecture}.deb"
+            index = section / f"binary-{architecture}/Packages"
+            index.parent.mkdir(parents=True)
+            index.write_text(
+                f"Package: example\nVersion: 1.2-3\nArchitecture: {architecture}\n"
+                f"Filename: {pool}/{package}\nDescription: Synthetic package\n"
+                " Additional description\n",
+                encoding="utf-8",
+            )
+            binary = repository / pool / package
+            binary.parent.mkdir(parents=True, exist_ok=True)
+            binary.write_bytes(bytes(2048))
+
+        sources = section / "source/Sources"
+        sources.parent.mkdir()
+        sources.write_text(
+            "Package: example\nVersion: 1.2-3\n"
+            f"Directory: {pool}\n"
+            "Files:\n"
+            " 00000000000000000000000000000000 10 example_1.2-3.dsc\n"
+            " 00000000000000000000000000000000 20 example_1.2.orig.tar.xz\n",
+            encoding="utf-8",
+        )
+        for name in ("contrib", "non-free"):
+            for relative_path in (
+                "binary-i386/Packages",
+                "binary-amd64/Packages",
+                "source/Sources",
+            ):
+                index = section.parent / name / relative_path
+                index.parent.mkdir(parents=True)
+                index.touch()
+
+        with self.settings(FILES_PATH=downloads, DEBIAN_REPO_PATH=repository):
+            response = self.client.get("/software/debian/")
+        for content in (
+            "<td>example</td>",
+            "<td>1.2-3</td>",
+            "Synthetic package",
+            f'<a href="https://debian.cihar.com/{pool}/example_1.2-3_i386.deb">example_1.2-3_i386.deb (2.0 KiB)</a>',
+            f'href="https://debian.cihar.com/{pool}/example_1.2-3_amd64.deb"',
+            f'href="https://debian.cihar.com/{pool}/example_1.2-3.dsc"',
+            f'href="https://debian.cihar.com/{pool}/example_1.2.orig.tar.xz"',
+        ):
+            with self.subTest(content=content):
+                self.assertContains(response, content)
+
+    def test_debian_page_renders_without_repository_indexes(self):
+        empty_root = Path(self.enterContext(TemporaryDirectory()))
+        with self.settings(FILES_PATH=empty_root, DEBIAN_REPO_PATH=empty_root):
+            response = self.client.get("/software/debian/")
+        self.assertContains(response, "<h3>Binary Packages Listing</h3>")
+        self.assertContains(response, "<h3>Source Packages Listing</h3>")
+        self.assertNotContains(response, "Section main")

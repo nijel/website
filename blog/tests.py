@@ -1,0 +1,277 @@
+from datetime import UTC, datetime, timedelta
+from unittest import skipUnless
+from unittest.mock import patch
+from xml.etree import ElementTree
+
+from django.conf import settings
+from django.contrib.auth import get_user_model
+from django.contrib.sites.models import Site
+from django.test import TestCase
+from django.utils import timezone
+from django_comments.models import Comment
+
+from posts.models import BlogEntry
+
+
+@skipUnless(settings.CIHAR_SITE == "blog", "Blog profile")
+class BlogTests(TestCase):
+    canonical_path = "/archives/2020/07/02/published-sample/"
+
+    @classmethod
+    def setUpTestData(cls):
+        cls.site, _ = Site.objects.update_or_create(
+            pk=settings.SITE_ID, defaults={"domain": "blog.cihar.com", "name": "Blog"}
+        )
+        Site.objects.clear_cache()
+        cls.addClassCleanup(Site.objects.clear_cache)
+        cls.author = get_user_model().objects.create_user(
+            "sample-author",
+            first_name="Sample",
+            last_name="Author",
+            email="author@example.test",
+        )
+        cls.post = BlogEntry.objects.create(
+            author=cls.author,
+            title="Published sample",
+            slug="published-sample",
+            body="The **published** body",
+            date=datetime(2020, 7, 1, 22, 30, tzinfo=UTC),
+            alternate_slug="alternate-sample",
+            image="/old/absolute/path/bitcoin.png",
+        )
+        cls.post.tags.add("Debian")
+        cls.other = BlogEntry.objects.create(
+            author=cls.author,
+            title="Other published sample",
+            slug="other-sample",
+            body="Another published body",
+            date=datetime(2020, 6, 1, tzinfo=UTC),
+        )
+        cls.future = BlogEntry.objects.create(
+            author=cls.author,
+            title="Scheduled sample",
+            slug="scheduled-sample",
+            alternate_slug="scheduled-alternate",
+            body="Sample future post body",
+            date=timezone.now() + timedelta(days=2),
+        )
+        cls.future.tags.add("Debian")
+
+    def get(self, path):
+        return self.client.get(path, secure=True, headers={"host": "blog.cihar.com"})
+
+    def test_post_detail_uses_prague_date_and_renders_markup_and_image(self):
+        self.post.refresh_from_db()
+        self.assertEqual(self.post.get_absolute_url(), self.canonical_path)
+        response = self.get(self.canonical_path)
+        self.assertContains(
+            response, "<p>The <strong>published</strong> body</p>", html=True
+        )
+        self.assertContains(response, 'href="/archives/debian/">Debian</a>')
+        self.assertContains(response, "/media/og/bitcoin.png")
+        self.assertEqual(
+            self.get("/media/og/bitcoin.png").headers["Content-Type"], "image/png"
+        )
+
+    def test_legacy_post_and_index_redirects(self):
+        for path in (
+            "/archives/2020/07/01/published-sample/",
+            "/archives/2020/07/02/alternate-sample/",
+            "/archives/2020/07/02/published-sample-extra/",
+        ):
+            with self.subTest(path=path):
+                self.assertRedirects(
+                    self.get(path),
+                    self.canonical_path,
+                    status_code=301,
+                    fetch_redirect_response=False,
+                )
+        self.assertRedirects(self.get("/index.php"), "/")
+
+    def test_scheduled_detail_is_visible_only_to_superusers(self):
+        path = self.future.get_absolute_url()
+        alternate = path.replace("scheduled-sample", "scheduled-alternate")
+        for user in (None, self.author):
+            if user is not None:
+                self.client.force_login(user)
+            for url in (path, alternate):
+                with self.subTest(user=user, url=url):
+                    self.assertContains(
+                        self.get(url), "Page Not Found", status_code=404
+                    )
+        admin = get_user_model().objects.create_superuser("preview-admin")
+        self.client.force_login(admin)
+        self.assertContains(self.get(path), self.future.body.raw)
+        self.assertRedirects(self.get(alternate), path, status_code=301)
+
+    def test_home_and_archives_list_published_posts(self):
+        now = datetime(2020, 7, 2, 10, tzinfo=UTC)
+        BlogEntry.objects.filter(pk=self.future.pk).update(
+            date=now + timedelta(hours=1)
+        )
+        for path, shows_other in (
+            ("/", True),
+            ("/archives/", True),
+            ("/archives/2020/", True),
+            ("/archives/2020/07/", False),
+            ("/archives/2020/07/02/", False),
+            ("/archives/debian/", False),
+        ):
+            with (
+                self.subTest(path=path),
+                patch("django.utils.timezone.now", return_value=now),
+            ):
+                response = self.get(path)
+                self.assertContains(
+                    response,
+                    f'<a href="{self.canonical_path}">{self.post.title}</a>',
+                    html=True,
+                )
+                self.assertNotContains(response, self.future.title)
+                if shows_other:
+                    self.assertContains(response, self.other.title)
+                else:
+                    self.assertNotContains(response, self.other.title)
+        self.assertEqual(self.get("/archives/unknown-tag/").status_code, 404)
+
+    def test_tag_pagination_filters_by_language_and_keeps_query(self):
+        for index in range(11):
+            post = BlogEntry.objects.create(
+                author=self.author,
+                title=f"Czech archive post {index:02}",
+                slug=f"czech-archive-{index:02}",
+                body="Czech archive body",
+                date=datetime(2020, 5, index + 1, tzinfo=UTC),
+                language="cs_CZ",
+            )
+            post.tags.add("Debian")
+
+        first = self.get("/archives/debian/?lang=cs_CZ")
+        self.assertContains(first, "Czech archive post 10")
+        self.assertNotContains(first, "Czech archive post 00")
+        self.assertNotContains(first, self.post.title)
+        self.assertContains(first, 'href="?page=2&amp;lang=cs_CZ"')
+        second = self.get("/archives/debian/?page=2&lang=cs_CZ")
+        self.assertContains(second, "Czech archive post 00")
+        self.assertNotContains(second, "Czech archive post 10")
+        self.assertEqual(
+            self.get("/archives/debian/?page=3&lang=cs_CZ").status_code, 404
+        )
+
+    def test_rss_feeds(self):
+        for path, source, version, tagged in (
+            ("/rss.xml", "rss2", "2.0", False),
+            ("/index.xml", "rss1", "0.91", False),
+            ("/archives/debian/index-rss.xml", "rss2", "2.0", True),
+            ("/archives/debian/index.xml", "rss2", "0.91", True),
+        ):
+            with self.subTest(path=path):
+                response = self.get(path)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(
+                    response.headers["Content-Type"].split(";")[0],
+                    "application/rss+xml",
+                )
+                root = ElementTree.fromstring(response.content)
+                self.assertEqual(root.tag, "rss")
+                self.assertEqual(root.get("version"), version)
+                items = root.findall("./channel/item")
+                titles = (
+                    [self.post.title] if tagged else [self.post.title, self.other.title]
+                )
+                self.assertEqual([item.findtext("title") for item in items], titles)
+                self.assertEqual(
+                    items[0].findtext("link"),
+                    f"https://blog.cihar.com{self.canonical_path}?utm_source={source}",
+                )
+                self.assertIn(
+                    "<strong>published</strong>", items[0].findtext("description")
+                )
+
+    def test_atom_feeds(self):
+        atom = {"a": "http://www.w3.org/2005/Atom"}
+        for path, source, tagged in (
+            ("/atom.xml", "atom1", False),
+            ("/archives/debian/index-atom.xml", "rss2", True),
+        ):
+            with self.subTest(path=path):
+                response = self.get(path)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(
+                    response.headers["Content-Type"].split(";")[0],
+                    "application/atom+xml",
+                )
+                root = ElementTree.fromstring(response.content)
+                self.assertEqual(root.tag, f"{{{atom['a']}}}feed")
+                entries = root.findall("a:entry", atom)
+                titles = (
+                    [self.post.title] if tagged else [self.post.title, self.other.title]
+                )
+                self.assertEqual(
+                    [entry.findtext("a:title", namespaces=atom) for entry in entries],
+                    titles,
+                )
+                self.assertEqual(
+                    entries[0].find("a:link", atom).get("href"),
+                    f"https://blog.cihar.com{self.canonical_path}?utm_source={source}",
+                )
+                self.assertIn(
+                    "<strong>published</strong>",
+                    entries[0].findtext("a:summary", namespaces=atom),
+                )
+
+    def test_sitemaps_publish_canonical_urls(self):
+        namespace = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        for path, root_tag, element, urls in (
+            (
+                "/sitemap.xml",
+                "sitemapindex",
+                "sitemap",
+                {
+                    "/sitemap-posts.xml",
+                    "/sitemap-pages.xml",
+                    "/sitemap-index.xml",
+                },
+            ),
+            (
+                "/sitemap-posts.xml",
+                "urlset",
+                "url",
+                {
+                    self.canonical_path,
+                    self.other.get_absolute_url(),
+                },
+            ),
+            ("/sitemap-pages.xml", "urlset", "url", {"/license/", "/search/"}),
+            ("/sitemap-index.xml", "urlset", "url", {"/"}),
+        ):
+            with self.subTest(path=path):
+                response = self.get(path)
+                self.assertEqual(response.status_code, 200)
+                root = ElementTree.fromstring(response.content)
+                self.assertEqual(root.tag, f"{{{namespace['s']}}}{root_tag}")
+                self.assertEqual(
+                    {loc.text for loc in root.findall(f"s:{element}/s:loc", namespace)},
+                    {f"https://blog.cihar.com{url}" for url in urls},
+                )
+
+    def test_only_public_comments_are_rendered(self):
+        for text, is_public, is_removed in (
+            ("Visible comment example", True, False),
+            ("Hidden comment example", False, False),
+            ("Removed comment example", True, True),
+        ):
+            Comment.objects.create(
+                content_object=self.post,
+                site=self.site,
+                user_name="Sample reader",
+                user_email="reader@example.test",
+                comment=text,
+                is_public=is_public,
+                is_removed=is_removed,
+            )
+        response = self.get(self.canonical_path)
+        self.assertContains(response, "Visible comment example")
+        self.assertContains(response, "Sample reader")
+        self.assertNotContains(response, "Hidden comment example")
+        self.assertNotContains(response, "Removed comment example")

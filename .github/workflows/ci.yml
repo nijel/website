@@ -28,11 +28,13 @@ jobs:
   django:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         profile: [website, blog]
+        database: [sqlite3, postgresql]
     services:
       postgres:
-        image: postgres:17
+        image: ${{ matrix.database == 'postgresql' && 'postgres:17' || '' }}
         env:
           POSTGRES_DB: cihar
           POSTGRES_USER: cihar
@@ -46,11 +48,7 @@ jobs:
           --health-retries 15
     env:
       DJANGO_SETTINGS_MODULE: config.settings.${{ matrix.profile }}
-      CIHAR_DB_ENGINE: postgresql
-      CIHAR_DB_NAME: cihar
-      CIHAR_DB_USER: cihar
-      CIHAR_DB_PASSWORD: cihar
-      CIHAR_DB_HOST: 127.0.0.1
+      CIHAR_DB_ENGINE: ${{ matrix.database }}
     steps:
       - uses: actions/checkout@v6
       - uses: astral-sh/setup-uv@v7
@@ -59,10 +57,18 @@ jobs:
           python-version: "3.12"
       - name: Install system dependencies
         run: sudo apt-get update && sudo apt-get install -y gettext libpq5
-      - name: Configure the database port
+      - name: Configure PostgreSQL
+        if: matrix.database == 'postgresql'
         env:
           CIHAR_DB_PORT: ${{ job.services.postgres.ports['5432'] }}
-        run: echo "CIHAR_DB_PORT=$CIHAR_DB_PORT" >> "$GITHUB_ENV"
+        run: |
+          {
+            echo "CIHAR_DB_NAME=cihar"
+            echo "CIHAR_DB_USER=cihar"
+            echo "CIHAR_DB_PASSWORD=cihar"
+            echo "CIHAR_DB_HOST=127.0.0.1"
+            echo "CIHAR_DB_PORT=$CIHAR_DB_PORT"
+          } >> "$GITHUB_ENV"
       - run: uv lock --check
       - run: uv sync --locked
       - run: uv run --locked python manage.py compilemessages

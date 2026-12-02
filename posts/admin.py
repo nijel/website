@@ -14,3 +14,7 @@ class BlogEntryAdmin(admin.ModelAdmin):
         if getattr(obj, "author", None) is None:
             obj.author = request.user
         obj.save()
+
+    def save_related(self, request, form, formsets, change):
+        super().save_related(request, form, formsets, change)
+        form.instance.auto_language_tags()
