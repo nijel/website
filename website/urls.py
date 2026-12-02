@@ -5,6 +5,7 @@ from django.views.generic import RedirectView
 from website.software.views import WebTemplateView
 
 from common import urls as common_urls
+from website.redirects import urlpatterns as legacy_redirects
 from website.software import views
 
 from django.contrib import admin
@@ -14,6 +15,7 @@ handler404 = common_urls.page_not_found
 handler500 = common_urls.server_error
 
 urlpatterns = [
+    *legacy_redirects,
     *common_urls.urlpatterns,
     path(".well-known/<path:asset>", common_urls.well_known),
     # Example:

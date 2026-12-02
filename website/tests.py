@@ -45,6 +45,65 @@ class WebsiteTests(TestCase):
             with self.subTest(path=path):
                 self.assertRedirects(self.client.get(path), destination)
 
+    def test_migrated_nginx_redirects_are_permanent(self):
+        for path, destination in (
+            ("/index.php", "/"),
+            ("/gammu/report/index.php", "/gammu/report/"),
+            ("/gammu/report/old", "https://wammu.eu/support/bugs/"),
+            ("/gammu/python/old", "https://wammu.eu/python-gammu/"),
+            ("/gammu/support/old", "https://wammu.eu/support/"),
+            ("/gammu/phonedb/history.png", "https://wammu.eu/phones/history.png"),
+            ("/gammu/gammu.xml", "https://wammu.eu/api/pad/gammu.xml"),
+            ("/api/pad/gammu.xml", "https://wammu.eu/api/pad/gammu.xml"),
+            ("/gammu/gammu.doap", "https://wammu.eu/api/doap/gammu.xml"),
+            ("/gammu/api/old", "https://wammu.eu/docs/manual/c/"),
+            ("/gammu/gammu.1.html", "https://wammu.eu/docs/manual/gammu/index.html"),
+            ("/gammu/old", "https://wammu.eu/gammu/"),
+            ("/wammu/old", "https://wammu.eu/wammu/"),
+            ("/phpMyAdmin/old", "https://cihar.com/software/phpmyadmin/"),
+            ("/misc/win/codeconv/", "https://cihar.com/software/codeconv/"),
+            ("/codeconv-source/", "https://cihar.com/software/codeconv/"),
+            ("/misc/win/codeconv/old.exe", "https://dl.cihar.com/codeconv/old.exe"),
+            ("/misc/old", "https://cihar.com/software/"),
+            ("/patches/old", "https://cihar.com/software/"),
+            ("/debian/old", "https://cihar.com/software/debian/"),
+            ("/packtest/old", "https://packtest.cihar.com/"),
+            ("/alcatel/main.php", "https://cihar.com/publications/misc/"),
+            ("/alcatel/main.php/page6.en.html", "https://cihar.com/software/alcasync/"),
+            (
+                "/alcatel/main.php/page6.cs.html",
+                "https://cs.cihar.com/software/alcasync/",
+            ),
+            ("/alcatel/page7.en.html", "https://cihar.com/software/kalcatel/"),
+            ("/alcatel/page7.cs.html", "https://cs.cihar.com/software/kalcatel/"),
+            ("/alcatel/old", "https://cihar.com/software/kalcatel/"),
+            ("/diva/old", "https://cihar.com/software/diva/"),
+            ("/photos/old", "https://photos.cihar.com/"),
+            ("/ads/old", "https://cihar.com/donate/"),
+            (
+                "/software/winexit/WinExit.zip",
+                "https://dl.cihar.com/misc/win/WinExit.zip",
+            ),
+            ("/software/slovnik/stardict-1.png", "https://cihar.com/software/slovnik/"),
+        ):
+            with self.subTest(path=path):
+                response = self.client.get(f"{path}?ref=a%26b&ref=c")
+                self.assertEqual(response.status_code, 301)
+                self.assertEqual(response["Location"], f"{destination}?ref=a%26b&ref=c")
+
+    def test_legacy_redirect_encodes_path_and_keeps_index_redirect_on_site(self):
+        response = self.client.get("/gammu/phonedb/a%3Fb%23c/%C4%8D.png?view=full")
+        self.assertEqual(
+            response["Location"],
+            "https://wammu.eu/phones/a%3Fb%23c/%C4%8D.png?view=full",
+        )
+        response = self.client.get("/%2Foutside.example/index.php")
+        self.assertEqual(response.status_code, 301)
+        self.assertEqual(response["Location"], "/%2Foutside.example/")
+
+    def test_retired_aktivity_url_returns_not_found(self):
+        self.assertEqual(self.client.get("/aktivity/old").status_code, 404)
+
     def test_host_selects_language_and_translation_link(self):
         path = "/contact/?source=test&view=full"
         czech = self.client.get(path, headers={"host": "cs.cihar.com"})

@@ -61,8 +61,8 @@ blog domain and use `DJANGO_SITE_ID` if its ID differs from 1.
 
 The image includes the checked-in legacy `/media/` assets, including screenshots
 and local Open Graph images. The blog serves additional public files under
-`/media/` from `CIHAR_MEDIA_ROOT`. Preserve the separate `/images/blog/` archive
-at the reverse proxy during cutover. See the
+`/media/` from `CIHAR_MEDIA_ROOT`. Serve the separate `/images/blog/` and
+`/downloads/` archives directly from Nginx. See the
 [media preparation instructions](docs/postgresql-migration.md#prepare-public-media-and-downloads).
 
 Set `CIHAR_DOWNLOADS_ROOT` and `CIHAR_DEBIAN_ROOT` to read-only mounts for
@@ -111,4 +111,6 @@ digest to both services. For the first production deployment, follow the
 The application runs as UID 10001. Give that user the required access to
 mounted directories.
 Configure the reverse proxy to route the two hostnames and any website aliases
-to their corresponding services. Each service responds to `/healthz`.
+to their corresponding services. Django handles the legacy website redirects
+and both sites' bundled `/favicon.ico` and `/robots.txt`. Each service responds
+to `/healthz`.

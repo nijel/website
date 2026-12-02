@@ -24,11 +24,25 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
 
 ## Prepare public media and downloads
 
-- On the live blog host, locate the public tree served at `/images/blog/` and
-  copy it to the new host. Preserve the directory structure, filenames, and
-  case so links in posts and Open Graph previews keep working. Serve the copy
-  read-only at `https://blog.cihar.com/images/blog/` using the reverse proxy's
-  static file routing. Use the same mapping on the rehearsal route.
+- Copy the public trees from `/home/nijel/blog-images/` and
+  `/home/nijel/blog-downloads/` on the legacy host. Preserve the directory
+  structure, filenames, and case. Make both trees readable by Nginx. If Nginx
+  runs in a container, mount the trees read-only into that container. Add these
+  locations to the `blog.cihar.com` server block alongside the application
+  proxy, using the paths visible to Nginx. Use the same locations during
+  rehearsal.
+
+  ```nginx
+  location /images/blog/ {
+      alias /home/nijel/blog-images/;
+      expires 30d;
+  }
+
+  location /downloads/ {
+      alias /home/nijel/blog-downloads/;
+      expires 30d;
+  }
+  ```
 - The image already contains the checked-in `/media/` assets, including the
   site's screenshots and the blog's local Open Graph images. Copy any
   additional public files served under `/media/` on the live blog, keeping
@@ -38,9 +52,10 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
   and set `CIHAR_DOWNLOADS_ROOT` and `CIHAR_DEBIAN_ROOT` to their in-container
   paths. The app uses them to show sizes and package listings. Keep
   `dl.cihar.com` and `debian.cihar.com` serving the download URLs.
-- If replacing the `cihar.com` proxy rules, preserve the redirect from
-  `/gammu/phonedb/history.png` to `http://wammu.eu/phones/history.png`. A blog
-  post embeds the old URL.
+- At cutover, send the legacy website URLs to Django by removing their old
+  Nginx rewrite rules from the new `cihar.com` server block. The website app
+  owns those redirects, including `/gammu/phonedb/history.png`. Both apps serve
+  the bundled `/favicon.ico` and `/robots.txt` with 30-day caching.
 
 ## Export and import
 
@@ -113,10 +128,13 @@ into PostgreSQL. There is no prerequisite data migration on MariaDB.
   moderated comments stay hidden.
 - On `blog.cihar.com`, verify that `/images/blog/2019/cleanup.jpg` and
   `/images/blog/2017/weblate-future.svg` return the expected JPEG and SVG, and
-  that `/media/og/bitcoin.png` serves the bundled Open Graph image. On
-  `cihar.com`, confirm that `/gammu/phonedb/history.png` redirects to the
-  existing destination. Check `/software/dofcalc/` for download sizes and
-  `/software/debian/` for package listings and nonzero download sizes.
+  that `/media/og/bitcoin.png` serves the bundled Open Graph image. Verify a
+  known file under `/downloads/` against the original. Check that the Nginx
+  archive responses have 30-day caching and a valid download byte-range
+  request returns HTTP 206. On `cihar.com`, confirm that
+  `/gammu/phonedb/history.png` returns a permanent redirect to
+  `https://wammu.eu/phones/history.png`. Check `/software/dofcalc/` for download
+  sizes and `/software/debian/` for package listings and nonzero download sizes.
 - Test admin login with the existing account. On the rehearsal database,
   create a new record and check that its ID follows the imported sequence.
   Rehearse the traffic switch and the rollback with the team operating the

@@ -1,7 +1,8 @@
 from django.conf import settings
-from django.http import Http404, HttpResponse
+from django.http import Http404, HttpRequest, HttpResponse
 from django.shortcuts import render
 from django.urls import path
+from django.utils.cache import patch_response_headers
 from django.views.static import serve
 
 
@@ -25,6 +26,12 @@ def legacy_media(request, asset):
         except Http404:
             continue
     raise Http404
+
+
+def cached_legacy_media(request: HttpRequest, asset: str) -> HttpResponse:
+    response = legacy_media(request, asset)
+    patch_response_headers(response, cache_timeout=30 * 24 * 60 * 60)
+    return response
 
 
 def well_known(request, asset):
@@ -52,8 +59,8 @@ def server_error(request):
 
 urlpatterns = [
     path("healthz", health),
-    path("favicon.ico", legacy_media, {"asset": "favicon.ico"}),
-    path("robots.txt", legacy_media, {"asset": "robots.txt"}),
+    path("favicon.ico", cached_legacy_media, {"asset": "favicon.ico"}),
+    path("robots.txt", cached_legacy_media, {"asset": "robots.txt"}),
     path("media/<path:asset>", legacy_media),
     path("static/<path:asset>", collected_static),
 ]

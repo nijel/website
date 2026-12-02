@@ -28,6 +28,14 @@ class SiteTests(SimpleTestCase):
             b"".join(icon.streaming_content).startswith(b"\x00\x00\x01\x00")
         )
 
+    def test_legacy_site_metadata_keeps_its_cache_headers(self):
+        for path in ("/favicon.ico", "/robots.txt"):
+            with self.subTest(path=path):
+                response = self.client.head(path)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response["Cache-Control"], "max-age=2592000")
+                self.assertTrue(response.has_header("Expires"))
+
     def test_missing_page_uses_site_error_template(self):
         response = self.client.get("/missing-example/")
         self.assertContains(response, "<h2>Page Not Found</h2>", status_code=404)
