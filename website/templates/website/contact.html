@@ -1,7 +1,11 @@
 {% extends "website/base.html" %}
-{% load i18n %}
-{% block content %}
+{% load i18n static %}
 
+{% block extrahead %}
+<link rel="stylesheet" href="{% static 'website/contact.css' %}">
+{% endblock extrahead %}
+
+{% block content %}
 <h2>{% translate "Email" %}</h2>
 
 <p>
@@ -18,34 +22,17 @@ Preferred way to contact me is using email - <a href="mailto:michal@cihar.com">m
 
 <p><a href="/media/michal-cihar.asc">{% translate "Download the PGP public key" %}</a></p>
 
-<h2>{% translate "Jabber" %}</h2>
-
-<p>
-{% blocktranslate %}
-For urgent stuff you might want to use jabber - <a href="xmpp:michal@cihar.com">michal@cihar.com</a>.
-{% endblocktranslate %}
-</p>
-
-<h2>{% translate "IRC" %}</h2>
-
-<p>
-{% blocktranslate %}You can find me on FreeNode network as nijel.{% endblocktranslate %}
-</p>
-
-<h2>{% translate "Snail mail" %}</h2>
-
-<p>
-{% blocktranslate %}
-Last possibility that (sometimes) works is snail mail:
-{% endblocktranslate %}
-</p>
-
-<pre itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
-Michal Čihař
-<span itemprop="streetAddress">Zdiměřická 1439/8</span>
-<span itemprop="postalCode">149 00</span> - <span itemprop="addressLocality">Praha 4</span>
-<span itemprop="addressCountry">Czech Republic</span>
-</pre>
-
-
+<div class="contact-profiles">
+    <section class="contact-profile" aria-labelledby="contact-personal-title">
+        <h2 id="contact-personal-title">{% translate "Follow me" %}</h2>
+        {% include "common/follow_links.html" with links=follow_links.personal show_icons=True only %}
+    </section>
+    <section class="contact-profile contact-profile-weblate" aria-labelledby="contact-weblate-title">
+        <h2 id="contact-weblate-title">{% translate "Follow Weblate" %}</h2>
+        {% include "common/follow_links.html" with links=follow_links.weblate show_icons=True only %}
+    </section>
+</div>
 {% endblock content %}
+
+{% block sidebar_follow %}
+{% endblock sidebar_follow %}

@@ -1,0 +1,9 @@
+{% load static %}
+<ul{% if show_icons %} role="list"{% endif %}>
+{% for url, label, icon in links %}
+<li><a href="{{ url }}">{% if show_icons %}
+<img src="{% static icon %}" alt="" width="24" height="24">
+<span>{{ label }}</span>
+{% else %}{{ label }}{% endif %}</a></li>
+{% endfor %}
+</ul>

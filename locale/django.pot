@@ -94,7 +94,7 @@ msgstr ""
 msgid "Contact"
 msgstr ""
 
-#: common/templates/common/core.html:34 common/templates/common/core.html:84
+#: common/templates/common/core.html:36 common/context_processors.py:6
 msgid "Blog"
 msgstr ""
 
@@ -145,72 +145,76 @@ msgid ""
 "the Lusatian Mountains."
 msgstr ""
 
-#: common/templates/common/core.html:81
+#: common/templates/common/core.html:82 website/templates/website/contact.html:27
 msgid "Follow me"
 msgstr ""
 
-#: common/templates/common/core.html:85
+#: website/templates/website/contact.html:31
+msgid "Follow Weblate"
+msgstr ""
+
+#: common/context_processors.py:7
 msgid "Blog RSS feed"
 msgstr ""
 
-#: common/templates/common/core.html:86
+#: common/context_processors.py:8
 msgid "Blog Atom feed"
 msgstr ""
 
-#: common/templates/common/core.html:87
+#: common/context_processors.py:14
 msgid "Mastodon"
 msgstr ""
 
-#: common/templates/common/core.html:88
+#: common/context_processors.py:15
 msgid "Mastodon for Weblate"
 msgstr ""
 
-#: common/templates/common/core.html:89
+#: common/context_processors.py:19
 msgid "LinkedIn"
 msgstr ""
 
-#: common/templates/common/core.html:90
+#: common/context_processors.py:20
 msgid "LinkedIn for Weblate"
 msgstr ""
 
-#: common/templates/common/core.html:91
+#: common/context_processors.py:24
 msgid "Bluesky"
 msgstr ""
 
-#: common/templates/common/core.html:92
+#: common/context_processors.py:25
 msgid "Bluesky for Weblate"
 msgstr ""
 
-#: common/templates/common/core.html:93
+#: common/context_processors.py:29
 msgid "X"
 msgstr ""
 
-#: common/templates/common/core.html:94
+#: common/context_processors.py:30
 msgid "X for Weblate"
 msgstr ""
 
-#: common/templates/common/core.html:95
+#: common/context_processors.py:34
 msgid "GitHub"
 msgstr ""
 
-#: common/templates/common/core.html:96
+#: common/context_processors.py:35
 msgid "GitHub for Weblate"
 msgstr ""
 
-#: common/templates/common/core.html:111 posts/views.py:198 website/urls.py:48
+#: common/templates/common/core.html:99 posts/views.py:198 website/urls.py:48
 msgid "License"
 msgstr ""
 
-#: common/templates/common/core.html:112
+#: common/templates/common/core.html:100
 msgid "Support me by donating money"
 msgstr ""
 
-#: common/templates/common/core.html:112
+#: common/templates/common/core.html:100
 #: website/templates/website/index.html:80 website/urls.py:60
 msgid "Donate"
 msgstr ""
 
-#: common/templates/common/core.html:114
+#: common/templates/common/core.html:102
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr ""
 
@@ -700,52 +704,23 @@ msgstr ""
 msgid "Screenshots"
 msgstr ""
 
-#: website/templates/website/contact.html:5
+#: website/templates/website/contact.html:9
 msgid "Email"
 msgstr ""
 
-#: website/templates/website/contact.html:8
+#: website/templates/website/contact.html:12
 msgid ""
 "\n"
 "Preferred way to contact me is using email - <a "
 "href=\"mailto:michal@cihar.com\">michal@cihar.com</a>.\n"
 msgstr ""
 
-#: website/templates/website/contact.html:15
+#: website/templates/website/contact.html:19
 msgid "To send me encrypted email, please use following PGP key:"
 msgstr ""
 
-#: website/templates/website/contact.html:19
+#: website/templates/website/contact.html:23
 msgid "Download the PGP public key"
-msgstr ""
-
-#: website/templates/website/contact.html:21
-msgid "Jabber"
-msgstr ""
-
-#: website/templates/website/contact.html:24
-msgid ""
-"\n"
-"For urgent stuff you might want to use jabber - <a "
-"href=\"xmpp:michal@cihar.com\">michal@cihar.com</a>.\n"
-msgstr ""
-
-#: website/templates/website/contact.html:29
-msgid "IRC"
-msgstr ""
-
-#: website/templates/website/contact.html:32
-msgid "You can find me on FreeNode network as nijel."
-msgstr ""
-
-#: website/templates/website/contact.html:35
-msgid "Snail mail"
-msgstr ""
-
-#: website/templates/website/contact.html:38
-msgid ""
-"\n"
-"Last possibility that (sometimes) works is snail mail:\n"
 msgstr ""
 
 #: website/templates/website/donate_page.html:7

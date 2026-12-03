@@ -77,26 +77,14 @@
 <p>{% blocktranslate with apartment_url="https://apartmancvikov.cz/" %}Come stay with us at <a href="{{ apartment_url }}">Apartmán Cvikov</a> in the Lusatian Mountains.{% endblocktranslate %}</p>
 </div>
 </section>
+{% block sidebar_follow %}
 <div class="sidebox">
 <div class="boxtitle">{% translate "Follow me" %}</div>
 <div class="boxcontent">
-<ul>
-<li><a href="https://blog.cihar.com/">{% translate "Blog" %}</a></li>
-<li><a href="https://blog.cihar.com/rss.xml">{% translate "Blog RSS feed" %}</a></li>
-<li><a href="https://blog.cihar.com/atom.xml">{% translate "Blog Atom feed" %}</a></li>
-<li><a href="https://mastodon.social/@nijel">{% translate "Mastodon" %}</a></li>
-<li><a href="https://fosstodon.org/@weblate">{% translate "Mastodon for Weblate" %}</a></li>
-<li><a href="https://www.linkedin.com/in/nijel">{% translate "LinkedIn" %}</a></li>
-<li><a href="https://www.linkedin.com/company/weblate">{% translate "LinkedIn for Weblate" %}</a></li>
-<li><a href="https://bsky.app/profile/cihar.com">{% translate "Bluesky" %}</a></li>
-<li><a href="https://bsky.app/profile/weblate.org">{% translate "Bluesky for Weblate" %}</a></li>
-<li><a href="https://x.com/mcihar">{% translate "X" %}</a></li>
-<li><a href="https://x.com/WeblateOrg">{% translate "X for Weblate" %}</a></li>
-<li><a href="https://github.com/nijel">{% translate "GitHub" %}</a></li>
-<li><a href="https://github.com/WeblateOrg">{% translate "GitHub for Weblate" %}</a></li>
-</ul>
+{% include "common/follow_links.html" with links=follow_links.sidebar only %}
 </div>
 </div>
+{% endblock sidebar_follow %}
 {% block sidefollow %}
 {% endblock sidefollow %}
 {% block sidebottom %}

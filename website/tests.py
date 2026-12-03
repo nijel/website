@@ -42,6 +42,48 @@ class WebsiteTests(TestCase):
         self.assertContains(response, f'href="{repository}/issues"')
         self.assertNotContains(response, "openhub.net")
 
+    def test_contact_page_shows_email_pgp_and_follow_links(self):
+        stylesheet = '<link rel="stylesheet" href="/static/website/contact.css">'
+        for host, personal_heading, weblate_heading in (
+            ("cihar.com", "Follow me", "Follow Weblate"),
+            ("cs.cihar.com", "Sledujte mě", "Sledujte Weblate"),
+        ):
+            with self.subTest(host=host):
+                response = self.client.get("/contact/", headers={"host": host})
+                license_page = self.client.get("/license/", headers={"host": host})
+                self.assertContains(response, stylesheet, html=True)
+                self.assertNotContains(license_page, stylesheet, html=True)
+                self.assertNotContains(response, "xmpp:")
+                self.assertNotContains(response, "FreeNode")
+                self.assertNotContains(response, "PostalAddress")
+                contact = parse(response.content.decode())
+                reference = parse(license_page.content.decode())
+                sidebar_links = [
+                    link.attrs["href"]
+                    for link in reference.select(".sidebar .project-box + .sidebox a")
+                ]
+                self.assertEqual(len(sidebar_links), 13)
+                # The sidebar starts with the blog and its feeds, then interleaves profiles.
+                profile_links = sidebar_links[3:]
+                for group, heading, urls in (
+                    ("personal", personal_heading, profile_links[::2]),
+                    ("weblate", weblate_heading, profile_links[1::2]),
+                ):
+                    title_id = f"contact-{group}-title"
+                    self.assertContains(
+                        response,
+                        f'<h2 id="{title_id}">{heading}</h2>',
+                        count=1,
+                        html=True,
+                    )
+                    links = contact.select(f'[aria-labelledby="{title_id}"] a')
+                    self.assertEqual([link.attrs["href"] for link in links], urls)
+                self.assertEqual(
+                    [link.attrs["href"] for link in contact.select("main > p a")],
+                    ["mailto:michal@cihar.com", "/media/michal-cihar.asc"],
+                )
+                self.assertFalse(contact.select(".sidebar .project-box + .sidebox"))
+
     def test_software_maintenance_notices(self):
         generic = "This software is no longer maintained."
         for slug, message, link in (

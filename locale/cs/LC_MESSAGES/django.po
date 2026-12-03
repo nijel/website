@@ -131,6 +131,9 @@ msgstr ""
 msgid "Follow me"
 msgstr "Sledujte mě"
 
+msgid "Follow Weblate"
+msgstr "Sledujte Weblate"
+
 msgid "Blog RSS feed"
 msgstr "RSS kanál blogu"
 
@@ -641,38 +644,10 @@ msgstr ""
 "href=\"mailto:michal@cihar.com\">michal@cihar.com</a>.\n"
 
 msgid "To send me encrypted email, please use following PGP key:"
-msgstr ""
+msgstr "Chcete-li mi poslat šifrovaný e-mail, použijte následující klíč PGP:"
 
 msgid "Download the PGP public key"
-msgstr ""
-
-msgid "Jabber"
-msgstr "Jabber"
-
-msgid ""
-"\n"
-"For urgent stuff you might want to use jabber - <a "
-"href=\"xmpp:michal@cihar.com\">michal@cihar.com</a>.\n"
-msgstr ""
-"\n"
-"Pro důležité věci můžete použít jabber - <a "
-"href=\"xmpp:michal@cihar.com\">michal@cihar.com</a>.\n"
-
-msgid "IRC"
-msgstr "IRC"
-
-msgid "You can find me on FreeNode network as nijel."
-msgstr "Na síti FreeNode mě můžete nalézt s přezdívkou nijel."
-
-msgid "Snail mail"
-msgstr "Klasická pošta"
-
-msgid ""
-"\n"
-"Last possibility that (sometimes) works is snail mail:\n"
-msgstr ""
-"\n"
-"Poslední možnost která (občas) funguje je klasická pošta:\n"
+msgstr "Stáhnout veřejný klíč PGP"
 
 msgid ""
 "\n"
