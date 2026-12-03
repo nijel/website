@@ -9,7 +9,6 @@ from posts.views import (
     BlogListView,
     BlogIndexView,
     LicenseView,
-    SearchView,
     TagListView,
     pmaredir,
 )
@@ -52,7 +51,6 @@ class PagesSitemap(Sitemap):
     priority = 0.2
     pages = {
         "/license/": settings.BASE_DIR / "common/templates/common/license.html",
-        "/search/": settings.BASE_DIR / "blog/templates/blog/search.html",
     }
 
     def items(self):
@@ -161,10 +159,6 @@ urlpatterns = [
     path(
         "license/",
         LicenseView.as_view(),
-    ),
-    path(
-        "search/",
-        SearchView.as_view(),
     ),
     # Sitemap
     re_path(

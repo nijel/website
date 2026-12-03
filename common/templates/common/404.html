@@ -1,11 +1,12 @@
 {% extends site_base_template %}
+{% load i18n %}
 
 {% block content %}
 <h2>Page Not Found</h2>
 
 <p>
-The page you are looking for was not found. Try choosing something from the
-navigation bellow or use <a href="/search/">search facility</a>.
+{% translate "The page you are looking for was not found." %}
+{% translate "Try choosing something from the navigation below." %}
 </p>
 
 {% endblock content %}

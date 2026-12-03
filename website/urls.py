@@ -49,12 +49,6 @@ urlpatterns = [
         ),
     ),
     path(
-        "search/",
-        WebTemplateView.as_view(
-            template_name="website/search.html", page_title=gettext_lazy("Search")
-        ),
-    ),
-    path(
         "donate/",
         WebTemplateView.as_view(
             template_name="website/donate_page.html", page_title=gettext_lazy("Donate")

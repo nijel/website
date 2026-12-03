@@ -29,7 +29,6 @@ class WebsiteTests(TestCase):
             ("/contact/", 'href="mailto:michal@cihar.com"'),
             ("/donate/", 'href="bitcoin:'),
             ("/donate/thanks/", "Thanks a lot for your donation"),
-            ("/search/", "<gcse:search>"),
             ("/.well-known/keybase.txt", "https://keybase.io/nijel"),
         ):
             with self.subTest(path=path):

@@ -58,6 +58,18 @@ msgstr ""
 msgid "Preview"
 msgstr ""
 
+#: common/templates/common/403.html:8
+msgid "The page you are looking for cannot be accessed."
+msgstr ""
+
+#: common/templates/common/403.html:9 common/templates/common/404.html:9
+msgid "Try choosing something from the navigation below."
+msgstr ""
+
+#: common/templates/common/404.html:8
+msgid "The page you are looking for was not found."
+msgstr ""
+
 #: common/templates/common/core.html:4
 msgid "en"
 msgstr ""
@@ -198,15 +210,7 @@ msgstr ""
 msgid "Donate"
 msgstr ""
 
-#: common/templates/common/core.html:113
-msgid "Search this site"
-msgstr ""
-
-#: common/templates/common/core.html:113 posts/views.py:207 website/urls.py:54
-msgid "Search"
-msgstr ""
-
-#: common/templates/common/core.html:115
+#: common/templates/common/core.html:114
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr ""
 

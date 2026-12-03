@@ -1,9 +1,10 @@
 from django.conf import settings
 from django.http import Http404, HttpRequest, HttpResponse
 from django.shortcuts import render
-from django.urls import path
+from django.urls import path, re_path
 from django.utils.cache import patch_response_headers
 from django.views.decorators.cache import never_cache
+from django.views.generic import RedirectView
 from django.views.static import serve
 
 
@@ -66,6 +67,7 @@ def server_error(request):
 
 urlpatterns = [
     path("healthz", health),
+    re_path(r"^search/?$", RedirectView.as_view(url="/", permanent=True)),
     path("favicon.ico", cached_legacy_media, {"asset": "favicon.ico"}),
     path("robots.txt", cached_legacy_media, {"asset": "robots.txt"}),
     path("media/<path:asset>", legacy_media),

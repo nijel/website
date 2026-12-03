@@ -1,11 +1,12 @@
 {% extends site_base_template %}
+{% load i18n %}
 
 {% block content %}
 <h2>Permission Denied</h2>
 
 <p>
-The page you are looking for can not be accessed. Try choosing something from the
-navigation bellow or use <a href="/search/">search facility</a>.
+{% translate "The page you are looking for cannot be accessed." %}
+{% translate "Try choosing something from the navigation below." %}
 </p>
 
 {% endblock content %}

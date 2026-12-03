@@ -202,12 +202,3 @@ class LicenseView(TemplateView):
         context = super(LicenseView, self).get_context_data(*args, **kwargs)
         context["title"] = _("License")
         return context
-
-
-class SearchView(TemplateView):
-    template_name = "blog/search.html"
-
-    def get_context_data(self, *args, **kwargs):
-        context = super(SearchView, self).get_context_data(*args, **kwargs)
-        context["title"] = _("Search")
-        return context

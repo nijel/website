@@ -58,6 +58,15 @@ msgstr ""
 msgid "Preview"
 msgstr "Recenze"
 
+msgid "The page you are looking for cannot be accessed."
+msgstr "K požadované stránce nemáte přístup."
+
+msgid "Try choosing something from the navigation below."
+msgstr "Zkuste zvolit jinou stránku z navigace níže."
+
+msgid "The page you are looking for was not found."
+msgstr "Požadovaná stránka nebyla nalezena."
+
 msgid "en"
 msgstr "cs"
 
@@ -166,12 +175,6 @@ msgstr "Podpořte mě finančním příspěvkem"
 
 msgid "Donate"
 msgstr "Přispějte"
-
-msgid "Search this site"
-msgstr "Hledat na těchto stránkách"
-
-msgid "Search"
-msgstr "Vyhledávání"
 
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"https://www.djangoproject.com/\">Djangem</a>"

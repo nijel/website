@@ -324,7 +324,7 @@ class BlogTests(TestCase):
                     self.other.get_absolute_url(),
                 },
             ),
-            ("/sitemap-pages.xml", "urlset", "url", {"/license/", "/search/"}),
+            ("/sitemap-pages.xml", "urlset", "url", {"/license/"}),
             ("/sitemap-index.xml", "urlset", "url", {"/"}),
         ):
             with self.subTest(path=path):

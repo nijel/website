@@ -49,6 +49,17 @@ class SiteTests(SimpleTestCase):
             response, '<main class="content" id="main-content" tabindex="-1">'
         )
 
+    def test_retired_search_redirects_to_home(self):
+        for path in ("/search/", "/search", "/search/?q=example"):
+            with self.subTest(path=path):
+                self.assertRedirects(
+                    self.client.get(path),
+                    "/",
+                    status_code=301,
+                    fetch_redirect_response=False,
+                )
+        self.assertNotContains(self.client.get("/license/"), 'href="/search/"')
+
     def test_project_links_precede_follow_box(self):
         response = self.client.get("/license/")
         self.assertContains(response, ">My projects</div>")
@@ -129,6 +140,7 @@ class SiteTests(SimpleTestCase):
     def test_missing_page_uses_site_error_template(self):
         response = self.client.get("/missing-example/")
         self.assertContains(response, "<h2>Page Not Found</h2>", status_code=404)
+        self.assertNotContains(response, 'href="/search/"', status_code=404)
         self.assertTemplateUsed(response, "common/404.html")
         self.assertTemplateUsed(response, f"{settings.CIHAR_SITE}/base.html")
 
