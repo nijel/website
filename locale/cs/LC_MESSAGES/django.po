@@ -113,7 +113,8 @@ msgid "Stay with us"
 msgstr "Ubytujte se u nás"
 
 #, python-format
-msgid "<a href=\"%(apartment_url)s\">Apartmán Cvikov</a> in the Lusatian Mountains."
+msgid ""
+"<a href=\"%(apartment_url)s\">Apartmán Cvikov</a> in the Lusatian Mountains."
 msgstr "<a href=\"%(apartment_url)s\">Apartmán Cvikov</a> v Lužických horách."
 
 msgid "Follow me"
