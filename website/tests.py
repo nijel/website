@@ -43,7 +43,6 @@ class WebsiteTests(TestCase):
         self.assertNotContains(response, "openhub.net")
 
     def test_contact_page_shows_email_pgp_and_follow_links(self):
-        stylesheet = '<link rel="stylesheet" href="/static/website/contact.css">'
         for host, personal_heading, weblate_heading in (
             ("cihar.com", "Follow me", "Follow Weblate"),
             ("cs.cihar.com", "Sledujte mě", "Sledujte Weblate"),
@@ -51,38 +50,37 @@ class WebsiteTests(TestCase):
             with self.subTest(host=host):
                 response = self.client.get("/contact/", headers={"host": host})
                 license_page = self.client.get("/license/", headers={"host": host})
-                self.assertContains(response, stylesheet, html=True)
-                self.assertNotContains(license_page, stylesheet, html=True)
                 self.assertNotContains(response, "xmpp:")
                 self.assertNotContains(response, "FreeNode")
                 self.assertNotContains(response, "PostalAddress")
                 contact = parse(response.content.decode())
                 reference = parse(license_page.content.decode())
-                sidebar_links = [
-                    link.attrs["href"]
-                    for link in reference.select(".sidebar .project-box + .sidebox a")
-                ]
-                self.assertEqual(len(sidebar_links), 13)
-                # The sidebar starts with the blog and its feeds, then interleaves profiles.
-                profile_links = sidebar_links[3:]
-                for group, heading, urls in (
-                    ("personal", personal_heading, profile_links[::2]),
-                    ("weblate", weblate_heading, profile_links[1::2]),
+                for group, heading in (
+                    ("personal", personal_heading),
+                    ("weblate", weblate_heading),
                 ):
-                    title_id = f"contact-{group}-title"
+                    title_id = f"follow-{group}-title"
                     self.assertContains(
                         response,
                         f'<h2 id="{title_id}">{heading}</h2>',
                         count=1,
                         html=True,
                     )
-                    links = contact.select(f'[aria-labelledby="{title_id}"] a')
-                    self.assertEqual([link.attrs["href"] for link in links], urls)
+                    selector = f'[aria-labelledby="{title_id}"] a'
+                    links = contact.select(f"main {selector}")
+                    sidebar_links = reference.select(f".sidebar {selector}")
+                    self.assertEqual(len(links), 5)
+                    self.assertEqual(
+                        [link.attrs["href"] for link in links],
+                        [link.attrs["href"] for link in sidebar_links],
+                    )
                 self.assertEqual(
                     [link.attrs["href"] for link in contact.select("main > p a")],
                     ["mailto:michal@cihar.com", "/media/michal-cihar.asc"],
                 )
-                self.assertFalse(contact.select(".sidebar .project-box + .sidebox"))
+                self.assertFalse(
+                    contact.select(".sidebar .follow-profile, #sidebar-blog-title")
+                )
 
     def test_software_maintenance_notices(self):
         generic = "This software is no longer maintained."
@@ -325,16 +323,13 @@ class WebsiteTests(TestCase):
 
     def test_czech_follow_links(self):
         response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
-        self.assertContains(response, "Sledujte mě")
-        for label in (
-            "Weblate na Mastodonu",
-            "Weblate na LinkedInu",
-            "Weblate na Bluesky",
-            "Weblate na X",
-            "Weblate na GitHubu",
+        for markup in (
+            '<h2 id="follow-personal-title">Sledujte mě</h2>',
+            '<h2 id="follow-weblate-title">Sledujte Weblate</h2>',
+            '<a href="https://blog.cihar.com/rss.xml">RSS kanál blogu</a>',
+            '<a href="https://blog.cihar.com/atom.xml">Atom kanál blogu</a>',
         ):
-            with self.subTest(label=label):
-                self.assertContains(response, f">{label}</a>")
+            self.assertContains(response, markup, html=True)
 
     def test_software_page_omits_project_donation_section(self):
         for host, heading in (

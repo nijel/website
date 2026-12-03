@@ -78,12 +78,17 @@
 </div>
 </section>
 {% block sidebar_follow %}
-<div class="sidebox">
-<div class="boxtitle">{% translate "Follow me" %}</div>
+{% include "common/follow_profiles.html" with profiles=follow_links only %}
+<section class="sidebox" aria-labelledby="sidebar-blog-title">
+<div class="boxtitle" id="sidebar-blog-title"><a href="https://blog.cihar.com/">{% translate "Blog" %}</a></div>
 <div class="boxcontent">
-{% include "common/follow_links.html" with links=follow_links.sidebar only %}
+<ul>
+{% for url, label in follow_links.blog_feeds %}
+<li><a href="{{ url }}">{{ label }}</a></li>
+{% endfor %}
+</ul>
 </div>
-</div>
+</section>
 {% endblock sidebar_follow %}
 {% block sidefollow %}
 {% endblock sidefollow %}

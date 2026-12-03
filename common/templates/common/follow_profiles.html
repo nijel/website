@@ -1,0 +1,9 @@
+{% load i18n %}
+<section class="follow-profile" aria-labelledby="follow-personal-title">
+    <h2 id="follow-personal-title">{% translate "Follow me" %}</h2>
+    {% include "common/follow_links.html" with links=profiles.personal only %}
+</section>
+<section class="follow-profile follow-profile-weblate" aria-labelledby="follow-weblate-title">
+    <h2 id="follow-weblate-title">{% translate "Follow Weblate" %}</h2>
+    {% include "common/follow_links.html" with links=profiles.weblate only %}
+</section>

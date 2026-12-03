@@ -63,7 +63,9 @@ class SiteTests(SimpleTestCase):
     def test_project_links_precede_follow_box(self):
         response = self.client.get("/license/")
         self.assertContains(response, ">My projects</div>")
-        self.assertContains(response, ">Follow me</div>")
+        self.assertContains(
+            response, '<h2 id="follow-personal-title">Follow me</h2>', html=True
+        )
         self.assertContains(
             response,
             '<p>I started <a href="https://weblate.org/">Weblate</a>, '
@@ -84,34 +86,49 @@ class SiteTests(SimpleTestCase):
         )
         self.assertTrue(
             sidebar.select(
-                '.sidebar .project-box + .sidebox a[href="https://blog.cihar.com/"]'
+                '.sidebar .project-box + [aria-labelledby="follow-personal-title"]'
             )
         )
 
     def test_follow_links(self):
         response = self.client.get("/license/")
-        links = (
-            ("https://blog.cihar.com/", "Blog"),
-            ("https://blog.cihar.com/rss.xml", "Blog RSS feed"),
-            ("https://blog.cihar.com/atom.xml", "Blog Atom feed"),
-            ("https://mastodon.social/@nijel", "Mastodon"),
-            ("https://fosstodon.org/@weblate", "Mastodon for Weblate"),
-            ("https://www.linkedin.com/in/nijel", "LinkedIn"),
-            ("https://www.linkedin.com/company/weblate", "LinkedIn for Weblate"),
-            ("https://bsky.app/profile/cihar.com", "Bluesky"),
-            ("https://bsky.app/profile/weblate.org", "Bluesky for Weblate"),
-            ("https://x.com/mcihar", "X"),
-            ("https://x.com/WeblateOrg", "X for Weblate"),
-            ("https://github.com/nijel", "GitHub"),
-            ("https://github.com/WeblateOrg", "GitHub for Weblate"),
-        )
-        items = "".join(f'<li><a href="{url}">{label}</a></li>' for url, label in links)
         self.assertContains(
-            response,
-            '<div class="sidebox"><div class="boxtitle">Follow me</div>'
-            f'<div class="boxcontent"><ul>{items}</ul></div></div>',
-            html=True,
+            response, '<h2 id="follow-weblate-title">Follow Weblate</h2>', html=True
         )
+        sidebar = parse(response.content.decode())
+        for title, urls in (
+            (
+                "follow-personal-title",
+                [
+                    "https://mastodon.social/@nijel",
+                    "https://www.linkedin.com/in/nijel",
+                    "https://bsky.app/profile/cihar.com",
+                    "https://x.com/mcihar",
+                    "https://github.com/nijel",
+                ],
+            ),
+            (
+                "follow-weblate-title",
+                [
+                    "https://fosstodon.org/@weblate",
+                    "https://www.linkedin.com/company/weblate",
+                    "https://bsky.app/profile/weblate.org",
+                    "https://x.com/WeblateOrg",
+                    "https://github.com/WeblateOrg",
+                ],
+            ),
+            (
+                "sidebar-blog-title",
+                [
+                    "https://blog.cihar.com/",
+                    "https://blog.cihar.com/rss.xml",
+                    "https://blog.cihar.com/atom.xml",
+                ],
+            ),
+        ):
+            with self.subTest(title=title):
+                links = sidebar.select(f'.sidebar [aria-labelledby="{title}"] a')
+                self.assertEqual([link.attrs["href"] for link in links], urls)
 
     def test_legacy_assets(self):
         for path, content_type in (

@@ -143,32 +143,17 @@ msgstr "Atom kanál blogu"
 msgid "Mastodon"
 msgstr "Mastodon"
 
-msgid "Mastodon for Weblate"
-msgstr "Weblate na Mastodonu"
-
 msgid "LinkedIn"
 msgstr "LinkedIn"
-
-msgid "LinkedIn for Weblate"
-msgstr "Weblate na LinkedInu"
 
 msgid "Bluesky"
 msgstr "Bluesky"
 
-msgid "Bluesky for Weblate"
-msgstr "Weblate na Bluesky"
-
 msgid "X"
 msgstr "X"
 
-msgid "X for Weblate"
-msgstr "Weblate na X"
-
 msgid "GitHub"
 msgstr "GitHub"
-
-msgid "GitHub for Weblate"
-msgstr "Weblate na GitHubu"
 
 msgid "License"
 msgstr "Licence"
