@@ -8,9 +8,8 @@ from django.contrib.auth import get_user_model
 from django.contrib.sites.models import Site
 from django.test import TestCase
 from django.utils import timezone
-from django_comments.models import Comment
-
-from posts.models import BlogEntry
+from posts.models import BlogComment, BlogEntry
+from posts.templatetags.gravatar import gravatar_for_email
 
 
 @skipUnless(settings.CIHAR_SITE == "blog", "Blog profile")
@@ -260,23 +259,58 @@ class BlogTests(TestCase):
                     {f"https://blog.cihar.com{url}" for url in urls},
                 )
 
-    def test_only_public_comments_are_rendered(self):
-        for text, is_public, is_removed in (
-            ("Visible comment example", True, False),
-            ("Hidden comment example", False, False),
-            ("Removed comment example", True, True),
-        ):
-            Comment.objects.create(
-                content_object=self.post,
-                site=self.site,
-                user_name="Sample reader",
-                user_email="reader@example.test",
-                comment=text,
-                is_public=is_public,
-                is_removed=is_removed,
-            )
-        response = self.get(self.canonical_path)
-        self.assertContains(response, "Visible comment example")
-        self.assertContains(response, "Sample reader")
-        self.assertNotContains(response, "Hidden comment example")
-        self.assertNotContains(response, "Removed comment example")
+    def test_archived_comments_render_on_canonical_and_legacy_urls(self):
+        submitted_at = datetime(2020, 7, 3, tzinfo=UTC)
+        BlogComment.objects.create(
+            pk=802,
+            post=self.post,
+            author=self.author,
+            author_name="Original name",
+            author_email="original@example.test",
+            body="Linked comment",
+            submitted_at=submitted_at,
+        )
+        BlogComment.objects.create(
+            pk=801,
+            post=self.post,
+            author_name="Sample reader",
+            author_email="reader@example.test",
+            author_url="https://reader.example.test/",
+            body="Guest comment",
+            submitted_at=submitted_at,
+        )
+        for path in (self.canonical_path, "/archives/2020/07/01/published-sample/"):
+            with self.subTest(path=path):
+                response = self.client.get(
+                    path, secure=True, headers={"host": "blog.cihar.com"}, follow=True
+                )
+                self.assertContains(response, 'id="c801"')
+                self.assertContains(response, 'id="c802"')
+                self.assertContains(response, "Guest comment")
+                self.assertContains(response, "Linked comment")
+                self.assertContains(response, "Sample reader")
+                self.assertContains(response, "Sample Author")
+                self.assertContains(response, "https://reader.example.test/")
+                self.assertContains(response, gravatar_for_email(self.author.email, 64))
+                self.assertNotContains(response, "Original name")
+                self.assertNotContains(response, "reader@example.test")
+                html = response.content.decode()
+                self.assertLess(html.index('id="c801"'), html.index('id="c802"'))
+
+    def test_comments_section_is_omitted_when_empty(self):
+        self.assertNotContains(self.get(self.canonical_path), 'id="comments"')
+
+    def test_comment_submission_and_old_admin_are_closed(self):
+        request = {"secure": True, "headers": {"host": "blog.cihar.com"}}
+        self.assertEqual(
+            self.client.post("/comments/post/", **request).status_code, 404
+        )
+        self.client.force_login(
+            get_user_model().objects.create_superuser("comment-admin")
+        )
+        self.assertEqual(
+            self.client.post(
+                "/admin/django_comments/comment/add/", **request
+            ).status_code,
+            404,
+        )

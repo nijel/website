@@ -1,5 +1,9 @@
 from .models import BlogEntry
 from django.contrib import admin
+from django_comments.models import Comment
+
+
+admin.site.unregister(Comment)
 
 
 @admin.register(BlogEntry)

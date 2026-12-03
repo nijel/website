@@ -1,4 +1,4 @@
-from django.urls import include, re_path, path
+from django.urls import re_path, path
 
 from posts.models import BlogEntry
 from posts.views import (
@@ -166,8 +166,6 @@ urlpatterns = [
         "search/",
         SearchView.as_view(),
     ),
-    # Comments
-    path("comments/", include("django_comments.urls")),
     # Sitemap
     re_path(
         r"^sitemap.xml$", django.contrib.sitemaps.views.index, {"sitemaps": sitemaps}

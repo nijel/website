@@ -61,6 +61,11 @@ class BlogEntryView(DateDetailView):
     def get_allow_future(self):
         return self.request.user.is_superuser
 
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        context["comment_list"] = self.object.comments.select_related("author")
+        return context
+
     def fixup_alternate(self, slug):
         self.slug_field = "alternate_slug"
 

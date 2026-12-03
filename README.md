@@ -124,6 +124,14 @@ Use the release digest or the digest printed by the pull command in the image re
 `python manage.py migrate --noinput` once from that image, and deploy the same
 digest to both services.
 
+For the comment archive release, stop both old site services before running
+`migrate --noinput --settings=config.settings.blog`. The migration copies
+public, non-removed comments for the configured blog Site. Compare the
+eligible legacy rows and the archive by comment ID, post, author fields, text,
+and timestamp. After restarting both services, check a published comment's
+anchor and confirm that `POST /comments/post/` returns 404. Keep the legacy
+tables until these checks pass in production and a protected backup is ready.
+
 The application runs as UID 10001. Give that user the required access to
 mounted directories.
 Configure the reverse proxy to route the two hostnames and any website aliases

@@ -2,29 +2,29 @@
 {% for comment in comment_list %}
 <div itemprop="comment" itemscope itemtype="http://schema.org/UserComments" class="comment" id="c{{ comment.id }}">
 
-<img src="{% gravatar_for_email comment.email 64 %}">
+<img src="{% gravatar_for_email comment.display_email 64 %}">
 
 <div class="header">
-<meta itemprop="discusses" content="{{ comment.content_object.title }}" />
-<meta itemprop="replyToUrl" content="{{ comment.content_object.get_absolute_url }}" />
+<meta itemprop="discusses" content="{{ object.title }}" />
+<meta itemprop="replyToUrl" content="{{ object.get_absolute_url }}" />
 <span itemprop="creator">
-    {% if comment.url %}
-    <a itemprop="url" href="{{ comment.url }}" rel="nofollow">
+    {% if comment.author_url %}
+    <a itemprop="url" href="{{ comment.author_url }}" rel="nofollow">
     {% endif %}
 <span itemprop="name">
-    {{ comment.name }}
+    {{ comment.display_name }}
 </span>
-    {% if comment.url %}
+    {% if comment.author_url %}
     </a>
     {% endif %}
 </span>
     wrote on
-<span itemprop="commentTime" datetime="{{ comment.submit_date|date:"c" }}">
-    {{ comment.submit_date|date:"DATETIME_FORMAT" }}
+<span itemprop="commentTime" datetime="{{ comment.submitted_at|date:"c" }}">
+    {{ comment.submitted_at|date:"DATETIME_FORMAT" }}
 </span>
 </div>
 <div itemprop="commentText" class="content">
-    {{ comment.comment|linebreaks }}
+    {{ comment.body|linebreaks }}
 </div>
 <div class="clearer"></div>
 </div>

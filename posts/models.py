@@ -141,3 +141,36 @@ class BlogEntry(models.Model):
         return self.generate_share_url(
             "http://www.google.com/bookmarks/mark?op=add&bkmk=%(url)s&title=%(title)s"
         )
+
+
+class BlogComment(models.Model):
+    post = models.ForeignKey(
+        BlogEntry, on_delete=models.CASCADE, related_name="comments"
+    )
+    author = models.ForeignKey(
+        settings.AUTH_USER_MODEL, on_delete=models.SET_NULL, null=True, blank=True
+    )
+    author_name = models.CharField(max_length=50, blank=True)
+    author_email = models.EmailField(blank=True)
+    author_url = models.URLField(blank=True)
+    body = models.TextField()
+    submitted_at = models.DateTimeField()
+
+    class Meta:
+        ordering = ("submitted_at", "pk")
+
+    @property
+    def display_name(self) -> str:
+        if self.author is None:
+            return self.author_name
+        return (
+            self.author.get_full_name()
+            or self.author_name
+            or self.author.get_username()
+        )
+
+    @property
+    def display_email(self) -> str:
+        if self.author is not None and self.author.email:
+            return self.author.email
+        return self.author_email
