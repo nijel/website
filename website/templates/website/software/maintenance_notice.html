@@ -1,0 +1,21 @@
+{% load i18n %}
+<p class="notice">
+{% if subject == "diva" %}
+{% translate "These scripts are no longer maintained." %}
+{% elif subject == "hotsanic" %}
+{% translate "These modules are no longer maintained." %}
+{% elif subject == "odorik" %}
+{% translate "My Odorik tools are no longer maintained." %}
+{% elif subject == "stardict" %}
+{% translate "My StarDict dictionary scripts are no longer maintained." %}
+{% else %}
+{% translate "This software is no longer maintained." %}
+{% endif %}
+{% if seeking_maintainer %}
+{% blocktranslate %}If you would like to take over maintenance, please <a href="/contact/">contact me</a>.{% endblocktranslate %}
+{% elif alternative == "gammu" %}
+{% blocktranslate %}For a maintained alternative, see <a href="https://wammu.eu/gammu/">Gammu</a>.{% endblocktranslate %}
+{% elif alternative == "wammu" %}
+{% blocktranslate %}<a href="https://wammu.eu/wammu/">Wammu</a> was an alternative and is also no longer maintained.{% endblocktranslate %}
+{% endif %}
+</p>

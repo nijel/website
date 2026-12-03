@@ -4,16 +4,12 @@
 {% block content %}
 
 <h2>{% translate "About" %}</h2>
-<p class="warning">
-{% blocktranslate %}
-This tool is no longer developed nor maintained. Should you be interested in maintaining it, please <a href="/contact/">contact me</a>.
-{% endblocktranslate %}
-</p>
+
+{% include "website/software/maintenance_notice.html" with seeking_maintainer=True only %}
+
 <p>
 {% blocktranslate %}
-Program for charset conversion on Windows- CodeConv. Although this program is
-not maintained anymore, many people still find it useful as it has some
-advantages compared to others:
+CodeConv is a character encoding converter for Windows with these features:
 {% endblocktranslate %}
 </p>
 
@@ -31,14 +27,6 @@ advantages compared to others:
 </ul>
 
 <h2>{% translate "Sources" %}</h2>
-
-<p>
-{% blocktranslate %}
-As I do not use Windows anymore, this program looks for new maintainer. There
-is still quite larger user base and with some improvements, it can be
-definitely increased.
-{% endblocktranslate %}
-</p>
 
 <p>
 {% blocktranslate %}

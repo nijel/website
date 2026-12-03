@@ -4,7 +4,8 @@
 {% block content %}
 <h2>{% translate "About" %}</h2>
 
-<p class="notice">{% blocktranslate %}I'm sorry, but this software is not maintained anymore.{% endblocktranslate %}</p>
+{% include "website/software/maintenance_notice.html" only %}
+
 
 <p>
 {% blocktranslate %}Various GPS and compass based tools for Nokia N9 (Harmattan). It supports displaying of GPS coordinates, speed, sun rise and sun set for current location, moon phase, compass and so on.{% endblocktranslate %}

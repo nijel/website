@@ -8,6 +8,7 @@ from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.test import TestCase, override_settings
 from django.utils import timezone
+from turbohtml import parse
 
 from posts.models import BlogEntry
 
@@ -43,6 +44,100 @@ class WebsiteTests(TestCase):
         self.assertContains(response, f'href="{repository}"')
         self.assertContains(response, f'href="{repository}/issues"')
         self.assertNotContains(response, "openhub.net")
+
+    def test_software_maintenance_notices(self):
+        generic = "This software is no longer maintained."
+        for slug, message, link in (
+            ("winexit", generic, "/contact/"),
+            ("codeconv", generic, "/contact/"),
+            ("dofcalc", generic, None),
+            ("gepes", generic, None),
+            ("photo-uploader", generic, None),
+            ("ukolovnik", generic, None),
+            ("imap-utils", generic, None),
+            ("polld", generic, None),
+            ("wessie", generic, None),
+            ("filebrowser", generic, None),
+            ("odorik", "My Odorik tools are no longer maintained.", None),
+            (
+                "slovnik",
+                "My StarDict dictionary scripts are no longer maintained.",
+                None,
+            ),
+            ("diva", "These scripts are no longer maintained.", None),
+            ("hotsanic", "These modules are no longer maintained.", None),
+            ("alcasync", generic, "https://wammu.eu/gammu/"),
+            ("kalcatel", generic, "https://wammu.eu/wammu/"),
+        ):
+            with self.subTest(slug=slug):
+                response = self.client.get(f"/software/{slug}/")
+                self.assertContains(response, message, count=1)
+                page = parse(response.content.decode())
+                self.assertEqual(len(page.select("main p.notice")), 1)
+                self.assertEqual(len(page.select("main h2 + p.notice")), 1)
+                self.assertFalse(page.select("main p.warning"))
+                links = page.select("main p.notice a")
+                self.assertEqual(
+                    [anchor.attrs["href"] for anchor in links], [link] if link else []
+                )
+
+    def test_czech_software_maintenance_notice(self):
+        response = self.client.get(
+            "/software/winexit/", headers={"host": "cs.cihar.com"}
+        )
+        self.assertContains(response, "Tento software se už neudržuje.")
+        self.assertContains(response, '<a href="/contact/">ozvěte se mi</a>', html=True)
+
+    def test_enca_uses_new_upstream(self):
+        response = self.client.get("/software/enca/")
+        upstream = "https://github.com/Project-OSS-Revival/enca"
+        self.assertContains(
+            response,
+            f'<p class="notice">Enca is now maintained by <a href="{upstream}">'
+            "Project-OSS-Revival</a>.</p>",
+            html=True,
+        )
+        self.assertContains(response, f"git clone {upstream}.git")
+        for path in ("", "/issues", "/releases"):
+            self.assertContains(response, f'href="{upstream}{path}"')
+        self.assertContains(response, "Historical downloads (version 1.19)")
+        self.assertContains(
+            response, 'href="https://dl.cihar.com/enca/enca-1.19.tar.xz"'
+        )
+        self.assertNotContains(response, "github.com/nijel/enca")
+
+    def test_retired_services_keep_their_pages(self):
+        for slug, notice, old_host in (
+            ("ntp", "The NTP server has shut down.", "ntp.cihar.com"),
+            ("jabber", "The Jabber server has shut down.", "jabber.cihar.com"),
+            (
+                "bitcoin",
+                "The Bitcoin and Litecoin nodes and ElectrumX servers have shut down.",
+                "btc.cihar.com",
+            ),
+        ):
+            with self.subTest(slug=slug):
+                response = self.client.get(f"/software/{slug}/")
+                self.assertContains(
+                    response, f'<p class="notice">{notice}</p>', html=True
+                )
+                self.assertNotContains(response, old_host)
+                if slug == "bitcoin":
+                    self.assertContains(
+                        response, "running-bitcoin-node-and-electrumx-server/"
+                    )
+                    self.assertNotContains(response, 'id="faq"')
+
+    def test_software_index_shows_wammu_and_bitcoin_status(self):
+        response = self.client.get("/software/")
+        self.assertContains(
+            response, "<strong>No longer maintained.</strong>", html=True
+        )
+        self.assertContains(
+            response, "I used to run Bitcoin and Litecoin nodes and ElectrumX servers."
+        )
+        self.assertContains(response, '<a class="smallshot" href="/software/bitcoin/">')
+        self.assertNotContains(response, "btc.cihar.com")
 
     def test_czech_license(self):
         response = self.client.get("/license/", headers={"host": "cs.cihar.com"})

@@ -4,7 +4,8 @@
 {% block content %}
 <h2>{% translate "About" %}</h2>
 
-<p class="notice">{% blocktranslate %}I'm sorry, but this software is not maintained anymore.{% endblocktranslate %}</p>
+{% include "website/software/maintenance_notice.html" only %}
+
 
 <p>
 {% blocktranslate %}DOF Calc helps you calculate the depth of field in your photographs for Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth of field you want. It also calculates hyperfocal distance.{% endblocktranslate %}

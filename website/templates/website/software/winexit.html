@@ -4,11 +4,9 @@
 {% block content %}
 
 <h2>{% translate "About" %}</h2>
-<p class="warning">
-{% blocktranslate %}
-This tool is no longer developed nor maintained. Should you be interested in maintaining it, please <a href="/contact/">contact me</a>.
-{% endblocktranslate %}
-</p>
+
+{% include "website/software/maintenance_notice.html" with seeking_maintainer=True only %}
+
 <p>
 {% blocktranslate %}Utility for shutting down, rebooting, hibernating and suspending computer and logging of user.{% endblocktranslate %}
 </p>
@@ -22,14 +20,6 @@ other directory than WinExit.exe is.
 </p>
 
 <h2>{% translate "Sources" %}</h2>
-
-<p>
-{% blocktranslate %}
-As I do not use Windows anymore, this program looks for new maintainer. There
-is still quite larger user base and with some improvements, it can be
-definitely increased.
-{% endblocktranslate %}
-</p>
 
 <p>
 {% blocktranslate %}

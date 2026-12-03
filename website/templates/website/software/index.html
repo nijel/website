@@ -5,9 +5,8 @@
 
 <p>
 {% blocktranslate %}
-Here is various software on which I work. Some of it are just quick
-implementations of some missing functionality, but there are also big projects
-like phpMyAdmin or Gammu.
+Here are some projects I've worked on, from small utilities to larger projects
+such as phpMyAdmin and Gammu.
 {% endblocktranslate %}
 </p>
 
@@ -17,6 +16,9 @@ like phpMyAdmin or Gammu.
 <a class="smallshot" href="{{ program.shotlink }}"><img src="{{ program.smallshot }}" alt="{{ program.shottitle }}" /></a>
 {% endif %}
 <p>
+{% if program.unmaintained %}
+<strong>{% translate "No longer maintained" %}.</strong>
+{% endif %}
 {% autoescape off %}
 {{ program.description }}
 {% endautoescape %}

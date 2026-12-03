@@ -4,6 +4,9 @@
 {% block content %}
 
 <h2>{% translate "About" %}</h2>
+
+{% include "website/software/maintenance_notice.html" only %}
+
 <p>
 {% blocktranslate %}
 This is just simple PHP script to display nicely listing of folder, optionally

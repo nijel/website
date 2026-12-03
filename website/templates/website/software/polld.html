@@ -3,6 +3,9 @@
 
 {% block content %}
 <h2>{% translate "About" %}</h2>
+
+{% include "website/software/maintenance_notice.html" only %}
+
 <p>
 {% blocktranslate %}
 This is simple daemon which periodically opens files (defined in /etc/polld).

@@ -4,6 +4,8 @@
 {% block content %}
 <h2>{% translate "About" %}</h2>
 
+{% include "website/software/maintenance_notice.html" with subject="stardict" only %}
+
 <p>
 {% blocktranslate %}
 As I like <a href="http://stardict.sourceforge.net/">StarDict</a> much, I

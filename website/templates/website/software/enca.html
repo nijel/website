@@ -3,6 +3,7 @@
 
 {% block content %}
 <h2>{% translate "About" %}</h2>
+<p class="notice">{% blocktranslate %}Enca is now maintained by <a href="https://github.com/Project-OSS-Revival/enca">Project-OSS-Revival</a>.{% endblocktranslate %}</p>
 <p>
 {% blocktranslate %}Enca is an <a href="/software/enca/">Extremely Naive Charset Analyser</a>. It detects character set and encoding of text files and can also convert them to other encodings using either a built-in converter or external libraries and tools like libiconv, librecode, or cstocs.{% endblocktranslate %}
 </p>
@@ -18,14 +19,16 @@
 <h2>{% translate "Download" %}</h2>
 
 <p>
-{% dlnote "1.19" %}
+<a href="https://github.com/Project-OSS-Revival/enca/releases">{% translate "Current releases on GitHub" %}</a>
 </p>
+
+<h3>{% translate "Historical downloads (version 1.19)" %}</h3>
 
 <ul>
 <li>{% filelink "enca/enca-1.19.tar.xz" %}</li>
 <li>{% filelink "enca/enca-1.19.tar.gz" %}</li>
 </ul>
 
-{% githublink "nijel" "enca" %}
+{% githublink "Project-OSS-Revival" "enca" %}
 
 {% endblock content %}

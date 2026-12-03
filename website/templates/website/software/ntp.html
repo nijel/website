@@ -5,17 +5,6 @@
 
 <h2>{% translate "About" %}</h2>
 
-<p>{% blocktranslate %}You can use publicly available NTP server on <code>ntp.cihar.com</code>. It is also part of <a href="http://www.pool.ntp.org/">pool.ntp.org</a>.{% endblocktranslate %}</p>
-
-<p>{% blocktranslate %}Server statistics are available at <a href="http://www.pool.ntp.org/scores/77.78.110.71">pool.ntp.org</a>.{% endblocktranslate %}</p>
-
-<h2>{% translate "Usage" %}</h2>
-
-<p>{% blocktranslate %}Preffered way of using this server is through pool.ntp.org, this will prevent you from possible outages of this server:{% endblocktranslate %}</p>
-<pre>
-server 3.cz.pool.ntp.org
-server 3.europe.pool.ntp.org
-server 2.europe.pool.ntp.org
-</pre>
+<p class="notice">{% translate "The NTP server has shut down." %}</p>
 
 {% endblock content %}

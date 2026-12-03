@@ -96,6 +96,7 @@ PROGRAMS = [
         ),
         "screenshot": "wammu-displaysms.png",
         "shotlink": "https://wammu.eu/screenshots/wammu/",
+        "unmaintained": True,
     },
     {
         "link": "odorik",
@@ -275,18 +276,16 @@ PAGES = {
     "bitcoin": {
         "title": "Bitcoin",
         "description": gettext_lazy(
-            "I am running a Bitcoin node and ElectrumX server."
+            "I used to run Bitcoin and Litecoin nodes and ElectrumX servers."
         ),
         "screenshot": "bitcoin.png",
-        "shotlink": "https://btc.cihar.com/",
+        "shotlink": "/software/bitcoin/",
     },
     "ntp": {
         "title": "NTP server",
-        "decription": gettext_lazy("Publicly available NTP server."),
     },
     "jabber": {
         "title": "Jabber server",
-        "decription": gettext_lazy("Publicly available Jabber server."),
     },
 }
 

@@ -5,7 +5,8 @@
 
 <h2>{% translate "About" %}</h2>
 
-<p class="notice">{% blocktranslate %}This software is not maintained anymore, so please use <a href="http://wammu.eu/">Wammu</a> instead. You will also get more features, stability and supported phones.{% endblocktranslate %}</p>
+{% include "website/software/maintenance_notice.html" with alternative="wammu" only %}
+
 
 
 <p>{% blocktranslate %}KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was supported till 0.3.1) to manage Alcatel 50x or 70x phone (only 501 is currently tested). It is known to work on Linux, but as well it may work anywhere where KDE 3.x work. Please report me other systems where KAlcatel works (you are also welcome to make binary packages for that system).{% endblocktranslate %}</p>

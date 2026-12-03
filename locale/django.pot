@@ -523,19 +523,19 @@ msgid ""
 "others)."
 msgstr ""
 
-#: website/software/data.py:164
+#: website/software/data.py:165
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: website/software/data.py:168
+#: website/software/data.py:169
 msgid "Simple polling daemon."
 msgstr ""
 
-#: website/software/data.py:171
+#: website/software/data.py:172
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: website/software/data.py:173
+#: website/software/data.py:174
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -543,27 +543,27 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: website/software/data.py:178
+#: website/software/data.py:179
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: website/software/data.py:180
+#: website/software/data.py:181
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: website/software/data.py:188
+#: website/software/data.py:189
 msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
 msgstr ""
 
-#: website/software/data.py:195
+#: website/software/data.py:196
 msgid ""
 "Simple tool in Qt Quick to calculate depth of field for photographers for "
 "Nokia N9 (Harmattan).."
 msgstr ""
 
-#: website/software/data.py:201 website/templates/website/software/enca.html:7
+#: website/software/data.py:202 website/templates/website/software/enca.html:8
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -571,82 +571,70 @@ msgid ""
 "libraries and tools like libiconv, librecode, or cstocs."
 msgstr ""
 
-#: website/software/data.py:207
+#: website/software/data.py:208
 msgid ""
 "Python module and command line utility to interact with <a href=\"https://"
 "www.odorik.cz/\">Odorik</a> API."
 msgstr ""
 
-#: website/software/data.py:212
+#: website/software/data.py:213
 #: website/templates/website/software/utidylib.html:7
 msgid "Python module for the HTML tidy library."
 msgstr ""
 
-#: website/software/data.py:216
+#: website/software/data.py:217
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: website/software/data.py:220
+#: website/software/data.py:221
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: website/software/data.py:224
+#: website/software/data.py:225
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: website/software/data.py:230
+#: website/software/data.py:231
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: website/software/data.py:235
+#: website/software/data.py:236
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: website/software/data.py:240
+#: website/software/data.py:241
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: website/software/data.py:243
+#: website/software/data.py:244
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: website/software/data.py:244
+#: website/software/data.py:245
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: website/software/data.py:249
+#: website/software/data.py:250
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: website/software/data.py:256
+#: website/software/data.py:257
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: website/software/data.py:262
-#: website/templates/website/software/winexit.html:13
+#: website/software/data.py:263
+#: website/templates/website/software/winexit.html:11
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
 msgstr ""
 
-#: website/software/data.py:269
+#: website/software/data.py:270
 msgid ""
 "I am a Debian Developer and you can find here various packages for Debian."
-msgstr ""
-
-#: website/software/data.py:278
-msgid "I am running a Bitcoin node and ElectrumX server."
-msgstr ""
-
-#: website/software/data.py:285
-msgid "Publicly available NTP server."
-msgstr ""
-
-#: website/software/data.py:289
-msgid "Publicly available Jabber server."
 msgstr ""
 
 #: website/software/templatetags/filelinks.py:18
@@ -710,7 +698,7 @@ msgid "%s screenshots"
 msgstr ""
 
 #: website/templates/website/base.html:30
-#: website/templates/website/software/ukolovnik.html:41
+#: website/templates/website/software/ukolovnik.html:44
 msgid "Screenshots"
 msgstr ""
 
@@ -1425,27 +1413,20 @@ msgstr ""
 msgid "About"
 msgstr ""
 
-#: website/templates/website/software/alcasync.html:8
-msgid ""
-"This software is not maintained anymore, so please use <a href=\"http://"
-"wammu.eu/\">Gammu</a> instead. You will also get more features, stability "
-"and supported phones."
-msgstr ""
-
-#: website/templates/website/software/alcasync.html:10
+#: website/templates/website/software/alcasync.html:11
 msgid ""
 "Original name of this library was alcatool, but because there already "
 "existed one <a href=\"http://www.nubz.org/alcatool/Home.html\">AlcaTool</a> "
 "before, I decided to rename this to Alcasync."
 msgstr ""
 
-#: website/templates/website/software/alcasync.html:12
+#: website/templates/website/software/alcasync.html:13
 msgid ""
 "This code is independant on <a href=\"/software/kalcatel/\">KAlcatel</a>, "
 "i.e. you can install one of them or both and one doesn't influence other."
 msgstr ""
 
-#: website/templates/website/software/alcasync.html:14
+#: website/templates/website/software/alcasync.html:15
 msgid ""
 "AlcaSync is code to work with Alcatel phone which is used by <a href=\"/"
 "software/kalcatel/\">KAlcatel</a>. It is published under GPL licence so it "
@@ -1454,29 +1435,29 @@ msgid ""
 "contains simple application alcatest which shows how to use it."
 msgstr ""
 
-#: website/templates/website/software/alcasync.html:16
-#: website/templates/website/software/codeconv.html:52
+#: website/templates/website/software/alcasync.html:17
+#: website/templates/website/software/codeconv.html:40
 #: website/templates/website/software/debian.html:60
 #: website/templates/website/software/debian.html:94
-#: website/templates/website/software/diva.html:16
-#: website/templates/website/software/dofcalc.html:19
-#: website/templates/website/software/enca.html:18
-#: website/templates/website/software/filebrowser.html:14
-#: website/templates/website/software/gepes.html:29
+#: website/templates/website/software/diva.html:17
+#: website/templates/website/software/dofcalc.html:20
+#: website/templates/website/software/enca.html:19
+#: website/templates/website/software/filebrowser.html:17
+#: website/templates/website/software/gepes.html:30
 #: website/templates/website/software/hotsanic.html:17
-#: website/templates/website/software/imap-utils.html:32
-#: website/templates/website/software/kalcatel.html:46
-#: website/templates/website/software/photo-uploader.html:58
-#: website/templates/website/software/polld.html:15
-#: website/templates/website/software/slovnik.html:60
-#: website/templates/website/software/ukolovnik.html:45
+#: website/templates/website/software/imap-utils.html:35
+#: website/templates/website/software/kalcatel.html:47
+#: website/templates/website/software/photo-uploader.html:59
+#: website/templates/website/software/polld.html:18
+#: website/templates/website/software/slovnik.html:62
+#: website/templates/website/software/ukolovnik.html:48
 #: website/templates/website/software/utidylib.html:18
-#: website/templates/website/software/winexit.html:41
+#: website/templates/website/software/winexit.html:31
 msgid "Download"
 msgstr ""
 
-#: website/templates/website/software/alcasync.html:21
-#: website/templates/website/software/kalcatel.html:51
+#: website/templates/website/software/alcasync.html:22
+#: website/templates/website/software/kalcatel.html:52
 msgid "Other download options"
 msgstr ""
 
@@ -1484,196 +1465,58 @@ msgstr ""
 msgid "Bitcoin and Litecoin"
 msgstr ""
 
-#: website/templates/website/software/bitcoin.html:8
-msgid ""
-"I'm running Bitcoin and Litecoin nodes together with ElectrumX servers for "
-"both networks."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:12
+#: website/templates/website/software/bitcoin.html:10
 msgid ""
 "If you are interested in running similar service, you might <a "
 "href=\"https://blog.cihar.com/archives/2017/11/17/running-bitcoin-node-and-"
 "electrumx-server/\">follow instructions I've used to set this up</a>."
 msgstr ""
 
-#: website/templates/website/software/bitcoin.html:16
-msgid ""
-"The service is provided for free, however I welcome donations to keep it "
-"runninng on following addresses."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:19
-msgid "Bitcoin:"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:20
-msgid "Litecoin:"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:25
+#: website/templates/website/software/bitcoin.html:13
 msgid "Recent blog posts about cryptocurrencies"
 msgstr ""
 
-#: website/templates/website/software/bitcoin.html:27
-msgid "Frequenty asked questions"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:29
-msgid "How to use this server?"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:32
-msgid ""
-"You can configure your Electrum client to use btc.cihar.com as single "
-"server. Bitcoin server is running on ports 50001 (unencrypted) and 50002 "
-"(with SSL), Litecoin on 50003 (unencrypted) and 50004 (with SSL)."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:36
-msgid ""
-"The server is part of standard discovery of available servers, so your "
-"client might use it without any manual configuration. In this case you will "
-"be probably using different server each time you start Electrum."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:39
-msgid "My transaction is still unconfirmend, can you do something about that?"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:42
-msgid ""
-"You probably have sent the transaction with low fee or the Bitcoin network "
-"is congested. The server shows fee estimates on console during connection, "
-"but Electrum usually uses these so unless you set the fee manually or very "
-"low, the transaction should be included in blockchain in reasonable time."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:46
-msgid ""
-"If you want to check current network status and size of mempool (where not "
-"processed transactions are stored), you can look at <a href=\"https://jochen-"
-"hoenicke.de/queue/\">Johoe's Bitcoin Mempool Statistics</a> which can give "
-"you good idea how long transactions with certain fee are waiting."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:50
-msgid ""
-"To speed up the transaction you can use one of the transaction accelerators "
-"available, for example <a href=\"https://viabtc.com/tools/txaccelerator/"
-"\">ViaBTC Transaction Accelerator</a> (please note that they accept limited "
-"number of transactions for free every hour)."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:53
-msgid "My funds were stolen and I was last connected to your server"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:56
-msgid ""
-"The server has no control over your funds, as the Electrum server is not "
-"holding your private keys, these are stored only in your client. To send "
-"transaction it has to be signed by your private key, so most likely it has "
-"been stolen from your system (check for malware) or you've shared the "
-"private key with some online service which abused it. There is no way to "
-"recover from this, please handle your private key carefully."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:60
-msgid ""
-"The best way to store your private keys is to use hardware wallet, for "
-"example <a href=\"https://shop.trezor.io?a=572b241135e1\">Trezor</a>. With "
-"it the key is stored securely outside your computer and no funds can be sent "
-"without physical access to the hardware (you have to confirm transaction by "
-"pressing button on the device)."
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:63
-msgid "Links to products or services which you might find useful"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:67
-msgid "Trezor, a secure hardware wallet"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:70
-msgid "Weblate, a libre continuous localization platform"
-msgstr ""
-
-#: website/templates/website/software/bitcoin.html:74
-msgid ""
-"These links include my refereal code, any bonus obtained this way will be "
-"used to improve this service."
-msgstr ""
-
-#: website/templates/website/software/codeconv.html:8
-#: website/templates/website/software/winexit.html:8
-msgid ""
-"\n"
-"This tool is no longer developed nor maintained. Should you be interested in "
-"maintaining it, please <a href=\"/contact/\">contact me</a>.\n"
-msgstr ""
-
-#: website/templates/website/software/codeconv.html:13
-msgid ""
-"\n"
-"Program for charset conversion on Windows- CodeConv. Although this program "
-"is\n"
-"not maintained anymore, many people still find it useful as it has some\n"
-"advantages compared to others:\n"
-msgstr ""
-
-#: website/templates/website/software/codeconv.html:21
+#: website/templates/website/software/codeconv.html:17
 msgid "Unlimited file size"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:23
+#: website/templates/website/software/codeconv.html:19
 msgid "Optimised for conversion of large files"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:24
+#: website/templates/website/software/codeconv.html:20
 msgid "Explorer context menu extension"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:25
+#: website/templates/website/software/codeconv.html:21
 msgid "Very fast on large files due to intelligent prereading"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:26
+#: website/templates/website/software/codeconv.html:22
 msgid ""
 "Supports all 8-bit charsets ever used for Czech (however unicode is not "
 "supported)"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:27
+#: website/templates/website/software/codeconv.html:23
 msgid "Provides simple input charset detection which works in most cases"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:28
+#: website/templates/website/software/codeconv.html:24
 msgid "Conversion of all files in folders"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:30
+#: website/templates/website/software/codeconv.html:26
 msgid "Support for removing accents"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:33
+#: website/templates/website/software/codeconv.html:29
 #: website/templates/website/software/gitlink.html:2
-#: website/templates/website/software/winexit.html:24
+#: website/templates/website/software/winexit.html:22
 msgid "Sources"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:36
-#: website/templates/website/software/winexit.html:27
-msgid ""
-"\n"
-"As I do not use Windows anymore, this program looks for new maintainer. "
-"There\n"
-"is still quite larger user base and with some improvements, it can be\n"
-"definitely increased.\n"
-msgstr ""
-
-#: website/templates/website/software/codeconv.html:44
+#: website/templates/website/software/codeconv.html:32
 msgid ""
 "\n"
 "For compiling sources you will need some more Delphi components, these\n"
@@ -1682,17 +1525,17 @@ msgid ""
 "on one place</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:55
+#: website/templates/website/software/codeconv.html:43
 msgid ""
 "\n"
 "The latest version 2.7 is available in following variants:\n"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:61
+#: website/templates/website/software/codeconv.html:49
 msgid "English installer"
 msgstr ""
 
-#: website/templates/website/software/codeconv.html:62
+#: website/templates/website/software/codeconv.html:50
 msgid "Czech installer"
 msgstr ""
 
@@ -1802,70 +1645,56 @@ msgstr ""
 msgid "Other"
 msgstr ""
 
-#: website/templates/website/software/diva.html:9
-msgid ""
-"\n"
-"I've owned Diva MP3 player and wrote some shell scripts to ease uploading\n"
-"files to it and managing playlists. These are quite old and not maintained,\n"
-"but you can still find them useful.\n"
-msgstr ""
-
-#: website/templates/website/software/diva.html:19
+#: website/templates/website/software/diva.html:20
 msgid "Playlist generator"
 msgstr ""
 
-#: website/templates/website/software/diva.html:20
+#: website/templates/website/software/diva.html:21
 msgid "MP3 uploader and recompressor"
 msgstr ""
 
-#: website/templates/website/software/dofcalc.html:7
-#: website/templates/website/software/gepes.html:7
-#: website/templates/website/software/photo-uploader.html:8
-msgid "I'm sorry, but this software is not maintained anymore."
-msgstr ""
-
-#: website/templates/website/software/dofcalc.html:10
+#: website/templates/website/software/dofcalc.html:11
 msgid ""
 "DOF Calc helps you calculate the depth of field in your photographs for "
 "Nokia N9 (Harmattan). It will help you choose right f/stop to produce depth "
 "of field you want. It also calculates hyperfocal distance."
 msgstr ""
 
-#: website/templates/website/software/dofcalc.html:14
+#: website/templates/website/software/dofcalc.html:15
 msgid "Compatible with all cameras and lenses as it is fully customizable."
 msgstr ""
 
-#: website/templates/website/software/dofcalc.html:17
-#: website/templates/website/software/gepes.html:27
+#: website/templates/website/software/dofcalc.html:18
+#: website/templates/website/software/gepes.html:28
 msgid "Recent blog posts about Meego"
 msgstr ""
 
-#: website/templates/website/software/dofcalc.html:22
+#: website/templates/website/software/dofcalc.html:23
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/content/"
 "179591\">Nokia Store</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/enca.html:10
+#: website/templates/website/software/enca.html:11
 msgid "Recent blog posts about Enca"
 msgstr ""
 
-#: website/templates/website/software/enca.html:12
-#: website/templates/website/software/odorik.html:56
+#: website/templates/website/software/enca.html:13
+#: website/templates/website/software/odorik.html:59
 #: website/templates/website/software/utidylib.html:12
 #: website/templates/website/talks/linuxalt-2006.html:64
 msgid "Documentation"
 msgstr ""
 
-#: website/templates/website/software/enca.html:15
+#: website/templates/website/software/enca.html:16
 #, python-format
 msgid ""
 "The API documentation is available in the sources or <a "
 "href=\"%(docs_url)s\">here</a>."
 msgstr ""
 
-#: website/templates/website/software/filebrowser.html:8
+#: website/templates/website/software/filebrowser.html:11
 msgid ""
 "\n"
 "This is just simple PHP script to display nicely listing of folder, "
@@ -1873,53 +1702,53 @@ msgid ""
 "showing descriptions and MD5 sums of files.\n"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:10
+#: website/templates/website/software/gepes.html:11
 msgid ""
 "Various GPS and compass based tools for Nokia N9 (Harmattan). It supports "
 "displaying of GPS coordinates, speed, sun rise and sun set for current "
 "location, moon phase, compass and so on."
 msgstr ""
 
-#: website/templates/website/software/gepes.html:14
+#: website/templates/website/software/gepes.html:15
 msgid "Currently supported features:"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:18
+#: website/templates/website/software/gepes.html:19
 msgid "Displaying GPS data"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:19
+#: website/templates/website/software/gepes.html:20
 msgid "Showing compass with current azimuth"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:20
+#: website/templates/website/software/gepes.html:21
 msgid "Calculating moon phase"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:21
+#: website/templates/website/software/gepes.html:22
 msgid "Calculating sun rise and set times for current location"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:22
+#: website/templates/website/software/gepes.html:23
 msgid "Calculaling sun rise, set and current azimuth for current location"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:23
+#: website/templates/website/software/gepes.html:24
 msgid "Showing the sun azimuth on compass"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:32
+#: website/templates/website/software/gepes.html:33
 msgid ""
 "\n"
 "You can install current binary from <a href=\"http://store.ovi.com/content/"
 "206727\">Nokia Store</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:50
+#: website/templates/website/software/gepes.html:51
 msgid "Translate"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:53
+#: website/templates/website/software/gepes.html:54
 msgid ""
 "You can translate GePeS to your language on <a href=\"https://"
 "hosted.weblate.org/engage/gepes/\">translation server</a>. Should your "
@@ -1953,15 +1782,6 @@ msgid ""
 "can provide patches there as well."
 msgstr ""
 
-#: website/templates/website/software/hotsanic.html:9
-msgid ""
-"\n"
-"I've used HotSaNIC for monitoring my server/router in CZFree network and\n"
-"I've written some additional modules.\n"
-"These are quite old and not maintained,\n"
-"but you can still find them useful.\n"
-msgstr ""
-
 #: website/templates/website/software/hotsanic.html:20
 msgid "Hard disk temperature monitoring"
 msgstr ""
@@ -1970,88 +1790,41 @@ msgstr ""
 msgid "Outside temperature monitoring using Papouch sensor"
 msgstr ""
 
-#: website/templates/website/software/imap-utils.html:8
+#: website/templates/website/software/imap-utils.html:11
 msgid ""
 "\n"
 "Set of simple utilities for managing IMAP emails.\n"
 msgstr ""
 
-#: website/templates/website/software/imap-utils.html:16
+#: website/templates/website/software/imap-utils.html:19
 msgid "Purges old read and unread mails from folders."
 msgstr ""
 
-#: website/templates/website/software/imap-utils.html:18
+#: website/templates/website/software/imap-utils.html:21
 msgid "Creates folders on IMAP."
 msgstr ""
 
-#: website/templates/website/software/imap-utils.html:20
+#: website/templates/website/software/imap-utils.html:23
 msgid "Shows summary about unread and unseen mails."
 msgstr ""
 
-#: website/templates/website/software/imap-utils.html:23
+#: website/templates/website/software/imap-utils.html:26
 msgid "Downloads messages from specified folder."
 msgstr ""
 
-#: website/templates/website/software/imap-utils.html:25
+#: website/templates/website/software/imap-utils.html:28
 msgid "Pipes messages from specified folder to custom command."
 msgstr ""
 
-#: website/templates/website/software/imap-utils.html:27
+#: website/templates/website/software/imap-utils.html:30
 msgid "Stores message in specified folder."
 msgstr ""
 
-#: website/templates/website/software/index.html:7
-msgid ""
-"\n"
-"Here is various software on which I work. Some of it are just quick\n"
-"implementations of some missing functionality, but there are also big "
-"projects\n"
-"like phpMyAdmin or Gammu.\n"
-msgstr ""
-
-#: website/templates/website/software/index.html:25
+#: website/templates/website/software/index.html:27
 msgid "Website:"
 msgstr ""
 
-#: website/templates/website/software/jabber.html:8
-msgid ""
-"This is a Jabber server set up for my personal usage and is used by some my "
-"friends.  If I don't know you, you have basically no chance to get an "
-"account here."
-msgstr ""
-
-#: website/templates/website/software/jabber.html:10
-msgid "Public services"
-msgstr ""
-
-#: website/templates/website/software/jabber.html:12
-msgid ""
-"Despite the fact mentioned above, this server runs some public services.  "
-"There is conference server, which hosts conference room for some projects."
-msgstr ""
-
-#: website/templates/website/software/jabber.html:14
-msgid "Gammu conference"
-msgstr ""
-
-#: website/templates/website/software/jabber.html:16
-msgid ""
-"Conference about Gammu, Wammu and other related tools -  <a "
-"href=\"xmpp:gammu@conference.cihar.com?join\">gammu@conference.cihar.com</"
-"a>. Logs of this conference room are available at <a href=\"http://"
-"logs.cihar.com/jabber/gammu@conference.cihar.com/\">logs.cihar.com</a>. You "
-"can also use web based access to this room using <a href=\"http://"
-"jabber.cihar.com/muckl/\">MUCkl</a>."
-msgstr ""
-
-#: website/templates/website/software/kalcatel.html:8
-msgid ""
-"This software is not maintained anymore, so please use <a href=\"http://"
-"wammu.eu/\">Wammu</a> instead. You will also get more features, stability "
-"and supported phones."
-msgstr ""
-
-#: website/templates/website/software/kalcatel.html:11
+#: website/templates/website/software/kalcatel.html:12
 msgid ""
 "KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was "
 "supported till 0.3.1) to manage Alcatel 50x or 70x phone (only 501 is "
@@ -2060,191 +1833,172 @@ msgid ""
 "works (you are also welcome to make binary packages for that system)."
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:13
+#: website/templates/website/software/kalcatel.html:14
 msgid ""
 "If you want to be informed about future releases, you can <a href=\"http://"
 "freshmeat.net/subscribe/20816/\">subscribe on freshmeat</a>."
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:14
+#: website/templates/website/software/kalcatel.html:15
 msgid ""
 "KAlcatel has also page on sourceforge: <a href=\"http://sourceforge.net/"
 "projects/kalcatel/\">sourceforge.net/projects/kalcatel/</a>, you can use it "
 "for bugpreporting, sending comments and patches and also as download mirror."
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:16
+#: website/templates/website/software/kalcatel.html:17
 msgid ""
 "There is also command line utility and library called <a href=\"/software/"
 "alcasync\">AlcaSync</a> exposing access to Alcatel phones."
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:19
+#: website/templates/website/software/kalcatel.html:20
 msgid "Features"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:21
+#: website/templates/website/software/kalcatel.html:22
 msgid "Read and write support for:"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:23
+#: website/templates/website/software/kalcatel.html:24
 msgid "calendar"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:24
+#: website/templates/website/software/kalcatel.html:25
 msgid "todo"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:25
+#: website/templates/website/software/kalcatel.html:26
 msgid "contacts (in mobile and SIM)"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:27
+#: website/templates/website/software/kalcatel.html:28
 msgid "messages (in SIM)"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:28
+#: website/templates/website/software/kalcatel.html:29
 msgid "calls (read only)"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:31
+#: website/templates/website/software/kalcatel.html:32
 msgid "Saving, loading and merging of stored items."
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:33
+#: website/templates/website/software/kalcatel.html:34
 msgid ""
 "Version 0.3 adds long awaited write and editing support. And also many other "
 "new features:"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:36
+#: website/templates/website/software/kalcatel.html:37
 msgid "editing of data - calendar, contacts, todos"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:37
+#: website/templates/website/software/kalcatel.html:38
 msgid "sending and writing messages"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:38
+#: website/templates/website/software/kalcatel.html:39
 msgid "write edited data to mobile"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:39
+#: website/templates/website/software/kalcatel.html:40
 msgid "signal and battery status monitoring"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:41
+#: website/templates/website/software/kalcatel.html:42
 msgid "persistent connections"
 msgstr ""
 
-#: website/templates/website/software/kalcatel.html:42
+#: website/templates/website/software/kalcatel.html:43
 msgid "simplified contacts tree"
 msgstr ""
 
-#: website/templates/website/software/ntp.html:8
-msgid ""
-"You can use publicly available NTP server on <code>ntp.cihar.com</code>. It "
-"is also part of <a href=\"http://www.pool.ntp.org/\">pool.ntp.org</a>."
-msgstr ""
-
-#: website/templates/website/software/ntp.html:10
-msgid ""
-"Server statistics are available at <a href=\"http://www.pool.ntp.org/scores/"
-"77.78.110.71\">pool.ntp.org</a>."
-msgstr ""
-
-#: website/templates/website/software/ntp.html:12
-#: website/templates/website/software/photo-uploader.html:43
+#: website/templates/website/software/photo-uploader.html:44
 msgid "Usage"
 msgstr ""
 
-#: website/templates/website/software/ntp.html:14
-msgid ""
-"Preffered way of using this server is through pool.ntp.org, this will "
-"prevent you from possible outages of this server:"
-msgstr ""
-
-#: website/templates/website/software/odorik.html:7
+#: website/templates/website/software/odorik.html:10
 msgid ""
 "Python module and command line utility to interact with <a href=\"http://"
 "www.odorik.cz/\">Odorik</a> API."
 msgstr ""
 
-#: website/templates/website/software/odorik.html:10
+#: website/templates/website/software/odorik.html:13
 msgid "Recent blog posts about Odorik"
 msgstr ""
 
-#: website/templates/website/software/odorik.html:12
+#: website/templates/website/software/odorik.html:15
 msgid "Examples"
 msgstr ""
 
-#: website/templates/website/software/odorik.html:14
+#: website/templates/website/software/odorik.html:17
 msgid "Figuring out current account balance:"
 msgstr ""
 
-#: website/templates/website/software/odorik.html:19
+#: website/templates/website/software/odorik.html:22
 msgid "Figuring out current data usage for a number:"
 msgstr ""
 
-#: website/templates/website/software/odorik.html:27
+#: website/templates/website/software/odorik.html:30
 msgid "Sending a SMS message:"
 msgstr ""
 
-#: website/templates/website/software/odorik.html:31
+#: website/templates/website/software/odorik.html:34
 msgid "Account summary:"
 msgstr ""
 
-#: website/templates/website/software/odorik.html:59
+#: website/templates/website/software/odorik.html:62
 msgid ""
 "There is comprehensive API and command line documentation at <a "
 "href=\"http://odorik.readthedocs.org/en/latest/\">readthedocs.org</a>."
 msgstr ""
 
-#: website/templates/website/software/odorik.html:64
-#: website/templates/website/software/slovnik.html:53
+#: website/templates/website/software/odorik.html:67
+#: website/templates/website/software/slovnik.html:55
 #: website/templates/website/software/utidylib.html:32
 msgid "Installation"
 msgstr ""
 
-#: website/templates/website/software/odorik.html:66
+#: website/templates/website/software/odorik.html:69
 #: website/templates/website/software/utidylib.html:34
 msgid "Install from GitHub repository or use pip:"
 msgstr ""
 
-#: website/templates/website/software/photo-uploader.html:11
+#: website/templates/website/software/photo-uploader.html:12
 msgid ""
 "\n"
 "Simple Python script to upload photos to minilab.\n"
 msgstr ""
 
-#: website/templates/website/software/photo-uploader.html:16
+#: website/templates/website/software/photo-uploader.html:17
 msgid ""
 "\n"
 "Currently supported digilabs or other sites:\n"
 msgstr ""
 
-#: website/templates/website/software/photo-uploader.html:34
+#: website/templates/website/software/photo-uploader.html:35
 msgid "Recent blog posts about Photo uploader"
 msgstr ""
 
-#: website/templates/website/software/photo-uploader.html:36
-#: website/templates/website/software/ukolovnik.html:34
+#: website/templates/website/software/photo-uploader.html:37
+#: website/templates/website/software/ukolovnik.html:37
 msgid "Requirements"
 msgstr ""
 
-#: website/templates/website/software/photo-uploader.html:38
+#: website/templates/website/software/photo-uploader.html:39
 msgid ""
 "\n"
 "For running this tool, you need Python with PycURL installed.\n"
 msgstr ""
 
-#: website/templates/website/software/photo-uploader.html:45
+#: website/templates/website/software/photo-uploader.html:46
 msgid ""
 "\n"
 "For basic uploading, run <code>photo-upload -s service *.jpg</code>.\n"
 msgstr ""
 
-#: website/templates/website/software/photo-uploader.html:51
+#: website/templates/website/software/photo-uploader.html:52
 msgid ""
 "\n"
 "This tool does not currently attempt to make any complicated thinks like\n"
@@ -2266,7 +2020,7 @@ msgstr ""
 msgid "Recent blog posts about phpMyAdmin"
 msgstr ""
 
-#: website/templates/website/software/polld.html:7
+#: website/templates/website/software/polld.html:10
 msgid ""
 "\n"
 "This is simple daemon which periodically opens files (defined in /etc/"
@@ -2311,7 +2065,7 @@ msgstr ""
 msgid "Back to %(backtext)s"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:8
+#: website/templates/website/software/slovnik.html:10
 msgid ""
 "\n"
 "As I like <a href=\"http://stardict.sourceforge.net/\">StarDict</a> much, I\n"
@@ -2319,19 +2073,19 @@ msgid ""
 "format.\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:15
+#: website/templates/website/software/slovnik.html:17
 msgid "Recent blog posts about StarDict"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:17
+#: website/templates/website/software/slovnik.html:19
 msgid "Available dictionaries"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:19
+#: website/templates/website/software/slovnik.html:21
 msgid "English-Czech dictionary for StarDict"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:21
+#: website/templates/website/software/slovnik.html:23
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"https://www.svobodneslovniky.cz/\">GNU/FDL "
@@ -2339,11 +2093,11 @@ msgid ""
 "slovník</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:27
+#: website/templates/website/software/slovnik.html:29
 msgid "German-Czech dictionary for StarDict"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:29
+#: website/templates/website/software/slovnik.html:31
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"http://gnu.nemeckoceskyslovnik.cz/\">Česko-"
@@ -2351,22 +2105,22 @@ msgid ""
 "GNU/FDL slovník</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:35
+#: website/templates/website/software/slovnik.html:37
 msgid "Czech foreign words dictionary for StarDict"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:37
+#: website/templates/website/software/slovnik.html:39
 msgid ""
 "\n"
 "Daily snapshots of <a href=\"http://slovnik-cizich-slov.abz.cz/\">ABZ.cz:\n"
 "slovník cizích slov</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:43
+#: website/templates/website/software/slovnik.html:45
 msgid "Dicts.info dictionaries"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:45
+#: website/templates/website/software/slovnik.html:47
 msgid ""
 "\n"
 "<a href=\"http://dicts.info/\">Dicts.info</a> website provide variety of\n"
@@ -2376,7 +2130,7 @@ msgid ""
 "download conversion tool bellow and use it to do conversion yourself.\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:55
+#: website/templates/website/software/slovnik.html:57
 msgid ""
 "\n"
 "Unpack downloaded file content to a directory where StarDict looks for "
@@ -2386,62 +2140,62 @@ msgid ""
 "X).\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:63
+#: website/templates/website/software/slovnik.html:65
 msgid ""
 "\n"
 "You can download builds from <a href=\"http://dl.cihar.com/slovnik/"
 "\">download server</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:69
+#: website/templates/website/software/slovnik.html:71
 msgid "English-Czech dictionary"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:70
+#: website/templates/website/software/slovnik.html:72
 msgid "English-Czech dictionary source files"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:72
+#: website/templates/website/software/slovnik.html:74
 msgid "English-Czech dictionary without accents"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:73
+#: website/templates/website/software/slovnik.html:75
 msgid "English-Czech dictionary without accents and tags"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:74
+#: website/templates/website/software/slovnik.html:76
 msgid "English-Czech dictionary without tags"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:76
+#: website/templates/website/software/slovnik.html:78
 msgid "German-Czech dictionary"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:77
+#: website/templates/website/software/slovnik.html:79
 msgid "German-Czech dictionary source files"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:78
+#: website/templates/website/software/slovnik.html:80
 msgid "German-Czech dictionary without accents"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:79
+#: website/templates/website/software/slovnik.html:81
 msgid "German-Czech dictionary without accents and tags"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:80
+#: website/templates/website/software/slovnik.html:82
 msgid "German-Czech dictionary without tags"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:82
+#: website/templates/website/software/slovnik.html:84
 msgid "Czech foreign words dictionary"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:83
+#: website/templates/website/software/slovnik.html:85
 msgid "Czech foreign words dictionary source files"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:87
+#: website/templates/website/software/slovnik.html:89
 msgid ""
 "\n"
 "Debian GNU/Linux users can use <code>non-free</code> section on any Debian\n"
@@ -2449,7 +2203,7 @@ msgid ""
 "href=\"/software/debian/\">APT repository</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:95
+#: website/templates/website/software/slovnik.html:97
 msgid ""
 "\n"
 "RPM based distributions can find packages in\n"
@@ -2457,7 +2211,7 @@ msgid ""
 "Education project in the openSUSE Build Service</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/slovnik.html:103
+#: website/templates/website/software/slovnik.html:105
 msgid ""
 "\n"
 "If you want to create package for your favorite distribution, you might be\n"
@@ -2465,7 +2219,7 @@ msgid ""
 "builds which are added each month.\n"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:7
+#: website/templates/website/software/ukolovnik.html:10
 msgid ""
 "\n"
 "Simple todo application using PHP and MySQL. It does not provide user\n"
@@ -2473,7 +2227,7 @@ msgid ""
 "issues. It automatically detects links and formats text of entries.\n"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:15
+#: website/templates/website/software/ukolovnik.html:18
 msgid ""
 "\n"
 "You probably ask why another todo application. I just wasn't able to find "
@@ -2481,52 +2235,52 @@ msgid ""
 "that fits my needs, look at features:\n"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:21
+#: website/templates/website/software/ukolovnik.html:24
 msgid "Flawlesly work with international alphabets"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:22
+#: website/templates/website/software/ukolovnik.html:25
 msgid "Automatically detect URLs in text and make them clickable"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:23
+#: website/templates/website/software/ukolovnik.html:26
 msgid "Light XHTML + CSS layout"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:24
+#: website/templates/website/software/ukolovnik.html:27
 msgid "Color highlighting of important items"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:25
+#: website/templates/website/software/ukolovnik.html:28
 msgid "User defined categories"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:26
+#: website/templates/website/software/ukolovnik.html:29
 msgid ""
 "Split of categories to personal and non personal to allow tracking personal "
 "issues as well as work related"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:27
+#: website/templates/website/software/ukolovnik.html:30
 msgid "Displays statistics about tasks"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:28
+#: website/templates/website/software/ukolovnik.html:31
 msgid "PHP script"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:29
+#: website/templates/website/software/ukolovnik.html:32
 msgid ""
 "Use MySQL for storing data (with support for charsets in recent versions)"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:37
+#: website/templates/website/software/ukolovnik.html:40
 msgid ""
 "\n"
 "You need PHP and MySQL, any recent version should be okay.\n"
 msgstr ""
 
-#: website/templates/website/software/ukolovnik.html:43
+#: website/templates/website/software/ukolovnik.html:46
 msgid ""
 "You can view some <a href=\"/software/ukolovnik/screenshots/\">screenshots</"
 "a> showing this application."
@@ -2542,7 +2296,7 @@ msgid ""
 "href=\"http://utidylib.readthedocs.io/en/latest/\">readthedocs.org</a>."
 msgstr ""
 
-#: website/templates/website/software/wessie.html:9
+#: website/templates/website/software/wessie.html:11
 msgid ""
 "\n"
 "This is my attempt on CMS written in PHP using MySQL. It was never "
@@ -2550,7 +2304,7 @@ msgid ""
 "however it was used on some sites.\n"
 msgstr ""
 
-#: website/templates/website/software/winexit.html:17
+#: website/templates/website/software/winexit.html:15
 msgid ""
 "\n"
 "Just type <code>WinExit /x</code> to perform some action. You can use "
@@ -2559,13 +2313,13 @@ msgid ""
 "other directory than WinExit.exe is.\n"
 msgstr ""
 
-#: website/templates/website/software/winexit.html:35
+#: website/templates/website/software/winexit.html:25
 msgid ""
 "\n"
 "The sources are available within the zip file.\n"
 msgstr ""
 
-#: website/templates/website/software/winexit.html:44
+#: website/templates/website/software/winexit.html:34
 msgid "Program with sources"
 msgstr ""
 
@@ -2798,4 +2552,104 @@ msgstr ""
 
 #: website/urls.py:364
 msgid "Talks 2016"
+msgstr ""
+
+#: website/software/data.py:279
+msgid "I used to run Bitcoin and Litecoin nodes and ElectrumX servers."
+msgstr ""
+
+#: website/templates/website/software/bitcoin.html:7
+msgid "The Bitcoin and Litecoin nodes and ElectrumX servers have shut down."
+msgstr ""
+
+#: website/templates/website/software/codeconv.html:11
+msgid ""
+"\n"
+"CodeConv is a character encoding converter for Windows with these features:\n"
+msgstr ""
+
+#: website/templates/website/software/diva.html:11
+msgid ""
+"\n"
+"I've owned Diva MP3 player and wrote some shell scripts to ease uploading\n"
+"files to it and managing playlists.\n"
+msgstr ""
+
+#: website/templates/website/software/enca.html:6
+msgid ""
+"Enca is now maintained by <a href=\"https://github.com/Project-OSS-Revival/"
+"enca\">Project-OSS-Revival</a>."
+msgstr ""
+
+#: website/templates/website/software/enca.html:22
+msgid "Current releases on GitHub"
+msgstr ""
+
+#: website/templates/website/software/enca.html:25
+msgid "Historical downloads (version 1.19)"
+msgstr ""
+
+#: website/templates/website/software/hotsanic.html:11
+msgid ""
+"\n"
+"I've used HotSaNIC for monitoring my server/router in CZFree network and\n"
+"I've written some additional modules.\n"
+msgstr ""
+
+#: website/templates/website/software/index.html:7
+msgid ""
+"\n"
+"Here are some projects I've worked on, from small utilities to larger "
+"projects\n"
+"such as phpMyAdmin and Gammu.\n"
+msgstr ""
+
+#: website/templates/website/software/index.html:20
+msgid "No longer maintained"
+msgstr ""
+
+#: website/templates/website/software/jabber.html:8
+msgid "The Jabber server has shut down."
+msgstr ""
+
+#: website/templates/website/software/maintenance_notice.html:4
+msgid "These scripts are no longer maintained."
+msgstr ""
+
+#: website/templates/website/software/maintenance_notice.html:6
+msgid "These modules are no longer maintained."
+msgstr ""
+
+#: website/templates/website/software/maintenance_notice.html:8
+msgid "My Odorik tools are no longer maintained."
+msgstr ""
+
+#: website/templates/website/software/maintenance_notice.html:10
+msgid "My StarDict dictionary scripts are no longer maintained."
+msgstr ""
+
+#: website/templates/website/software/maintenance_notice.html:12
+msgid "This software is no longer maintained."
+msgstr ""
+
+#: website/templates/website/software/maintenance_notice.html:15
+msgid ""
+"If you would like to take over maintenance, please <a href=\"/contact/"
+"\">contact me</a>."
+msgstr ""
+
+#: website/templates/website/software/maintenance_notice.html:17
+msgid ""
+"For a maintained alternative, see <a href=\"https://wammu.eu/gammu/\">Gammu</"
+"a>."
+msgstr ""
+
+#: website/templates/website/software/maintenance_notice.html:19
+msgid ""
+"<a href=\"https://wammu.eu/wammu/\">Wammu</a> was an alternative and is also "
+"no longer maintained."
+msgstr ""
+
+#: website/templates/website/software/ntp.html:8
+msgid "The NTP server has shut down."
 msgstr ""

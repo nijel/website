@@ -3,6 +3,9 @@
 
 {% block content %}
 <h2>{% translate "About" %}</h2>
+
+{% include "website/software/maintenance_notice.html" with subject="odorik" only %}
+
 <p>
 {% blocktranslate %}Python module and command line utility to interact with <a href="http://www.odorik.cz/">Odorik</a> API.{% endblocktranslate %}
 </p>
