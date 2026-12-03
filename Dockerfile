@@ -30,7 +30,7 @@ ENV PATH=/opt/venv/bin:$PATH \
     CIHAR_DATA_DIR=/data
 WORKDIR /app
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libpq5 tzdata \
+    && apt-get install -y --no-install-recommends curl libpq5 tzdata \
     && rm -rf /var/lib/apt/lists/* \
     && groupadd --system --gid 10001 django \
     && useradd --system --uid 10001 --gid django --no-create-home django \
@@ -40,5 +40,7 @@ COPY --from=build /app/ /app/
 USER django
 EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
-    CMD ["python", "-c", "import http.client; conn = http.client.HTTPConnection('127.0.0.1', 8000, timeout=3); conn.request('GET', '/healthz'); response = conn.getresponse(); raise SystemExit(response.status != 200 or response.read(4) != b'ok\\n')"]
+    CMD response="$(curl -fsS --noproxy '*' --max-time 3 --write-out '%{http_code} %{size_download}' \
+        http://127.0.0.1:8000/healthz)" \
+    && [ "$response" = "$(printf 'ok\n200 3')" ]
 CMD ["granian", "--interface", "wsgi", "--host", "0.0.0.0", "--port", "8000", "--no-ws", "--access-log", "--respawn-failed-workers", "config.wsgi:application"]
