@@ -65,9 +65,8 @@ and local Open Graph images. The blog serves additional public files under
 `/media/` from `CIHAR_MEDIA_ROOT`. Mount those files read-only in the blog
 service, preserving their paths relative to `/media/`.
 
-Set `CIHAR_DOWNLOADS_ROOT` and `CIHAR_DEBIAN_ROOT` to read-only mounts for
-download sizes and Debian package listings. Downloads still use the existing
-public hosts `dl.cihar.com` and `debian.cihar.com`. Set `CIHAR_BLOG_ORIGIN` to
+Set `CIHAR_DOWNLOADS_ROOT` to a read-only mount for download sizes. The
+download links point to `dl.cihar.com`. Set `CIHAR_BLOG_ORIGIN` to
 override the canonical blog origin. Static files are collected to
 `CIHAR_STATIC_ROOT`, which defaults to `staticfiles/`.
 

@@ -25,10 +25,6 @@ msgid "Planet Debian"
 msgstr ""
 
 #: blog/templates/blog/base.html:33
-msgid "Planet phpMyAdmin"
-msgstr ""
-
-#: blog/templates/blog/base.html:34
 msgid "Planet openSuSE"
 msgstr ""
 
@@ -352,147 +348,149 @@ msgstr ""
 msgid "Weblog"
 msgstr ""
 
-#: website/software/data.py:5
+#: website/software/data.py:4
 msgid "Ukolovnik 0.1"
 msgstr ""
 
-#: website/software/data.py:6
+#: website/software/data.py:5
 msgid "Ukolovnik 0.3"
 msgstr ""
 
-#: website/software/data.py:7
+#: website/software/data.py:6
 msgid "Ukolovnik 1.4 with Oxygen theme"
 msgstr ""
 
-#: website/software/data.py:8
+#: website/software/data.py:7
 msgid "CodeConv running in Wine"
 msgstr ""
 
-#: website/software/data.py:9
+#: website/software/data.py:8
 msgid "CodeConv in Czech language"
 msgstr ""
 
-#: website/software/data.py:10
+#: website/software/data.py:9
 msgid "Calendar display"
 msgstr ""
 
-#: website/software/data.py:11
+#: website/software/data.py:10
 msgid "Call listing"
 msgstr ""
 
-#: website/software/data.py:12
+#: website/software/data.py:11
 msgid "Conflict resolution"
 msgstr ""
 
-#: website/software/data.py:13
+#: website/software/data.py:12
 msgid "Contact display"
 msgstr ""
 
-#: website/software/data.py:14
+#: website/software/data.py:13
 msgid "Phone information"
 msgstr ""
 
-#: website/software/data.py:15 website/software/data.py:30
-#: website/software/data.py:36
+#: website/software/data.py:14
+#: website/software/data.py:29
+#: website/software/data.py:35
 msgid "Main screen"
 msgstr ""
 
-#: website/software/data.py:16
+#: website/software/data.py:15
 msgid "Message display"
 msgstr ""
 
-#: website/software/data.py:17
+#: website/software/data.py:16
 msgid "Todo display"
 msgstr ""
 
-#: website/software/data.py:18
+#: website/software/data.py:17
 msgid "StarDict showing Czech-English dictionary"
 msgstr ""
 
-#: website/software/data.py:19
+#: website/software/data.py:18
 msgid "Gammu screenshot"
 msgstr ""
 
-#: website/software/data.py:20
+#: website/software/data.py:19
 msgid "Wammu screenshot"
 msgstr ""
 
-#: website/software/data.py:21
+#: website/software/data.py:20
 msgid "phpMyAdmin screenshot"
 msgstr ""
 
-#: website/software/data.py:22
+#: website/software/data.py:21
 msgid "Weblate screenshot"
 msgstr ""
 
-#: website/software/data.py:23
+#: website/software/data.py:22
 msgid "Alcatel theme"
 msgstr ""
 
-#: website/software/data.py:24
+#: website/software/data.py:23
 msgid "Default theme"
 msgstr ""
 
-#: website/software/data.py:25
+#: website/software/data.py:24
 msgid "Languages administration"
 msgstr ""
 
-#: website/software/data.py:26
+#: website/software/data.py:25
 msgid "Plugin management"
 msgstr ""
 
-#: website/software/data.py:27
+#: website/software/data.py:26
 msgid "Supermarket theme"
 msgstr ""
 
-#: website/software/data.py:28
+#: website/software/data.py:27
 msgid "Help window"
 msgstr ""
 
-#: website/software/data.py:29
+#: website/software/data.py:28
 msgid "Debian swirl"
 msgstr ""
 
-#: website/software/data.py:31
+#: website/software/data.py:30
 msgid "Compass showing sun azimuth"
 msgstr ""
 
-#: website/software/data.py:32
+#: website/software/data.py:31
 msgid "Moon information screen"
 msgstr ""
 
-#: website/software/data.py:33
+#: website/software/data.py:32
 msgid "Sun information screen"
 msgstr ""
 
-#: website/software/data.py:34
+#: website/software/data.py:33
 msgid "Compass"
 msgstr ""
 
-#: website/software/data.py:35
+#: website/software/data.py:34
 msgid "GPS details screen"
 msgstr ""
 
-#: website/software/data.py:37
+#: website/software/data.py:36
 msgid "Camera configuration"
 msgstr ""
 
-#: website/software/data.py:38
+#: website/software/data.py:37
 msgid "Lenses configuration"
 msgstr ""
 
-#: website/software/data.py:48
+#: website/software/data.py:47
 msgid ""
 "Weblate is web based translation tool with tight Git integration. It "
 "features simple and clean user interface, propagation of translations across "
 "subprojects or automatic linking to source files."
 msgstr ""
 
-#: website/software/data.py:51 website/software/data.py:66
+#: website/software/data.py:50
+#: website/software/data.py:65
 msgid "Demo server"
 msgstr ""
 
-#: website/software/data.py:62
+#: website/software/data.py:61
 msgid ""
 "<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a> is a free software "
 "tool written in PHP intended to handle the administration of MySQL over the "
@@ -502,18 +500,18 @@ msgid ""
 "etc), while you still have the ability to directly execute any SQL statement."
 msgstr ""
 
-#: website/software/data.py:71
+#: website/software/data.py:70
 msgid "Daily snapshots"
 msgstr ""
 
-#: website/software/data.py:81
+#: website/software/data.py:80
 msgid ""
 "Software for managing mobile phones and creating SMS gateway. Gammu is the "
 "name of the project as well as name of command line utility, which you can "
 "use to control your phone. It is written in C and built on top of libGammu."
 msgstr ""
 
-#: website/software/data.py:95
+#: website/software/data.py:94
 msgid ""
 "<a href=\"https://wammu.eu/\">Wammu</a> is a program to manage data in your "
 "cell phone such as contacts, calendar or messages. It is built on <a "
@@ -523,19 +521,19 @@ msgid ""
 "others)."
 msgstr ""
 
-#: website/software/data.py:165
+#: website/software/data.py:164
 msgid "phpMyAdmin daily snapshots"
 msgstr ""
 
-#: website/software/data.py:169
+#: website/software/data.py:168
 msgid "Simple polling daemon."
 msgstr ""
 
-#: website/software/data.py:172
+#: website/software/data.py:171
 msgid "Ukolovnik todo manager"
 msgstr ""
 
-#: website/software/data.py:174
+#: website/software/data.py:173
 msgid ""
 "Simple <a href=\"/software/ukolovnik/\">todo application</a> using PHP and "
 "MySQL. It does not provide user authentication, only simple task sorting "
@@ -543,27 +541,28 @@ msgid ""
 "formats text of entries."
 msgstr ""
 
-#: website/software/data.py:179
+#: website/software/data.py:178
 msgid "Dictionaries for StarDict"
 msgstr ""
 
-#: website/software/data.py:181
+#: website/software/data.py:180
 msgid ""
 "As I like StarDict much, I decided to hack scripts that will convert some <a "
 "href=\"/software/slovnik/\">useful dictionaries</a> to it's format."
 msgstr ""
 
-#: website/software/data.py:189
+#: website/software/data.py:188
 msgid "Various GPS and compass based tools for Nokia N9 (Harmattan)."
 msgstr ""
 
-#: website/software/data.py:196
+#: website/software/data.py:195
 msgid ""
 "Simple tool in Qt Quick to calculate depth of field for photographers for "
 "Nokia N9 (Harmattan).."
 msgstr ""
 
-#: website/software/data.py:202 website/templates/website/software/enca.html:8
+#: website/software/data.py:201
+#: website/templates/website/software/enca.html:8
 msgid ""
 "Enca is an <a href=\"/software/enca/\">Extremely Naive Charset Analyser</a>. "
 "It detects character set and encoding of text files and can also convert "
@@ -571,70 +570,65 @@ msgid ""
 "libraries and tools like libiconv, librecode, or cstocs."
 msgstr ""
 
-#: website/software/data.py:208
+#: website/software/data.py:207
 msgid ""
 "Python module and command line utility to interact with <a href=\"https://"
 "www.odorik.cz/\">Odorik</a> API."
 msgstr ""
 
-#: website/software/data.py:213
+#: website/software/data.py:212
 #: website/templates/website/software/utidylib.html:7
 msgid "Python module for the HTML tidy library."
 msgstr ""
 
-#: website/software/data.py:217
+#: website/software/data.py:216
 msgid "Simple IMAP utilities written in Python."
 msgstr ""
 
-#: website/software/data.py:221
+#: website/software/data.py:220
 msgid "Simple application to upload photos to minilab."
 msgstr ""
 
-#: website/software/data.py:225
+#: website/software/data.py:224
 msgid "Charset conversion program for Windows."
 msgstr ""
 
-#: website/software/data.py:231
+#: website/software/data.py:230
 msgid "Tool for displaying directory listing in PHP pages."
 msgstr ""
 
-#: website/software/data.py:236
+#: website/software/data.py:235
 msgid "Web site system written in PHP."
 msgstr ""
 
-#: website/software/data.py:241
+#: website/software/data.py:240
 msgid "Shell scripts for managing Diva MP3 player."
 msgstr ""
 
-#: website/software/data.py:244
+#: website/software/data.py:243
 msgid "HotSaNIC modules"
 msgstr ""
 
-#: website/software/data.py:245
+#: website/software/data.py:244
 msgid "Simple monitoring modules gor HotSaNIC"
 msgstr ""
 
-#: website/software/data.py:250
+#: website/software/data.py:249
 msgid ""
 "KAlcatel is program for KDE to manage Alcatel 50x or 70x phone (only 501 is "
 "currently tested). It is known to work on Linux, but as well it may work "
 "anywhere where KDE 3.x work."
 msgstr ""
 
-#: website/software/data.py:257
+#: website/software/data.py:256
 msgid "Command line utility and library to work with Alcatel phones."
 msgstr ""
 
-#: website/software/data.py:263
+#: website/software/data.py:262
 #: website/templates/website/software/winexit.html:11
 msgid ""
 "Utility for shutting down, rebooting, hibernating and suspending computer "
 "and logging of user."
-msgstr ""
-
-#: website/software/data.py:270
-msgid ""
-"I am a Debian Developer and you can find here various packages for Debian."
 msgstr ""
 
 #: website/software/templatetags/filelinks.py:18
@@ -663,31 +657,31 @@ msgstr ""
 msgid "%.1f GiB"
 msgstr ""
 
-#: website/software/templatetags/filelinks.py:43
+#: website/software/templatetags/filelinks.py:41
 msgid "Sources tarball, bzip2 compressed"
 msgstr ""
 
-#: website/software/templatetags/filelinks.py:45
+#: website/software/templatetags/filelinks.py:43
 msgid "Sources tarball, gzip compressed"
 msgstr ""
 
-#: website/software/templatetags/filelinks.py:47
+#: website/software/templatetags/filelinks.py:45
 msgid "Sources tarball, lzma compressed"
 msgstr ""
 
-#: website/software/templatetags/filelinks.py:49
+#: website/software/templatetags/filelinks.py:47
 msgid "Sources tarball, xz compressed"
 msgstr ""
 
-#: website/software/templatetags/filelinks.py:51
+#: website/software/templatetags/filelinks.py:49
 msgid "Sources, zip compressed"
 msgstr ""
 
-#: website/software/templatetags/filelinks.py:53
+#: website/software/templatetags/filelinks.py:51
 msgid "Sources, 7zip compressed"
 msgstr ""
 
-#: website/software/templatetags/filelinks.py:134
+#: website/software/templatetags/filelinks.py:105
 #, python-format
 msgid "You can download sources for current version %s:"
 msgstr ""
@@ -808,24 +802,6 @@ msgstr ""
 
 #: website/templates/website/index.html:19
 msgid "About me"
-msgstr ""
-
-#: website/templates/website/index.html:22
-msgid ""
-"\n"
-"Welcome, my name Michal Čihař and I live in\n"
-"<a href=\"https://www.praha.eu/\">Prague</a>\n"
-"(<a href=\"https://www.czechtourism.com/\">Czech republic</a>).\n"
-"I contribute to various free software projects like\n"
-"<a href=\"https://www.debian.org/\">Debian</a>,\n"
-"<a href=\"https://weblate.org/\">Weblate</a>,\n"
-"<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
-"or <a href=\"https://wammu.eu/\">Gammu and Wammu</a>.\n"
-"Besides that I've also written some other\n"
-"<a href=\"/software/\">small tools</a>,\n"
-"which you can find on this website.\n"
-"If you want to know what I'm working on currently, you can check\n"
-"my <a href=\"https://blog.cihar.com/\">weblog</a>.\n"
 msgstr ""
 
 #: website/templates/website/index.html:39
@@ -1160,7 +1136,6 @@ msgid "Battery state."
 msgstr ""
 
 #: website/templates/website/publications/misc/alcatel-501-service-menu.html:243
-#: website/templates/website/software/debian.html:62
 msgid "Description"
 msgstr ""
 
@@ -1437,8 +1412,6 @@ msgstr ""
 
 #: website/templates/website/software/alcasync.html:17
 #: website/templates/website/software/codeconv.html:40
-#: website/templates/website/software/debian.html:60
-#: website/templates/website/software/debian.html:94
 #: website/templates/website/software/diva.html:17
 #: website/templates/website/software/dofcalc.html:20
 #: website/templates/website/software/enca.html:19
@@ -1552,99 +1525,6 @@ msgid ""
 "<a href=\"mailto:michal@cihar.com?subject=%(subject)s\">Michal Čihař</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/debian.html:5
-msgid "Debian Packages"
-msgstr ""
-
-#: website/templates/website/software/debian.html:7
-msgid ""
-"This repository contain daily snapshots of dictionary packages for <a "
-"href=\"http://www.debian.org/\">Debian</a>. These packages are available in "
-"Debian as well, but might be a bit older than what you can get here."
-msgstr ""
-
-#: website/templates/website/software/debian.html:10
-msgid ""
-"You can find list of my packages in Debian on my <a href=\"http://"
-"qa.debian.org/developer.php?login=nijel\">package overview page</a>."
-msgstr ""
-
-#: website/templates/website/software/debian.html:12
-msgid "Recent blog posts about Debian"
-msgstr ""
-
-#: website/templates/website/software/debian.html:14
-msgid "Ubuntu PPA Repositories"
-msgstr ""
-
-#: website/templates/website/software/debian.html:16
-msgid ""
-"I'm currently maintaining following PPA repositories with current upstream "
-"versions:"
-msgstr ""
-
-#: website/templates/website/software/debian.html:23
-msgid "Debian Packages Repository"
-msgstr ""
-
-#: website/templates/website/software/debian.html:25
-msgid "How to use?"
-msgstr ""
-
-#: website/templates/website/software/debian.html:28
-msgid "Just add following lines to your sources:"
-msgstr ""
-
-#: website/templates/website/software/debian.html:36
-msgid "Security"
-msgstr ""
-
-#: website/templates/website/software/debian.html:39
-msgid ""
-"All packages are signed by gpg key ID <code>DCE7B04E7C6E3CD9</code> "
-"(fingerprint: <code>4732 8C5E CD1A 3840 0419  1F24 DCE7 B04E 7C6E 3CD9</"
-"code>).  This key is used only for signing of packages, do not accept it for "
-"anything else.  You should be able to fetch it from keyserver (eg.  "
-"subkeys.pgp.net). This key is signed by my regullar key, which you might "
-"have in near your trust path :-)."
-msgstr ""
-
-#: website/templates/website/software/debian.html:42
-msgid "To automatically trust the key, you need to import it to apt:"
-msgstr ""
-
-#: website/templates/website/software/debian.html:46
-msgid "Alternatively you can fetch it from the keyserver:"
-msgstr ""
-
-#: website/templates/website/software/debian.html:50
-msgid "Binary Packages Listing"
-msgstr ""
-
-#: website/templates/website/software/debian.html:54
-#: website/templates/website/software/debian.html:88
-#, python-format
-msgid "Section %(section)s"
-msgstr ""
-
-#: website/templates/website/software/debian.html:59
-#: website/templates/website/software/debian.html:93
-msgid "Name"
-msgstr ""
-
-#: website/templates/website/software/debian.html:61
-#: website/templates/website/software/debian.html:95
-msgid "Version"
-msgstr ""
-
-#: website/templates/website/software/debian.html:84
-msgid "Source Packages Listing"
-msgstr ""
-
-#: website/templates/website/software/debian.html:96
-msgid "Other"
-msgstr ""
-
 #: website/templates/website/software/diva.html:20
 msgid "Playlist generator"
 msgstr ""
@@ -1667,13 +1547,6 @@ msgstr ""
 #: website/templates/website/software/dofcalc.html:18
 #: website/templates/website/software/gepes.html:28
 msgid "Recent blog posts about Meego"
-msgstr ""
-
-#: website/templates/website/software/dofcalc.html:23
-msgid ""
-"\n"
-"You can install current binary from <a href=\"http://store.ovi.com/content/"
-"179591\">Nokia Store</a>.\n"
 msgstr ""
 
 #: website/templates/website/software/enca.html:11
@@ -1737,18 +1610,11 @@ msgstr ""
 msgid "Showing the sun azimuth on compass"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:33
-msgid ""
-"\n"
-"You can install current binary from <a href=\"http://store.ovi.com/content/"
-"206727\">Nokia Store</a>.\n"
-msgstr ""
-
-#: website/templates/website/software/gepes.html:51
+#: website/templates/website/software/gepes.html:45
 msgid "Translate"
 msgstr ""
 
-#: website/templates/website/software/gepes.html:54
+#: website/templates/website/software/gepes.html:48
 msgid ""
 "You can translate GePeS to your language on <a href=\"https://"
 "hosted.weblate.org/engage/gepes/\">translation server</a>. Should your "
@@ -1971,12 +1837,6 @@ msgid ""
 "Simple Python script to upload photos to minilab.\n"
 msgstr ""
 
-#: website/templates/website/software/photo-uploader.html:17
-msgid ""
-"\n"
-"Currently supported digilabs or other sites:\n"
-msgstr ""
-
 #: website/templates/website/software/photo-uploader.html:35
 msgid "Recent blog posts about Photo uploader"
 msgstr ""
@@ -2193,30 +2053,6 @@ msgstr ""
 
 #: website/templates/website/software/slovnik.html:85
 msgid "Czech foreign words dictionary source files"
-msgstr ""
-
-#: website/templates/website/software/slovnik.html:89
-msgid ""
-"\n"
-"Debian GNU/Linux users can use <code>non-free</code> section on any Debian\n"
-"mirror for monthly releases or daily builds in my <a\n"
-"href=\"/software/debian/\">APT repository</a>.\n"
-msgstr ""
-
-#: website/templates/website/software/slovnik.html:97
-msgid ""
-"\n"
-"RPM based distributions can find packages in\n"
-"<a href=\"https://build.opensuse.org/project/show?project=Education\">\n"
-"Education project in the openSUSE Build Service</a>.\n"
-msgstr ""
-
-#: website/templates/website/software/slovnik.html:105
-msgid ""
-"\n"
-"If you want to create package for your favorite distribution, you might be\n"
-"interested in <a href=\"http://dl.cihar.com/slovnik/stable\">\"stable\"</a>\n"
-"builds which are added each month.\n"
 msgstr ""
 
 #: website/templates/website/software/ukolovnik.html:10
@@ -2554,7 +2390,7 @@ msgstr ""
 msgid "Talks 2016"
 msgstr ""
 
-#: website/software/data.py:279
+#: website/software/data.py:277
 msgid "I used to run Bitcoin and Litecoin nodes and ElectrumX servers."
 msgstr ""
 
@@ -2652,4 +2488,70 @@ msgstr ""
 
 #: website/templates/website/software/ntp.html:8
 msgid "The NTP server has shut down."
+msgstr ""
+
+#: website/software/data.py:69
+msgid "News"
+msgstr ""
+
+#: website/software/data.py:269
+msgid ""
+"I used to contribute to Debian. Here are my articles and blog posts about it."
+msgstr ""
+
+#: website/templates/website/index.html:22
+msgid ""
+"\n"
+"Welcome, my name Michal Čihař and I live in\n"
+"<a href=\"https://www.praha.eu/\">Prague</a>\n"
+"(<a href=\"https://www.czechtourism.com/\">Czech republic</a>).\n"
+"I used to contribute to <a href=\"https://www.debian.org/\">Debian</a>.\n"
+"My free software work has also included\n"
+"<a href=\"https://weblate.org/\">Weblate</a>,\n"
+"<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
+"and <a href=\"https://wammu.eu/\">Gammu and Wammu</a>.\n"
+"Besides that I've also written some other\n"
+"<a href=\"/software/\">small tools</a>,\n"
+"which you can find on this website.\n"
+"If you want to know what I'm working on currently, you can check\n"
+"my <a href=\"https://blog.cihar.com/\">weblog</a>.\n"
+msgstr ""
+
+#: website/templates/website/software/debian.html:6
+msgid "Debian"
+msgstr ""
+
+#: website/templates/website/software/debian.html:8
+msgid ""
+"I used to contribute to Debian, including maintaining packages. I am no "
+"longer involved with the project."
+msgstr ""
+
+#: website/templates/website/software/debian.html:10
+msgid "My articles about packaging for Debian"
+msgstr ""
+
+#: website/templates/website/software/debian.html:12
+msgid "Blog posts about Debian"
+msgstr ""
+
+#: website/templates/website/software/photo-uploader.html:17
+msgid ""
+"\n"
+"Photo labs and other sites supported at the time:\n"
+msgstr ""
+
+#: website/templates/website/software/slovnik.html:89
+msgid ""
+"\n"
+"RPM based distributions can find packages in\n"
+"<a href=\"https://build.opensuse.org/project/show/Education\">\n"
+"Education project in the openSUSE Build Service</a>.\n"
+msgstr ""
+
+#: website/templates/website/software/slovnik.html:97
+msgid ""
+"\n"
+"Historical dictionary builds are available in the\n"
+"<a href=\"https://dl.cihar.com/slovnik/stable/\">download archive</a>.\n"
 msgstr ""

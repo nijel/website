@@ -107,6 +107,5 @@ STATIC_ROOT = Path(os.environ.get("CIHAR_STATIC_ROOT", BASE_DIR / "staticfiles")
 MEDIA_URL = "/media/"
 MEDIA_ROOT = Path(os.environ.get("CIHAR_MEDIA_ROOT", DATA_DIR / "media"))
 FILES_PATH = Path(os.environ.get("CIHAR_DOWNLOADS_ROOT", DATA_DIR / "downloads"))
-DEBIAN_REPO_PATH = Path(os.environ.get("CIHAR_DEBIAN_ROOT", FILES_PATH / "debian"))
 BLOG_ORIGIN = os.environ.get("CIHAR_BLOG_ORIGIN", "https://blog.cihar.com").rstrip("/")
 GRAVATAR_URL_PREFIX = "https://secure.gravatar.com/"

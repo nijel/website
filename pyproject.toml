@@ -9,7 +9,6 @@ dependencies = [
   "granian==2.8.9",
   "markdown-it-py==4.3.0",
   "psycopg==3.3.9",
-  "python-debian==1.1.1",
   "turbohtml==1.16.5",
 ]
 

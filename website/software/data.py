@@ -1,5 +1,4 @@
 from django.utils.translation import gettext_lazy
-from .debrepo import debrepo_context
 
 SCREENSHOTS = {
     "ukolovnik/ukolovnik-0.1.png": gettext_lazy("Ukolovnik 0.1"),
@@ -67,7 +66,7 @@ PROGRAMS = [
                 "url": "https://demo.phpmyadmin.net/",
             },
             {"name": "Wiki", "url": "https://wiki.phpmyadmin.net/"},
-            {"name": "Planet", "url": "https://planet.phpmyadmin.net/"},
+            {"name": gettext_lazy("News"), "url": "https://www.phpmyadmin.net/news/"},
             {"name": gettext_lazy("Daily snapshots"), "url": "/software/phpmyadmin/"},
         ],
         "screenshot": "main-page.png",
@@ -267,9 +266,8 @@ PAGES = {
     "debian": {
         "title": "Debian",
         "description": gettext_lazy(
-            "I am a Debian Developer and you can find here various packages for Debian."
+            "I used to contribute to Debian. Here are my articles and blog posts about it."
         ),
-        "context": debrepo_context,
         "screenshot": "swirl.png",
         "shotlink": "https://www.debian.org/",
     },

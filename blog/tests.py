@@ -90,6 +90,12 @@ class BlogTests(TestCase):
             self.get("/media/og/bitcoin.png").headers["Content-Type"], "image/png"
         )
 
+    def test_planets_omit_retired_phpmyadmin_feed(self):
+        response = self.get("/")
+        self.assertContains(response, "planet.debian.org")
+        self.assertContains(response, "planet.opensuse.org")
+        self.assertNotContains(response, "planet.phpmyadmin.net")
+
     def test_legacy_post_and_index_redirects(self):
         for path in (
             "/archives/2020/07/01/published-sample/",

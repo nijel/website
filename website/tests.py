@@ -1,6 +1,4 @@
 from datetime import UTC, datetime, timedelta
-from pathlib import Path
-from tempfile import TemporaryDirectory
 from unittest import skipUnless
 from urllib.parse import urljoin
 
@@ -138,6 +136,58 @@ class WebsiteTests(TestCase):
         )
         self.assertContains(response, '<a class="smallshot" href="/software/bitcoin/">')
         self.assertNotContains(response, "btc.cihar.com")
+
+    def test_debian_page_describes_past_contributions(self):
+        response = self.client.get("/software/debian/")
+        self.assertContains(response, "I am no longer involved with the project.")
+        self.assertContains(
+            response,
+            '<a href="/publications/debian/">My articles about packaging for Debian</a>',
+            html=True,
+        )
+        for obsolete in ("launchpad.net/~nijel", "qa.debian.org", "apt-key", "deb-src"):
+            self.assertNotContains(response, obsolete)
+
+        czech = self.client.get("/software/debian/", headers={"host": "cs.cihar.com"})
+        self.assertContains(czech, "Dnes se už na projektu nepodílím.")
+        self.assertContains(
+            self.client.get("/"),
+            'I used to contribute to <a href="https://www.debian.org/">Debian</a>.',
+        )
+        self.assertContains(
+            self.client.get("/software/"), "I used to contribute to Debian."
+        )
+
+    def test_updated_software_links(self):
+        index = self.client.get("/software/")
+        self.assertContains(
+            index,
+            '<p><strong>News:</strong> <a href="https://www.phpmyadmin.net/news/">'
+            "https://www.phpmyadmin.net/news/</a></p>",
+            html=True,
+        )
+        self.assertNotContains(index, "planet.phpmyadmin.net")
+
+        for slug, filename in (
+            ("dofcalc", "dofcalc/dofcalc-0.1.1.tar.gz"),
+            ("gepes", "gepes/gepes-0.3.0.tar.gz"),
+        ):
+            with self.subTest(slug=slug):
+                response = self.client.get(f"/software/{slug}/")
+                self.assertNotContains(response, "store.ovi.com")
+                self.assertContains(response, f'href="https://dl.cihar.com/{filename}"')
+
+        uploader = self.client.get("/software/photo-uploader/")
+        self.assertNotContains(uploader, "sberna.")
+        for lab in ("ilikePHOTO", "FotoStar"):
+            self.assertContains(uploader, f"<li>{lab}</li>", html=True)
+
+        dictionaries = self.client.get("/software/slovnik/")
+        self.assertContains(
+            dictionaries, 'href="https://build.opensuse.org/project/show/Education"'
+        )
+        self.assertContains(dictionaries, 'href="https://dl.cihar.com/slovnik/stable/"')
+        self.assertNotContains(dictionaries, 'href="/software/debian/"')
 
     def test_czech_license(self):
         response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
@@ -412,64 +462,3 @@ class WebsiteTests(TestCase):
         )
         self.assertNotContains(debian, other.title)
         self.assertNotContains(debian, scheduled.title)
-
-    def test_debian_repository_lists_packages_and_sources(self):
-        downloads = Path(self.enterContext(TemporaryDirectory()))
-        repository = downloads / "debian"
-        section = repository / "dists/sid/main"
-        pool = "pool/main/e/example"
-        for architecture in ("i386", "amd64"):
-            package = f"example_1.2-3_{architecture}.deb"
-            index = section / f"binary-{architecture}/Packages"
-            index.parent.mkdir(parents=True)
-            index.write_text(
-                f"Package: example\nVersion: 1.2-3\nArchitecture: {architecture}\n"
-                f"Filename: {pool}/{package}\nDescription: Synthetic package\n"
-                " Additional description\n",
-                encoding="utf-8",
-            )
-            binary = repository / pool / package
-            binary.parent.mkdir(parents=True, exist_ok=True)
-            binary.write_bytes(bytes(2048))
-
-        sources = section / "source/Sources"
-        sources.parent.mkdir()
-        sources.write_text(
-            "Package: example\nVersion: 1.2-3\n"
-            f"Directory: {pool}\n"
-            "Files:\n"
-            " 00000000000000000000000000000000 10 example_1.2-3.dsc\n"
-            " 00000000000000000000000000000000 20 example_1.2.orig.tar.xz\n",
-            encoding="utf-8",
-        )
-        for name in ("contrib", "non-free"):
-            for relative_path in (
-                "binary-i386/Packages",
-                "binary-amd64/Packages",
-                "source/Sources",
-            ):
-                index = section.parent / name / relative_path
-                index.parent.mkdir(parents=True)
-                index.touch()
-
-        with self.settings(FILES_PATH=downloads, DEBIAN_REPO_PATH=repository):
-            response = self.client.get("/software/debian/")
-        for content in (
-            "<td>example</td>",
-            "<td>1.2-3</td>",
-            "Synthetic package",
-            f'<a href="https://debian.cihar.com/{pool}/example_1.2-3_i386.deb">example_1.2-3_i386.deb (2.0 KiB)</a>',
-            f'href="https://debian.cihar.com/{pool}/example_1.2-3_amd64.deb"',
-            f'href="https://debian.cihar.com/{pool}/example_1.2-3.dsc"',
-            f'href="https://debian.cihar.com/{pool}/example_1.2.orig.tar.xz"',
-        ):
-            with self.subTest(content=content):
-                self.assertContains(response, content)
-
-    def test_debian_page_renders_without_repository_indexes(self):
-        empty_root = Path(self.enterContext(TemporaryDirectory()))
-        with self.settings(FILES_PATH=empty_root, DEBIAN_REPO_PATH=empty_root):
-            response = self.client.get("/software/debian/")
-        self.assertContains(response, "<h3>Binary Packages Listing</h3>")
-        self.assertContains(response, "<h3>Source Packages Listing</h3>")
-        self.assertNotContains(response, "Section main")

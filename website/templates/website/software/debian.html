@@ -1,126 +1,14 @@
 {% extends "website/base.html" %}
-{% load blogposts filelinks i18n %}
+{% load blogposts i18n %}
 
 {% block content %}
-<h2>{% translate "Debian Packages" %}</h2>
-<p>
-{% blocktranslate %}This repository contain daily snapshots of dictionary packages for <a href="http://www.debian.org/">Debian</a>. These packages are available in Debian as well, but might be a bit older than what you can get here.{% endblocktranslate %}
-</p>
 
-<p>{% blocktranslate %}You can find list of my packages in Debian on my <a href="http://qa.debian.org/developer.php?login=nijel">package overview page</a>.{% endblocktranslate %}</p>
+<h2>{% translate "Debian" %}</h2>
 
-{% blogposts "debian" _("Recent blog posts about Debian") %}
+<p>{% translate "I used to contribute to Debian, including maintaining packages. I am no longer involved with the project." %}</p>
 
-<h2>{% translate "Ubuntu PPA Repositories" %}</h2>
+<p><a href="/publications/debian/">{% translate "My articles about packaging for Debian" %}</a></p>
 
-<p>{% translate "I'm currently maintaining following PPA repositories with current upstream versions:" %}</p>
-
-<ul>
-<li><a href="https://launchpad.net/~nijel/+archive/ubuntu/ppa">Gammu PPA</a></li>
-<li><a href="https://launchpad.net/~nijel/+archive/ubuntu/phpmyadmin">phpMyAdmin PPA</a></li>
-</ul>
-
-<h2>{% translate "Debian Packages Repository" %}</h2>
-
-<h3>{% translate "How to use?" %}</h3>
-
-<p>
-    {% translate "Just add following lines to your sources:" %}
-</p>
-
-<pre>
-deb http://dl.cihar.com/debian unstable main contrib non-free
-deb-src http://dl.cihar.com/debian unstable main contrib non-free
-</pre>
-
-<h3>{% translate "Security" %}</h3>
-
-<p>
-{% blocktranslate %}All packages are signed by gpg key ID <code>DCE7B04E7C6E3CD9</code> (fingerprint: <code>4732 8C5E CD1A 3840 0419  1F24 DCE7 B04E 7C6E 3CD9</code>).  This key is used only for signing of packages, do not accept it for anything else.  You should be able to fetch it from keyserver (eg.  subkeys.pgp.net). This key is signed by my regullar key, which you might have in near your trust path :-).{% endblocktranslate %}
-</p>
-
-<p>{% translate "To automatically trust the key, you need to import it to apt:" %}</p>
-
-<pre>curl https://dl.cihar.com/debian/key.asc | sudo apt-key add -</pre>
-
-<p>{% translate "Alternatively you can fetch it from the keyserver:" %}</p>
-
-<pre>apt-key adv --keyserver keys.gnupg.net --recv-keys DCE7B04E7C6E3CD9</pre>
-
-<h3>{% translate "Binary Packages Listing" %}</h3>
-{% for section in pkglist %}
-
-
-<h4>{% blocktranslate with section=section.name %}Section {{ section }}{% endblocktranslate %}</h4>
-
-<div class="table-scroll">
-<table>
-<thead>
-<tr>
-    <th>{% translate "Name" %}</th>
-    <th>{% translate "Download" %}</th>
-    <th>{% translate "Version" %}</th>
-    <th>{% translate "Description" %}</th>
-</tr>
-</thead>
-<tbody>
-{% for package in section.list %}
-<tr>
-    <td>{{ package.name }}</td>
-    <td>
-{% if package.path_all %}
-    {% debfilelink package.path_all "FILENAME" %}
-{% else %}
-    {% debfilelink package.path_i386 "FILENAME" %}<br />
-    {% debfilelink package.path_amd64 "FILENAME" %}
-{% endif %}
-    </td>
-    <td>{{ package.version }}</td>
-    <td>{{ package.description }}</td>
-</tr>
-{% endfor %}
-</tbody>
-</table>
-</div>
-
-{% endfor %}
-
-<h3>{% translate "Source Packages Listing" %}</h3>
-{% for section in srclist %}
-
-
-<h4>{% blocktranslate with section=section.name %}Section {{ section }}{% endblocktranslate %}</h4>
-
-<div class="table-scroll">
-<table>
-<thead>
-<tr>
-    <th>{% translate "Name" %}</th>
-    <th>{% translate "Download" %}</th>
-    <th>{% translate "Version" %}</th>
-    <th>{% translate "Other" %}</th>
-</tr>
-</thead>
-<tbody>
-{% for package in section.list %}
-<tr>
-    <td>{{ package.name }}</td>
-    <td>
-    {% debfilelink package.dsc "FILENAME" %}<br />
-    {% debfilelink package.tar "FILENAME" %}
-{% if package.deb %}
-    <br />
-    {% debfilelink package.deb "FILENAME" %}
-{% endif %}
-    </td>
-    <td>{{ package.version }}</td>
-    <td>{% if package.vcs %}<a href="{{ package.vcs }}">VCS</a>{% endif %}</td>
-</tr>
-{% endfor %}
-</tbody>
-</table>
-</div>
-
-{% endfor %}
+{% blogposts "debian" _("Blog posts about Debian") %}
 
 {% endblock content %}
