@@ -2673,25 +2673,20 @@ msgstr "Výuka Pythonu v SUSE"
 msgid "Talks 2016"
 msgstr "Přednášky 2016"
 
-#: blog/templates/blog/entry_content.html:17
-msgid "Share:"
-msgstr "Sdílet:"
+#~ msgid "Share:"
+#~ msgstr "Sdílet:"
 
-#: blog/templates/blog/entry_content.html:19
-msgid "Share on X"
-msgstr "Sdílet na X"
+#~ msgid "Share on X"
+#~ msgstr "Sdílet na X"
 
-#: blog/templates/blog/entry_content.html:20
-msgid "Share on Facebook"
-msgstr "Sdílet na Facebooku"
+#~ msgid "Share on Facebook"
+#~ msgstr "Sdílet na Facebooku"
 
-#: blog/templates/blog/entry_content.html:21
-msgid "Share on Bluesky"
-msgstr "Sdílet na Bluesky"
+#~ msgid "Share on Bluesky"
+#~ msgstr "Sdílet na Bluesky"
 
-#: blog/templates/blog/entry_content.html:22
-msgid "Share on Mastodon"
-msgstr "Sdílet na Mastodonu"
+#~ msgid "Share on Mastodon"
+#~ msgstr "Sdílet na Mastodonu"
 
 #~ msgid "Engine License"
 #~ msgstr "Licence systému těchto stránek"
