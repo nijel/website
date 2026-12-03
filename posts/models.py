@@ -5,7 +5,7 @@ from markupfield.fields import MarkupField
 from django.contrib.auth.models import User
 from django.conf import settings
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 
 from django.utils import timezone
 from turbohtml import PlainText, parse
@@ -107,7 +107,7 @@ class BlogEntry(models.Model):
         self.auto_summary()
 
     def generate_share_url(self, template):
-        url = settings.BLOG_ORIGIN + self.get_absolute_url()
+        url = self._share_permalink()
         title = "Michal Čihař: %s" % self.title
         return template % {
             "url": url,
@@ -117,10 +117,33 @@ class BlogEntry(models.Model):
             "tags": ",".join([t.name for t in self.all_tags()]),
         }
 
-    def get_twitter_url(self):
-        return self.generate_share_url(
-            "http://twitter.com/share?url=%(url)s&text=%(title)s&via=mcihar"
+    def _share_permalink(self) -> str:
+        return settings.BLOG_ORIGIN + self.get_absolute_url()
+
+    def _share_text(self) -> str:
+        return f"{self.title}\n{self._share_permalink()}"
+
+    def get_twitter_url(self) -> str:
+        query = urlencode(
+            {
+                "url": self._share_permalink(),
+                "text": f"Michal Čihař: {self.title}",
+                "via": "mcihar",
+            }
         )
+        return f"https://twitter.com/intent/tweet?{query}"
+
+    def get_facebook_url(self) -> str:
+        query = urlencode({"u": self._share_permalink()})
+        return f"https://www.facebook.com/sharer.php?{query}"
+
+    def get_bluesky_url(self) -> str:
+        query = urlencode({"text": self._share_text()}, quote_via=quote)
+        return f"https://bsky.app/intent/compose?{query}"
+
+    def get_mastodon_url(self) -> str:
+        text = quote(self._share_text(), safe="")
+        return f"https://share.joinmastodon.org/#text={text}"
 
     def get_delicious_url(self):
         return self.generate_share_url(
@@ -130,11 +153,6 @@ class BlogEntry(models.Model):
     def get_digg_url(self):
         return self.generate_share_url(
             "http://digg.com/submit?phase=2&url=%(url)s&title=%(title)s"
-        )
-
-    def get_facebook_url(self):
-        return self.generate_share_url(
-            "http://www.facebook.com/sharer.php?u=%(url)s&t=%(title)s"
         )
 
     def get_google_url(self):

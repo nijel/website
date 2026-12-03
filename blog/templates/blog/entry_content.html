@@ -1,3 +1,5 @@
+{% load i18n static %}
+
 <div itemprop="articleBody">
 {{ object.body.rendered|safe }}
 </div>
@@ -11,10 +13,25 @@
 </span>
 </li>
 <li>Published on <span itemprop="datePublished" datetime="{{ object.date|date:"c" }}">{{ object.date|date:"DATETIME_FORMAT" }}</span></li>
-<li class="last">Share:
-<a href="{{ object.get_twitter_url }}"><img width="16" height="16" src="/media/share/twitter.png" alt="Twitter" title="Tweet this post on twitter.com" /></a>
-<a href="{{ object.get_facebook_url }}"><img width="16" height="16" src="/media/share/facebook.png" alt="Facebook" title="Share this post on facebook.com" /></a>
-</li>
 <li class="last">
+  {% translate "Share:" %}
+  <span class="share-links">
+    {% translate "Share on X" as share_on_x %}
+    {% translate "Share on Facebook" as share_on_facebook %}
+    {% translate "Share on Bluesky" as share_on_bluesky %}
+    {% translate "Share on Mastodon" as share_on_mastodon %}
+    <a href="{{ object.get_twitter_url }}" aria-label="{{ share_on_x }}" title="{{ share_on_x }}">
+      <img width="16" height="16" src="{% static 'blog/share/x.svg' %}" alt="">
+    </a>
+    <a href="{{ object.get_facebook_url }}" aria-label="{{ share_on_facebook }}" title="{{ share_on_facebook }}">
+      <img width="16" height="16" src="{% static 'blog/share/facebook.svg' %}" alt="">
+    </a>
+    <a href="{{ object.get_bluesky_url }}" aria-label="{{ share_on_bluesky }}" title="{{ share_on_bluesky }}">
+      <img width="16" height="16" src="{% static 'blog/share/bluesky.svg' %}" alt="">
+    </a>
+    <a href="{{ object.get_mastodon_url }}" aria-label="{{ share_on_mastodon }}" title="{{ share_on_mastodon }}">
+      <img width="16" height="16" src="{% static 'blog/share/mastodon.svg' %}" alt="">
+    </a>
+  </span>
 </li>
 </ul>

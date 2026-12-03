@@ -23,6 +23,10 @@ ul.pages li.disabled span{padding:0.2em;border:1px solid #ccc;background:#eee;}
 ul.metainfo{display:block;font-size:smaller;padding:0;margin:0;}
 ul.metainfo li{display:inline-block;border-right:1px solid black;padding:0 0.5em;margin:0;}
 ul.metainfo li.last{border-right:none;}
+.share-links{display:inline-flex;vertical-align:middle;gap:2px;}
+.share-links a{display:grid;place-items:center;min-width:24px;min-height:24px;border-radius:3px;}
+.share-links a:hover{background:#eee;}
+.share-links a:focus-visible{outline:2px solid currentColor;outline-offset:1px;}
 a{color:black;}
 h2 a, h3 a{text-decoration:none;}
 div.adbard, div.boxshot{text-align:center;}

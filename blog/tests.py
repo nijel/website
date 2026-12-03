@@ -1,15 +1,18 @@
 from datetime import UTC, datetime, timedelta
 from unittest import skipUnless
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 from xml.etree import ElementTree
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.contrib.sites.models import Site
+from django.templatetags.static import static
 from django.test import TestCase
 from django.utils import timezone
 from posts.models import BlogComment, BlogEntry
 from posts.templatetags.gravatar import gravatar_for_email
+from turbohtml import parse
 
 
 @skipUnless(settings.CIHAR_SITE == "blog", "Blog profile")
@@ -91,6 +94,65 @@ class BlogTests(TestCase):
                     fetch_redirect_response=False,
                 )
         self.assertRedirects(self.get("/index.php"), "/")
+
+    def test_share_links_use_the_canonical_post_url(self):
+        title = "Příliš žluťoučký kůň & 100% + # 🦋"
+        BlogEntry.objects.filter(pk=self.post.pk).update(title=title)
+        origin = "https://blog.example.test"
+        post_url = origin + self.canonical_path
+        text = f"{title}\n{post_url}"
+        with self.settings(BLOG_ORIGIN=origin):
+            detail = self.get(self.canonical_path)
+            home = self.get("/")
+
+        links = parse(detail.content.decode()).select(".share-links a")
+        self.assertEqual(len(links), 4)
+        expected = (
+            (
+                "X",
+                "x",
+                "twitter.com",
+                "/intent/tweet",
+                {
+                    "url": [post_url],
+                    "text": [f"Michal Čihař: {title}"],
+                    "via": ["mcihar"],
+                },
+            ),
+            (
+                "Facebook",
+                "facebook",
+                "www.facebook.com",
+                "/sharer.php",
+                {"u": [post_url]},
+            ),
+            ("Bluesky", "bluesky", "bsky.app", "/intent/compose", {"text": [text]}),
+            ("Mastodon", "mastodon", "share.joinmastodon.org", "/", {"text": [text]}),
+        )
+        home_hrefs = {
+            link.attrs["href"]
+            for link in parse(home.content.decode()).select(".share-links a")
+        }
+        for link, (platform, icon, host, path, payload) in zip(
+            links, expected, strict=True
+        ):
+            with self.subTest(platform=platform):
+                href = link.attrs["href"]
+                self.assertIn(href, home_hrefs)
+                self.assertEqual(link.attrs["aria-label"], f"Share on {platform}")
+                self.assertEqual(
+                    link.select("img")[0].attrs["src"], static(f"blog/share/{icon}.svg")
+                )
+                url = urlsplit(href)
+                self.assertEqual(
+                    (url.scheme, url.netloc, url.path), ("https", host, path)
+                )
+                if platform == "Mastodon":
+                    self.assertEqual(url.query, "")
+                    self.assertEqual(parse_qs(url.fragment), payload)
+                else:
+                    self.assertEqual(url.fragment, "")
+                    self.assertEqual(parse_qs(url.query), payload)
 
     def test_scheduled_detail_is_visible_only_to_superusers(self):
         path = self.future.get_absolute_url()
