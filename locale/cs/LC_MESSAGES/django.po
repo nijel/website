@@ -112,11 +112,35 @@ msgstr "RSS kanál blogu"
 msgid "Blog Atom feed"
 msgstr "Atom kanál blogu"
 
-msgid "Twitter"
-msgstr "Twitter"
+msgid "Mastodon"
+msgstr "Mastodon"
 
-msgid "Twitter for Weblate"
-msgstr ""
+msgid "Mastodon for Weblate"
+msgstr "Weblate na Mastodonu"
+
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+msgid "LinkedIn for Weblate"
+msgstr "Weblate na LinkedInu"
+
+msgid "Bluesky"
+msgstr "Bluesky"
+
+msgid "Bluesky for Weblate"
+msgstr "Weblate na Bluesky"
+
+msgid "X"
+msgstr "X"
+
+msgid "X for Weblate"
+msgstr "Weblate na X"
+
+msgid "GitHub"
+msgstr "GitHub"
+
+msgid "GitHub for Weblate"
+msgstr "Weblate na GitHubu"
 
 msgid "Support me"
 msgstr "Podpořte mě"
@@ -2961,9 +2985,6 @@ msgstr "Přednášky 2016"
 
 #~ msgid "C2"
 #~ msgstr "C2"
-
-#~ msgid "X"
-#~ msgstr "X"
 
 #~ msgid "H"
 #~ msgstr "H"

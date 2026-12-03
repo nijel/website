@@ -48,6 +48,31 @@ class SiteTests(SimpleTestCase):
             response, '<main class="content" id="main-content" tabindex="-1">'
         )
 
+    def test_follow_links(self):
+        response = self.client.get("/license/")
+        links = (
+            ("https://blog.cihar.com/", "Blog"),
+            ("https://blog.cihar.com/rss.xml", "Blog RSS feed"),
+            ("https://blog.cihar.com/atom.xml", "Blog Atom feed"),
+            ("https://mastodon.social/@nijel", "Mastodon"),
+            ("https://fosstodon.org/@weblate", "Mastodon for Weblate"),
+            ("https://www.linkedin.com/in/nijel", "LinkedIn"),
+            ("https://www.linkedin.com/company/weblate", "LinkedIn for Weblate"),
+            ("https://bsky.app/profile/cihar.com", "Bluesky"),
+            ("https://bsky.app/profile/weblate.org", "Bluesky for Weblate"),
+            ("https://x.com/mcihar", "X"),
+            ("https://x.com/WeblateOrg", "X for Weblate"),
+            ("https://github.com/nijel", "GitHub"),
+            ("https://github.com/WeblateOrg", "GitHub for Weblate"),
+        )
+        items = "".join(f'<li><a href="{url}">{label}</a></li>' for url, label in links)
+        self.assertContains(
+            response,
+            '<div class="sidebox"><div class="boxtitle">Follow me</div>'
+            f'<div class="boxcontent"><ul>{items}</ul></div></div>',
+            html=True,
+        )
+
     def test_legacy_assets(self):
         for path, content_type in (
             ("/media/style.css", "text/css"),

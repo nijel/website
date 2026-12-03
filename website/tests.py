@@ -44,6 +44,19 @@ class WebsiteTests(TestCase):
         self.assertContains(response, "AGPL-3.0-only")
         self.assertContains(response, "Zdrojový kód")
 
+    def test_czech_follow_links(self):
+        response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
+        self.assertContains(response, "Sledujte mě")
+        for label in (
+            "Weblate na Mastodonu",
+            "Weblate na LinkedInu",
+            "Weblate na Bluesky",
+            "Weblate na X",
+            "Weblate na GitHubu",
+        ):
+            with self.subTest(label=label):
+                self.assertContains(response, f">{label}</a>")
+
     def test_screenshot_gallery_loads_lightbox_scripts_only_on_gallery(self):
         gallery = self.client.get("/software/codeconv/screenshots/")
         software = self.client.get("/software/codeconv/")

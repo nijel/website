@@ -132,39 +132,71 @@ msgid "Blog Atom feed"
 msgstr ""
 
 #: common/templates/common/core.html:79
-msgid "Twitter"
+msgid "Mastodon"
 msgstr ""
 
 #: common/templates/common/core.html:80
-msgid "Twitter for Weblate"
+msgid "Mastodon for Weblate"
+msgstr ""
+
+#: common/templates/common/core.html:81
+msgid "LinkedIn"
+msgstr ""
+
+#: common/templates/common/core.html:82
+msgid "LinkedIn for Weblate"
+msgstr ""
+
+#: common/templates/common/core.html:83
+msgid "Bluesky"
+msgstr ""
+
+#: common/templates/common/core.html:84
+msgid "Bluesky for Weblate"
+msgstr ""
+
+#: common/templates/common/core.html:85
+msgid "X"
+msgstr ""
+
+#: common/templates/common/core.html:86
+msgid "X for Weblate"
 msgstr ""
 
 #: common/templates/common/core.html:87
+msgid "GitHub"
+msgstr ""
+
+#: common/templates/common/core.html:88
+msgid "GitHub for Weblate"
+msgstr ""
+
+#: common/templates/common/core.html:95
 msgid "Support me"
 msgstr ""
 
-#: common/templates/common/core.html:102 posts/views.py:198 website/urls.py:48
+#: common/templates/common/core.html:110 posts/views.py:198 website/urls.py:48
 msgid "License"
 msgstr ""
 
-#: common/templates/common/core.html:103
+#: common/templates/common/core.html:111
 msgid "Support me by donating money"
 msgstr ""
 
-#: common/templates/common/core.html:103
+#: common/templates/common/core.html:111
 #: website/templates/website/index.html:80 website/urls.py:60
 msgid "Donate"
 msgstr ""
 
-#: common/templates/common/core.html:104
+#: common/templates/common/core.html:112
 msgid "Search this site"
 msgstr ""
 
-#: common/templates/common/core.html:104 posts/views.py:207 website/urls.py:54
+#: common/templates/common/core.html:112 posts/views.py:207 website/urls.py:54
 msgid "Search"
 msgstr ""
 
-#: common/templates/common/core.html:106
+#: common/templates/common/core.html:114
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr ""
 
