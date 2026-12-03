@@ -689,13 +689,12 @@ msgstr "Bitcoin"
 
 #, python-format
 msgid ""
-"You can also use <a href=\"%(bitcoin_url)s\">Bitcoin is a peer-to-"
-"peer network</a> and donate me to <code><a href=\"bitcoin:"
+"You can also use <a href=\"%(bitcoin_url)s\">Bitcoin is a peer-to-peer "
+"network</a> and donate me to <code><a href=\"bitcoin:"
 "%(address)s\">%(address)s</a></code>."
 msgstr ""
-"Můžete také použít <a href=\"%(bitcoin_url)s\">peer-to-peer síť "
-"Bitcoin</a> a přispět mi na <code><a href=\"bitcoin:"
-"%(address)s\">%(address)s</a></code>."
+"Můžete také použít <a href=\"%(bitcoin_url)s\">peer-to-peer síť Bitcoin</a> "
+"a přispět mi na <code><a href=\"bitcoin:%(address)s\">%(address)s</a></code>."
 
 msgid "Litecoin"
 msgstr "Litecoin"
