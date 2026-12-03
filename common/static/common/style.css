@@ -234,6 +234,16 @@ h3 a:focus-visible {
     font-size: 1.25rem;
 }
 
+.follow-profile h2 a {
+    color: var(--profile-link, inherit);
+    text-decoration: underline;
+}
+
+.follow-profile h2 a:hover,
+.follow-profile h2 a:focus-visible {
+    color: var(--profile-link-hover, inherit);
+}
+
 .follow-profile ul {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -247,7 +257,7 @@ h3 a:focus-visible {
     font-size: 1rem;
 }
 
-.follow-profile a {
+.follow-profile li a {
     box-sizing: border-box;
     display: grid;
     justify-items: center;
@@ -267,18 +277,18 @@ h3 a:focus-visible {
     text-decoration: none;
 }
 
-.sidebar .follow-profile a {
+.sidebar .follow-profile li a {
     min-block-size: 3.75rem;
 }
 
-.follow-profile a img {
+.follow-profile li a img {
     inline-size: 1.5rem;
     block-size: 1.5rem;
     object-fit: contain;
 }
 
-.follow-profile a:hover,
-.follow-profile a:focus-visible {
+.follow-profile li a:hover,
+.follow-profile li a:focus-visible {
     background: var(--panel-hover);
     color: var(--profile-link-hover, inherit);
     text-decoration: underline;
@@ -295,11 +305,11 @@ h3 a:focus-visible {
         grid-template-columns: repeat(5, minmax(0, 1fr));
     }
 
-    .follow-profile a {
+    .follow-profile li a {
         padding-inline: 0.1rem;
     }
 
-    .follow-profile a span {
+    .follow-profile li a span {
         white-space: nowrap;
     }
 }

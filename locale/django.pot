@@ -127,22 +127,13 @@ msgstr ""
 msgid "Translations"
 msgstr ""
 
-#: common/templates/common/core.html:74
-msgid "My projects"
-msgstr ""
-
-#: common/templates/common/core.html:76
-#, python-format
-msgid ""
-"I started <a href=\"%(weblate_url)s\">Weblate</a>, an open-source tool for "
-"translating software."
+#: common/templates/common/core.html:75
+msgid "Stay with us"
 msgstr ""
 
 #: common/templates/common/core.html:77
 #, python-format
-msgid ""
-"Come stay with us at <a href=\"%(apartment_url)s\">Apartmán Cvikov</a> in "
-"the Lusatian Mountains."
+msgid "<a href=\"%(apartment_url)s\">Apartmán Cvikov</a> in the Lusatian Mountains."
 msgstr ""
 
 #: common/templates/common/follow_profiles.html:3
@@ -150,7 +141,8 @@ msgid "Follow me"
 msgstr ""
 
 #: common/templates/common/follow_profiles.html:7
-msgid "Follow Weblate"
+#, python-format
+msgid "Follow <a href=\"%(weblate_url)s\">Weblate</a>"
 msgstr ""
 
 #: common/context_processors.py:6

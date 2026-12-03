@@ -43,9 +43,9 @@ class WebsiteTests(TestCase):
         self.assertNotContains(response, "openhub.net")
 
     def test_contact_page_shows_email_pgp_and_follow_links(self):
-        for host, personal_heading, weblate_heading in (
-            ("cihar.com", "Follow me", "Follow Weblate"),
-            ("cs.cihar.com", "Sledujte mě", "Sledujte Weblate"),
+        for host, personal_heading, follow in (
+            ("cihar.com", "Follow me", "Follow"),
+            ("cs.cihar.com", "Sledujte mě", "Sledujte"),
         ):
             with self.subTest(host=host):
                 response = self.client.get("/contact/", headers={"host": host})
@@ -57,7 +57,7 @@ class WebsiteTests(TestCase):
                 reference = parse(license_page.content.decode())
                 for group, heading in (
                     ("personal", personal_heading),
-                    ("weblate", weblate_heading),
+                    ("weblate", f'{follow} <a href="https://weblate.org/">Weblate</a>'),
                 ):
                     title_id = f"follow-{group}-title"
                     self.assertContains(
@@ -66,7 +66,7 @@ class WebsiteTests(TestCase):
                         count=1,
                         html=True,
                     )
-                    selector = f'[aria-labelledby="{title_id}"] a'
+                    selector = f'[aria-labelledby="{title_id}"] li a'
                     links = contact.select(f"main {selector}")
                     sidebar_links = reference.select(f".sidebar {selector}")
                     self.assertEqual(len(links), 5)
@@ -305,19 +305,13 @@ class WebsiteTests(TestCase):
         self.assertContains(response, "AGPL-3.0-only")
         self.assertContains(response, "Zdrojový kód")
 
-    def test_czech_project_sidebar(self):
+    def test_czech_stay_sidebar(self):
         response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
-        self.assertContains(response, ">Moje projekty</div>")
+        self.assertContains(response, ">Ubytujte se u nás</div>")
         self.assertContains(
             response,
-            '<p>Založil jsem <a href="https://weblate.org/">Weblate</a>, '
-            "otevřený nástroj pro překlad softwaru.</p>",
-            html=True,
-        )
-        self.assertContains(
-            response,
-            '<p>Ubytujte se u nás v <a href="https://apartmancvikov.cz/">'
-            "Apartmánu Cvikov</a> v Lužických horách.</p>",
+            '<p><a href="https://apartmancvikov.cz/">'
+            "Apartmán Cvikov</a> v Lužických horách.</p>",
             html=True,
         )
 
@@ -325,7 +319,8 @@ class WebsiteTests(TestCase):
         response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
         for markup in (
             '<h2 id="follow-personal-title">Sledujte mě</h2>',
-            '<h2 id="follow-weblate-title">Sledujte Weblate</h2>',
+            '<h2 id="follow-weblate-title">Sledujte <a href="https://weblate.org/">'
+            "Weblate</a></h2>",
             '<a href="https://blog.cihar.com/rss.xml">RSS kanál blogu</a>',
             '<a href="https://blog.cihar.com/atom.xml">Atom kanál blogu</a>',
         ):

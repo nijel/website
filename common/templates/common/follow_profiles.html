@@ -4,6 +4,6 @@
     {% include "common/follow_links.html" with links=profiles.personal only %}
 </section>
 <section class="follow-profile follow-profile-weblate" aria-labelledby="follow-weblate-title">
-    <h2 id="follow-weblate-title">{% translate "Follow Weblate" %}</h2>
+    <h2 id="follow-weblate-title">{% blocktranslate with weblate_url="https://weblate.org/" %}Follow <a href="{{ weblate_url }}">Weblate</a>{% endblocktranslate %}</h2>
     {% include "common/follow_links.html" with links=profiles.weblate only %}
 </section>

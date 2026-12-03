@@ -72,40 +72,40 @@ class SiteTests(SimpleTestCase):
                 )
         self.assertNotContains(self.client.get("/license/"), 'href="/search/"')
 
-    def test_project_links_precede_follow_box(self):
+    def test_stay_box_precedes_follow_box(self):
         response = self.client.get("/license/")
-        self.assertContains(response, ">My projects</div>")
+        self.assertContains(
+            response,
+            '<div class="boxtitle" id="sidebar-stay-title">Stay with us</div>',
+            html=True,
+        )
         self.assertContains(
             response, '<h2 id="follow-personal-title">Follow me</h2>', html=True
         )
         self.assertContains(
             response,
-            '<p>I started <a href="https://weblate.org/">Weblate</a>, '
-            "an open-source tool for translating software.</p>",
-            html=True,
-        )
-        self.assertContains(
-            response,
-            '<p>Come stay with us at <a href="https://apartmancvikov.cz/">'
+            '<p><a href="https://apartmancvikov.cz/">'
             "Apartmán Cvikov</a> in the Lusatian Mountains.</p>",
             html=True,
         )
         sidebar = parse(response.content.decode())
-        links = sidebar.select(".sidebar .project-box a")
+        stay_box = '.sidebar [aria-labelledby="sidebar-stay-title"]'
+        links = sidebar.select(f"{stay_box} a")
         self.assertEqual(
             [link.attrs["href"] for link in links],
-            ["https://weblate.org/", "https://apartmancvikov.cz/"],
+            ["https://apartmancvikov.cz/"],
         )
         self.assertTrue(
-            sidebar.select(
-                '.sidebar .project-box + [aria-labelledby="follow-personal-title"]'
-            )
+            sidebar.select(f'{stay_box} + [aria-labelledby="follow-personal-title"]')
         )
 
     def test_follow_links(self):
         response = self.client.get("/license/")
         self.assertContains(
-            response, '<h2 id="follow-weblate-title">Follow Weblate</h2>', html=True
+            response,
+            '<h2 id="follow-weblate-title">Follow <a href="https://weblate.org/">'
+            "Weblate</a></h2>",
+            html=True,
         )
         sidebar = parse(response.content.decode())
         for title, urls in (
@@ -122,6 +122,7 @@ class SiteTests(SimpleTestCase):
             (
                 "follow-weblate-title",
                 [
+                    "https://weblate.org/",
                     "https://fosstodon.org/@weblate",
                     "https://www.linkedin.com/company/weblate",
                     "https://bsky.app/profile/weblate.org",
