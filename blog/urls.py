@@ -10,7 +10,6 @@ from posts.views import (
     BlogIndexView,
     LicenseView,
     TagListView,
-    pmaredir,
 )
 from posts.feeds import (
     LatestEntriesFeedRSS2,
@@ -175,13 +174,6 @@ urlpatterns = [
         r"^media/(?P<path>.*)$", django.views.static.serve, {"document_root": "./media"}
     ),
     # Broken links
-    re_path(r"^pmaredir/(?P<path>[^/]*)/$", pmaredir),
-    path(
-        "pmaredir/",
-        RedirectView.as_view(
-            url="/archives/phpmyadmin/?lang=cs_CZ&utm_source=phpmyadmin.cz"
-        ),
-    ),
     re_path(
         r"^(?P<link>\d{4}/.*)/index\.php$",
         RedirectView.as_view(url="/archives/%(link)s/"),

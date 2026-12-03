@@ -96,6 +96,13 @@ class BlogTests(TestCase):
         self.assertContains(response, "planet.opensuse.org")
         self.assertNotContains(response, "planet.phpmyadmin.net")
 
+    def test_retired_phpmyadmin_redirects_return_not_found(self):
+        self.post.tags.add("phpmyadmin")
+        for path in ("/pmaredir/", f"/pmaredir/{self.post.slug}/"):
+            with self.subTest(path=path):
+                self.assertEqual(self.get(path).status_code, 404)
+        self.assertContains(self.get("/archives/phpmyadmin/"), self.post.title)
+
     def test_legacy_post_and_index_redirects(self):
         for path in (
             "/archives/2020/07/01/published-sample/",

@@ -20,15 +20,6 @@ from taggit.models import Tag
 from .models import BlogEntry
 
 
-def pmaredir(request, path):
-    params = "?utm_source=phpmyadmin.cz&utm_term=%s" % path
-    try:
-        blog = BlogEntry.objects.published().get(slug=path)
-        return HttpResponsePermanentRedirect(blog.get_absolute_url() + params)
-    except BlogEntry.DoesNotExist, BlogEntry.MultipleObjectsReturned:
-        return HttpResponsePermanentRedirect("/archives/phpmyadmin/" + params)
-
-
 class TagListView(ListView):
     paginate_by = 10
     template_name = "blog/list/tags.html"
