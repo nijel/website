@@ -62,9 +62,8 @@ blog domain and use `DJANGO_SITE_ID` if its ID differs from 1.
 
 The image includes the checked-in legacy `/media/` assets, including screenshots
 and local Open Graph images. The blog serves additional public files under
-`/media/` from `CIHAR_MEDIA_ROOT`. Serve the separate `/images/blog/` and
-`/downloads/` archives directly from Nginx. See the
-[media preparation instructions](docs/postgresql-migration.md#prepare-public-media-and-downloads).
+`/media/` from `CIHAR_MEDIA_ROOT`. Mount those files read-only in the blog
+service, preserving their paths relative to `/media/`.
 
 Set `CIHAR_DOWNLOADS_ROOT` and `CIHAR_DEBIAN_ROOT` to read-only mounts for
 download sizes and Debian package listings. Downloads still use the existing
@@ -123,14 +122,42 @@ docker pull ghcr.io/nijel/website:sha-FULL_COMMIT_SHA
 Use the release digest or the digest printed by the pull command in the image reference
 `ghcr.io/nijel/website@sha256:<digest>`. Back up the shared database, run
 `python manage.py migrate --noinput` once from that image, and deploy the same
-digest to both services. For the first production deployment, follow the
-[MariaDB to PostgreSQL migration runbook](docs/postgresql-migration.md).
+digest to both services.
 
 The application runs as UID 10001. Give that user the required access to
 mounted directories.
 Configure the reverse proxy to route the two hostnames and any website aliases
 to their corresponding services. Django handles the legacy website redirects
 and both sites' bundled `/favicon.ico` and `/robots.txt`.
+
+### Public archives
+
+Keep the archive directory structure, filenames, and case. Make the archives
+readable by Nginx and mount them read-only if Nginx runs in a container. Use
+paths visible to Nginx in the aliases below.
+
+Add these locations to the `blog.cihar.com` server block.
+
+```nginx
+location /images/blog/ {
+    alias /home/nijel/blog-images/;
+    expires 30d;
+}
+
+location /downloads/ {
+    alias /home/nijel/blog-downloads/;
+    expires 30d;
+}
+```
+
+Add this location to the server blocks for `cihar.com` and `cs.cihar.com`.
+
+```nginx
+location /abc-blog/ {
+    alias /srv/http/cihar.com/abc-blog/;
+    autoindex off;
+}
+```
 
 ### Monitoring
 
