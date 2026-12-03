@@ -7,10 +7,18 @@ body {
     --panel-ink: #30353a;
     --panel-hover: #e8e9eb;
     color: #222;
+    font-family: "Source Sans 3", system-ui, sans-serif;
     background: white;
     margin: 0;
     line-height: 1.55;
     overflow-wrap: anywhere;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
 }
 
 a {
@@ -161,7 +169,6 @@ h3 a:focus-visible {
 
 .sidebox {
     padding: 0.875rem;
-    font-family: system-ui, sans-serif;
     font-size: 0.9375rem;
 }
 
@@ -198,7 +205,6 @@ h3 a:focus-visible {
 
 .follow-profile {
     container-type: inline-size;
-    font-family: system-ui, sans-serif;
 }
 
 .contact-profiles .follow-profile {

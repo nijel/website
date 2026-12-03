@@ -2,6 +2,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from django.conf import settings
+from django.contrib.staticfiles import finders
 from django.test import SimpleTestCase
 from turbohtml import parse
 
@@ -48,6 +49,17 @@ class SiteTests(SimpleTestCase):
         self.assertContains(
             response, '<main class="content" id="main-content" tabindex="-1">'
         )
+
+    def test_source_sans_assets(self):
+        stylesheet = "weblate_fonts/source-sans-3.css"
+        font = "weblate_fonts/source-sans/woff2/SourceSans3-Regular.ttf.woff2"
+        self.assertContains(
+            self.client.get("/license/"),
+            f'<link rel="stylesheet" href="/static/{stylesheet}">',
+            html=True,
+        )
+        self.assertIsNotNone(finders.find(stylesheet))
+        self.assertIsNotNone(finders.find(font))
 
     def test_retired_search_redirects_to_home(self):
         for path in ("/search/", "/search", "/search/?q=example"):

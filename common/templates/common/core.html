@@ -1,4 +1,4 @@
-{% load i18n %}
+{% load i18n static %}
 <!DOCTYPE html>
 
 <html lang="{% translate "en" %}">
@@ -12,6 +12,7 @@
 {% block core_head %}
 {% endblock core_head %}
 
+  <link rel="stylesheet" href="{% static 'weblate_fonts/source-sans-3.css' %}">
   <link rel="stylesheet" type="text/css" href="/media/style.css" />
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
 
