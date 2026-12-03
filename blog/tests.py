@@ -167,7 +167,7 @@ class BlogTests(TestCase):
                     )
         admin = get_user_model().objects.create_superuser("preview-admin")
         self.client.force_login(admin)
-        self.assertContains(self.get(path), self.future.body.raw)
+        self.assertContains(self.get(path), self.future.body)
         self.assertRedirects(self.get(alternate), path, status_code=301)
 
     def test_home_and_archives_list_published_posts(self):

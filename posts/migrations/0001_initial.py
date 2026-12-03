@@ -4,7 +4,6 @@ from __future__ import unicode_literals
 from django.db import models, migrations
 import datetime
 import taggit.managers
-import markupfield.fields
 from django.conf import settings
 
 
@@ -24,7 +23,7 @@ class Migration(migrations.Migration):
                 ('slug', models.SlugField(unique_for_date='date')),
                 ('alternate_slug', models.SlugField(default='', blank=True)),
                 ('date', models.DateTimeField(default=datetime.datetime.now, db_index=True)),
-                ('body', markupfield.fields.MarkupField()),
+                ('body', models.TextField()),
                 ('body_markup_type', models.CharField(default='markdown', max_length=30, choices=[('', '--'), ('html', 'html'), ('plain', 'plain'), ('markdown', 'markdown'), ('restructuredtext', 'restructuredtext')])),
                 ('summary', models.TextField(blank=True)),
                 ('_body_rendered', models.TextField(editable=False)),

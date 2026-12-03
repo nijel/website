@@ -124,6 +124,11 @@ Use the release digest or the digest printed by the pull command in the image re
 `python manage.py migrate --noinput` once from that image, and deploy the same
 digest to both services.
 
+Before deploying the `posts.0012_blogentry_rendered_body` migration, check
+that existing posts use only the `markdown` and `html` values in
+`posts_blogentry.body_markup_type`. Resolve any other values before rollout.
+The migration preserves all stored post source and rendered HTML.
+
 Before applying `posts.0011_drop_legacy_comment_tables` to an existing database,
 verify that `posts.0010_archive_blog_comments` has run and compare the public,
 non-removed legacy comments for the configured blog Site with the archive by

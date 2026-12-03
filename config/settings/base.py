@@ -32,7 +32,6 @@ INSTALLED_APPS = [
     "django.contrib.sitemaps",
     "django.contrib.staticfiles",
     "taggit",
-    "markupfield",
     "posts",
     "blog",
     "website",

@@ -28,44 +28,88 @@ class PublishingTests(TestCase):
         )
         self.assertRedirects(response, add_url)
 
-        response = self.client.post(
-            add_url,
-            {
-                "title": "Admin publishing example",
-                "slug": "admin-publishing-example",
-                "date_0": "2020-07-02",
-                "date_1": "09:00:00",
-                "body": "**Rendered** summary with a [link](https://example.test/).\n\nSecond paragraph.",
-                "body_markup_type": "markdown",
-                "language": "cs_CZ",
-                "tags": "Debian",
-            },
-        )
+        data = {
+            "title": "Admin publishing example",
+            "slug": "admin-publishing-example",
+            "date_0": "2020-07-02",
+            "date_1": "09:00:00",
+            "body": "**Rendered** summary with a [link](https://example.test/).\n\nSecond paragraph.",
+            "body_markup_type": "markdown",
+            "language": "cs_CZ",
+            "tags": "Debian",
+        }
+        response = self.client.post(add_url, data)
         self.assertRedirects(response, reverse("admin:posts_blogentry_changelist"))
         post = BlogEntry.objects.get(slug="admin-publishing-example")
         self.assertEqual(post.author, admin)
         self.assertEqual(post.date, datetime(2020, 7, 2, 7, tzinfo=UTC))
         self.assertCountEqual(post.tags.names(), ["Czech", "Debian"])
-        self.assertIn("<strong>Rendered</strong>", post.body.rendered)
+        self.assertIn("<strong>Rendered</strong>", post.body_rendered)
         self.assertEqual(post.summary, "Rendered summary with a link.")
 
-    def test_restructuredtext_post_preserves_explicit_summary(self):
+        stored_html = "<p>Existing archive HTML.</p>"
+        BlogEntry.objects.filter(pk=post.pk).update(body_rendered=stored_html)
+        change_url = reverse("admin:posts_blogentry_change", args=[post.pk])
+        response = self.client.post(
+            change_url,
+            {**data, "title": "Updated title", "summary": post.summary},
+        )
+        self.assertRedirects(response, reverse("admin:posts_blogentry_changelist"))
+        post.refresh_from_db()
+        self.assertEqual(post.title, "Updated title")
+        self.assertEqual(post.body_rendered, stored_html)
+
+    def test_markdown_preserves_raw_html_and_explicit_summary(self):
         author = get_user_model().objects.create_user("sample-author")
         post = BlogEntry.objects.create(
             author=author,
             title="Legacy markup example",
             slug="legacy-markup",
             date=datetime(2020, 7, 2, tzinfo=UTC),
-            body="An **important** example.",
-            body_markup_type="restructuredtext",
+            body=(
+                'An **important** <span class="sample">example</span>.\n\n'
+                "<div>HTML block</div>\n\n"
+                "https://example.test/"
+            ),
             summary="Editorial summary.",
         )
         post.refresh_from_db()
         self.assertHTMLEqual(
-            post.body.rendered, "<p>An <strong>important</strong> example.</p>"
+            post.body_rendered,
+            '<p>An <strong>important</strong> <span class="sample">example</span>.</p>'
+            "<div>HTML block</div><p>https://example.test/</p>",
         )
         self.assertEqual(post.summary, "Editorial summary.")
         self.assertEqual(list(post.tags.names()), ["English"])
+
+    def test_partial_saves_render_the_persisted_body_and_format_together(self):
+        author = get_user_model().objects.create_user("sample-author")
+        post = BlogEntry.objects.create(
+            author=author,
+            title="Partial edit",
+            slug="partial-edit",
+            date=datetime(2020, 7, 2, tzinfo=UTC),
+            body="**Before**",
+        )
+        body_edit = BlogEntry.objects.only("body").get(pk=post.pk)
+        body_edit.body = "**After**\n"
+        body_edit.save()
+        body_edit.refresh_from_db()
+        self.assertHTMLEqual(body_edit.body_rendered, "<p><strong>After</strong></p>")
+
+        # This object still has the old source, which the format edit excludes.
+        post.body_markup_type = BlogEntry.MarkupType.HTML
+        post.save(update_fields=("body_markup_type",))
+        post.refresh_from_db()
+        self.assertEqual(post.body, "**After**\n")
+        self.assertEqual(post.body_rendered, post.body)
+
+        post.body_markup_type = BlogEntry.MarkupType.MARKDOWN
+        post.body = "<p>Raw HTML</p>\n"
+        post.save(update_fields=("body",))
+        post.refresh_from_db()
+        self.assertEqual(post.body_markup_type, BlogEntry.MarkupType.HTML)
+        self.assertEqual(post.body_rendered, "<p>Raw HTML</p>\n")
 
     def test_auto_summary_uses_first_readable_line_of_rendered_html(self):
         author = get_user_model().objects.create_user("sample-author")

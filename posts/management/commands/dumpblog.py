@@ -18,7 +18,7 @@ class Command(BaseCommand):
                     "title": post.title,
                     "slug": post.slug,
                     "date": post.date,
-                    "body": post.body.raw,
+                    "body": post.body,
                     "body_markup_type": post.body_markup_type,
                     "summary": post.summary,
                     "image": post.image,

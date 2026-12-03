@@ -1,13 +1,14 @@
 # -*- coding: UTF-8 -*-
-from django.db import models
+from django.db import models, router, transaction
 from taggit.managers import TaggableManager
-from markupfield.fields import MarkupField
 from django.contrib.auth.models import User
 from django.conf import settings
 from pathlib import Path
 from urllib.parse import quote, urlencode
 
 from django.utils import timezone
+from django.utils.translation import gettext_lazy as _
+from markdown_it import MarkdownIt
 from turbohtml import PlainText, parse
 
 LANGUAGES = (
@@ -16,6 +17,8 @@ LANGUAGES = (
 )
 
 SUMMARY_TEXT_OPTIONS = PlainText(width=0, links="none", images=False, layout="strict")
+MARKDOWN_RENDERER = MarkdownIt("commonmark", {"html": True, "linkify": False})
+BODY_SOURCE_FIELDS = frozenset({"body", "body_markup_type"})
 
 
 def image_directory():
@@ -32,6 +35,10 @@ class BlogEntryQuerySet(models.QuerySet):
 
 # Create your models here.
 class BlogEntry(models.Model):
+    class MarkupType(models.TextChoices):
+        HTML = "html", _("HTML")
+        MARKDOWN = "markdown", _("Markdown")
+
     objects = BlogEntryQuerySet.as_manager()
 
     title = models.CharField(max_length=100)
@@ -39,7 +46,11 @@ class BlogEntry(models.Model):
     alternate_slug = models.SlugField(db_index=True, default="", blank=True)
     date = models.DateTimeField(db_index=True)
     tags = TaggableManager()
-    body = MarkupField(default_markup_type="markdown")
+    body = models.TextField()
+    body_markup_type = models.CharField(
+        choices=MarkupType.choices, default=MarkupType.MARKDOWN, max_length=30
+    )
+    body_rendered = models.TextField(db_column="_body_rendered", editable=False)
     summary = models.TextField(blank=True)
     language = models.CharField(choices=LANGUAGES, default="en_GB", max_length=10)
     author = models.ForeignKey(User, editable=False, on_delete=models.deletion.CASCADE)
@@ -82,7 +93,7 @@ class BlogEntry(models.Model):
             self.tags.add(verbose_lang)
 
     def get_auto_summary(self) -> str:
-        document = parse(self.body.rendered)
+        document = parse(self.body_rendered)
         for element in document.select("pre"):
             element.decompose()
         for item in document.select("li"):
@@ -95,16 +106,85 @@ class BlogEntry(models.Model):
         )
 
     def auto_summary(self):
-        if (self.summary == "" or self.summary is None) and self.body.rendered:
+        if (self.summary == "" or self.summary is None) and self.body_rendered:
             summary = self.get_auto_summary()
             if summary:
                 self.summary = summary
                 super().save(using=self._state.db, update_fields=["summary"])
 
-    def save(self, *args, **kwargs):
-        super(BlogEntry, self).save(*args, **kwargs)
-        self.auto_language_tags()
-        self.auto_summary()
+    def _sync_rendered_body(self, using, update_fields, force_insert) -> bool:
+        previous = None
+        if self.pk is not None and not force_insert:
+            previous = (
+                type(self)
+                .objects.using(using)
+                .select_for_update()
+                .filter(pk=self.pk)
+                .values_list("body", "body_markup_type", "body_rendered")
+                .first()
+            )
+
+        if previous is None:
+            body, markup_type = self.body, self.body_markup_type
+        else:
+            old_body, old_markup_type, old_rendered = previous
+            body = (
+                self.body
+                if update_fields is None or "body" in update_fields
+                else old_body
+            )
+            markup_type = (
+                self.body_markup_type
+                if update_fields is None or "body_markup_type" in update_fields
+                else old_markup_type
+            )
+            if (body, markup_type) == (old_body, old_markup_type):
+                self.body_rendered = old_rendered
+                return False
+
+        if markup_type == self.MarkupType.MARKDOWN:
+            self.body_rendered = MARKDOWN_RENDERER.render(body)
+        elif markup_type == self.MarkupType.HTML:
+            self.body_rendered = body
+        else:
+            raise ValueError(f"Unsupported post markup type: {markup_type!r}")
+        return True
+
+    def save(
+        self, *, force_insert=False, force_update=False, using=None, update_fields=None
+    ):
+        using = using or router.db_for_write(type(self), instance=self)
+        if update_fields is not None:
+            update_fields = frozenset(update_fields)
+            if not update_fields:
+                return
+        elif not force_insert and using == self._state.db:
+            # Match Django's partial save of deferred instances before loading
+            # any additional fields to render the body.
+            deferred = self.get_deferred_fields()
+            if deferred:
+                loaded = {
+                    field.attname
+                    for field in self._meta.concrete_fields
+                    if not field.primary_key and field.attname not in deferred
+                }
+                if loaded:
+                    update_fields = loaded
+
+        with transaction.atomic(using=using):
+            if update_fields is None or BODY_SOURCE_FIELDS & update_fields:
+                rendered = self._sync_rendered_body(using, update_fields, force_insert)
+                if rendered and update_fields is not None:
+                    update_fields = update_fields | {"body_rendered"}
+
+            super().save(
+                force_insert=force_insert,
+                force_update=force_update,
+                using=using,
+                update_fields=update_fields,
+            )
+            self.auto_language_tags()
+            self.auto_summary()
 
     def generate_share_url(self, template):
         url = self._share_permalink()
