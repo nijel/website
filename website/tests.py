@@ -189,6 +189,74 @@ class WebsiteTests(TestCase):
         self.assertContains(dictionaries, 'href="https://dl.cihar.com/slovnik/stable/"')
         self.assertNotContains(dictionaries, 'href="/software/debian/"')
 
+    def test_donation_and_publications_links_in_both_languages(self):
+        for host in ("cihar.com", "cs.cihar.com"):
+            with self.subTest(host=host):
+                donation = self.client.get("/donate/", headers={"host": host})
+                self.assertContains(donation, 'href="https://bitcoin.org/en/"')
+                self.assertContains(
+                    donation, 'href="bitcoin:3Q1y5jdRKWFerTSCRdFe4EjSE7TUukSxLg"'
+                )
+                self.assertNotContains(donation, "www.bitcoin.org/")
+
+                publications = self.client.get("/publications/", headers={"host": host})
+                self.assertContains(publications, "Linuxsoft.cz.", count=2)
+                self.assertContains(
+                    publications,
+                    'href="/publications/linuxsoft/phpmyadmin-1-instalace.html"',
+                )
+                self.assertNotContains(publications, "linuxsoft.cz/article_list.php")
+                self.assertNotContains(publications, "linuxsoft.cz/user_page.php")
+
+    def test_historical_references_use_working_links_or_plain_text(self):
+        for path, removed, expected in (
+            (
+                "/publications/debian/07-postinst.html",
+                ("women.debian.org/wiki/English/MaintainerScripts",),
+                (
+                    "debian-policy/ch-maintainerscripts.html#summary-of-ways-maintainer-scripts-are-called",
+                ),
+            ),
+            (
+                "/publications/debian/11-distribuce.html",
+                ("sponsorship_checklist.html",),
+                ("kontrolní seznam pro sponzory od Matta Palmera",),
+            ),
+            (
+                "/publications/linuxsoft/lighttpd-lehky-webserver.html",
+                ("www.lighttpd.net/download/", "www.lighttpd.net/documentation/"),
+                (
+                    "download.lighttpd.net/lighttpd/",
+                    "redmine.lighttpd.net/projects/1/wiki",
+                ),
+            ),
+            (
+                "/publications/linuxsoft/munin-monitorovani-serveru.html",
+                ("people.ee.ethz.ch/~oetiker/webtools/rrdtool/", "munin.ping.uio.no"),
+                ("github.com/oetiker/rrdtool-1.x", "instalace už není dostupná."),
+            ),
+            (
+                "/publications/misc/phpmyadmin-state-future/",
+                ("demo.phpmyadmin.net/master-config/setup/",),
+                (
+                    "docs.phpmyadmin.net/en/latest/setup.html#using-the-setup-script",
+                    "and is no longer available.",
+                    "state-future-setup.png",
+                ),
+            ),
+            (
+                "/talks/2006/linuxalt/",
+                ("tuxmobil.org/phones_linux.html",),
+                ("<li>TuxMobil</li>",),
+            ),
+        ):
+            with self.subTest(path=path):
+                response = self.client.get(path)
+                for text in removed:
+                    self.assertNotContains(response, text)
+                for text in expected:
+                    self.assertContains(response, text)
+
     def test_czech_license(self):
         response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
         self.assertContains(response, "Licence obsahu")

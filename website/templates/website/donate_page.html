@@ -14,7 +14,7 @@ are several ways to do so, it's up to you what you choose.
 <h3>{% translate "Bitcoin" %}</h3>
 
 <p>
-{% blocktranslate with address="3Q1y5jdRKWFerTSCRdFe4EjSE7TUukSxLg" %}You can also use <a href="http://www.bitcoin.org/">Bitcoin is a peer-to-peer network</a> and donate me to <code><a href="bitcoin:{{ address }}">{{ address }}</a></code>.{% endblocktranslate %}
+{% blocktranslate with bitcoin_url="https://bitcoin.org/en/" address="3Q1y5jdRKWFerTSCRdFe4EjSE7TUukSxLg" %}You can also use <a href="{{ bitcoin_url }}">Bitcoin is a peer-to-peer network</a> and donate me to <code><a href="bitcoin:{{ address }}">{{ address }}</a></code>.{% endblocktranslate %}
 </p>
 
 <h3>{% translate "Litecoin" %}</h3>

@@ -17,7 +17,7 @@ zpracovává data ze serverů, na kterých běží sběrač dat munin-node.
 Vlastní data získávají pluginy, kterých již existuje velké
 množství, ale v případě potřeby je velmi snadné napsat vlastní
 plugin. Grafy jsou vykreslovány pomocí známého <a href=
-"http://people.ee.ethz.ch/~oetiker/webtools/rrdtool/">RRDtoolu</a>,
+"https://github.com/oetiker/rrdtool-1.x">RRDtoolu</a>,
 takže o jejich kvalitu se není třeba obávat.</p>
 <h3>Instalace</h3>
 <p>Nejjednodušší cesta je v případě, že vaše distibuce již munin
@@ -67,11 +67,10 @@ již se nám začnou sbírat data:</p>
     address b.example.com
 </pre></div>
 <h3>Výstupy</h3>
-<p>Hlavním výstupem jsou pro Munin grafy. Jak to může vypadat je
-vidět na <a href="http://munin.ping.uio.no/">demonstrační
-instalaci</a>. Na úvodní stránce je přehledně vidět, které
-parametry se dostaly do nebezpečných hodnot, dále se již dostaneme
-na grafy jednotlivých parametrů.</p>
+<p>Hlavním výstupem jsou pro Munin grafy. Původní demonstrační
+instalace už není dostupná. Její úvodní stránka ukazovala, které
+parametry se dostaly do nebezpečných hodnot, a odkazovala na
+grafy jednotlivých parametrů.</p>
 <p>Kromě grafů je možné také nastavit notifikaci v případě
 překročení limitů. Notifikace může mít libovolnou podobu,
 nejjednodušší je asi posílat email, až po propojení s <a href=
