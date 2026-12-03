@@ -57,6 +57,15 @@ class WebsiteTests(TestCase):
             with self.subTest(label=label):
                 self.assertContains(response, f">{label}</a>")
 
+    def test_software_page_omits_project_donation_section(self):
+        for host, heading in (
+            ("cihar.com", "Support this project"),
+            ("cs.cihar.com", "Podpořte tento projekt"),
+        ):
+            with self.subTest(host=host):
+                response = self.client.get("/software/dofcalc/", headers={"host": host})
+                self.assertNotContains(response, heading)
+
     def test_screenshot_gallery_loads_lightbox_scripts_only_on_gallery(self):
         gallery = self.client.get("/software/codeconv/screenshots/")
         software = self.client.get("/software/codeconv/")

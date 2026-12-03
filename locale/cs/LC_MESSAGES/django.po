@@ -1751,19 +1751,6 @@ msgstr ""
 "Nejnovější verzi si můžete nainstalovat z <a href=\"http://store.ovi.com/"
 "content/179591\">Nokia Store</a>.\n"
 
-msgid "Support this project"
-msgstr "Podpořte tento projekt"
-
-msgid ""
-"\n"
-"Do you like this project? You can contribute to it either using your work\n"
-"(patches are welcome) or you can <a href=\"/donate/\">donate to the author</"
-"a>.\n"
-msgstr ""
-"\n"
-"Líbí se vám tento projekt? Můžete přispět buďto svojí prací (patche jsou "
-"vítané) nebo můžete <a href=\"/donate/\">obdarovat autora</a>.\n"
-
 msgid "Recent blog posts about Enca"
 msgstr "Poslední zápisky v blogu o Ence"
 

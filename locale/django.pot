@@ -1839,18 +1839,6 @@ msgid ""
 "179591\">Nokia Store</a>.\n"
 msgstr ""
 
-#: website/templates/website/software/donate.html:2
-msgid "Support this project"
-msgstr ""
-
-#: website/templates/website/software/donate.html:5
-msgid ""
-"\n"
-"Do you like this project? You can contribute to it either using your work\n"
-"(patches are welcome) or you can <a href=\"/donate/\">donate to the author</"
-"a>.\n"
-msgstr ""
-
 #: website/templates/website/software/enca.html:10
 msgid "Recent blog posts about Enca"
 msgstr ""
