@@ -7,7 +7,71 @@ from django.core.management import call_command
 from django.test import TestCase
 from django.urls import reverse
 
-from posts.models import BlogEntry
+from posts.models import BlogComment, BlogEntry
+
+
+class BlogCommentAdminTests(TestCase):
+    def test_staff_can_find_and_manage_comments_in_admin(self):
+        admin = get_user_model().objects.create_superuser("sample-moderator")
+        changelist = reverse("admin:posts_blogcomment_changelist")
+        login = reverse("admin:login")
+        self.assertRedirects(self.client.get(changelist), f"{login}?next={changelist}")
+        self.client.force_login(admin)
+
+        post = BlogEntry.objects.create(
+            author=admin,
+            title="Commented article",
+            slug="commented-article",
+            date=datetime(2020, 7, 2, tzinfo=UTC),
+            body="Article content.",
+        )
+        archived = BlogComment.objects.create(
+            post=post,
+            author_name="Archive reader",
+            body="An archived comment.",
+            submitted_at=datetime(2020, 7, 3, tzinfo=UTC),
+        )
+        data = {
+            "post": post.pk,
+            "author_name": "Guest reader",
+            "body": "A new comment.",
+            "submitted_at_0": "2020-07-04",
+            "submitted_at_1": "09:00:00",
+        }
+        response = self.client.post(reverse("admin:posts_blogcomment_add"), data)
+        self.assertRedirects(response, changelist)
+        comment = BlogComment.objects.get(body=data["body"])
+        self.assertEqual(comment.post, post)
+
+        response = self.client.get(changelist)
+        self.assertEqual(list(response.context["cl"].result_list), [comment, archived])
+        self.assertContains(response, "Commented article")
+        self.assertContains(response, "Guest reader")
+
+        response = self.client.get(changelist, {"q": "archived"})
+        self.assertEqual(list(response.context["cl"].result_list), [archived])
+
+        change_url = reverse("admin:posts_blogcomment_change", args=[comment.pk])
+        response = self.client.get(change_url)
+        self.assertContains(
+            response, f'<option value="{post.pk}" selected>{post.title}</option>'
+        )
+        response = self.client.get(
+            reverse("admin:autocomplete"),
+            {
+                "app_label": "posts",
+                "model_name": "blogcomment",
+                "field_name": "post",
+                "term": "Commented",
+            },
+        )
+        self.assertEqual(
+            response.json()["results"], [{"id": str(post.pk), "text": post.title}]
+        )
+        response = self.client.post(change_url, {**data, "body": "Edited comment."})
+        self.assertRedirects(response, changelist)
+        comment.refresh_from_db()
+        self.assertEqual(comment.body, "Edited comment.")
 
 
 class PublishingTests(TestCase):

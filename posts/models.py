@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import quote, urlencode
 
 from django.utils import timezone
+from django.utils.text import Truncator
 from django.utils.translation import gettext_lazy as _
 from markdown_it import MarkdownIt
 from turbohtml import PlainText, parse
@@ -78,8 +79,8 @@ class BlogEntry(models.Model):
             "day": date.day,
         }
 
-    def __unicode__(self):
-        return "<BlogEntry:%s>" % self.title
+    def __str__(self) -> str:
+        return self.title
 
     def all_tags(self):
         """
@@ -256,6 +257,9 @@ class BlogComment(models.Model):
 
     class Meta:
         ordering = ("submitted_at", "pk")
+
+    def __str__(self) -> str:
+        return Truncator(" ".join(self.body.split())).chars(80)
 
     @property
     def display_name(self) -> str:
