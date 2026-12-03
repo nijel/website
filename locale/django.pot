@@ -58,15 +58,15 @@ msgstr ""
 msgid "Preview"
 msgstr ""
 
-#: common/templates/common/403.html:8
+#: common/templates/common/403.html:7
 msgid "The page you are looking for cannot be accessed."
 msgstr ""
 
-#: common/templates/common/403.html:9 common/templates/common/404.html:9
-msgid "Try choosing something from the navigation below."
+#: common/templates/common/403.html:8 common/templates/common/404.html:8
+msgid "Go to the home page"
 msgstr ""
 
-#: common/templates/common/404.html:8
+#: common/templates/common/404.html:7
 msgid "The page you are looking for was not found."
 msgstr ""
 

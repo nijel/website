@@ -140,6 +140,9 @@ class SiteTests(SimpleTestCase):
     def test_missing_page_uses_site_error_template(self):
         response = self.client.get("/missing-example/")
         self.assertContains(response, "<h2>Page Not Found</h2>", status_code=404)
+        self.assertContains(
+            response, '<a href="/">Go to the home page</a>', status_code=404, html=True
+        )
         self.assertNotContains(response, 'href="/search/"', status_code=404)
         self.assertTemplateUsed(response, "common/404.html")
         self.assertTemplateUsed(response, f"{settings.CIHAR_SITE}/base.html")

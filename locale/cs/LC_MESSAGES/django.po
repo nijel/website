@@ -61,8 +61,8 @@ msgstr "Recenze"
 msgid "The page you are looking for cannot be accessed."
 msgstr "K požadované stránce nemáte přístup."
 
-msgid "Try choosing something from the navigation below."
-msgstr "Zkuste zvolit jinou stránku z navigace níže."
+msgid "Go to the home page"
+msgstr "Přejít na úvodní stránku"
 
 msgid "The page you are looking for was not found."
 msgstr "Požadovaná stránka nebyla nalezena."
