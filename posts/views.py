@@ -25,7 +25,7 @@ def pmaredir(request, path):
     try:
         blog = BlogEntry.objects.published().get(slug=path)
         return HttpResponsePermanentRedirect(blog.get_absolute_url() + params)
-    except (BlogEntry.DoesNotExist, BlogEntry.MultipleObjectsReturned):
+    except BlogEntry.DoesNotExist, BlogEntry.MultipleObjectsReturned:
         return HttpResponsePermanentRedirect("/archives/phpmyadmin/" + params)
 
 

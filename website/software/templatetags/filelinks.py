@@ -14,7 +14,7 @@ def filesizeformat(bytes):
     """
     try:
         bytes = float(bytes)
-    except (TypeError, ValueError, UnicodeDecodeError):
+    except TypeError, ValueError, UnicodeDecodeError:
         return _("0 bytes")
 
     if bytes < 1024:
