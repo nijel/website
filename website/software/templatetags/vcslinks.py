@@ -21,6 +21,5 @@ def githublink(project, repository):
             "host": "GitHub",
             "project": project,
             "repository": repository,
-            "ohlohid": repository,
         },
     )

@@ -8,11 +8,6 @@ Development uses <a href="http://git-scm.com/">Git</a> as a version control syst
 <ul>
 <li><strong>{% translate "Repository checkout:" %}</strong> <code>git clone {{ checkout }}</code></li>
 <li><strong>{% translate "Web browser:" %}</strong> <a href="{{ browser }}">{{ host }}</a></li>
-{% if ohlohid %}
-<li><strong>{% translate "Statistics:" %}</strong>
-<a href="https://www.openhub.net/p/{{ ohlohid }}">Black Duck Open Hub</a>
-</li>
-{% endif %}
 </ul>
 
 {% if issues %}

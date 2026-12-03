@@ -1851,9 +1851,6 @@ msgstr "Checkout:"
 msgid "Web browser:"
 msgstr "Webový prohlížeč:"
 
-msgid "Statistics:"
-msgstr "Statistiky:"
-
 msgid "Bug reports"
 msgstr "Chlášení chyb"
 

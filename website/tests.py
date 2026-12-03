@@ -36,6 +36,14 @@ class WebsiteTests(TestCase):
             with self.subTest(path=path):
                 self.assertContains(self.client.get(path), content)
 
+    def test_software_source_links(self):
+        response = self.client.get("/software/dofcalc/")
+        repository = "https://github.com/nijel/dof-calc"
+        self.assertContains(response, f"git clone {repository}.git")
+        self.assertContains(response, f'href="{repository}"')
+        self.assertContains(response, f'href="{repository}/issues"')
+        self.assertNotContains(response, "openhub.net")
+
     def test_czech_license(self):
         response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
         self.assertContains(response, "Licence obsahu")
