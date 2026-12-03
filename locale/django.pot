@@ -66,6 +66,10 @@ msgstr ""
 msgid "en"
 msgstr ""
 
+#: common/templates/common/core.html:29
+msgid "Skip to main content"
+msgstr ""
+
 #: common/templates/common/core.html:32
 msgid "https://cihar.com/"
 msgstr ""

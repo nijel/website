@@ -53,6 +53,7 @@ deb-src http://dl.cihar.com/debian unstable main contrib non-free
 
 <h4>{% blocktranslate with section=section.name %}Section {{ section }}{% endblocktranslate %}</h4>
 
+<div class="table-scroll">
 <table>
 <thead>
 <tr>
@@ -61,7 +62,8 @@ deb-src http://dl.cihar.com/debian unstable main contrib non-free
     <th>{% translate "Version" %}</th>
     <th>{% translate "Description" %}</th>
 </tr>
-</tr>
+</thead>
+<tbody>
 {% for package in section.list %}
 <tr>
     <td>{{ package.name }}</td>
@@ -77,7 +79,9 @@ deb-src http://dl.cihar.com/debian unstable main contrib non-free
     <td>{{ package.description }}</td>
 </tr>
 {% endfor %}
+</tbody>
 </table>
+</div>
 
 {% endfor %}
 
@@ -87,6 +91,7 @@ deb-src http://dl.cihar.com/debian unstable main contrib non-free
 
 <h4>{% blocktranslate with section=section.name %}Section {{ section }}{% endblocktranslate %}</h4>
 
+<div class="table-scroll">
 <table>
 <thead>
 <tr>
@@ -95,7 +100,8 @@ deb-src http://dl.cihar.com/debian unstable main contrib non-free
     <th>{% translate "Version" %}</th>
     <th>{% translate "Other" %}</th>
 </tr>
-</tr>
+</thead>
+<tbody>
 {% for package in section.list %}
 <tr>
     <td>{{ package.name }}</td>
@@ -111,7 +117,9 @@ deb-src http://dl.cihar.com/debian unstable main contrib non-free
     <td>{% if package.vcs %}<a href="{{ package.vcs }}">VCS</a>{% endif %}</td>
 </tr>
 {% endfor %}
+</tbody>
 </table>
+</div>
 
 {% endfor %}
 

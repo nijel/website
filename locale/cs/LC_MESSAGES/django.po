@@ -64,6 +64,9 @@ msgstr "Recenze"
 msgid "en"
 msgstr "cs"
 
+msgid "Skip to main content"
+msgstr "Přejít na hlavní obsah"
+
 msgid "https://cihar.com/"
 msgstr "https://cs.cihar.com/"
 

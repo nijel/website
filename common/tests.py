@@ -32,6 +32,22 @@ class SiteTests(SimpleTestCase):
         )
         self.assertNotContains(response, "Engine License")
 
+    def test_responsive_layout(self):
+        response = self.client.get("/license/")
+        self.assertContains(
+            response,
+            '<meta name="viewport" content="width=device-width, initial-scale=1">',
+            html=True,
+        )
+        self.assertContains(
+            response,
+            '<a class="skip-link" href="#main-content">Skip to main content</a>',
+            html=True,
+        )
+        self.assertContains(
+            response, '<main class="content" id="main-content" tabindex="-1">'
+        )
+
     def test_legacy_assets(self):
         for path, content_type in (
             ("/media/style.css", "text/css"),

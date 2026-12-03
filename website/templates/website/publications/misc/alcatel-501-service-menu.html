@@ -20,6 +20,7 @@
 <h3>RXL</h3> 
 <p>{% blocktrans %}Received Level. Displays same as RSS, only converted into format used in GSM specification:{% endblocktrans %}</p>
 
+<div class="table-scroll">
 <table border="1" cellspacing="0" cellpadding="3">
 <tr><td>
 0
@@ -51,10 +52,12 @@
 {% trans "-48 dBm and more" %}
 </td></tr>
 </table>
+</div>
 
 <h3>L1S</h3>
 <p>{% blocktrans %}Layer 1 Status. Can have following values:{% endblocktrans %}</p>
 
+<div class="table-scroll">
 <table border="1" cellspacing="0" cellpadding="3">
 <tr><td>
 0
@@ -83,10 +86,12 @@
 {% trans "51-Multiframe (used for SMS)" %}
 </td></tr>
 </table>
+</div>
 
 <h3>L1P</h3>
 <p>{% blocktrans %}Layer 1 Phase.{% endblocktrans %}</p>
 
+<div class="table-scroll">
 <table border="1" cellspacing="0" cellpadding="3">
 <tr><td>
 0
@@ -116,6 +121,7 @@ RESET
 handover 
 </td></tr>
 </table>
+</div>
 
 <h3>DSC</h3>
 <p>{% blocktrans %}Downlink Signalling Failure Counter.{% endblocktrans %}</p>
@@ -136,12 +142,12 @@ handover
 <h3>H</h3>
 <p>{% blocktrans %}Frequency Hopping.{% endblocktrans %}</p>
 
-<a name="stops" />
-<h2>Stops</h2>
+<h2 id="stops">Stops</h2>
 
 <p>{% blocktrans %}List of last 10 switch offs or resets with reason:{% endblocktrans %}</p>
 
 
+<div class="table-scroll">
 <table border="1" cellspacing="0" cellpadding="3">
 <tr><td>
 48
@@ -186,6 +192,7 @@ handover
 {% trans "internal error" %}
 </td></tr>
 </table>
+</div>
 
 <h2 id="clean">Cleanup stops</h2>
 <p>{% blocktrans %}Clear list of last switch offs and shows "Operation OK!". {% endblocktrans %}</p>
@@ -205,6 +212,7 @@ handover
 
 <h3>ICH</h3>
 <p>{% blocktrans %}Battery status in percent. Automatical switch off is made at about 7-8 . Indicator on standby display show state as described in following table.{% endblocktrans %}</p>
+<div class="table-scroll">
 <table border="1" cellspacing="0" cellpadding="3">
 <tr><td>
 61 - 100 %
@@ -228,12 +236,14 @@ handover
 {% trans "none tile" %}
 </td></tr>
 </table>
+</div>
 
 <h3>NTP</h3>
 <p>{% blocktrans %}Cycle counter in each state. Values are listed in next section.{% endblocktrans %}</p>
 
 <h3>STA</h3>
 <p>{% blocktrans %}Battery state.{% endblocktrans %}</p>
+<div class="table-scroll">
 <table border="1" cellspacing="0" cellpadding="3">
 <tr><th>
 STA
@@ -288,6 +298,7 @@ RE
 {% trans "regular" %}
 </td></tr>
 </table>
+</div>
 
 <h3>STD</h3>
 <p>{% blocktrans %}I havent seen any value yet.{% endblocktrans %}</p>

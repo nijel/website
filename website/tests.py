@@ -44,6 +44,19 @@ class WebsiteTests(TestCase):
         self.assertContains(response, "AGPL-3.0-only")
         self.assertContains(response, "Zdrojový kód")
 
+    def test_screenshot_gallery_loads_lightbox_scripts_only_on_gallery(self):
+        gallery = self.client.get("/software/codeconv/screenshots/")
+        software = self.client.get("/software/codeconv/")
+        for script in (
+            "jquery-1.4.3.min.js",
+            "jquery.color.min.js",
+            "jquery.lightbox.min.js",
+        ):
+            markup = f'<script src="/media/js/{script}"></script>'
+            self.assertContains(gallery, markup, html=True)
+            self.assertNotContains(software, markup, html=True)
+        self.assertContains(gallery, 'href="/media/screenshots/codeconv/codeconv.png"')
+
     def test_legacy_redirects(self):
         for path, destination in (
             ("/software/ukolovnik/demo/", "/software/ukolovnik/"),
@@ -192,6 +205,11 @@ class WebsiteTests(TestCase):
         path = "/contact/?source=test&view=full"
         czech = self.client.get(path, headers={"host": "cs.cihar.com"})
         self.assertContains(czech, '<html lang="cs">')
+        self.assertContains(
+            czech,
+            '<a class="skip-link" href="#main-content">Přejít na hlavní obsah</a>',
+            html=True,
+        )
         self.assertContains(
             czech, '<a href="https://cs.cihar.com/software/">Programy</a>', html=True
         )
