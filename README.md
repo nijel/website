@@ -124,13 +124,13 @@ Use the release digest or the digest printed by the pull command in the image re
 `python manage.py migrate --noinput` once from that image, and deploy the same
 digest to both services.
 
-For the comment archive release, stop both old site services before running
-`migrate --noinput --settings=config.settings.blog`. The migration copies
-public, non-removed comments for the configured blog Site. Compare the
-eligible legacy rows and the archive by comment ID, post, author fields, text,
-and timestamp. After restarting both services, check a published comment's
-anchor and confirm that `POST /comments/post/` returns 404. Keep the legacy
-tables until these checks pass in production and a protected backup is ready.
+Before applying `posts.0011_drop_legacy_comment_tables` to an existing database,
+verify that `posts.0010_archive_blog_comments` has run and compare the public,
+non-removed legacy comments for the configured blog Site with the archive by
+comment ID, post, author fields, text, and timestamp. Take a protected database
+backup before running the cleanup migration, which permanently drops the
+legacy comments and flags tables. After deployment, check a published
+comment's anchor and confirm that `POST /comments/post/` returns 404.
 
 The application runs as UID 10001. Give that user the required access to
 mounted directories.
