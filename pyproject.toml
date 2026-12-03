@@ -6,7 +6,7 @@ requires-python = ">=3.15,<3.16"
 dependencies = [
   "django==6.1.4",
   "django-taggit==7.0.0",
-  "granian==2.8.9",
+  "granian==2.8.10",
   "markdown-it-py==4.3.0",
   "psycopg==3.3.9",
   "turbohtml==1.16.5",
