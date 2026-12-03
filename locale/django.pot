@@ -86,7 +86,7 @@ msgstr ""
 msgid "Contact"
 msgstr ""
 
-#: common/templates/common/core.html:34 common/templates/common/core.html:76
+#: common/templates/common/core.html:34 common/templates/common/core.html:84
 msgid "Blog"
 msgstr ""
 
@@ -119,84 +119,98 @@ msgstr ""
 msgid "Translations"
 msgstr ""
 
-#: common/templates/common/core.html:73
-msgid "Follow me"
+#: common/templates/common/core.html:74
+msgid "My projects"
+msgstr ""
+
+#: common/templates/common/core.html:76
+#, python-format
+msgid ""
+"I started <a href=\"%(weblate_url)s\">Weblate</a>, an open-source tool for "
+"translating software."
 msgstr ""
 
 #: common/templates/common/core.html:77
-msgid "Blog RSS feed"
-msgstr ""
-
-#: common/templates/common/core.html:78
-msgid "Blog Atom feed"
-msgstr ""
-
-#: common/templates/common/core.html:79
-msgid "Mastodon"
-msgstr ""
-
-#: common/templates/common/core.html:80
-msgid "Mastodon for Weblate"
+#, python-format
+msgid ""
+"Come stay with us at <a href=\"%(apartment_url)s\">Apartmán Cvikov</a> in "
+"the Lusatian Mountains."
 msgstr ""
 
 #: common/templates/common/core.html:81
-msgid "LinkedIn"
-msgstr ""
-
-#: common/templates/common/core.html:82
-msgid "LinkedIn for Weblate"
-msgstr ""
-
-#: common/templates/common/core.html:83
-msgid "Bluesky"
-msgstr ""
-
-#: common/templates/common/core.html:84
-msgid "Bluesky for Weblate"
+msgid "Follow me"
 msgstr ""
 
 #: common/templates/common/core.html:85
-msgid "X"
+msgid "Blog RSS feed"
 msgstr ""
 
 #: common/templates/common/core.html:86
-msgid "X for Weblate"
+msgid "Blog Atom feed"
 msgstr ""
 
 #: common/templates/common/core.html:87
-msgid "GitHub"
+msgid "Mastodon"
 msgstr ""
 
 #: common/templates/common/core.html:88
-msgid "GitHub for Weblate"
+msgid "Mastodon for Weblate"
+msgstr ""
+
+#: common/templates/common/core.html:89
+msgid "LinkedIn"
+msgstr ""
+
+#: common/templates/common/core.html:90
+msgid "LinkedIn for Weblate"
+msgstr ""
+
+#: common/templates/common/core.html:91
+msgid "Bluesky"
+msgstr ""
+
+#: common/templates/common/core.html:92
+msgid "Bluesky for Weblate"
+msgstr ""
+
+#: common/templates/common/core.html:93
+msgid "X"
+msgstr ""
+
+#: common/templates/common/core.html:94
+msgid "X for Weblate"
 msgstr ""
 
 #: common/templates/common/core.html:95
-msgid "Support me"
+msgid "GitHub"
 msgstr ""
 
-#: common/templates/common/core.html:110 posts/views.py:198 website/urls.py:48
+#: common/templates/common/core.html:96
+msgid "GitHub for Weblate"
+msgstr ""
+
+#: common/templates/common/core.html:111 posts/views.py:198 website/urls.py:48
 msgid "License"
 msgstr ""
 
-#: common/templates/common/core.html:111
+#: common/templates/common/core.html:112
 msgid "Support me by donating money"
 msgstr ""
 
-#: common/templates/common/core.html:111
+#: common/templates/common/core.html:112
 #: website/templates/website/index.html:80 website/urls.py:60
 msgid "Donate"
 msgstr ""
 
-#: common/templates/common/core.html:112
+#: common/templates/common/core.html:113
 msgid "Search this site"
 msgstr ""
 
-#: common/templates/common/core.html:112 posts/views.py:207 website/urls.py:54
+#: common/templates/common/core.html:113 posts/views.py:207 website/urls.py:54
 msgid "Search"
 msgstr ""
 
-#: common/templates/common/core.html:114
+#: common/templates/common/core.html:115
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr ""
 
@@ -746,12 +760,6 @@ msgstr ""
 msgid ""
 "\n"
 "Last possibility that (sometimes) works is snail mail:\n"
-msgstr ""
-
-#: website/templates/website/donate.html:2
-msgid ""
-"<a href=\"https://cihar.com/donate/\">Donate</a> me to support my activities "
-"on free software."
 msgstr ""
 
 #: website/templates/website/donate_page.html:7

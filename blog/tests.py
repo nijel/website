@@ -62,6 +62,16 @@ class BlogTests(TestCase):
     def get(self, path):
         return self.client.get(path, secure=True, headers={"host": "blog.cihar.com"})
 
+    def test_home_sidebar_lists_each_project_once(self):
+        response = self.get("/")
+        self.assertEqual(response.status_code, 200)
+        sidebar = parse(response.content.decode()).select(".sidebar")[0]
+        links = [link.attrs["href"] for link in sidebar.select("a[href]")]
+        for url in ("https://weblate.org/", "https://apartmancvikov.cz/"):
+            with self.subTest(url=url):
+                self.assertEqual(links.count(url), 1)
+        self.assertIn("https://trezor.io?offer_id=12&aff_id=1592", links)
+
     def test_post_detail_uses_prague_date_and_renders_markup_and_image(self):
         self.post.refresh_from_db()
         self.assertEqual(self.post.get_absolute_url(), self.canonical_path)

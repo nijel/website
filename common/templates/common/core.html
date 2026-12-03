@@ -69,6 +69,14 @@
 
 {% block sidebar %}
 {% endblock sidebar %}
+
+<section class="sidebox project-box" aria-labelledby="sidebar-projects-title">
+<div class="boxtitle" id="sidebar-projects-title">{% translate "My projects" %}</div>
+<div class="boxcontent">
+<p>{% blocktranslate with weblate_url="https://weblate.org/" %}I started <a href="{{ weblate_url }}">Weblate</a>, an open-source tool for translating software.{% endblocktranslate %}</p>
+<p>{% blocktranslate with apartment_url="https://apartmancvikov.cz/" %}Come stay with us at <a href="{{ apartment_url }}">Apartmán Cvikov</a> in the Lusatian Mountains.{% endblocktranslate %}</p>
+</div>
+</section>
 <div class="sidebox">
 <div class="boxtitle">{% translate "Follow me" %}</div>
 <div class="boxcontent">
@@ -91,13 +99,6 @@
 </div>
 {% block sidefollow %}
 {% endblock sidefollow %}
-<div class="sidebox">
-<div class="boxtitle">{% translate "Support me" %}</div>
-<div class="boxcontent">
-{% include site_donate_template %}
-{% block supportme %}{% endblock %}
-</div>
-</div>
 {% block sidebottom %}
 {% endblock sidebottom %}
 

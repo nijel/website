@@ -3,6 +3,7 @@ from tempfile import TemporaryDirectory
 
 from django.conf import settings
 from django.test import SimpleTestCase
+from turbohtml import parse
 
 
 class SiteTests(SimpleTestCase):
@@ -46,6 +47,34 @@ class SiteTests(SimpleTestCase):
         )
         self.assertContains(
             response, '<main class="content" id="main-content" tabindex="-1">'
+        )
+
+    def test_project_links_precede_follow_box(self):
+        response = self.client.get("/license/")
+        self.assertContains(response, ">My projects</div>")
+        self.assertContains(response, ">Follow me</div>")
+        self.assertContains(
+            response,
+            '<p>I started <a href="https://weblate.org/">Weblate</a>, '
+            "an open-source tool for translating software.</p>",
+            html=True,
+        )
+        self.assertContains(
+            response,
+            '<p>Come stay with us at <a href="https://apartmancvikov.cz/">'
+            "Apartmán Cvikov</a> in the Lusatian Mountains.</p>",
+            html=True,
+        )
+        sidebar = parse(response.content.decode())
+        links = sidebar.select(".sidebar .project-box a")
+        self.assertEqual(
+            [link.attrs["href"] for link in links],
+            ["https://weblate.org/", "https://apartmancvikov.cz/"],
+        )
+        self.assertTrue(
+            sidebar.select(
+                '.sidebar .project-box + .sidebox a[href="https://blog.cihar.com/"]'
+            )
         )
 
     def test_follow_links(self):

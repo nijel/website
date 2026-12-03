@@ -103,6 +103,25 @@ msgstr "Fotografie"
 msgid "Translations"
 msgstr "Překlad"
 
+msgid "My projects"
+msgstr "Moje projekty"
+
+#, python-format
+msgid ""
+"I started <a href=\"%(weblate_url)s\">Weblate</a>, an open-source tool for "
+"translating software."
+msgstr ""
+"Založil jsem <a href=\"%(weblate_url)s\">Weblate</a>, otevřený nástroj pro "
+"překlad softwaru."
+
+#, python-format
+msgid ""
+"Come stay with us at <a href=\"%(apartment_url)s\">Apartmán Cvikov</a> in "
+"the Lusatian Mountains."
+msgstr ""
+"Ubytujte se u nás v <a href=\"%(apartment_url)s\">Apartmánu Cvikov</a> v "
+"Lužických horách."
+
 msgid "Follow me"
 msgstr "Sledujte mě"
 
@@ -141,9 +160,6 @@ msgstr "GitHub"
 
 msgid "GitHub for Weblate"
 msgstr "Weblate na GitHubu"
-
-msgid "Support me"
-msgstr "Podpořte mě"
 
 msgid "License"
 msgstr "Licence"
@@ -670,13 +686,6 @@ msgid ""
 msgstr ""
 "\n"
 "Poslední možnost která (občas) funguje je klasická pošta:\n"
-
-msgid ""
-"<a href=\"https://cihar.com/donate/\">Donate</a> me to support my activities "
-"on free software."
-msgstr ""
-"<a href=\"https://cs.cihar.com/donate/\">Přispějte mi</a> a podpořte moje "
-"aktivity ve světě svobodného software."
 
 msgid ""
 "\n"

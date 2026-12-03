@@ -44,6 +44,22 @@ class WebsiteTests(TestCase):
         self.assertContains(response, "AGPL-3.0-only")
         self.assertContains(response, "Zdrojový kód")
 
+    def test_czech_project_sidebar(self):
+        response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
+        self.assertContains(response, ">Moje projekty</div>")
+        self.assertContains(
+            response,
+            '<p>Založil jsem <a href="https://weblate.org/">Weblate</a>, '
+            "otevřený nástroj pro překlad softwaru.</p>",
+            html=True,
+        )
+        self.assertContains(
+            response,
+            '<p>Ubytujte se u nás v <a href="https://apartmancvikov.cz/">'
+            "Apartmánu Cvikov</a> v Lužických horách.</p>",
+            html=True,
+        )
+
     def test_czech_follow_links(self):
         response = self.client.get("/license/", headers={"host": "cs.cihar.com"})
         self.assertContains(response, "Sledujte mě")
