@@ -7,5 +7,4 @@ def site_context(request):
     return {
         "current_year": timezone.localdate().year,
         "site_base_template": f"{site}/base.html",
-        "site_footer_template": f"{site}/footer.html",
     }
