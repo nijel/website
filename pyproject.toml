@@ -8,7 +8,7 @@ dependencies = [
   "django-taggit==7.0.0",
   "granian==2.8.10",
   "markdown-it-py==4.3.0",
-  "psycopg==3.3.9",
+  "psycopg[binary]==3.3.9",
   "turbohtml==1.16.5",
   "weblate-fonts==2026.1",
 ]

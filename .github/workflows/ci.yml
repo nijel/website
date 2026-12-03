@@ -57,7 +57,7 @@ jobs:
           version: "0.13.12"
           enable-cache: false
       - name: Install system dependencies
-        run: sudo apt-get update && sudo apt-get install -y gettext libpq5
+        run: sudo apt-get update && sudo apt-get install -y gettext
       - name: Configure PostgreSQL
         if: matrix.database == 'postgresql'
         env:

@@ -57,8 +57,9 @@ Point both services and the migration job at the same database. SQLite is the
 local default. Set `CIHAR_DB_NAME` to override its database path. Production
 requires `CIHAR_DB_ENGINE=postgresql` and `CIHAR_DB_NAME`. Set the applicable
 `CIHAR_DB_HOST`, `CIHAR_DB_PORT`, `CIHAR_DB_USER`, and `CIHAR_DB_PASSWORD`
-variables. PostgreSQL requires libpq. Keep the existing Django Sites row for the
-blog domain and use `DJANGO_SITE_ID` if its ID differs from 1.
+variables. The Psycopg binary wheel bundles the PostgreSQL client libraries.
+Keep the existing Django Sites row for the blog domain and use `DJANGO_SITE_ID`
+if its ID differs from 1.
 
 The image includes the checked-in legacy `/media/` assets, including screenshots
 and local Open Graph images. The blog serves additional public files under
