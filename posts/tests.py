@@ -180,6 +180,35 @@ class PublishingTests(TestCase):
         self.assertEqual(post.summary, "Editorial summary.")
         self.assertEqual(list(post.tags.names()), ["English"])
 
+    def test_auto_summary_uses_first_readable_line_of_rendered_html(self):
+        author = get_user_model().objects.create_user("sample-author")
+        long_paragraph = " ".join(["Unwrapped text."] * 10)
+        examples = (
+            (
+                "<p>Čes<em>ko</em>, a\n<a href='/example'>link</a>"
+                "&nbsp;&amp; <code>uv run</code>.<br>Second line.</p>",
+                "Česko, a link & uv run.",
+            ),
+            (f"<p>{long_paragraph}</p><p>Second paragraph.</p>", long_paragraph),
+            ("<h2>A heading</h2><p>Following paragraph.</p>", "A heading"),
+            ("<ul><li>First item</li><li>Second item</li></ul>", "First item"),
+            ("<ol><li><img alt='Image'></li><li>Text item</li></ol>", "Text item"),
+            ("<pre><code>skip()</code></pre><p>A paragraph.</p>", "A paragraph."),
+            ("<p><img src='/sample.png' alt='Image only'></p>", ""),
+        )
+        for index, (body, expected) in enumerate(examples):
+            with self.subTest(body=body):
+                post = BlogEntry.objects.create(
+                    author=author,
+                    title="HTML summary example",
+                    slug=f"html-summary-{index}",
+                    date=datetime(2020, 7, 2, tzinfo=UTC),
+                    body=body,
+                    body_markup_type="html",
+                )
+                post.refresh_from_db()
+                self.assertEqual(post.summary, expected)
+
 
 class BlogCommandTests(TestCase):
     def test_seed_sample_can_run_twice(self):

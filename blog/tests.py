@@ -67,6 +67,11 @@ class BlogTests(TestCase):
         self.assertContains(
             response, "<p>The <strong>published</strong> body</p>", html=True
         )
+        self.assertContains(
+            response,
+            '<meta property="og:description" content="The published body">',
+            html=True,
+        )
         self.assertContains(response, 'href="/archives/debian/">Debian</a>')
         self.assertContains(response, "/media/og/bitcoin.png")
         self.assertEqual(

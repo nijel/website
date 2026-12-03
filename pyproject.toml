@@ -10,10 +10,10 @@ dependencies = [
   "django-taggit==7.0.0",
   "docutils==0.23.1",
   "granian==2.8.9",
-  "html2text==2025.4.15",
   "markdown==3.11.4",
   "psycopg==3.3.9",
   "python-debian==1.1.1",
+  "turbohtml==1.16.5",
 ]
 
 [tool.uv]

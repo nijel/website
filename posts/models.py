@@ -4,16 +4,18 @@ from taggit.managers import TaggableManager
 from markupfield.fields import MarkupField
 from django.contrib.auth.models import User
 from django.conf import settings
-import html2text
 from pathlib import Path
 from urllib.parse import quote
 
 from django.utils import timezone
+from turbohtml import PlainText, parse
 
 LANGUAGES = (
     ("en_GB", "English"),
     ("cs_CZ", "Czech"),
 )
+
+SUMMARY_TEXT_OPTIONS = PlainText(width=0, links="none", images=False, layout="strict")
 
 
 def image_directory():
@@ -79,19 +81,25 @@ class BlogEntry(models.Model):
         if not self.tags.filter(name=verbose_lang).exists():
             self.tags.add(verbose_lang)
 
-    def get_auto_summary(self):
-        h2t = html2text.HTML2Text()
-        h2t.body_width = 0
-        h2t.ignore_images = True
-        h2t.ignore_links = True
-        h2t.ignore_emphasis = True
-        text = h2t.handle(self.body.rendered)
-        return next(iter(text.splitlines()), "")
+    def get_auto_summary(self) -> str:
+        document = parse(self.body.rendered)
+        for element in document.select("pre"):
+            element.decompose()
+        for item in document.select("li"):
+            # Keep list item boundaries without rendering bullets or numbers.
+            item.tag = "div"
+
+        text = document.to_text(SUMMARY_TEXT_OPTIONS)
+        return next(
+            (" ".join(line.split()) for line in text.splitlines() if line.strip()), ""
+        )
 
     def auto_summary(self):
         if (self.summary == "" or self.summary is None) and self.body.rendered:
-            self.summary = self.get_auto_summary()
-            self.save()
+            summary = self.get_auto_summary()
+            if summary:
+                self.summary = summary
+                super().save(using=self._state.db, update_fields=["summary"])
 
     def save(self, *args, **kwargs):
         super(BlogEntry, self).save(*args, **kwargs)
