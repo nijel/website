@@ -873,9 +873,6 @@ msgstr "Přednášky které jsem vedl"
 msgid "My weblog"
 msgstr "Můj blog"
 
-msgid "Czech phpMyAdmin website"
-msgstr "České stránky phpMyAdminovi"
-
 msgid ""
 "Service menu cas be shown typing 000000* in standby screen. Then menu with 5 "
 "items appears: <a href=\"#tracks\">Tracks</a>, <a href=\"#stops\">Stops</a>, "

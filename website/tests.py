@@ -206,6 +206,7 @@ class WebsiteTests(TestCase):
                 )
                 self.assertNotContains(publications, "linuxsoft.cz/article_list.php")
                 self.assertNotContains(publications, "linuxsoft.cz/user_page.php")
+                self.assertNotContains(publications, "phpmyadmin.cz")
 
     def test_historical_references_use_working_links_or_plain_text(self):
         for path, removed, expected in (

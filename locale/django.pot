@@ -942,10 +942,6 @@ msgstr ""
 msgid "My weblog"
 msgstr ""
 
-#: website/templates/website/publications/index.html:105
-msgid "Czech phpMyAdmin website"
-msgstr ""
-
 #: website/templates/website/publications/misc/alcatel-501-service-menu.html:6
 msgid ""
 "Service menu cas be shown typing 000000* in standby screen. Then menu with 5 "
