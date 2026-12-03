@@ -1745,30 +1745,28 @@ msgstr ""
 "10 sekund\n"
 "a udev poté vytvoří zařízení.\n"
 
-msgid "Image"
-msgstr "Obrázek"
-
-msgid "of"
-msgstr "z"
-
-msgid "Close X"
-msgstr "Zavřít X"
-
-msgid "You can also click anywhere outside the image to close."
-msgstr "Po kliknutí kamkoliv mimo obrázek se okno zavře."
-
-msgid "Download."
-msgstr "Stáhnout."
-
-msgid "Click to close"
-msgstr "Klikněte pro zavření"
-
-msgid "Hover to interact"
-msgstr "Najeďte myší pro interakci"
-
 #, python-format
 msgid "Back to %(backtext)s"
 msgstr "Zpět na %(backtext)s"
+
+#, python-format
+msgid "Image %(current)s of %(total)s"
+msgstr "Obrázek %(current)s z %(total)s"
+
+msgid "Screenshot viewer"
+msgstr "Prohlížeč snímků obrazovky"
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Previous image"
+msgstr "Předchozí obrázek"
+
+msgid "Next image"
+msgstr "Další obrázek"
+
+msgid "Open original image"
+msgstr "Otevřít původní obrázek"
 
 msgid ""
 "\n"

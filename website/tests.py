@@ -303,18 +303,38 @@ class WebsiteTests(TestCase):
                 response = self.client.get("/software/dofcalc/", headers={"host": host})
                 self.assertNotContains(response, heading)
 
-    def test_screenshot_gallery_loads_lightbox_scripts_only_on_gallery(self):
+    def test_screenshot_viewer_assets_load_only_on_gallery(self):
         gallery = self.client.get("/software/codeconv/screenshots/")
         software = self.client.get("/software/codeconv/")
-        for script in (
-            "jquery-1.4.3.min.js",
-            "jquery.color.min.js",
-            "jquery.lightbox.min.js",
+        for markup in (
+            '<link rel="stylesheet" href="/static/website/screenshot-viewer.css">',
+            '<script src="/static/website/js/screenshot-viewer.js" defer></script>',
         ):
-            markup = f'<script src="/media/js/{script}"></script>'
             self.assertContains(gallery, markup, html=True)
             self.assertNotContains(software, markup, html=True)
-        self.assertContains(gallery, 'href="/media/screenshots/codeconv/codeconv.png"')
+        self.assertNotContains(gallery, "jquery")
+        for filename in ("codeconv.png", "codeconv-wine.png"):
+            self.assertContains(
+                gallery, f'href="/media/screenshots/codeconv/{filename}"'
+            )
+            self.assertContains(
+                gallery, f'src="/media/screenshots/codeconv/small/{filename}"'
+            )
+        self.assertContains(gallery, 'data-screenshot-position="Image 1 of 2"')
+
+    def test_screenshot_viewer_uses_czech_labels(self):
+        response = self.client.get(
+            "/software/codeconv/screenshots/", headers={"host": "cs.cihar.com"}
+        )
+        self.assertContains(response, 'aria-label="Prohlížeč snímků obrazovky"')
+        self.assertContains(response, 'data-screenshot-position="Obrázek 1 z 2"')
+        for label in (
+            "Zavřít",
+            "Předchozí obrázek",
+            "Další obrázek",
+            "Otevřít původní obrázek",
+        ):
+            self.assertContains(response, f">{label}<")
 
     def test_legacy_redirects(self):
         for path, destination in (

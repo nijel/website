@@ -1891,36 +1891,33 @@ msgid ""
 msgstr ""
 
 #: website/templates/website/software/screenshots.html:13
-msgid "Image"
-msgstr ""
-
-#: website/templates/website/software/screenshots.html:14
-msgid "of"
-msgstr ""
-
-#: website/templates/website/software/screenshots.html:15
-msgid "Close X"
-msgstr ""
-
-#: website/templates/website/software/screenshots.html:16
-msgid "You can also click anywhere outside the image to close."
-msgstr ""
-
-#: website/templates/website/software/screenshots.html:17
-msgid "Download."
+#, python-format
+msgid "Back to %(backtext)s"
 msgstr ""
 
 #: website/templates/website/software/screenshots.html:19
-msgid "Click to close"
-msgstr ""
-
-#: website/templates/website/software/screenshots.html:20
-msgid "Hover to interact"
-msgstr ""
-
-#: website/templates/website/software/screenshots.html:35
 #, python-format
-msgid "Back to %(backtext)s"
+msgid "Image %(current)s of %(total)s"
+msgstr ""
+
+#: website/templates/website/software/screenshots.html:28
+msgid "Screenshot viewer"
+msgstr ""
+
+#: website/templates/website/software/screenshots.html:36
+msgid "Close"
+msgstr ""
+
+#: website/templates/website/software/screenshots.html:38
+msgid "Previous image"
+msgstr ""
+
+#: website/templates/website/software/screenshots.html:39
+msgid "Next image"
+msgstr ""
+
+#: website/templates/website/software/screenshots.html:41
+msgid "Open original image"
 msgstr ""
 
 #: website/templates/website/software/slovnik.html:10

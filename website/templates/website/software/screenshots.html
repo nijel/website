@@ -1,36 +1,11 @@
 {% extends "website/base.html" %}
-{% load i18n %}
+{% load i18n static %}
 
 {% block extrahead %}
-<script src="/media/js/jquery-1.4.3.min.js"></script>
-<script src="/media/js/jquery.color.min.js"></script>
-<script src="/media/js/jquery.lightbox.min.js"></script>
-<script type="text/javascript">
-$(function(){
-    $.Lightbox.construct({
-        "show_linkback":    false,
-        "show_info": true,
-        "show_extended_info": true,
-        "text": {
-            // For translating
-            "image":        "{% translate "Image" %}",
-            "of":           "{% translate "of" %}",
-            "close":        "{% translate "Close X" %}",
-            "closeInfo":    "{% translate "You can also click anywhere outside the image to close." %}",
-            "download":     "{% translate "Download." %}",
-            "help": {
-                "close":    "{% translate "Click to close" %}",
-                "interact": "{% translate "Hover to interact" %}",
-            },
-            "about": {
-                "text":     "jQuery Lightbox Plugin (balupton edition)",
-                "title":    "Licenced under the GNU Affero General Public License.",
-                "link":     "http://www.balupton.com/projects/jquery-lightbox"
-            }
-        }
-    });
-});
-</script>
+{% if screenshots %}
+<link rel="stylesheet" href="{% static 'website/screenshot-viewer.css' %}">
+<script src="{% static 'website/js/screenshot-viewer.js' %}" defer></script>
+{% endif %}
 {% endblock extrahead %}
 
 {% block content %}
@@ -41,12 +16,32 @@ $(function(){
 <ul class="images">
 {% for item in screenshots %}
 <li class="image">
-    <a href="{{ item.image_url }}" rel="lightbox-screenshot" title="{{ item.title }}">
+    <a href="{{ item.image_url }}" title="{{ item.title }}" data-screenshot-position="{% blocktranslate with current=forloop.counter total=screenshots|length %}Image {{ current }} of {{ total }}{% endblocktranslate %}">
         <img src="{{ item.small_image_url }}" alt="{{ item.title }}" />
     </a>
 </li>
 {% endfor %}
 </ul>
 </div>
+
+{% if screenshots %}
+<dialog id="screenshot-viewer" aria-label="{% translate 'Screenshot viewer' %}" hidden>
+    <div class="screenshot-viewer-panel">
+        <img alt="">
+        <p class="screenshot-viewer-caption" aria-live="polite" aria-atomic="true">
+            <span data-caption></span>
+            {% if screenshots|length > 1 %}<small data-position></small>{% endif %}
+        </p>
+        <div class="screenshot-viewer-controls">
+            <button type="button" data-close autofocus>{% translate "Close" %}</button>
+            {% if screenshots|length > 1 %}
+            <button type="button" data-previous>{% translate "Previous image" %}</button>
+            <button type="button" data-next>{% translate "Next image" %}</button>
+            {% endif %}
+            <a data-original>{% translate "Open original image" %}</a>
+        </div>
+    </div>
+</dialog>
+{% endif %}
 
 {% endblock content %}

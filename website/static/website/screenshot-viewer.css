@@ -1,0 +1,74 @@
+.screenshot-viewer-panel {
+    display: grid;
+    justify-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+}
+
+#screenshot-viewer {
+    box-sizing: border-box;
+    max-inline-size: calc(100% - 1rem);
+    max-block-size: calc(100% - 1rem);
+    padding: 0;
+    border: 0;
+    border-radius: 0.5rem;
+    background: white;
+    color: #222;
+}
+
+#screenshot-viewer::backdrop {
+    background: rgb(0 0 0 / 75%);
+}
+
+#screenshot-viewer img {
+    display: block;
+    max-inline-size: 100%;
+    max-block-size: 70dvh;
+    object-fit: contain;
+}
+
+#screenshot-viewer:has([data-next]) img {
+    touch-action: pan-y pinch-zoom;
+}
+
+.screenshot-viewer-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.screenshot-viewer-controls button,
+.screenshot-viewer-controls a {
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    min-block-size: 2.75rem;
+    padding-inline: 0.375rem;
+    color: #555;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.screenshot-viewer-controls button {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    font: inherit;
+}
+
+.screenshot-viewer-controls button[aria-disabled="true"] {
+    color: #737373;
+    text-decoration: none;
+    cursor: default;
+}
+
+.screenshot-viewer-caption {
+    margin: 0;
+    text-align: center;
+}
+
+.screenshot-viewer-caption small {
+    display: block;
+}
