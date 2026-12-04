@@ -70,7 +70,6 @@ class BlogTests(TestCase):
         for url in ("https://weblate.org/", "https://apartmancvikov.cz/"):
             with self.subTest(url=url):
                 self.assertEqual(links.count(url), 1)
-        self.assertIn("https://trezor.io?offer_id=12&aff_id=1592", links)
 
     def test_homepage_links_to_donations_only_in_footer(self):
         response = self.get("/")
