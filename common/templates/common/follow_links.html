@@ -1,8 +1,9 @@
 {% load static %}
 <ul role="list">
 {% for url, label, icon in links %}
+{% static icon as icon_url %}
 <li><a href="{{ url }}">
-<img src="{% static icon %}" alt="" width="24" height="24">
+<span class="follow-icon" aria-hidden="true" style="--follow-icon: url('{{ icon_url }}')"></span>
 <span>{{ label }}</span>
 </a></li>
 {% endfor %}

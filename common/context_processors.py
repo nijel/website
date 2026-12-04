@@ -15,7 +15,7 @@ PROFILE_LINKS = (
         "https://fosstodon.org/@weblate",
     ),
     (
-        "website/social/linkedin.png",
+        "blog/share/linkedin.svg",
         _("LinkedIn"),
         "https://www.linkedin.com/in/nijel",
         "https://www.linkedin.com/company/weblate",

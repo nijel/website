@@ -223,6 +223,7 @@ h3 a:focus-visible {
     --panel-accent: #107a62;
     --panel-ink: #2a3744;
     --panel-hover: #e9eaec;
+    --follow-icon-color: var(--panel-accent);
     --profile-link: #107a62;
     --profile-link-hover: #144d3f;
 }
@@ -281,10 +282,18 @@ h3 a:focus-visible {
     min-block-size: 3.75rem;
 }
 
-.follow-profile li a img {
+.follow-icon {
     inline-size: 1.5rem;
     block-size: 1.5rem;
-    object-fit: contain;
+    background-color: var(--follow-icon-color, #000);
+    mask: var(--follow-icon) center / contain no-repeat;
+}
+
+@media (forced-colors: active) {
+    .follow-icon {
+        forced-color-adjust: none;
+        background-color: LinkText;
+    }
 }
 
 .follow-profile li a:hover,
