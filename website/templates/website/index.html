@@ -19,20 +19,30 @@
 <h2>{% translate "About me" %}</h2>
 
 <p>
-{% blocktranslate %}
-Welcome, my name Michal Čihař and I live in
-<a href="https://www.praha.eu/">Prague</a>
-(<a href="https://www.czechtourism.com/">Czech republic</a>).
-I used to contribute to <a href="https://www.debian.org/">Debian</a>.
-My free software work has also included
-<a href="https://weblate.org/">Weblate</a>,
-<a href="https://www.phpmyadmin.net/">phpMyAdmin</a>
-and <a href="https://wammu.eu/">Gammu and Wammu</a>.
-Besides that I've also written some other
-<a href="/software/">small tools</a>,
-which you can find on this website.
-If you want to know what I'm working on currently, you can check
-my <a href="https://blog.cihar.com/">weblog</a>.
+{% blocktranslate trimmed with cvikov_url="https://www.cvikov.cz/" weblate_url="https://weblate.org/" translate_toolkit_url="https://github.com/translate/translate" social_auth_url="https://github.com/python-social-auth" %}
+I’m Michal Čihař, a free software developer living in <a href="{{ cvikov_url }}">Cvikov</a>, Czechia.
+My main work is <a href="{{ weblate_url }}">Weblate</a>, which I founded in 2012.
+I also maintain about a dozen Python packages, including <a href="{{ translate_toolkit_url }}">Translate Toolkit</a>
+and <a href="{{ social_auth_url }}">Python Social Auth</a>.
+{% endblocktranslate %}
+</p>
+
+{% get_current_language as language_code %}
+<p>
+{% blocktranslate trimmed with features_url="https://weblate.org/"|add:language_code|add:"/features/" %}
+<a href="{{ features_url }}">Weblate</a> is a free and open source platform for continuous localization.
+It gives developers, translators, and community contributors a shared place to work and commits translations back to Git as the project evolves.
+Screenshots, shared glossaries, translation memory, and quality checks help translators understand what they’re translating and keep wording consistent.
+Teams can choose whether to use machine translation or AI, set their own review process,
+and run Weblate on their own infrastructure or use managed hosting.
+{% endblocktranslate %}
+</p>
+
+<p>
+{% blocktranslate trimmed with gammu_url="https://wammu.eu/gammu/" debian_url="https://www.debian.org/" phpmyadmin_url="https://www.phpmyadmin.net/" %}
+I still do some maintenance on <a href="{{ gammu_url }}">Gammu</a>.
+I previously maintained packages for <a href="{{ debian_url }}">Debian</a>
+and contributed to <a href="{{ phpmyadmin_url }}">phpMyAdmin</a> for 18 years.
 {% endblocktranslate %}
 </p>
 

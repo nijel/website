@@ -103,7 +103,7 @@ msgid "https://cihar.com/software/"
 msgstr ""
 
 #: common/templates/common/core.html:35 website/software/views.py:26
-#: website/templates/website/index.html:41
+#: website/templates/website/index.html:51
 msgid "Software"
 msgstr ""
 
@@ -182,7 +182,7 @@ msgid "Support me by donating money"
 msgstr ""
 
 #: common/templates/common/core.html:105
-#: website/templates/website/index.html:80 website/urls.py:60
+#: website/templates/website/index.html:90 website/urls.py:60
 msgid "Donate"
 msgstr ""
 
@@ -755,36 +755,36 @@ msgstr ""
 msgid "About me"
 msgstr ""
 
-#: website/templates/website/index.html:39
+#: website/templates/website/index.html:49
 msgid "Recent blog posts"
 msgstr ""
 
-#: website/templates/website/index.html:44
+#: website/templates/website/index.html:54
 msgid ""
 "\n"
 "I've created various software during past years, some of these are still\n"
 "alive, while others are not really developed or used anymore:\n"
 msgstr ""
 
-#: website/templates/website/index.html:60
+#: website/templates/website/index.html:70
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr ""
 
-#: website/templates/website/index.html:62
+#: website/templates/website/index.html:72
 msgid "See more&hellip;"
 msgstr ""
 
-#: website/templates/website/index.html:64
+#: website/templates/website/index.html:74
 msgid ""
 "\n"
 "Check out other <a href=\"/software/\">my software</a>!\n"
 msgstr ""
 
-#: website/templates/website/index.html:69
+#: website/templates/website/index.html:79
 msgid "Other Contents"
 msgstr ""
 
-#: website/templates/website/index.html:72
+#: website/templates/website/index.html:82
 msgid ""
 "\n"
 "Besides above mentioned software, you can find here some\n"
@@ -792,14 +792,14 @@ msgid ""
 "for my <a href=\"/talks/\">presentations</a>.\n"
 msgstr ""
 
-#: website/templates/website/index.html:83
+#: website/templates/website/index.html:93
 msgid ""
 "\n"
 "Did I help you? Want to appreciate my work on free software? <a\n"
 "href=\"/donate\">Donate to me</a>.\n"
 msgstr ""
 
-#: website/templates/website/index.html:90
+#: website/templates/website/index.html:100
 msgid "Current supporters:"
 msgstr ""
 
@@ -2442,21 +2442,35 @@ msgid ""
 msgstr ""
 
 #: website/templates/website/index.html:22
+#, python-format
 msgid ""
-"\n"
-"Welcome, my name Michal Čihař and I live in\n"
-"<a href=\"https://www.praha.eu/\">Prague</a>\n"
-"(<a href=\"https://www.czechtourism.com/\">Czech republic</a>).\n"
-"I used to contribute to <a href=\"https://www.debian.org/\">Debian</a>.\n"
-"My free software work has also included\n"
-"<a href=\"https://weblate.org/\">Weblate</a>,\n"
-"<a href=\"https://www.phpmyadmin.net/\">phpMyAdmin</a>\n"
-"and <a href=\"https://wammu.eu/\">Gammu and Wammu</a>.\n"
-"Besides that I've also written some other\n"
-"<a href=\"/software/\">small tools</a>,\n"
-"which you can find on this website.\n"
-"If you want to know what I'm working on currently, you can check\n"
-"my <a href=\"https://blog.cihar.com/\">weblog</a>.\n"
+"I’m Michal Čihař, a free software developer living in <a "
+"href=\"%(cvikov_url)s\">Cvikov</a>, Czechia. My main work is <a "
+"href=\"%(weblate_url)s\">Weblate</a>, which I founded in 2012. I also "
+"maintain about a dozen Python packages, including <a "
+"href=\"%(translate_toolkit_url)s\">Translate Toolkit</a> and <a "
+"href=\"%(social_auth_url)s\">Python Social Auth</a>."
+msgstr ""
+
+#: website/templates/website/index.html:32
+#, python-format
+msgid ""
+"<a href=\"%(features_url)s\">Weblate</a> is a free and open source platform "
+"for continuous localization. It gives developers, translators, and community "
+"contributors a shared place to work and commits translations back to Git as "
+"the project evolves. Screenshots, shared glossaries, translation memory, and "
+"quality checks help translators understand what they’re translating and keep "
+"wording consistent. Teams can choose whether to use machine translation or "
+"AI, set their own review process, and run Weblate on their own "
+"infrastructure or use managed hosting."
+msgstr ""
+
+#: website/templates/website/index.html:42
+#, python-format
+msgid ""
+"I still do some maintenance on <a href=\"%(gammu_url)s\">Gammu</a>. I "
+"previously maintained packages for <a href=\"%(debian_url)s\">Debian</a> and "
+"contributed to <a href=\"%(phpmyadmin_url)s\">phpMyAdmin</a> for 18 years."
 msgstr ""
 
 #: website/templates/website/software/debian.html:6

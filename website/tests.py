@@ -34,6 +34,37 @@ class WebsiteTests(TestCase):
             with self.subTest(path=path):
                 self.assertContains(self.client.get(path), content)
 
+    def test_homepage_bio(self):
+        for host, language, location, description, past_work in (
+            (
+                "cihar.com",
+                "en",
+                '<a href="https://www.cvikov.cz/">Cvikov</a>, Czechia.',
+                "is a free and open source platform for continuous localization.",
+                'I previously maintained packages for <a href="https://www.debian.org/">'
+                'Debian</a> and contributed to <a href="https://www.phpmyadmin.net/">'
+                "phpMyAdmin</a> for 18 years.",
+            ),
+            (
+                "cs.cihar.com",
+                "cs",
+                'žiji ve <a href="https://www.cvikov.cz/">Cvikově</a>.',
+                "je svobodná platforma pro průběžnou lokalizaci.",
+                'Dříve jsem spravoval balíčky pro <a href="https://www.debian.org/">'
+                'Debian</a> a 18 let jsem přispíval do <a href="https://www.phpmyadmin.net/">'
+                "phpMyAdminu</a>.",
+            ),
+        ):
+            with self.subTest(host=host):
+                response = self.client.get("/", headers={"host": host})
+                self.assertContains(response, location)
+                self.assertContains(
+                    response,
+                    f'<a href="https://weblate.org/{language}/features/">Weblate</a> '
+                    f"{description}",
+                )
+                self.assertContains(response, past_work)
+
     def test_software_source_links(self):
         response = self.client.get("/software/dofcalc/")
         repository = "https://github.com/nijel/dof-calc"
@@ -189,10 +220,6 @@ class WebsiteTests(TestCase):
 
         czech = self.client.get("/software/debian/", headers={"host": "cs.cihar.com"})
         self.assertContains(czech, "Dnes se už na projektu nepodílím.")
-        self.assertContains(
-            self.client.get("/"),
-            'I used to contribute to <a href="https://www.debian.org/">Debian</a>.',
-        )
         self.assertContains(
             self.client.get("/software/"), "I used to contribute to Debian."
         )
