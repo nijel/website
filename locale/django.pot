@@ -182,7 +182,7 @@ msgid "Support me by donating money"
 msgstr ""
 
 #: common/templates/common/core.html:105
-#: website/templates/website/index.html:90 website/urls.py:60
+#: website/urls.py:54
 msgid "Donate"
 msgstr ""
 
@@ -695,49 +695,29 @@ msgstr ""
 msgid "Download the PGP public key"
 msgstr ""
 
-#: website/templates/website/donate_page.html:7
+#: website/templates/website/donate_page.html:6
 msgid ""
-"\n"
-"If you want to give me some bounty for project I work on or you wish to\n"
-"sponsor some specific feature, you're welcome to send me a donation. There\n"
-"are several ways to do so, it's up to you what you choose.\n"
+"If you’d like to support my work on free software, you can sponsor me "
+"through either of these platforms."
 msgstr ""
 
-#: website/templates/website/donate_page.html:14
-msgid "Bitcoin"
+#: website/templates/website/donate_page.html:13
+msgid "Cryptocurrency"
 msgstr ""
 
 #: website/templates/website/donate_page.html:17
-#, python-format
-msgid ""
-"You can also use <a href=\"%(bitcoin_url)s\">Bitcoin is a peer-to-"
-"peer network</a> and donate me to <code><a href=\"bitcoin:"
-"%(address)s\">%(address)s</a></code>."
+msgid "Bitcoin"
 msgstr ""
 
-#: website/templates/website/donate_page.html:20
+#: website/templates/website/donate_page.html:18
 msgid "Litecoin"
 msgstr ""
 
 #: website/templates/website/donate_page.html:23
 #, python-format
 msgid ""
-"You can also use Litecoin and donate me to <code><a href=\"litecoin:"
-"%(address)s\">%(address)s</a></code>."
-msgstr ""
-
-#: website/templates/website/donate_page.html:27
-msgid "PayPal"
-msgstr ""
-
-#: website/templates/website/donate_page.html:30
-msgid ""
-"\n"
-"<a href=\"https://www.paypal.com/cz/mrb/pal=HD9EXJ38S3L76\">PayPal</a> now\n"
-"finally allows me to accept payments. You can send me money to\n"
-"<code>michal@cihar.com</code> or use button bellow to donate me. You don't "
-"need PayPal\n"
-"account for that, credit card is also accepted.\n"
+"To support Weblate directly, visit the <a "
+"href=\"%(weblate_donate_url)s\">Weblate donation page</a>."
 msgstr ""
 
 #: website/templates/website/donate_thanks.html:6
@@ -790,17 +770,6 @@ msgid ""
 "Besides above mentioned software, you can find here some\n"
 "<a href=\"/publications/\">publications</a> I've made or materials\n"
 "for my <a href=\"/talks/\">presentations</a>.\n"
-msgstr ""
-
-#: website/templates/website/index.html:93
-msgid ""
-"\n"
-"Did I help you? Want to appreciate my work on free software? <a\n"
-"href=\"/donate\">Donate to me</a>.\n"
-msgstr ""
-
-#: website/templates/website/index.html:100
-msgid "Current supporters:"
 msgstr ""
 
 #: website/templates/website/publications/index.html:9

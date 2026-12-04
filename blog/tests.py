@@ -72,6 +72,16 @@ class BlogTests(TestCase):
                 self.assertEqual(links.count(url), 1)
         self.assertIn("https://trezor.io?offer_id=12&aff_id=1592", links)
 
+    def test_homepage_links_to_donations_only_in_footer(self):
+        response = self.get("/")
+        self.assertEqual(response.status_code, 200)
+        document = parse(response.content.decode())
+        links = document.select('a[href$="/donate"], a[href$="/donate/"]')
+        self.assertEqual(len(links), 1)
+        self.assertEqual(
+            len(document.select('footer a[href="https://cihar.com/donate/"]')), 1
+        )
+
     def test_post_detail_uses_prague_date_and_renders_markup_and_image(self):
         self.post.refresh_from_db()
         self.assertEqual(self.post.get_absolute_url(), self.canonical_path)

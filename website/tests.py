@@ -255,16 +255,51 @@ class WebsiteTests(TestCase):
         self.assertContains(dictionaries, 'href="https://dl.cihar.com/slovnik/stable/"')
         self.assertNotContains(dictionaries, 'href="/software/debian/"')
 
-    def test_donation_and_publications_links_in_both_languages(self):
+    def test_homepage_links_to_donations_only_in_footer(self):
         for host in ("cihar.com", "cs.cihar.com"):
             with self.subTest(host=host):
-                donation = self.client.get("/donate/", headers={"host": host})
-                self.assertContains(donation, 'href="https://bitcoin.org/en/"')
+                response = self.client.get("/", headers={"host": host})
                 self.assertContains(
-                    donation, 'href="bitcoin:3Q1y5jdRKWFerTSCRdFe4EjSE7TUukSxLg"'
+                    response, 'href="https://apartmancvikov.cz/"', count=1
                 )
+                document = parse(response.content.decode())
+                links = document.select('a[href$="/donate"], a[href$="/donate/"]')
+                self.assertEqual(len(links), 1)
+                self.assertEqual(
+                    len(document.select('footer a[href="https://cihar.com/donate/"]')),
+                    1,
+                )
+
+    def test_donation_links_in_both_languages(self):
+        for host, weblate_label in (
+            ("cihar.com", "Weblate donation page"),
+            ("cs.cihar.com", "stránku s příspěvky pro Weblate"),
+        ):
+            with self.subTest(host=host):
+                donation = self.client.get("/donate/", headers={"host": host})
+                for url in (
+                    "https://github.com/sponsors/nijel",
+                    "https://liberapay.com/nijel/",
+                    "https://bitcoin.org/en/",
+                    "bitcoin:3Q1y5jdRKWFerTSCRdFe4EjSE7TUukSxLg",
+                    "litecoin:MVMVS5nU3uHxRiRnd5vbKqt4zEcaenyEpm",
+                ):
+                    self.assertContains(donation, f'href="{url}"')
+                self.assertContains(
+                    donation,
+                    f'<a href="https://weblate.org/donate/">{weblate_label}</a>',
+                    html=True,
+                )
+                self.assertNotContains(
+                    donation, "bitcoin:MVMVS5nU3uHxRiRnd5vbKqt4zEcaenyEpm"
+                )
+                self.assertNotContains(donation, "paypal.com")
+                self.assertNotContains(donation, "PayPal")
                 self.assertNotContains(donation, "www.bitcoin.org/")
 
+    def test_publications_links_in_both_languages(self):
+        for host in ("cihar.com", "cs.cihar.com"):
+            with self.subTest(host=host):
                 publications = self.client.get("/publications/", headers={"host": host})
                 self.assertContains(publications, "Linuxsoft.cz.", count=2)
                 self.assertContains(
