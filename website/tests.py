@@ -4,6 +4,7 @@ from urllib.parse import urljoin
 
 from django.conf import settings
 from django.contrib.auth import get_user_model
+from django.templatetags.static import static
 from django.test import TestCase, override_settings
 from django.utils import timezone
 from turbohtml import parse
@@ -400,9 +401,11 @@ class WebsiteTests(TestCase):
     def test_screenshot_viewer_assets_load_only_on_gallery(self):
         gallery = self.client.get("/software/codeconv/screenshots/")
         software = self.client.get("/software/codeconv/")
+        stylesheet = static("website/screenshot-viewer.css")
+        script = static("website/js/screenshot-viewer.js")
         for markup in (
-            '<link rel="stylesheet" href="/static/website/screenshot-viewer.css">',
-            '<script src="/static/website/js/screenshot-viewer.js" defer></script>',
+            f'<link rel="stylesheet" href="{stylesheet}">',
+            f'<script src="{script}" defer></script>',
         ):
             self.assertContains(gallery, markup, html=True)
             self.assertNotContains(software, markup, html=True)

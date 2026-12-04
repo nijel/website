@@ -2,7 +2,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from django.conf import settings
-from django.contrib.staticfiles import finders
+from django.templatetags.static import static
 from django.test import SimpleTestCase
 from turbohtml import parse
 
@@ -51,15 +51,31 @@ class SiteTests(SimpleTestCase):
         )
 
     def test_source_sans_assets(self):
-        stylesheet = "weblate_fonts/source-sans-3.css"
-        font = "weblate_fonts/source-sans/woff2/SourceSans3-Regular.ttf.woff2"
+        stylesheet = static("weblate_fonts/source-sans-3.css")
+        font = static("weblate_fonts/source-sans/woff2/SourceSans3-Regular.ttf.woff2")
         self.assertContains(
             self.client.get("/license/"),
-            f'<link rel="stylesheet" href="/static/{stylesheet}">',
+            f'<link rel="stylesheet" href="{stylesheet}">',
             html=True,
         )
-        self.assertIsNotNone(finders.find(stylesheet))
-        self.assertIsNotNone(finders.find(font))
+        response = self.client.get(stylesheet)
+        self.assertEqual(response.status_code, 200)
+        self.assertIn(
+            font.rsplit("/", 1)[-1].encode(), b"".join(response.streaming_content)
+        )
+        self.assertEqual(self.client.head(font).status_code, 200)
+
+    def test_site_stylesheet_uses_content_hashed_url(self):
+        stylesheet = static("common/style.css")
+        self.assertRegex(stylesheet, r"^/static/common/style\.[0-9a-f]{12}\.css$")
+        self.assertContains(
+            self.client.get("/license/"),
+            f'<link rel="stylesheet" type="text/css" href="{stylesheet}">',
+            html=True,
+        )
+        response = self.client.head(stylesheet)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.headers["Content-Type"], "text/css")
 
     def test_retired_search_redirects_to_home(self):
         for path in ("/search/", "/search", "/search/?q=example"):
@@ -166,6 +182,24 @@ class SiteTests(SimpleTestCase):
                 self.assertEqual(response.status_code, 200)
                 self.assertEqual(response["Cache-Control"], "max-age=2592000")
                 self.assertTrue(response.has_header("Expires"))
+
+    def test_site_icons_keep_fixed_urls(self):
+        response = self.client.get("/license/")
+        self.assertContains(
+            response,
+            '<link rel="icon" href="/favicon.ico" type="image/x-icon">',
+            html=True,
+        )
+        for filename in (
+            "touch-icon-iphone.png",
+            "touch-icon-ipad.png",
+            "touch-icon-iphone-retina.png",
+            "touch-icon-ipad-retina.png",
+        ):
+            with self.subTest(filename=filename):
+                path = f"/media/{filename}"
+                self.assertContains(response, f'href="{path}"')
+                self.assertEqual(self.client.head(path).status_code, 200)
 
     def test_missing_page_uses_site_error_template(self):
         response = self.client.get("/missing-example/")

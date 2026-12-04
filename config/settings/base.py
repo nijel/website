@@ -105,6 +105,12 @@ SITE_ID = int(os.environ.get("DJANGO_SITE_ID", "1"))
 
 STATIC_URL = "/static/"
 STATIC_ROOT = Path(os.environ.get("CIHAR_STATIC_ROOT", BASE_DIR / "staticfiles"))
+STORAGES = {
+    "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
+    "staticfiles": {
+        "BACKEND": "django.contrib.staticfiles.storage.ManifestStaticFilesStorage",
+    },
+}
 MEDIA_URL = "/media/"
 MEDIA_ROOT = Path(os.environ.get("CIHAR_MEDIA_ROOT", DATA_DIR / "media"))
 FILES_PATH = Path(os.environ.get("CIHAR_DOWNLOADS_ROOT", DATA_DIR / "downloads"))

@@ -73,6 +73,7 @@ jobs:
       - run: uv lock --check
       - run: uv sync --locked
       - run: uv run --locked python manage.py compilemessages
+      - run: uv run --locked python manage.py collectstatic --noinput
       - run: uv run --locked python manage.py check
       - run: uv run --locked python manage.py makemigrations --check --dry-run
       - run: uv run --locked python manage.py test
