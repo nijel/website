@@ -65,15 +65,21 @@ variables. The Psycopg binary wheel bundles the PostgreSQL client libraries.
 Keep the existing Django Sites row for the blog domain and use `DJANGO_SITE_ID`
 if its ID differs from 1.
 
-The image includes the checked-in legacy `/media/` assets, including screenshots
-and local Open Graph images. The blog serves additional public files under
-`/media/` from `CIHAR_MEDIA_ROOT`. Mount those files read-only in the blog
-service, preserving their paths relative to `/media/`.
+Granian serves the collected `CIHAR_STATIC_ROOT` at `/static/` on both sites.
+Bundled assets, including screenshots and bundled Open Graph images, use
+content-hashed URLs under that prefix. The default root is `staticfiles/`.
+If you override it at runtime, supply the matching collected files and
+manifest from the deployed image.
+
+The blog also serves `/media/` from `CIHAR_MEDIA_ROOT` when that directory
+exists at startup. Mount a directory containing only public files read-only
+in the blog service and preserve paths relative to `/media/`. Granian sends
+`Cache-Control: max-age=2592000` for both prefixes. Replacing a media file at
+the same URL can leave the old copy cached for up to 30 days.
 
 Set `CIHAR_DOWNLOADS_ROOT` to a read-only mount for download sizes. The
 download links point to `dl.cihar.com`. Set `CIHAR_BLOG_ORIGIN` to
-override the canonical blog origin. Static files are collected to
-`CIHAR_STATIC_ROOT`, which defaults to `staticfiles/`.
+override the canonical blog origin.
 
 ## Licensing
 
@@ -146,6 +152,20 @@ mounted directories.
 Configure the reverse proxy to route the two hostnames and any website aliases
 to their corresponding services. Django handles the legacy website redirects
 and both sites' bundled `/favicon.ico` and `/robots.txt`.
+
+Keep the Granian port private to the proxy. In the blog Nginx server block,
+add this location before any competing regex locations so requests for hidden
+media files return 404. Let the normal proxy location handle other media paths.
+
+```nginx
+location ~ ^/media/(?:[^/]+/)*[.] {
+    return 404;
+}
+```
+
+Verify a known public `/media/` URL returns 200 with
+`Cache-Control: max-age=2592000` and a request for a synthetic hidden file
+in that mount returns 404 through Nginx.
 
 ### Public archives
 

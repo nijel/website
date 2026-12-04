@@ -16,8 +16,8 @@
 <ul class="images">
 {% for item in screenshots %}
 <li class="image">
-    <a href="{{ item.image_url }}" title="{{ item.title }}" data-screenshot-position="{% blocktranslate with current=forloop.counter total=screenshots|length %}Image {{ current }} of {{ total }}{% endblocktranslate %}">
-        <img src="{{ item.small_image_url }}" alt="{{ item.title }}" />
+    <a href="{% static item.image_path %}" title="{{ item.title }}" data-screenshot-position="{% blocktranslate with current=forloop.counter total=screenshots|length %}Image {{ current }} of {{ total }}{% endblocktranslate %}">
+        <img src="{% static item.small_image_path %}" alt="{{ item.title }}" />
     </a>
 </li>
 {% endfor %}

@@ -95,8 +95,19 @@ jobs:
           curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8000/ | grep -F 'Sample blog post'
           curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8001/ | grep -F 'Sample blog post'
           curl -fsS http://localhost:8000/software/debian/ | grep -F 'Sample blog post'
-          curl -fsS http://localhost:8000/media/style.css -o /dev/null
-          curl -fsS http://localhost:8001/static/admin/css/base.css -o /dev/null
+          for port in 8000 8001; do
+            asset=$(curl -fsS "http://localhost:$port/" | grep -oE '/static/common/style\.[0-9a-f]{12}\.css')
+            curl -fsSI "http://localhost:$port$asset" | grep -Fi 'cache-control: max-age=2592000'
+            test "$(curl -sS -o /dev/null -w '%{http_code}' "http://localhost:$port/media/style.css")" = 404
+          done
+          docker compose -f compose.yml -f compose.postgresql.yml exec -T blog sh -ec '
+            mkdir -p /data/media
+            printf "Synthetic media\n" > /data/media/smoke-test.txt
+          '
+          docker compose -f compose.yml -f compose.postgresql.yml restart blog
+          curl --retry 15 --retry-all-errors --retry-delay 1 -fsS http://localhost:8001/media/smoke-test.txt | grep -Fx 'Synthetic media'
+          curl -fsSI http://localhost:8001/media/smoke-test.txt | grep -Fi 'cache-control: max-age=2592000'
+          test "$(curl -sS -o /dev/null -w '%{http_code}' http://localhost:8000/media/smoke-test.txt)" = 404
           docker run --rm cihar-websites:local sh -ec '
             test "$(id -u)" -ne 0
             test ! -e /app/legacy

@@ -1,4 +1,5 @@
 {% extends "website/base.html" %}
+{% load static %}
 
 {% block content %}
 <h2>phpMyAdmin (3.) - konfigurace rozšířených funkcí</h2>
@@ -7,7 +8,7 @@ nabízí i mnoho funkcí vlastní. Pro některé z nich je potřebná
 konfigurace a tu si dnes ukážeme.</p>
 <p>V předchozím díle nás phpMyAdmin chybou upozornil, že ne vše je
 optimálně nastavené pro jeho práci:</p>
-<div class="images"><img src="/media/publications/linuxsoft/relations-warning.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/relations-warning.png' %}" /></div>
 <p>Po kliknutí na dotaz se dozvíme, že není v pořádku databáze pro
 ukládání těchto dat. phpMyAdmin používá pro ukládání nastavení pro
 některé funkce (například relace mezi tabulkami, komentáře ke
@@ -51,14 +52,14 @@ databázi phpmyadmin, uživatel se jmenuje pma), můžeme použít pro
 jejich vytvoření připravený skript scripts/create_tables.sql (nebo
 scripts/create_tables_mysql_4_1_2+.sql pro MySQL 4.1.2 a vyšší).
 Přihlásíme se jako uživatel root, otevřeme SQL okno:</p>
-<div class="images"><img src="/media/publications/linuxsoft/sql-window-link.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/sql-window-link.png' %}" /></div>
 <p>Zvolíme záložku Importovat soubor a na ní zadáme jméno
 souboru:</p>
 <div class="images"><img src=
-"/media/publications/linuxsoft/sql-window-load-file.png" /></div>
+"{% static 'website/publications/linuxsoft/sql-window-load-file.png' %}" /></div>
 <p>A po odeslání se SQL skript spustí a výsledek se objeví v
 hlavním okně:</p>
-<div class="images"><img src="/media/publications/linuxsoft/sql-executed.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/sql-executed.png' %}" /></div>
 <p>O těcho nově vytvořených tabulkách dáme phpMyAdminu vědět v
 konfiguračním souboru:</p>
 <div class="codes">

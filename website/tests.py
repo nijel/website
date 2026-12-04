@@ -21,10 +21,14 @@ class WebsiteTests(TestCase):
             ("/software/dofcalc/", "DOF Calc helps you calculate the depth of field"),
             (
                 "/software/codeconv/screenshots/",
-                "/media/screenshots/codeconv/small/codeconv.png",
+                static("website/screenshots/codeconv/small/codeconv.png"),
             ),
             ("/publications/", 'href="/publications/debian/01-uvod.html"'),
             ("/publications/debian/01-uvod.html", "Balíčky pro Debian - 1. Úvod"),
+            (
+                "/publications/linuxsoft/phpmyadmin-1-instalace.html",
+                static("website/publications/linuxsoft/login.png"),
+            ),
             ("/talks/", 'href="/talks/2012/osc-weblate/"'),
             ("/talks/2012/osc-weblate/", "Online translating using Weblate"),
             ("/contact/", 'href="mailto:michal@cihar.com"'),
@@ -108,7 +112,7 @@ class WebsiteTests(TestCase):
                     )
                 self.assertEqual(
                     [link.attrs["href"] for link in contact.select("main > p a")],
-                    ["mailto:michal@cihar.com", "/media/michal-cihar.asc"],
+                    ["mailto:michal@cihar.com", static("website/michal-cihar.asc")],
                 )
                 self.assertFalse(
                     contact.select(".sidebar .follow-profile, #sidebar-blog-title")
@@ -344,7 +348,9 @@ class WebsiteTests(TestCase):
                 (
                     "docs.phpmyadmin.net/en/latest/setup.html#using-the-setup-script",
                     "and is no longer available.",
-                    "state-future-setup.png",
+                    static(
+                        "website/publications/misc/phpmyadmin/state-future-setup.png"
+                    ),
                 ),
             ),
             (
@@ -411,12 +417,10 @@ class WebsiteTests(TestCase):
             self.assertNotContains(software, markup, html=True)
         self.assertNotContains(gallery, "jquery")
         for filename in ("codeconv.png", "codeconv-wine.png"):
-            self.assertContains(
-                gallery, f'href="/media/screenshots/codeconv/{filename}"'
-            )
-            self.assertContains(
-                gallery, f'src="/media/screenshots/codeconv/small/{filename}"'
-            )
+            image = static(f"website/screenshots/codeconv/{filename}")
+            thumbnail = static(f"website/screenshots/codeconv/small/{filename}")
+            self.assertContains(gallery, f'href="{image}"')
+            self.assertContains(gallery, f'src="{thumbnail}"')
         self.assertContains(gallery, 'data-screenshot-position="Image 1 of 2"')
 
     def test_screenshot_viewer_uses_czech_labels(self):

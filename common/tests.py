@@ -159,16 +159,11 @@ class SiteTests(SimpleTestCase):
                 links = sidebar.select(f'.sidebar [aria-labelledby="{title}"] a')
                 self.assertEqual([link.attrs["href"] for link in links], urls)
 
-    def test_legacy_assets(self):
-        for path, content_type in (
-            ("/media/style.css", "text/css"),
-            ("/robots.txt", "text/plain"),
-        ):
-            with self.subTest(path=path):
-                response = self.client.get(path)
-                self.assertEqual(response.status_code, 200)
-                self.assertEqual(response.headers["Content-Type"], content_type)
-                self.assertTrue(b"".join(response.streaming_content))
+    def test_site_metadata(self):
+        robots = self.client.get("/robots.txt")
+        self.assertEqual(robots.status_code, 200)
+        self.assertEqual(robots.headers["Content-Type"], "text/plain")
+        self.assertTrue(b"".join(robots.streaming_content))
         icon = self.client.get("/favicon.ico")
         self.assertEqual(icon.status_code, 200)
         self.assertTrue(
@@ -183,7 +178,7 @@ class SiteTests(SimpleTestCase):
                 self.assertEqual(response["Cache-Control"], "max-age=2592000")
                 self.assertTrue(response.has_header("Expires"))
 
-    def test_site_icons_keep_fixed_urls(self):
+    def test_touch_icons_use_static_urls(self):
         response = self.client.get("/license/")
         self.assertContains(
             response,
@@ -197,9 +192,12 @@ class SiteTests(SimpleTestCase):
             "touch-icon-ipad-retina.png",
         ):
             with self.subTest(filename=filename):
-                path = f"/media/{filename}"
+                path = static(f"common/{filename}")
                 self.assertContains(response, f'href="{path}"')
                 self.assertEqual(self.client.head(path).status_code, 200)
+                self.assertEqual(
+                    self.client.head(f"/media/{filename}").status_code, 404
+                )
 
     def test_missing_page_uses_site_error_template(self):
         response = self.client.get("/missing-example/")
@@ -215,8 +213,10 @@ class SiteTests(SimpleTestCase):
         media_root = Path(self.enterContext(TemporaryDirectory()))
         content = b"Synthetic deployment media\n"
         (media_root / "deployment-example.txt").write_bytes(content)
+        (media_root / ".hidden.txt").write_bytes(content)
         with self.settings(MEDIA_ROOT=media_root):
             response = self.client.get("/media/deployment-example.txt")
+            self.assertEqual(self.client.get("/media/.hidden.txt").status_code, 404)
         if settings.CIHAR_SITE == "blog":
             self.assertContains(response, content)
         else:

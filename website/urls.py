@@ -1,7 +1,10 @@
 # -*- coding: UTF-8 -*-
 from django.urls import path, re_path
+from django.conf import settings
+from django.http import HttpRequest, HttpResponse
 from django.utils.translation import gettext_lazy
 from django.views.generic import RedirectView
+from django.views.static import serve
 from website.software.views import WebTemplateView
 
 from common import urls as common_urls
@@ -21,18 +24,20 @@ PUBLIC_KEY_FILES = {
     "michal-cihar.id_rsa.pub": "application/octet-stream",
 }
 
+
+def public_key(request: HttpRequest, asset: str) -> HttpResponse:
+    root = settings.BASE_DIR / "website" / "static" / "website"
+    response = serve(request, asset, document_root=root)
+    if response.streaming:
+        response["Content-Type"] = PUBLIC_KEY_FILES[asset]
+    return response
+
+
 urlpatterns = [
     *legacy_redirects,
     *common_urls.urlpatterns,
     path("index.html", RedirectView.as_view(url="/", query_string=True)),
-    *(
-        path(
-            filename,
-            common_urls.legacy_media,
-            {"asset": filename, "content_type": content_type},
-        )
-        for filename, content_type in PUBLIC_KEY_FILES.items()
-    ),
+    *(path(filename, public_key, {"asset": filename}) for filename in PUBLIC_KEY_FILES),
     path(".well-known/<path:asset>", common_urls.well_known),
     # Example:
     # (r'^website/', include('website.foo.urls')),

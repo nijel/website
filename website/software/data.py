@@ -298,7 +298,7 @@ for program in PROGRAMS:
             program["url"] = "/software/%s/" % program["link"]
         program["id"] = program["link"]
     if "screenshot" in program:
-        program["smallshot"] = "/media/screenshots/%s/tiny/%s" % (
+        program["smallshot"] = "website/screenshots/%s/tiny/%s" % (
             program["id"],
             program["screenshot"],
         )

@@ -1,4 +1,5 @@
 {% extends "website/base.html" %}
+{% load static %}
 
 {% block content %}
 <h2>phpMyAdmin (1.) - instalace</h2>
@@ -81,10 +82,10 @@ naprosto náhodný řetězec (pokud použijete balíček z distribuce,
 pravděpodobně toto heslo bylo vygenerováno už při instalaci,
 například Debian a SUSE toto heslo vygenerují).</p>
 <p>Nyní by mělo být možné se do phpMyAdmina přihlásit:</p>
-<div class="images"><img src="/media/publications/linuxsoft/login.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/login.png' %}" /></div>
 <p>Po zadání jména a hesla uživatele v MySQL se přihlásíme na
 úvodní obrazovku:</p>
-<div class="images"><a href="/media/publications/linuxsoft/first.png"><img src="/media/publications/linuxsoft/first_s.png" alt="" /></a></div>
+<div class="images"><a href="{% static 'website/publications/linuxsoft/first.png' %}"><img src="{% static 'website/publications/linuxsoft/first_s.png' %}" alt="" /></a></div>
 <h4>Další nastavení</h4>
 <p>Základní nastavení je tedy velmi snadné, drobnou vadou na kráse
 je varování dole na stránce. To nás upozorňuje nenastavený parametr

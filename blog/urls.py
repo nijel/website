@@ -1,4 +1,6 @@
+from django.http import Http404, HttpRequest, HttpResponse
 from django.urls import re_path, path
+from django.views.static import serve
 
 from posts.models import BlogEntry
 from posts.views import (
@@ -78,8 +80,15 @@ class IndexSitemap(PagesSitemap):
 sitemaps = {"posts": PostSitemap, "pages": PagesSitemap, "index": IndexSitemap}
 
 
+def deployment_media(request: HttpRequest, asset: str) -> HttpResponse:
+    if any(part.startswith(".") for part in asset.split("/")):
+        raise Http404
+    return serve(request, asset, document_root=settings.MEDIA_ROOT)
+
+
 urlpatterns = [
     *common_urls.urlpatterns,
+    path("media/<path:asset>", deployment_media),
     re_path(
         r"^archives/(?P<year>\d{4})/(?P<month>\d+)/(?P<day>\d+)/(?P<slug>[^/]+)/$",
         BlogEntryView.as_view(),

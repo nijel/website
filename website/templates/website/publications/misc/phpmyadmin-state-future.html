@@ -1,4 +1,5 @@
 {% extends "website/base.html" %}
+{% load static %}
 
 {% block content %}
 
@@ -26,14 +27,14 @@ The recommended and default authentication method will allow you
 to enter MySQL credentials and login as any user who has defined access to
 MySQL.</p>
 
-<p><img src="/media/publications/misc/phpmyadmin/state-future-setup.png" alt="phpMyAdmin setup script" title="phpMyAdmin setup script" /></p>
+<p><img src="{% static 'website/publications/misc/phpmyadmin/state-future-setup.png' %}" alt="phpMyAdmin setup script" title="phpMyAdmin setup script" /></p>
 
 <p>Once you're inside phpMyAdmin, you can perform any operations with your MySQL
 database. Of course everything is limited by your privileges, so you can
 manage privileges of other users, if you are superuser, but this page is not
 shown if you are not.</p>
 
-<p><img src="/media/publications/misc/phpmyadmin/state-future-main.png" alt="phpMyAdmin main screen" title="phpMyAdmin main screen" /></p>
+<p><img src="{% static 'website/publications/misc/phpmyadmin/state-future-main.png' %}" alt="phpMyAdmin main screen" title="phpMyAdmin main screen" /></p>
 
 <p>As phpMyAdmin is quite complex tool, it can give you also hints about the
 configuration. As you can see on above screenshot, the bottom of the main page
@@ -102,7 +103,7 @@ ENUM/SET fields). Besides these there were major changes in export and import
 pages, which now should be easier to understand, hiding advanced options from
 unexperienced users, while still providing ability to change them.</p>
 
-<p><img src="/media/publications/misc/phpmyadmin/state-future-export.png" alt="New phpMyAdmin export page" title="New phpMyAdmin export page" /></p>
+<p><img src="{% static 'website/publications/misc/phpmyadmin/state-future-export.png' %}" alt="New phpMyAdmin export page" title="New phpMyAdmin export page" /></p>
 
 <h3>User preferences</h3>
 
@@ -116,7 +117,7 @@ otherwise in session and optionally in
 performance, like confirming DROP queries, default export settings, user
 interface tweaks and so on.</p>
 
-<p><img src="/media/publications/misc/phpmyadmin/state-future-preferences.png" alt="New phpMyAdmin preferences page" title="New phpMyAdmin preferences page" /></p>
+<p><img src="{% static 'website/publications/misc/phpmyadmin/state-future-preferences.png' %}" alt="New phpMyAdmin preferences page" title="New phpMyAdmin preferences page" /></p>
 
 <h3>Improved schema export</h3>
 

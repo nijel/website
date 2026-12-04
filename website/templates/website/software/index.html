@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% load i18n %}
+{% load i18n static %}
 
 {% block content %}
 
@@ -13,7 +13,7 @@ such as phpMyAdmin and Gammu.
 {% for program in programs %}
 <h2><a href="{{ program.url }}">{{ program.name }}</a></h2>
 {% if program.smallshot %}
-<a class="smallshot" href="{{ program.shotlink }}"><img src="{{ program.smallshot }}" alt="{{ program.shottitle }}" /></a>
+<a class="smallshot" href="{{ program.shotlink }}"><img src="{% static program.smallshot %}" alt="{{ program.shottitle }}" /></a>
 {% endif %}
 <p>
 {% if program.unmaintained %}

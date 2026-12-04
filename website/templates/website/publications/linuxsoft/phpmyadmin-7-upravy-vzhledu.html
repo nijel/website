@@ -1,4 +1,5 @@
 {% extends "website/base.html" %}
+{% load static %}
 
 {% block content %}
 <h2>phpMyAdmin (7.) - Úpravy vzhledu</h2>
@@ -21,7 +22,7 @@ příliš mnoho a nemáme zásadní odpor vůči javascriptu. můžeme pomocí
 volby <code>$cfg['LeftFrameLight'] = FALSE;</code> zapnout
 zobrazování všech databází a tabulek v rozbalovacím stromu. To
 usnadní přechod mezi tabulkami v různých databázích.</p>
-<div class="images"><img src="/media/publications/linuxsoft/left-tree.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/left-tree.png' %}" /></div>
 <p>Pokud již máme stromovou strukturu, je možné jí ještě rozšířit
 na úrovni tabulek. To se obzvlášť hodí, pokud máme jedinou databázi
 a v ní mnoho tabulek, které patří k různým projektům. Aby toto bylo
@@ -29,7 +30,7 @@ možné, musí být tabulky patřící k sobě pojmenovány s předponou,
 například <code>pma_cosi</code>. Nastavením
 <code>$cfg['LeftFrameTableSeparator']</code> na znak oddělující onu
 příponu budeme mít tabulky strukturované podle projektů:</p>
-<div class="images"><img src="/media/publications/linuxsoft/left-tree-tables.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/left-tree-tables.png' %}" /></div>
 <p>V případě práce s více MySQL servery (nebo připojeními), se může
 hodit zobrazit volbu serveru i levém panelu, toho docílíme volbou
 <code>$cfg['LeftDisplayServers'] = TRUE;</code>.</p>
@@ -48,7 +49,7 @@ možné otočit o devadesát stupňů, takže parametry jednoho sloupce
 budou zobrazeny pod sebou a zaberou méně místa. Po nastavení
 <code>$cfg['DefaultPropDisplay'] = 'vertical';</code> tedy
 získáme:</p>
-<div class="images"><img src="/media/publications/linuxsoft/edit-vertical.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/edit-vertical.png' %}" /></div>
 <p>Příliš dlouhý text se při procházení tabulek zkracuje na 50
 znaků, což může být v mnoha situacích na škodu, vždy při prohlížení
 tento limit můžeme obejít pomocí tlačítka nebo ho lze nastavít

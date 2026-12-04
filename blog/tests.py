@@ -95,10 +95,23 @@ class BlogTests(TestCase):
             html=True,
         )
         self.assertContains(response, 'href="/archives/debian/">Debian</a>')
-        self.assertContains(response, "/media/og/bitcoin.png")
+        image_path = static("blog/og/bitcoin.png")
+        self.assertContains(response, f"{settings.BLOG_ORIGIN}{image_path}")
         self.assertEqual(
-            self.get("/media/og/bitcoin.png").headers["Content-Type"], "image/png"
+            self.client.head(image_path).headers["Content-Type"], "image/png"
         )
+        self.assertEqual(self.get("/media/og/bitcoin.png").status_code, 404)
+
+    def test_post_detail_preserves_deployment_and_explicit_image_urls(self):
+        self.post.image = "/old/absolute/path/deployment image.png"
+        self.post.save(update_fields=["image"])
+        self.assertContains(
+            self.get(self.canonical_path),
+            f"{settings.BLOG_ORIGIN}/media/og/deployment%20image.png",
+        )
+        self.post.image_url = "https://example.test/preview.png"
+        self.post.save(update_fields=["image_url"])
+        self.assertContains(self.get(self.canonical_path), self.post.image_url)
 
     def test_planets_omit_retired_phpmyadmin_feed(self):
         response = self.get("/")

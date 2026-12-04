@@ -13,31 +13,9 @@ def health(request: HttpRequest) -> HttpResponse:
     return HttpResponse("ok\n", content_type="text/plain")
 
 
-def legacy_media(
-    request: HttpRequest, asset: str, *, content_type: str | None = None
-) -> HttpResponse:
-    site = settings.CIHAR_SITE
-    roots = [
-        settings.BASE_DIR / site / "static" / site,
-        settings.BASE_DIR / "common" / "static" / "common",
-    ]
-    if site == "blog":
-        roots.append(settings.MEDIA_ROOT)
-    if any(part.startswith(".") for part in asset.split("/")):
-        raise Http404
-    for root in roots:
-        try:
-            response = serve(request, asset, document_root=root)
-        except Http404:
-            continue
-        if content_type is not None and response.streaming:
-            response["Content-Type"] = content_type
-        return response
-    raise Http404
-
-
-def cached_legacy_media(request: HttpRequest, asset: str) -> HttpResponse:
-    response = legacy_media(request, asset)
+def site_metadata(request: HttpRequest, asset: str) -> HttpResponse:
+    root = settings.BASE_DIR / "common" / "static" / "common"
+    response = serve(request, asset, document_root=root)
     patch_response_headers(response, cache_timeout=30 * 24 * 60 * 60)
     return response
 
@@ -68,8 +46,7 @@ def server_error(request):
 urlpatterns = [
     path("healthz", health),
     re_path(r"^search/?$", RedirectView.as_view(url="/", permanent=True)),
-    path("favicon.ico", cached_legacy_media, {"asset": "favicon.ico"}),
-    path("robots.txt", cached_legacy_media, {"asset": "robots.txt"}),
-    path("media/<path:asset>", legacy_media),
+    path("favicon.ico", site_metadata, {"asset": "favicon.ico"}),
+    path("robots.txt", site_metadata, {"asset": "robots.txt"}),
     path("static/<path:asset>", collected_static),
 ]

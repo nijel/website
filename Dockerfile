@@ -43,4 +43,4 @@ HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
     CMD response="$(curl -fsS --noproxy '*' --max-time 3 --write-out '%{http_code} %{size_download}' \
         http://127.0.0.1:8000/healthz)" \
     && [ "$response" = "$(printf 'ok\n200 3')" ]
-CMD ["granian", "--interface", "wsgi", "--host", "0.0.0.0", "--port", "8000", "--no-ws", "--access-log", "--respawn-failed-workers", "config.wsgi:application"]
+CMD ["python", "-m", "config.serve"]

@@ -2,9 +2,10 @@
 from django.db import models, router, transaction
 from taggit.managers import TaggableManager
 from django.contrib.auth.models import User
+from django.contrib.staticfiles.storage import staticfiles_storage
 from django.conf import settings
 from pathlib import Path
-from urllib.parse import quote, urlencode
+from urllib.parse import quote, urlencode, urljoin
 
 from django.utils import timezone
 from django.utils.text import Truncator
@@ -66,7 +67,13 @@ class BlogEntry(models.Model):
         if not self.image:
             return None
         # Existing rows may hold absolute paths from the previous host.
-        return f"{settings.BLOG_ORIGIN}/media/og/{quote(Path(self.image).name)}"
+        filename = Path(self.image).name
+        bundled = f"blog/og/{filename}"
+        if bundled in staticfiles_storage.hashed_files:
+            path = staticfiles_storage.url(bundled)
+        else:
+            path = f"{settings.MEDIA_URL}og/{quote(filename)}"
+        return urljoin(f"{settings.BLOG_ORIGIN}/", path)
 
     def get_absolute_url(self):
         date = self.date

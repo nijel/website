@@ -47,7 +47,7 @@ def page(request, software):
     if "screenshot" in page:
         screenshot = {
             "link": "/software/%s/screenshots/" % software,
-            "small": "/media/screenshots/%s/tiny/%s" % (software, page["screenshot"]),
+            "small": "website/screenshots/%s/tiny/%s" % (software, page["screenshot"]),
             "title": SCREENSHOTS["%s/%s" % (software, page["screenshot"])],
         }
     else:
@@ -86,8 +86,9 @@ def screenshots(request, software):
 
         screenshots.append(
             {
-                "image_url": "/media/screenshots/%s/%s" % (software, name),
-                "small_image_url": "/media/screenshots/%s/small/%s" % (software, name),
+                "image_path": "website/screenshots/%s/%s" % (software, name),
+                "small_image_path": "website/screenshots/%s/small/%s"
+                % (software, name),
                 "title": title,
             }
         )

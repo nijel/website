@@ -1,4 +1,5 @@
 {% extends "website/base.html" %}
+{% load static %}
 
 {% block content %}
 <h2>phpMyAdmin (6.) - MIME transformace</h2>
@@ -45,11 +46,11 @@ obrázek.</dd>
 inline</code> pro zobrazení obrázku a <code>text/plain: link</code>
 pro zobrazení odkazů. Nastavíme proto tyto transformace (na obrázku
 jsou jen vybrané sloupce):</p>
-<div class="images"><img src="/media/publications/linuxsoft/transformations.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/transformations.png' %}" /></div>
 <p>Nyní již při procházení databáze vidíme odkaz a náhled
 obrázku:</p>
 <div class="images"><img src=
-"/media/publications/linuxsoft/transformations-browse.png" /></div>
+"{% static 'website/publications/linuxsoft/transformations-browse.png' %}" /></div>
 <h3>Vlastní transformace</h3>
 <p>Kromě předdefinovaných transformací můžeme vytvořit i svoje
 vlastní. Například se rozhodneme, že do popis programu může
@@ -187,7 +188,7 @@ tomto jednoduchém případě spočívat jen v zavolání jiné funkce:</p>
 <font color="#6A5ACD">}</font>
 </pre></div>
 <p>Hotovou transformaci si můžete stáhnout <a href=
-"/media/publications/linuxsoft/text_plain__bbcode.inc.php.txt">zde</a>. Teď již jen zbývá
+"{% static 'website/publications/linuxsoft/text_plain__bbcode.inc.php.txt' %}">zde</a>. Teď již jen zbývá
 nastavit používání této transformace na sloupec s popisem a můžeme
 využít formátovací možnosti BBCode:</p>
 <div class="codes">
@@ -202,7 +203,7 @@ využít formátovací možnosti BBCode:</p>
 [url=http://www.linuxsoft.cz]Linuxsoft[/url]
 [quote]Quote![/quote]
 </pre></div>
-<div class="images"><img src="/media/publications/linuxsoft/bbcode.png" /></div>
+<div class="images"><img src="{% static 'website/publications/linuxsoft/bbcode.png' %}" /></div>
 <p>Podobným způsobem můžeme vytvořit libovolnou transformaci
 zpracovávající data při zobrazování. V některé s následujících
 verzí phpMyAdmina se možná dočkáte i podobné transformace pro
