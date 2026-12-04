@@ -30,6 +30,9 @@ msgstr "Planeta Debian"
 msgid "Planet openSuSE"
 msgstr "Planeta openSUSE"
 
+msgid "Share on LinkedIn"
+msgstr "Sdílet na LinkedInu"
+
 msgid "Please correct the error below"
 msgid_plural "Please correct the errors below"
 msgstr[0] ""

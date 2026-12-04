@@ -139,7 +139,7 @@ class BlogTests(TestCase):
             home = self.get("/")
 
         links = parse(detail.content.decode()).select(".share-links a")
-        self.assertEqual(len(links), 4)
+        self.assertEqual(len(links), 5)
         expected = (
             (
                 "X",
@@ -161,6 +161,13 @@ class BlogTests(TestCase):
             ),
             ("Bluesky", "bluesky", "bsky.app", "/intent/compose", {"text": [text]}),
             ("Mastodon", "mastodon", "share.joinmastodon.org", "/", {"text": [text]}),
+            (
+                "LinkedIn",
+                "linkedin",
+                "www.linkedin.com",
+                "/sharing/share-offsite/",
+                {"url": [post_url]},
+            ),
         )
         home_hrefs = {
             link.attrs["href"]

@@ -226,6 +226,10 @@ class BlogEntry(models.Model):
         text = quote(self._share_text(), safe="")
         return f"https://share.joinmastodon.org/#text={text}"
 
+    def get_linkedin_url(self) -> str:
+        query = urlencode({"url": self._share_permalink()})
+        return f"https://www.linkedin.com/sharing/share-offsite/?{query}"
+
     def get_delicious_url(self):
         return self.generate_share_url(
             "http://www.delicious.com/save?url=%(url)s&title=%(title)s"

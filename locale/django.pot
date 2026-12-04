@@ -28,6 +28,10 @@ msgstr ""
 msgid "Planet openSuSE"
 msgstr ""
 
+#: blog/templates/blog/entry_content.html:23
+msgid "Share on LinkedIn"
+msgstr ""
+
 #: blog/templates/blog/comments/preview.html:9
 msgid "Please correct the error below"
 msgid_plural "Please correct the errors below"
