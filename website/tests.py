@@ -479,7 +479,7 @@ class WebsiteTests(TestCase):
             ("/alcatel/page7.cs.html", "https://cs.cihar.com/software/kalcatel/"),
             ("/alcatel/old", "https://cihar.com/software/kalcatel/"),
             ("/diva/old", "https://cihar.com/software/diva/"),
-            ("/photos/old", "https://photos.cihar.com/"),
+            ("/photos/old", "/"),
             ("/ads/old", "https://cihar.com/donate/"),
             (
                 "/software/winexit/WinExit.zip",

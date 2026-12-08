@@ -49,7 +49,7 @@ REDIRECTS = (
     (r"^alcatel/.*\.cs\..*$", "https://cs.cihar.com/software/kalcatel/"),
     (r"^alcatel.*$", "https://cihar.com/software/kalcatel/"),
     (r"^diva.*$", "https://cihar.com/software/diva/"),
-    (r"^photos.*$", "https://photos.cihar.com/"),
+    (r"^photos.*$", "/"),
     (r"^ads.*$", "https://cihar.com/donate/"),
     (r"^software/winexit/WinExit.zip$", "https://dl.cihar.com/misc/win/WinExit.zip"),
     (r"^software/slovnik/stardict-1.png", "https://cihar.com/software/slovnik/"),
