@@ -41,7 +41,6 @@ REDIRECTS = (
     (r"^misc/.*$", "https://cihar.com/software/"),
     (r"^patches/.*$", "https://cihar.com/software/"),
     (r"^debian.*$", "https://cihar.com/software/debian/"),
-    (r"^packtest.*$", "https://packtest.cihar.com/"),
     (r"^alcatel/main.php$", "https://cihar.com/publications/misc/"),
     (r"^alcatel/main.php/page6.en.html$", "https://cihar.com/software/alcasync/"),
     (r"^alcatel/main.php/page6.cs.html$", "https://cs.cihar.com/software/alcasync/"),

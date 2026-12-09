@@ -468,7 +468,6 @@ class WebsiteTests(TestCase):
             ("/misc/old", "https://cihar.com/software/"),
             ("/patches/old", "https://cihar.com/software/"),
             ("/debian/old", "https://cihar.com/software/debian/"),
-            ("/packtest/old", "https://packtest.cihar.com/"),
             ("/alcatel/main.php", "https://cihar.com/publications/misc/"),
             ("/alcatel/main.php/page6.en.html", "https://cihar.com/software/alcasync/"),
             (
