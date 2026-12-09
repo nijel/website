@@ -13,6 +13,10 @@ Development uses <a href="http://git-scm.com/">Git</a> as a version control syst
 {% if issues %}
 <h2>{% translate "Bug reports" %}</h2>
 <p>
+{% if archived %}
+{% blocktranslate %}Browse the <a href="{{ issues }}">archived issues on GitHub</a>.{% endblocktranslate %}
+{% else %}
 {% blocktranslate %}Use <a href="{{ issues }}">GitHub issue tracker</a> for reporting bugs. You can provide patches there as well.{% endblocktranslate %}
+{% endif %}
 </p>
 {% endif %}

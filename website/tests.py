@@ -78,6 +78,24 @@ class WebsiteTests(TestCase):
         self.assertContains(response, f'href="{repository}/issues"')
         self.assertNotContains(response, "openhub.net")
 
+    def test_imap_utils_links_to_archived_issues(self):
+        issues = "https://github.com/nijel/imap-utils/issues"
+        for host, message in (
+            (
+                "cihar.com",
+                f'Browse the <a href="{issues}">archived issues on GitHub</a>.',
+            ),
+            (
+                "cs.cihar.com",
+                f'Prohlédněte si <a href="{issues}">archiv hlášení na GitHubu</a>.',
+            ),
+        ):
+            with self.subTest(host=host):
+                response = self.client.get(
+                    "/software/imap-utils/", headers={"host": host}
+                )
+                self.assertContains(response, f"<p>{message}</p>", count=1, html=True)
+
     def test_contact_page_shows_email_pgp_and_follow_links(self):
         for host, personal_heading, follow in (
             ("cihar.com", "Follow me", "Follow"),

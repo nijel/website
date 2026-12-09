@@ -1640,7 +1640,12 @@ msgstr ""
 msgid "Bug reports"
 msgstr ""
 
-#: website/templates/website/software/gitlink.html:16
+#: website/templates/website/software/gitlink.html:17
+#, python-format
+msgid "Browse the <a href=\"%(issues)s\">archived issues on GitHub</a>."
+msgstr ""
+
+#: website/templates/website/software/gitlink.html:19
 #, python-format
 msgid ""
 "Use <a href=\"%(issues)s\">GitHub issue tracker</a> for reporting bugs. You "
