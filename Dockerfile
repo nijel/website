@@ -1,6 +1,6 @@
 FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af AS uv
 
-FROM python:3.15-slim-bookworm@sha256:46f18c1bf68ee65415df730482bc3084571008b50d27889f8333219ed2ea5f21 AS build
+FROM python:3.15-slim-bookworm@sha256:703fe652e2a2e47adbeaad9e7513221004a80f013c7c2e01a5ddccf2854c43cc AS build
 COPY --from=uv /uv /usr/local/bin/uv
 ENV UV_PROJECT_ENVIRONMENT=/opt/venv \
     UV_PYTHON_DOWNLOADS=never \
@@ -21,7 +21,7 @@ COPY locale/ locale/
 RUN python manage.py compilemessages \
     && python manage.py collectstatic --noinput
 
-FROM python:3.15-slim-bookworm@sha256:46f18c1bf68ee65415df730482bc3084571008b50d27889f8333219ed2ea5f21
+FROM python:3.15-slim-bookworm@sha256:703fe652e2a2e47adbeaad9e7513221004a80f013c7c2e01a5ddccf2854c43cc
 LABEL org.opencontainers.image.source="https://github.com/nijel/website"
 ENV PATH=/opt/venv/bin:$PATH \
     PYTHONDONTWRITEBYTECODE=1 \
