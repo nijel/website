@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: website 1\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/website/website/\n"
-"POT-Creation-Date: 2026-12-02 11:21-0600\n"
+"POT-Creation-Date: 2026-12-08 22:05-0600\n"
 "PO-Revision-Date: 2026-12-02 17:16+0000\n"
 "Last-Translator: Michal Čihař <michal@weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/website/website/cs/"
@@ -30,36 +30,44 @@ msgstr "Planeta Debian"
 msgid "Planet openSuSE"
 msgstr "Planeta openSUSE"
 
+msgid "Share:"
+msgstr "Sdílet:"
+
+msgid "Share on X"
+msgstr "Sdílet na X"
+
+msgid "Share on Facebook"
+msgstr "Sdílet na Facebooku"
+
+msgid "Share on Bluesky"
+msgstr "Sdílet na Bluesky"
+
+msgid "Share on Mastodon"
+msgstr "Sdílet na Mastodonu"
+
 msgid "Share on LinkedIn"
 msgstr "Sdílet na LinkedInu"
 
-msgid "Please correct the error below"
-msgid_plural "Please correct the errors below"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgid "Blog RSS feed"
+msgstr "RSS kanál blogu"
 
-msgid "Preview your comment"
-msgstr ""
+msgid "Blog Atom feed"
+msgstr "Atom kanál blogu"
 
-#, fuzzy
-msgid "and"
-msgstr "pohotovostní režim"
+msgid "Mastodon"
+msgstr "Mastodon"
 
-msgid "Post your comment"
-msgstr ""
+msgid "LinkedIn"
+msgstr "LinkedIn"
 
-#, fuzzy
-msgid "or make changes"
-msgstr "Změna jazyka"
+msgid "Bluesky"
+msgstr "Bluesky"
 
-msgid "Post"
-msgstr ""
+msgid "X"
+msgstr "X"
 
-#, fuzzy
-#| msgid "Reviews"
-msgid "Preview"
-msgstr "Recenze"
+msgid "GitHub"
+msgstr "GitHub"
 
 msgid "The page you are looking for cannot be accessed."
 msgstr "K požadované stránce nemáte přístup."
@@ -103,12 +111,6 @@ msgstr "https://cs.cihar.com/publications/"
 msgid "Publications"
 msgstr "Publikace"
 
-msgid "https://photos.cihar.com/gallery/"
-msgstr "https://photos.cihar.com/gallery/"
-
-msgid "Photography"
-msgstr "Fotografie"
-
 msgid "Translations"
 msgstr "Překlad"
 
@@ -119,34 +121,6 @@ msgstr "Ubytujte se u nás"
 msgid ""
 "<a href=\"%(apartment_url)s\">Apartmán Cvikov</a> in the Lusatian Mountains."
 msgstr "<a href=\"%(apartment_url)s\">Apartmán Cvikov</a> v Lužických horách."
-
-msgid "Follow me"
-msgstr "Sledujte mě"
-
-#, python-format
-msgid "Follow <a href=\"%(weblate_url)s\">Weblate</a>"
-msgstr "Sledujte <a href=\"%(weblate_url)s\">Weblate</a>"
-
-msgid "Blog RSS feed"
-msgstr "RSS kanál blogu"
-
-msgid "Blog Atom feed"
-msgstr "Atom kanál blogu"
-
-msgid "Mastodon"
-msgstr "Mastodon"
-
-msgid "LinkedIn"
-msgstr "LinkedIn"
-
-msgid "Bluesky"
-msgstr "Bluesky"
-
-msgid "X"
-msgstr "X"
-
-msgid "GitHub"
-msgstr "GitHub"
 
 msgid "License"
 msgstr "Licence"
@@ -159,6 +133,13 @@ msgstr "Přispějte"
 
 msgid "Powered by <a href=\"https://www.djangoproject.com/\">Django</a>"
 msgstr "Poháněno <a href=\"https://www.djangoproject.com/\">Djangem</a>"
+
+msgid "Follow me"
+msgstr "Sledujte mě"
+
+#, python-format
+msgid "Follow <a href=\"%(weblate_url)s\">Weblate</a>"
+msgstr "Sledujte <a href=\"%(weblate_url)s\">Weblate</a>"
 
 msgid "Content License"
 msgstr "Licence obsahu"
@@ -287,6 +268,12 @@ msgstr "Stránka nebyla nalezena"
 
 msgid "Server Error"
 msgstr "Chyba serveru"
+
+msgid "HTML"
+msgstr ""
+
+msgid "Markdown"
+msgstr ""
 
 #, python-format
 msgid "Blog posts tagged %(tag)s"
@@ -427,6 +414,9 @@ msgstr ""
 "relací, indexů, uživatelů, oprávnění atd.), ale strále máte možnost přímo "
 "zadávat SQL dotazy."
 
+msgid "News"
+msgstr "Novinky"
+
 msgid "Daily snapshots"
 msgstr "Denní snapshoty"
 
@@ -558,6 +548,14 @@ msgstr ""
 "Nástroj pro odlogování uživatele, vypnutí, usínání, hybernaci a restartování "
 "počítače."
 
+msgid ""
+"I used to contribute to Debian. Here are my articles and blog posts about it."
+msgstr ""
+"Dříve jsem přispíval do Debianu. Tady najdete mé články a zápisky o něm."
+
+msgid "I used to run Bitcoin and Litecoin nodes and ElectrumX servers."
+msgstr "Dříve jsem provozoval uzly pro Bitcoin a Litecoin a servery ElectrumX."
+
 msgid "0 bytes"
 msgstr "0 bajtů"
 
@@ -665,6 +663,53 @@ msgstr ""
 
 msgid "About me"
 msgstr "O mě"
+
+#, python-format
+msgid ""
+"I’m Michal Čihař, a free software developer living in <a "
+"href=\"%(cvikov_url)s\">Cvikov</a>, Czechia. My main work is <a "
+"href=\"%(weblate_url)s\">Weblate</a>, which I founded in 2012. I also "
+"maintain about a dozen Python packages, including <a "
+"href=\"%(translate_toolkit_url)s\">Translate Toolkit</a> and <a "
+"href=\"%(social_auth_url)s\">Python Social Auth</a>."
+msgstr ""
+"Jmenuji se Michal Čihař, vyvíjím svobodný software a žiji ve <a "
+"href=\"%(cvikov_url)s\">Cvikově</a>. Věnuji se především projektu <a "
+"href=\"%(weblate_url)s\">Weblate</a>, který jsem založil v roce 2012. "
+"Spravuji také zhruba tucet balíčků pro Python, mimo jiné <a "
+"href=\"%(translate_toolkit_url)s\">Translate Toolkit</a> a <a "
+"href=\"%(social_auth_url)s\">Python Social Auth</a>."
+
+#, python-format
+msgid ""
+"<a href=\"%(features_url)s\">Weblate</a> is a free and open source platform "
+"for continuous localization. It gives developers, translators, and community "
+"contributors a shared place to work and commits translations back to Git as "
+"the project evolves. Screenshots, shared glossaries, translation memory, and "
+"quality checks help translators understand what they’re translating and keep "
+"wording consistent. Teams can choose whether to use machine translation or "
+"AI, set their own review process, and run Weblate on their own "
+"infrastructure or use managed hosting."
+msgstr ""
+"<a href=\"%(features_url)s\">Weblate</a> je svobodná platforma pro průběžnou "
+"lokalizaci. Vývojáři, překladatelé a další přispěvatelé v ní mohou "
+"spolupracovat a překlady se s vývojem projektu zapisují zpět do Gitu. Snímky "
+"obrazovky, sdílené glosáře, překladová paměť a kontroly kvality pomáhají "
+"překladatelům porozumět souvislostem a používat jednotnou terminologii. Týmy "
+"si mohou zvolit, zda využijí strojový překlad nebo umělou inteligenci, "
+"nastavit si vlastní postup kontroly překladů a provozovat Weblate na vlastní "
+"infrastruktuře nebo využít spravovaný hosting."
+
+#, python-format
+msgid ""
+"I still do some maintenance on <a href=\"%(gammu_url)s\">Gammu</a>. I "
+"previously maintained packages for <a href=\"%(debian_url)s\">Debian</a> and "
+"contributed to <a href=\"%(phpmyadmin_url)s\">phpMyAdmin</a> for 18 years."
+msgstr ""
+"Stále se příležitostně věnuji údržbě projektu <a "
+"href=\"%(gammu_url)s\">Gammu</a>. Dříve jsem spravoval balíčky pro <a "
+"href=\"%(debian_url)s\">Debian</a> a 18 let jsem přispíval do <a "
+"href=\"%(phpmyadmin_url)s\">phpMyAdminu</a>."
 
 msgid "Recent blog posts"
 msgstr "Poslední zápisky v blogu"
@@ -1220,6 +1265,9 @@ msgstr "Další možnosti stažení"
 msgid "Bitcoin and Litecoin"
 msgstr ""
 
+msgid "The Bitcoin and Litecoin nodes and ElectrumX servers have shut down."
+msgstr "Provoz uzlů pro Bitcoin a Litecoin a serverů ElectrumX byl ukončen."
+
 msgid ""
 "If you are interested in running similar service, you might <a "
 "href=\"https://blog.cihar.com/archives/2017/11/17/running-bitcoin-node-and-"
@@ -1231,6 +1279,13 @@ msgstr ""
 
 msgid "Recent blog posts about cryptocurrencies"
 msgstr "Poslední zápisky v blogu o kryptoměnách"
+
+msgid ""
+"\n"
+"CodeConv is a character encoding converter for Windows with these features:\n"
+msgstr ""
+"\n"
+"CodeConv je nástroj pro převod kódování znaků ve Windows s těmito funkcemi:\n"
 
 msgid "Unlimited file size"
 msgstr "Neomezená velikost souborů"
@@ -1309,6 +1364,31 @@ msgstr ""
 "<a href=\"mailto:michal@cihar.com?subject=%(subject)s\">michal@cihar.com</"
 "a>.\n"
 
+msgid "Debian"
+msgstr "Debian"
+
+msgid ""
+"I used to contribute to Debian, including maintaining packages. I am no "
+"longer involved with the project."
+msgstr ""
+"Dříve jsem přispíval do Debianu a mimo jiné jsem udržoval balíčky. Dnes se "
+"už na projektu nepodílím."
+
+msgid "My articles about packaging for Debian"
+msgstr "Mé články o tvorbě balíčků pro Debian"
+
+msgid "Blog posts about Debian"
+msgstr "Zápisky o Debianu"
+
+msgid ""
+"\n"
+"I've owned Diva MP3 player and wrote some shell scripts to ease uploading\n"
+"files to it and managing playlists.\n"
+msgstr ""
+"\n"
+"Měl jsem MP3 přehrávač Diva a napsal jsem několik skriptů, které usnadňují\n"
+"nahrávání souborů a správu seznamů skladeb.\n"
+
 msgid "Playlist generator"
 msgstr "Generátor playlistu"
 
@@ -1331,6 +1411,13 @@ msgstr ""
 msgid "Recent blog posts about Meego"
 msgstr "Poslední zápisky v blogu o Meego"
 
+msgid ""
+"Enca is now maintained by <a href=\"https://github.com/Project-OSS-Revival/"
+"enca\">Project-OSS-Revival</a>."
+msgstr ""
+"Encu nyní spravuje <a href=\"https://github.com/Project-OSS-Revival/"
+"enca\">Project-OSS-Revival</a>."
+
 msgid "Recent blog posts about Enca"
 msgstr "Poslední zápisky v blogu o Ence"
 
@@ -1344,6 +1431,12 @@ msgid ""
 msgstr ""
 "API dokumentace je dostupná ve zdrojových kódech nebo <a "
 "href=\"%(docs_url)s\">zde</a>."
+
+msgid "Current releases on GitHub"
+msgstr "Aktuální vydání na GitHubu"
+
+msgid "Historical downloads (version 1.19)"
+msgstr "Archivní soubory ke stažení (verze 1.19)"
 
 msgid ""
 "\n"
@@ -1424,6 +1517,15 @@ msgstr ""
 "Pro hlášení chyb použijte <a href=\"%(issues)s\">sledování chyb na GitHubu</"
 "a>. Také tam můžete nabídnout opravy."
 
+msgid ""
+"\n"
+"I've used HotSaNIC for monitoring my server/router in CZFree network and\n"
+"I've written some additional modules.\n"
+msgstr ""
+"\n"
+"HotSaNIC jsem používal ke sledování svého serveru a routeru v síti CZFree\n"
+"a napsal jsem k němu několik doplňkových modulů.\n"
+
 msgid "Hard disk temperature monitoring"
 msgstr "Monitorování teploty disku"
 
@@ -1455,8 +1557,25 @@ msgstr "Předá zprávy z vybrané složky libovolnému programu."
 msgid "Stores message in specified folder."
 msgstr "Uloží zprávu do vybrané složky."
 
+msgid ""
+"\n"
+"Here are some projects I've worked on, from small utilities to larger "
+"projects\n"
+"such as phpMyAdmin and Gammu.\n"
+msgstr ""
+"\n"
+"Tady najdete některé projekty, na kterých jsem pracoval, od drobných "
+"nástrojů\n"
+"po větší projekty, jako jsou phpMyAdmin a Gammu.\n"
+
+msgid "No longer maintained"
+msgstr "Již se neudržuje"
+
 msgid "Website:"
 msgstr "Stránky:"
+
+msgid "The Jabber server has shut down."
+msgstr "Provoz serveru Jabber byl ukončen."
 
 msgid ""
 "KAlcatel is program for KDE (K Desktop Environment) 3.x (KDE 2.x was "
@@ -1542,8 +1661,42 @@ msgstr "trvalé připojení"
 msgid "simplified contacts tree"
 msgstr "zjednodušený strom kontaktů"
 
-msgid "Usage"
-msgstr "Použití"
+msgid "These scripts are no longer maintained."
+msgstr "Tyto skripty se už neudržují."
+
+msgid "These modules are no longer maintained."
+msgstr "Tyto moduly se už neudržují."
+
+msgid "My Odorik tools are no longer maintained."
+msgstr "Své nástroje pro Odorik už neudržuji."
+
+msgid "My StarDict dictionary scripts are no longer maintained."
+msgstr "Své skripty pro slovníky StarDict už neudržuji."
+
+msgid "This software is no longer maintained."
+msgstr "Tento software se už neudržuje."
+
+msgid ""
+"If you would like to take over maintenance, please <a href=\"/contact/"
+"\">contact me</a>."
+msgstr ""
+"Pokud byste chtěli převzít údržbu, <a href=\"/contact/\">ozvěte se mi</a>."
+
+msgid ""
+"For a maintained alternative, see <a href=\"https://wammu.eu/gammu/\">Gammu</"
+"a>."
+msgstr ""
+"Udržovanou alternativou je <a href=\"https://wammu.eu/gammu/\">Gammu</a>."
+
+msgid ""
+"<a href=\"https://wammu.eu/wammu/\">Wammu</a> was an alternative and is also "
+"no longer maintained."
+msgstr ""
+"<a href=\"https://wammu.eu/wammu/\">Wammu</a> bývalo alternativou a také už "
+"se neudržuje."
+
+msgid "The NTP server has shut down."
+msgstr "Provoz serveru NTP byl ukončen."
 
 msgid ""
 "Python module and command line utility to interact with <a href=\"http://"
@@ -1590,6 +1743,13 @@ msgstr ""
 "\n"
 "Jednoduchý skipt v Pythonu pro nahrávání fotografií do minilabu.\n"
 
+msgid ""
+"\n"
+"Photo labs and other sites supported at the time:\n"
+msgstr ""
+"\n"
+"Fotolaboratoře a další služby podporované v době vývoje:\n"
+
 msgid "Recent blog posts about Photo uploader"
 msgstr "Poslední zápisky v blogu o Photo uploaderu"
 
@@ -1602,6 +1762,9 @@ msgid ""
 msgstr ""
 "\n"
 "Pro běh tohoto skriptu potřebujete Python s nainstalovaným PycURL.\n"
+
+msgid "Usage"
+msgstr "Použití"
 
 msgid ""
 "\n"
@@ -1810,6 +1973,26 @@ msgstr "Český slovník cizích slov"
 
 msgid "Czech foreign words dictionary source files"
 msgstr "Český slovník cizích slov, zdrojové soubory"
+
+msgid ""
+"\n"
+"RPM based distributions can find packages in\n"
+"<a href=\"https://build.opensuse.org/project/show/Education\">\n"
+"Education project in the openSUSE Build Service</a>.\n"
+msgstr ""
+"\n"
+"Balíčky pro distribuce používající RPM najdete v\n"
+"<a href=\"https://build.opensuse.org/project/show/Education\">\n"
+"projektu Education v openSUSE Build Service</a>.\n"
+
+msgid ""
+"\n"
+"Historical dictionary builds are available in the\n"
+"<a href=\"https://dl.cihar.com/slovnik/stable/\">download archive</a>.\n"
+msgstr ""
+"\n"
+"Historická sestavení slovníků najdete v\n"
+"<a href=\"https://dl.cihar.com/slovnik/stable/\">archivu ke stažení</a>.\n"
 
 msgid ""
 "\n"
@@ -2113,216 +2296,24 @@ msgstr "Výuka Pythonu v SUSE"
 msgid "Talks 2016"
 msgstr "Přednášky 2016"
 
-msgid "I used to run Bitcoin and Litecoin nodes and ElectrumX servers."
-msgstr "Dříve jsem provozoval uzly pro Bitcoin a Litecoin a servery ElectrumX."
+#, fuzzy
+#~ msgid "and"
+#~ msgstr "pohotovostní režim"
 
-msgid "The Bitcoin and Litecoin nodes and ElectrumX servers have shut down."
-msgstr "Provoz uzlů pro Bitcoin a Litecoin a serverů ElectrumX byl ukončen."
+#, fuzzy
+#~ msgid "or make changes"
+#~ msgstr "Změna jazyka"
 
-msgid ""
-"\n"
-"CodeConv is a character encoding converter for Windows with these features:\n"
-msgstr ""
-"\n"
-"CodeConv je nástroj pro převod kódování znaků ve Windows s těmito funkcemi:\n"
+#, fuzzy
+#~| msgid "Reviews"
+#~ msgid "Preview"
+#~ msgstr "Recenze"
 
-msgid ""
-"\n"
-"I've owned Diva MP3 player and wrote some shell scripts to ease uploading\n"
-"files to it and managing playlists.\n"
-msgstr ""
-"\n"
-"Měl jsem MP3 přehrávač Diva a napsal jsem několik skriptů, které usnadňují\n"
-"nahrávání souborů a správu seznamů skladeb.\n"
+#~ msgid "https://photos.cihar.com/gallery/"
+#~ msgstr "https://photos.cihar.com/gallery/"
 
-msgid ""
-"Enca is now maintained by <a href=\"https://github.com/Project-OSS-Revival/"
-"enca\">Project-OSS-Revival</a>."
-msgstr ""
-"Encu nyní spravuje <a href=\"https://github.com/Project-OSS-Revival/"
-"enca\">Project-OSS-Revival</a>."
-
-msgid "Current releases on GitHub"
-msgstr "Aktuální vydání na GitHubu"
-
-msgid "Historical downloads (version 1.19)"
-msgstr "Archivní soubory ke stažení (verze 1.19)"
-
-msgid ""
-"\n"
-"I've used HotSaNIC for monitoring my server/router in CZFree network and\n"
-"I've written some additional modules.\n"
-msgstr ""
-"\n"
-"HotSaNIC jsem používal ke sledování svého serveru a routeru v síti CZFree\n"
-"a napsal jsem k němu několik doplňkových modulů.\n"
-
-msgid ""
-"\n"
-"Here are some projects I've worked on, from small utilities to larger "
-"projects\n"
-"such as phpMyAdmin and Gammu.\n"
-msgstr ""
-"\n"
-"Tady najdete některé projekty, na kterých jsem pracoval, od drobných "
-"nástrojů\n"
-"po větší projekty, jako jsou phpMyAdmin a Gammu.\n"
-
-msgid "No longer maintained"
-msgstr "Již se neudržuje"
-
-msgid "The Jabber server has shut down."
-msgstr "Provoz serveru Jabber byl ukončen."
-
-msgid "These scripts are no longer maintained."
-msgstr "Tyto skripty se už neudržují."
-
-msgid "These modules are no longer maintained."
-msgstr "Tyto moduly se už neudržují."
-
-msgid "My Odorik tools are no longer maintained."
-msgstr "Své nástroje pro Odorik už neudržuji."
-
-msgid "My StarDict dictionary scripts are no longer maintained."
-msgstr "Své skripty pro slovníky StarDict už neudržuji."
-
-msgid "This software is no longer maintained."
-msgstr "Tento software se už neudržuje."
-
-msgid ""
-"If you would like to take over maintenance, please <a href=\"/contact/"
-"\">contact me</a>."
-msgstr ""
-"Pokud byste chtěli převzít údržbu, <a href=\"/contact/\">ozvěte se mi</a>."
-
-msgid ""
-"For a maintained alternative, see <a href=\"https://wammu.eu/gammu/\">Gammu</"
-"a>."
-msgstr ""
-"Udržovanou alternativou je <a href=\"https://wammu.eu/gammu/\">Gammu</a>."
-
-msgid ""
-"<a href=\"https://wammu.eu/wammu/\">Wammu</a> was an alternative and is also "
-"no longer maintained."
-msgstr ""
-"<a href=\"https://wammu.eu/wammu/\">Wammu</a> bývalo alternativou a také už "
-"se neudržuje."
-
-msgid "The NTP server has shut down."
-msgstr "Provoz serveru NTP byl ukončen."
-
-msgid "News"
-msgstr "Novinky"
-
-msgid ""
-"I used to contribute to Debian. Here are my articles and blog posts about it."
-msgstr ""
-"Dříve jsem přispíval do Debianu. Tady najdete mé články a zápisky o něm."
-
-#, python-format
-msgid ""
-"I’m Michal Čihař, a free software developer living in <a "
-"href=\"%(cvikov_url)s\">Cvikov</a>, Czechia. My main work is <a "
-"href=\"%(weblate_url)s\">Weblate</a>, which I founded in 2012. I also "
-"maintain about a dozen Python packages, including <a "
-"href=\"%(translate_toolkit_url)s\">Translate Toolkit</a> and <a "
-"href=\"%(social_auth_url)s\">Python Social Auth</a>."
-msgstr ""
-"Jmenuji se Michal Čihař, vyvíjím svobodný software a žiji ve <a "
-"href=\"%(cvikov_url)s\">Cvikově</a>. Věnuji se především projektu <a "
-"href=\"%(weblate_url)s\">Weblate</a>, který jsem založil v roce 2012. "
-"Spravuji také zhruba tucet balíčků pro Python, mimo jiné <a "
-"href=\"%(translate_toolkit_url)s\">Translate Toolkit</a> a <a "
-"href=\"%(social_auth_url)s\">Python Social Auth</a>."
-
-#, python-format
-msgid ""
-"<a href=\"%(features_url)s\">Weblate</a> is a free and open source platform "
-"for continuous localization. It gives developers, translators, and community "
-"contributors a shared place to work and commits translations back to Git as "
-"the project evolves. Screenshots, shared glossaries, translation memory, and "
-"quality checks help translators understand what they’re translating and keep "
-"wording consistent. Teams can choose whether to use machine translation or "
-"AI, set their own review process, and run Weblate on their own "
-"infrastructure or use managed hosting."
-msgstr ""
-"<a href=\"%(features_url)s\">Weblate</a> je svobodná platforma pro průběžnou "
-"lokalizaci. Vývojáři, překladatelé a další přispěvatelé v ní mohou "
-"spolupracovat a překlady se s vývojem projektu zapisují zpět do Gitu. Snímky "
-"obrazovky, sdílené glosáře, překladová paměť a kontroly kvality pomáhají "
-"překladatelům porozumět souvislostem a používat jednotnou terminologii. Týmy "
-"si mohou zvolit, zda využijí strojový překlad nebo umělou inteligenci, "
-"nastavit si vlastní postup kontroly překladů a provozovat Weblate na vlastní "
-"infrastruktuře nebo využít spravovaný hosting."
-
-#, python-format
-msgid ""
-"I still do some maintenance on <a href=\"%(gammu_url)s\">Gammu</a>. I "
-"previously maintained packages for <a href=\"%(debian_url)s\">Debian</a> and "
-"contributed to <a href=\"%(phpmyadmin_url)s\">phpMyAdmin</a> for 18 years."
-msgstr ""
-"Stále se příležitostně věnuji údržbě projektu <a "
-"href=\"%(gammu_url)s\">Gammu</a>. Dříve jsem spravoval balíčky pro <a "
-"href=\"%(debian_url)s\">Debian</a> a 18 let jsem přispíval do <a "
-"href=\"%(phpmyadmin_url)s\">phpMyAdminu</a>."
-
-msgid "Debian"
-msgstr "Debian"
-
-msgid ""
-"I used to contribute to Debian, including maintaining packages. I am no "
-"longer involved with the project."
-msgstr ""
-"Dříve jsem přispíval do Debianu a mimo jiné jsem udržoval balíčky. Dnes se "
-"už na projektu nepodílím."
-
-msgid "My articles about packaging for Debian"
-msgstr "Mé články o tvorbě balíčků pro Debian"
-
-msgid "Blog posts about Debian"
-msgstr "Zápisky o Debianu"
-
-msgid ""
-"\n"
-"Photo labs and other sites supported at the time:\n"
-msgstr ""
-"\n"
-"Fotolaboratoře a další služby podporované v době vývoje:\n"
-
-msgid ""
-"\n"
-"RPM based distributions can find packages in\n"
-"<a href=\"https://build.opensuse.org/project/show/Education\">\n"
-"Education project in the openSUSE Build Service</a>.\n"
-msgstr ""
-"\n"
-"Balíčky pro distribuce používající RPM najdete v\n"
-"<a href=\"https://build.opensuse.org/project/show/Education\">\n"
-"projektu Education v openSUSE Build Service</a>.\n"
-
-msgid ""
-"\n"
-"Historical dictionary builds are available in the\n"
-"<a href=\"https://dl.cihar.com/slovnik/stable/\">download archive</a>.\n"
-msgstr ""
-"\n"
-"Historická sestavení slovníků najdete v\n"
-"<a href=\"https://dl.cihar.com/slovnik/stable/\">archivu ke stažení</a>.\n"
-
-#~ msgid "Share:"
-#~ msgstr "Sdílet:"
-
-#~ msgid "Share on X"
-#~ msgstr "Sdílet na X"
-
-#~ msgid "Share on Facebook"
-#~ msgstr "Sdílet na Facebooku"
-
-#~ msgid "Share on Bluesky"
-#~ msgstr "Sdílet na Bluesky"
-
-#~ msgid "Share on Mastodon"
-#~ msgstr "Sdílet na Mastodonu"
+#~ msgid "Photography"
+#~ msgstr "Fotografie"
 
 #~ msgid "Engine License"
 #~ msgstr "Licence systému těchto stránek"
