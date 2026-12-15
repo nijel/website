@@ -300,6 +300,13 @@ urlpatterns = [
         ),
     ),
     path(
+        "publications/misc/weblate/",
+        WebTemplateView.as_view(
+            template_name="website/publications/misc/weblate.html",
+            page_title=gettext_lazy("Překládejte online pomocí Weblate"),
+        ),
+    ),
+    path(
         "publications/reviews/expert-python-programming/",
         WebTemplateView.as_view(
             template_name="website/publications/reviews/expert-python-programming.html",
