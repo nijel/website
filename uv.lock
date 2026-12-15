@@ -40,7 +40,7 @@ requires-dist = [
     { name = "granian", specifier = "==2.8.10" },
     { name = "markdown-it-py", specifier = "==4.3.0" },
     { name = "psycopg", extras = ["binary"], specifier = "==3.3.10" },
-    { name = "turbohtml", specifier = "==1.17.2" },
+    { name = "turbohtml", specifier = "==1.17.3" },
     { name = "weblate-fonts", specifier = "==2026.1" },
 ]
 
@@ -199,22 +199,22 @@ wheels = [
 
 [[package]]
 name = "turbohtml"
-version = "1.17.2"
+version = "1.17.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/73/c2/b0ef2e33c952aa333f6a754cb7c0ea941c6b49e582dd6ad116a44c4a9e56/turbohtml-1.17.2.tar.gz", hash = "sha256:495879ad7f6fac97338a4c8c683238e8181d7f6feee9d7dded5e30d8cb4bc0ec", size = 5814869, upload-time = "2026-12-13T03:21:42.267Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/99/cc/8347d75bebaa0db017ff75ef96b2c6f26887c169d007c52451db0866f217/turbohtml-1.17.3.tar.gz", hash = "sha256:06ab9828ee12a3fefe634d01e8accc5a199475e68451fe0d7ccd517a6a94a259", size = 5815832, upload-time = "2026-12-15T02:16:36.396Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d4/8e/d80b66c2062fd123c4a138fcf328edc310073a484536bf159f68b0847b17/turbohtml-1.17.2-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:989238a2247f77c42dfc2712c668338aa26891f552643391aab7054cba65253e", size = 2124018, upload-time = "2026-12-13T03:21:51.588Z" },
-    { url = "https://files.pythonhosted.org/packages/20/18/69f10f5c31dc6320c08468781b4115c247bf9f7b5c65da5f89ff0152e3cc/turbohtml-1.17.2-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:561c3764aa6a902e0e1c1f7d98f0a8b2a42f8bd499725b14010a879aacfc1296", size = 2239630, upload-time = "2026-12-13T03:21:46.566Z" },
-    { url = "https://files.pythonhosted.org/packages/83/60/3f4fabf14c57e39110a0cca9c9e9eb5ff5047a7d2034b36285a89a00feda/turbohtml-1.17.2-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:676cfcb3fcbcf99ca22afa160191adc32c0254877ae5575e7900990186b43569", size = 2312555, upload-time = "2026-12-13T03:21:53.665Z" },
-    { url = "https://files.pythonhosted.org/packages/8a/07/8ce262fbe55b4b4e0f7034ee6ec4c7b705c1133c1657d64cede02b56ac97/turbohtml-1.17.2-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:a9b8c6057e03903f7b07eaa7939a7f58cfd60a5f299fa3a79b10c02f7708114a", size = 2264941, upload-time = "2026-12-13T03:21:46.918Z" },
-    { url = "https://files.pythonhosted.org/packages/af/14/551b9f76f8a586798ce3eda986242dd3f0bd5a5c5a4e022e3ffb33cd4c2e/turbohtml-1.17.2-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:2c7a01ed77007cdb5b232e8f261944ff214a61b7eeacd8f5369d4dfc44da86dd", size = 2322849, upload-time = "2026-12-13T03:21:46.083Z" },
-    { url = "https://files.pythonhosted.org/packages/2c/35/ca6167020c599f7c95a0e481fca4f68b43911334e41f4564ebae54440012/turbohtml-1.17.2-cp315-cp315-win_amd64.whl", hash = "sha256:ec328d801b11ec40f3721ab725d4bdc99edd15acab2cd16d6b063c204d682eae", size = 1987211, upload-time = "2026-12-13T03:21:46.831Z" },
-    { url = "https://files.pythonhosted.org/packages/20/fa/5d1add1fb9593f5c6d8c83a8633cfa143c28c0b54fe08a0bee2789c9ce93/turbohtml-1.17.2-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:402d6e7f04f7216d4182fbf3874aa645863d2f9c6dcf86dbb7d92a0928319a04", size = 2171874, upload-time = "2026-12-13T03:21:53.278Z" },
-    { url = "https://files.pythonhosted.org/packages/12/4d/d26fcc345d410404d25c9cd91c594506134b6673ebd4ce8774cc733fda1a/turbohtml-1.17.2-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:a4716ecc39781d3750ded19839e92f1744eaefc02e924cc258dbf78dc912b27c", size = 2251411, upload-time = "2026-12-13T03:21:48.041Z" },
-    { url = "https://files.pythonhosted.org/packages/31/ee/a7f8d040a14077d1b637b1a69e4f61d62fe2b6ac6500c6dadb631c2fa126/turbohtml-1.17.2-cp315-cp315t-manylinux_2_28_x86_64.whl", hash = "sha256:6f498cb0ef00e61f9f8e1267e64aa629c9cd9d91fcbc58ed2f7a911da6149dc8", size = 2330610, upload-time = "2026-12-13T03:21:55.29Z" },
-    { url = "https://files.pythonhosted.org/packages/e9/e3/b0cf925ffbbe59501a142c7d5f21a177f83a025aa22c0cac914413430a66/turbohtml-1.17.2-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:05eed580cff59ff360e526d8aa0bb18a5f0c113359ada2dc13d03f0694972563", size = 2275617, upload-time = "2026-12-13T03:21:48.293Z" },
-    { url = "https://files.pythonhosted.org/packages/9f/72/4f526eb482f871f7d62052efaf6985f953768469846e1ef6dd9e263e4da4/turbohtml-1.17.2-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:431f7eafa1fb073f610752f6f36b56282df42936d9d79c7387ecc609d746310d", size = 2344842, upload-time = "2026-12-13T03:21:47.981Z" },
-    { url = "https://files.pythonhosted.org/packages/cc/c6/f373fa1c8017a91ec57263d22e4bc9f6ba515d45d53c42a80d6b68c1f2a6/turbohtml-1.17.2-cp315-cp315t-win_amd64.whl", hash = "sha256:73b3190a46223b7889ab4f0d874c85d32aa72623744602aefc7aa2a3f2333124", size = 2023022, upload-time = "2026-12-13T03:21:48.762Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/de/85d79c92ddebe39b5ac401ad5a705cb3cb585d693fb4a79c9f7459542186/turbohtml-1.17.3-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:e897d0285ca56c2dbd89fd52c12d642022d5a8192e72a8de4e265781408a4284", size = 2124636, upload-time = "2026-12-15T02:17:16.74Z" },
+    { url = "https://files.pythonhosted.org/packages/86/78/5d5a8918f413a2dacc6627cef10ba5bbca567ec7e464129d291ad54c4a69/turbohtml-1.17.3-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:ad194224bac59281e4fadf94d1d15877015fbd93b326670a0760d3783a14c70e", size = 2238284, upload-time = "2026-12-15T02:17:18.654Z" },
+    { url = "https://files.pythonhosted.org/packages/05/56/ac9ff6ca1ffac4f401e1fd98c0f5152183e63af024b50146fb5c9369a522/turbohtml-1.17.3-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:975a34c584726957f10614642e8df95ecd86982bcd6961ab11f9db9f3ad93186", size = 2312192, upload-time = "2026-12-15T02:17:11.31Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/35/24fcdcc9a69b4b6cb6593af892d5f005e20f6d03211751ac5526bc32d2a4/turbohtml-1.17.3-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:eb780f7315a3ab485c6222f85f77e503f6c71c452e1f8e33ec57fd0fe79d5c9d", size = 2264018, upload-time = "2026-12-15T02:17:16.352Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/44/a3dbf42f388c42537779bc5552395f5786ee7504127b2d90456b1b0cf93a/turbohtml-1.17.3-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:b60c97a10b88b63be62a769e1d5ca03a6f355c711161aa0d27c30c374d057679", size = 2330204, upload-time = "2026-12-15T02:17:07.781Z" },
+    { url = "https://files.pythonhosted.org/packages/a6/c8/f0801d06169a4cebd9b7c77fd34001004bcc79d6ecbcee6e3964128c0937/turbohtml-1.17.3-cp315-cp315-win_amd64.whl", hash = "sha256:f189ab0073c0559022a19513708752a6098e45c131b6d56ffef7a43fdeb2e64d", size = 1987813, upload-time = "2026-12-15T02:17:20.105Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/c1/8ae538869e13845eb61b95859c7f74bbee2b548794e72d55808f6b173653/turbohtml-1.17.3-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:b0f63b786c34a569a8ca00899f252e0f927125ad82f7eb9804d33debfd4c3e84", size = 2172495, upload-time = "2026-12-15T02:17:18.373Z" },
+    { url = "https://files.pythonhosted.org/packages/12/49/44338c017e3b88baca981de6ec7cd5b3d6a801733430723df16c41151379/turbohtml-1.17.3-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:c11d958df48d6061f8fe07c02ecc1ea6a15c0a3a77f125044a30592b34cf55f5", size = 2250850, upload-time = "2026-12-15T02:17:20.235Z" },
+    { url = "https://files.pythonhosted.org/packages/2a/c0/a783407d42ebd9d80ad1795d61834cf6904de61d1d265435fb1e3ec6fc6f/turbohtml-1.17.3-cp315-cp315t-manylinux_2_28_x86_64.whl", hash = "sha256:563aa6aa476f884bd326970c9a4e483e289460ea500f05487f230148f54d0e0d", size = 2330591, upload-time = "2026-12-15T02:17:12.682Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/5e/d8a7073b4bea061a3f3e711b646fd513d79fb6eddf1f150e5012bf786ea4/turbohtml-1.17.3-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:4a187e6304ce39aa4d7bdee901a82cdc3faee016047248d015a76dd2ce580308", size = 2276014, upload-time = "2026-12-15T02:17:18.093Z" },
+    { url = "https://files.pythonhosted.org/packages/df/0b/249c36d75b80a55205c50327a0cc268bf4f7cc9a2f50a584a6b26f1dba72/turbohtml-1.17.3-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:7d165a03f59663808d8f2848bb686d8a7c1f93757f812dc576d7346c9ccad698", size = 2351795, upload-time = "2026-12-15T02:17:10.899Z" },
+    { url = "https://files.pythonhosted.org/packages/19/c0/7be56e7854bc4b2358bceab08a3c7a049697005651d86d6126eaa670f2ae/turbohtml-1.17.3-cp315-cp315t-win_amd64.whl", hash = "sha256:b90679988506058c94fea9fa30557f693fdad67423dfb323f41135d672b4a65d", size = 2023617, upload-time = "2026-12-15T02:17:21.634Z" },
 ]
 
 [[package]]
