@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cihar.com / website\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/website/website/\n"
-"POT-Creation-Date: 2026-12-08 22:05-0600\n"
+"POT-Creation-Date: 2026-12-15 22:51-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: blog/templates/blog/base.html:29
 msgid "Planets"
@@ -125,7 +125,7 @@ msgid "https://cihar.com/software/"
 msgstr ""
 
 #: common/templates/common/core.html:38 website/software/views.py:26
-#: website/templates/website/index.html:51
+#: website/templates/website/index.html:45
 msgid "Software"
 msgstr ""
 
@@ -281,6 +281,7 @@ msgid ""
 msgstr ""
 
 #: common/templates/common/license.html:48
+#: website/templates/website/publications/index.html:93
 msgid "Source code"
 msgstr ""
 
@@ -735,11 +736,11 @@ msgid ""
 "improvement of my software!\n"
 msgstr ""
 
-#: website/templates/website/index.html:19
+#: website/templates/website/index.html:13
 msgid "About me"
 msgstr ""
 
-#: website/templates/website/index.html:22
+#: website/templates/website/index.html:16
 #, python-format
 msgid ""
 "I’m Michal Čihař, a free software developer living in <a "
@@ -750,7 +751,7 @@ msgid ""
 "href=\"%(social_auth_url)s\">Python Social Auth</a>."
 msgstr ""
 
-#: website/templates/website/index.html:32
+#: website/templates/website/index.html:26
 #, python-format
 msgid ""
 "<a href=\"%(features_url)s\">Weblate</a> is a free and open source platform "
@@ -763,7 +764,7 @@ msgid ""
 "infrastructure or use managed hosting."
 msgstr ""
 
-#: website/templates/website/index.html:42
+#: website/templates/website/index.html:36
 #, python-format
 msgid ""
 "I still do some maintenance on <a href=\"%(gammu_url)s\">Gammu</a>. I "
@@ -771,36 +772,36 @@ msgid ""
 "contributed to <a href=\"%(phpmyadmin_url)s\">phpMyAdmin</a> for 18 years."
 msgstr ""
 
-#: website/templates/website/index.html:49
+#: website/templates/website/index.html:43
 msgid "Recent blog posts"
 msgstr ""
 
-#: website/templates/website/index.html:54
+#: website/templates/website/index.html:48
 msgid ""
 "\n"
 "I've created various software during past years, some of these are still\n"
 "alive, while others are not really developed or used anymore:\n"
 msgstr ""
 
-#: website/templates/website/index.html:70
+#: website/templates/website/index.html:64
 msgid "Gammu, Gammu SMSD, Wammu and python-gammu"
 msgstr ""
 
-#: website/templates/website/index.html:72
+#: website/templates/website/index.html:66
 msgid "See more&hellip;"
 msgstr ""
 
-#: website/templates/website/index.html:74
+#: website/templates/website/index.html:68
 msgid ""
 "\n"
 "Check out other <a href=\"/software/\">my software</a>!\n"
 msgstr ""
 
-#: website/templates/website/index.html:79
+#: website/templates/website/index.html:73
 msgid "Other Contents"
 msgstr ""
 
-#: website/templates/website/index.html:82
+#: website/templates/website/index.html:76
 msgid ""
 "\n"
 "Besides above mentioned software, you can find here some\n"
@@ -825,72 +826,72 @@ msgstr ""
 msgid "Other articles:"
 msgstr ""
 
-#: website/templates/website/publications/index.html:59
+#: website/templates/website/publications/index.html:60
 msgid ""
 "\n"
 "Various guides in Czech, published on Linuxsoft.cz.\n"
 msgstr ""
 
-#: website/templates/website/publications/index.html:70
+#: website/templates/website/publications/index.html:71
 msgid "Reviews"
 msgstr ""
 
-#: website/templates/website/publications/index.html:76
+#: website/templates/website/publications/index.html:77
 #: website/templates/website/publications/misc/index.html:6
 msgid "Various publications"
 msgstr ""
 
-#: website/templates/website/publications/index.html:79
+#: website/templates/website/publications/index.html:80
 #: website/templates/website/publications/misc/debian-repository-howto.html:6
 #: website/templates/website/publications/misc/index.html:9 website/urls.py:271
 msgid "Debian repository howto"
 msgstr ""
 
-#: website/templates/website/publications/index.html:81
+#: website/templates/website/publications/index.html:82
 #: website/templates/website/publications/misc/index.html:11
 #: website/urls.py:285
 msgid "Tricks for Alcatel 501"
 msgstr ""
 
-#: website/templates/website/publications/index.html:82
+#: website/templates/website/publications/index.html:83
 #: website/templates/website/publications/misc/index.html:12
 #: website/urls.py:292
 msgid "Service menu in Alcatel 501"
 msgstr ""
 
-#: website/templates/website/publications/index.html:85
+#: website/templates/website/publications/index.html:86
 msgid "Diploma thesis"
 msgstr ""
 
-#: website/templates/website/publications/index.html:87
+#: website/templates/website/publications/index.html:88
 msgid ""
 "My diploma thesis was devoted to software for managing data in cell phones "
 "and evolved into free software <a href=\"http://wammu.eu/\">Gammu</a>"
 msgstr ""
 
-#: website/templates/website/publications/index.html:90
+#: website/templates/website/publications/index.html:91
 msgid "Diploma thesis (in Czech)"
 msgstr ""
 
-#: website/templates/website/publications/index.html:91
+#: website/templates/website/publications/index.html:92
 msgid "Presentation (in Czech)"
 msgstr ""
 
-#: website/templates/website/publications/index.html:94
+#: website/templates/website/publications/index.html:96
 msgid "Others"
 msgstr ""
 
-#: website/templates/website/publications/index.html:97
+#: website/templates/website/publications/index.html:99
 msgid ""
 "\n"
 "You can find other things I have published on follwing places:\n"
 msgstr ""
 
-#: website/templates/website/publications/index.html:103
+#: website/templates/website/publications/index.html:105
 msgid "Talks and presentations I took"
 msgstr ""
 
-#: website/templates/website/publications/index.html:104
+#: website/templates/website/publications/index.html:106
 msgid "My weblog"
 msgstr ""
 
@@ -2312,7 +2313,7 @@ msgid "Python courses at SUSE (Czech)"
 msgstr ""
 
 #: website/templates/website/talks/index-2016.html:7
-#: website/templates/website/talks/index.html:10 website/urls.py:371
+#: website/templates/website/talks/index.html:10 website/urls.py:378
 msgid "Continuous translation with Weblate - FOSDEM 2016 (English)"
 msgstr ""
 
@@ -2442,37 +2443,41 @@ msgid "State and future of phpMyAdmin"
 msgstr ""
 
 #: website/urls.py:306
+msgid "Překládejte online pomocí Weblate"
+msgstr ""
+
+#: website/urls.py:313
 msgid "Expert Python Programming review"
 msgstr ""
 
-#: website/urls.py:312
+#: website/urls.py:319
 msgid "Talks"
 msgstr ""
 
-#: website/urls.py:319
+#: website/urls.py:326
 msgid "Talks 2006"
 msgstr ""
 
-#: website/urls.py:326
+#: website/urls.py:333
 msgid "Mobile phones in Linux - LinuxAlt 2006"
 msgstr ""
 
-#: website/urls.py:333
+#: website/urls.py:340
 msgid "Talks 2012"
 msgstr ""
 
-#: website/urls.py:341
+#: website/urls.py:348
 msgid "Online translating using Weblate - openSUSE Conference 2012"
 msgstr ""
 
-#: website/urls.py:349
+#: website/urls.py:356
 msgid "Talks 2013"
 msgstr ""
 
-#: website/urls.py:356
+#: website/urls.py:363
 msgid "Python training at SUSE"
 msgstr ""
 
-#: website/urls.py:363
+#: website/urls.py:370
 msgid "Talks 2016"
 msgstr ""
